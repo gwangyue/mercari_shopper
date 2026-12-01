@@ -113,6 +113,10 @@ class RunState:
     details_used: int = 0
     detailed: set[str] = field(default_factory=set)  # ids whose details were fetched
     final: FinalAnswer | None = None
+    # LLM usage of the agent loop (NFR-06)
+    llm_calls: int = 0
+    input_tokens: int = 0
+    output_tokens: int = 0
     # Tools in one turn may run in parallel (run_parallel): budget counters and
     # pool updates are done while holding this lock.
     lock: threading.Lock = field(default_factory=threading.Lock, repr=False, compare=False)

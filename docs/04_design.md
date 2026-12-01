@@ -546,6 +546,16 @@ def run_agent(request: UserRequest, raw_input: str, ctx: ToolContext,
 - **倒数两轮强制提交**：给 LLM 一次修正校验错误的机会。`degrade()` 是最后一道防线。
 - **同一轮里有多个工具调用**：`run_parallel` 用 `ThreadPoolExecutor(max_workers=3)` 并发执行。搜索已经通过数组一次带多个子 query，不再依赖这个机制；但 LLM 仍然可能在同一轮里同时调多次 `get_item_details`，所以 loop 要支持。真实请求受限速约束，加速有限（ADR-001）。
 
+实现细节（T6）：
+- 签名多了 `assumptions`：`run_agent(request, raw_input, ctx, llm, executor, assumptions=())`。Gate（T7）的假设由调用方传入，loop 在返回前写进 `FinalAnswer.assumptions`（正常提交和 `degrade()` 都会写）。
+- **system prompt** = `system.md`（把 `{output_lang}` 用字符串替换成语言全名，不用 `str.format`，避免 markdown 里的花括号出错）+ `shopping_workflow.md`。prompt 用英文写。
+- **第一条 user 消息**（`render_task`）：用户原话、解析后的需求 JSON（商品、预算、可接受的成色、其他约束）、各项限额、输出语言。
+- 每轮发出 `LLMCalled(turn, model, stop_reason, tool_names, input/output_tokens, duration_ms, forced_tool, text)`；`RunState` 累计 `llm_calls`、`input_tokens`、`output_tokens`（NFR-06）。
+- `max_tokens=4096`。`LLMError` 不在 loop 里处理，直接抛给 CLI。
+- `degrade()`：按默认 priorities（成色 > 价格 > 评分）排序合格商品，**带风险标记的排在最后**（干净的不够 3 件时才用），取前 3 件；理由和标签用 `output_lang` 的模板生成（价格、成色、有评分时加评分），`shortfall_note` 说明这是规则选出的；候选池里没有合格商品时返回空列表和放宽建议。
+- `load_prompt()` 用 `importlib.resources` 读包内文件；`test_prompts` 会在临时目录里构建 wheel，确认 md 文件被打包（为此 `requirements-dev.txt` 加了 `setuptools`）。
+- 👁 T6 用 Gemini（`gemini-3.7-flash`）+ 真实 Mercari 跑了一次 E1：6 轮、43.8 秒；路径是搜索（3 个日文关键词 + 价格、成色过滤）→ 排序 → 详情 5 件（其中一轮并行 2 件）→ 提交 3 件，理由是中文并引用了价格和评分；排序第一但卖家评分只有 80%（5 条评价）的商品被 LLM 主动放弃。
+
 ### 10.1 Prompts（`agent/prompts/`）
 **流程说明用 markdown 文件存放**，作用相当于 Skill，但不依赖任何平台特性。它是给 LLM 的**建议**，硬性约束都由代码兜底。
 

@@ -2,3 +2,4 @@
 # Install: .venv/bin/pip install -r requirements-dev.txt
 pytest==9.2.0   # test runner; default run is offline (fixtures + scripted LLM)
 ruff==0.17.6    # linter + formatter (config in pyproject.toml)
+setuptools==84.2.1  # build backend; test_prompts builds a wheel to check prompts are packaged

@@ -1,6 +1,6 @@
 # P5 设计：Mercari Japan AI Shopper
 
-> 输入：`docs/02_spec.md`（FR / NFR）、`docs/03_recon.md`（接口事实）、`basic_design.md`
+> 输入：`docs/02_spec.md`（FR / NFR）、`docs/03_recon.md`（接口事实）、`docs/00_initial_design.md`
 > 决策的理由见 `docs/adr/`；任务拆解见 `docs/05_plan.md`。
 > 状态：P5 定稿，2026-12-01。根据评审意见做过一次修订：改成 `src/` 布局；工具增加到 4 个；新增 ResultJudge 插件和累计候选池。
 

@@ -74,6 +74,9 @@
 - 不要主动 git commit，等用户要求时再提交。
 
 ## 文档地图
+- `docs/00_assignment.pdf`：作业原文（本地保留，不纳入 git；要点已整理进 01_brief）
+- `docs/00_initial_design.md`：最初的设计构想（固定流水线），后被 ADR-001 修订，仅供追溯
+- `docs/00_inbox.md`：P2 之前提出的需求收件箱
 - `docs/01_brief.md`：硬约束 H1–H8，交付物清单
 - `docs/02_spec.md`：FR/NFR 和验收标准，eval 场景 E1–E8
 - `docs/03_recon.md`：Mercari 接口侦察

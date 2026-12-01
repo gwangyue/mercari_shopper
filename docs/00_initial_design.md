@@ -1,3 +1,5 @@
+> 原始构想（P1 之前写的，原名 `basic_design.md`）。内核已由 ADR-001 从固定流水线改为 tool-use loop，现行设计见 `04_design.md`；这里保留原样，仅供追溯。
+
 
 # 功能需求
 

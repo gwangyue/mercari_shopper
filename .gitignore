@@ -18,8 +18,12 @@ __pycache__/
 
 # Runtime / package artifacts
 .cache/
-runs/
+# CLI traces at the repo root only (evals/runs/ is delivery evidence and is tracked)
+/runs/
 *.egg-info/
 
 # Personal coaching notes (local only, not part of the deliverable)
 coach/
+
+# Assignment PDF: the company's document, kept locally for reference only
+docs/00_assignment.pdf

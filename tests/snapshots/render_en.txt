@@ -1,0 +1,28 @@
+Assumptions:
+  · assumed: used is fine
+╭─ #1 · ¥3,499 ────────────────────────────────────────────────────────────────────────────────────╮
+│ Nintendo Switch Proコントローラー 純正 美品                                                      │
+│ Pro gloss                                                                                        │
+│ Price  ¥3,499    Condition  目立った傷や汚れなし    Seller  97.7% positive (174 reviews)         │
+│ Tags  #good #seller                                                                              │
+│ Why  ¥3,499, no visible wear, 97.7% positive                                                     │
+│ Link  https://jp.mercari.com/item/m111                                                           │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ #2 · ¥1,200 ────────────────────────────────────────────────────────────────────────────────────╮
+│ プロコン ジャンク 部品取り                                                                       │
+│ Junk gloss                                                                                       │
+│ Price  ¥1,200    Condition  傷や汚れあり                                                         │
+│ Tags  #cheap #parts                                                                              │
+│ Why  Only ¥1,200 but sold as junk                                                                │
+│ ⚠️ Condition below what you asked for                                                            │
+│ ⚠️ Risk words：ジャンク、部品取り                                                                │
+│ Link  https://jp.mercari.com/item/m222                                                           │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ #3 · ¥5,000 ────────────────────────────────────────────────────────────────────────────────────╮
+│ <script>alert(1)</script>[bold]markup[/bold]                                                     │
+│ Odd gloss                                                                                        │
+│ Price  ¥5,000    Condition  未使用に近い                                                         │
+│ Tags  #new #x                                                                                    │
+│ Why  Like new, ¥5,000                                                                            │
+│ Link  https://jp.mercari.com/item/m333                                                           │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯

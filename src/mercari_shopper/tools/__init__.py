@@ -97,6 +97,7 @@ class ToolExecutor:
                 is_error=is_error,
                 duration_ms=int((time.monotonic() - started) * 1000),
                 summary=summary,
+                content=content,
             )
         )
         return ToolResult(call_id=call.id, content=content, is_error=is_error)

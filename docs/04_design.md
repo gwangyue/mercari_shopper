@@ -630,6 +630,12 @@ class EventSink(Protocol):
 - `TraceWriter`：每个事件一行 JSON，写到 `runs/<ts>.jsonl`。**不写 key，商品描述只记录截断后的版本。**
 - 程序启动后立即输出第一行"🧭 理解需求…"（NFR-05）。
 
+实现细节（T8）：
+- 事件：`RunStarted`（`from_settings()` 只取 provider、模型、`http_mode`、cassette，不取 key）、`ClarifyAsked`、`GateDone`、`ToolStarted`、`ToolFinished`、`LLMCalled`、`FinalReady`（最终结果 + 耗时 + token 和预算用量）、`RunError`（设计里的 `Error`，改名避免和异常混淆）。`MultiSink` 把事件分发给多个 sink。
+- `ToolFinished` 增加 `content`：工具返回给 LLM 的完整内容（已经净化、描述已截断），满足 NFR-04"轨迹里有每次工具调用的输入和输出"；进度行只用 `summary`。
+- `TraceWriter`：每行一个 JSON：`{"ts", "event", ...字段}`；`ToolFinished.content` 是 JSON 时按对象存，不存成转义字符串；pydantic 模型用 `model_dump(mode="json")`。**双重保险**：事件里本来就没有 Settings，另外构造时传入 `secrets=[api_key]`，写入前把出现的 key 替换成 `[redacted]`。`for_run(runs_dir)` 生成 `runs/<时间>-<随机6位>.jsonl`。线程安全（并行工具会同时发事件）。
+- `ProgressPrinter`：三语文案；收到 `GateDone` 后切换到输出语言；搜索行显示关键词和 `rationale`，结果行显示新增、候选、合格件数，`insufficient` 时黄色提示；工具错误只显示第一行；`--verbose` 再显示参数、judge 的 issues、每次工具和 LLM 的耗时与 token、模型自己说的话。**LLM 和商品来的文本一律按纯文本输出**（`markup=False`），不会被当成 rich 标记解析。
+
 ---
 
 ## 14. 渲染（`ui/render.py`，FR-11/12）
@@ -639,6 +645,13 @@ class EventSink(Protocol):
   - 有 `assumptions` 或 `shortfall_note` 时单独显示一段。
 - UI 标签做三语字典；理由文本是 LLM 直接用目标语言写的。
 - `--html`：用 f-string 模板生成单个 HTML 文件，包含缩略图（AC-11-2）。
+
+实现细节（T8）：
+- `print_answer(console, final, items, quals, lang)`：依次显示降级提示、假设、"没有合适商品"、每件推荐的卡片、`shortfall_note`。卡片标题是"#排名 · ¥价格"，有 `relaxed` 或风险词时边框变黄并逐条列出。
+- **不可信文本**：终端里用 `rich.text.Text` 追加（不解析标记，`[bold]` 原样显示）；HTML 里全部 `html.escape`，`href`/`src` 只接受 `https://` 开头的 URL（`javascript:` 之类直接丢弃）。
+- `render_html(...)` 返回字符串，`write_html(path, ...)` 写文件；内联 CSS，不依赖外部资源。
+- 快照测试：`tests/snapshots/render_{zh,en,ja}.txt`；改了渲染后用 `UPDATE_SNAPSHOTS=1 pytest tests/test_render.py` 重新生成，**人工检查后**再提交。
+- 注意 Python 3.10：f-string 里不能复用外层引号（3.12 才支持）。ruff 的 `target-version = "py310"` 会报出来，T8 就是靠它发现的。
 
 ---
 

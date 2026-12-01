@@ -190,6 +190,7 @@
   - AC-15-3：录制下来的详情文件里**不包含**评论、卖家昵称和头像（脱敏测试）。
   - AC-15-4：record 模式**不读缓存**，一定访问网络；录制文件的 key 不受随机的 `searchSessionId` 和 DPoP 头影响。
   - AC-15-5：eval 的结果文件里记录了 provider 和 cassette 名称；不同 provider 用同一份 cassette 回放时，拿到的 Mercari 数据完全一致。
+  - AC-15-6（2026-12-01 补充）：结果文件还记录 prompt 指纹（模型读到的全部文字的哈希，分块）和 git commit / 未提交文件；`--repeat N` 给出每个用例的通过率；`evals/compare.py` 对比两份结果，说明改了什么、通过率和耗时怎么变（设计 §16.3）。
 
 ---
 
@@ -255,6 +256,7 @@
 ## 7. 初始 eval 场景（P7 会扩充）
 
 > 用 `--record eval_v1` 录一次真实数据，之后所有 provider 都用 `--replay eval_v1` 跑，保证对比公平（FR-15）。
+> 评估 prompt 或代码改动：改前改后用同一份 cassette、`--repeat N` 各跑一次，用 `evals/compare.py` 对比（AC-15-6）。
 
 | # | 输入 | 覆盖的需求 |
 |---|---|---|

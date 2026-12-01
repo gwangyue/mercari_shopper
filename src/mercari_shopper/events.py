@@ -89,6 +89,7 @@ class LLMCalled:
     duration_ms: int
     forced_tool: str | None = None
     text: str | None = None  # the model's own words this turn (may explain its plan)
+    stage: str = "agent"  # agent: a loop turn; gate: a classify_query attempt
 
 
 @dataclass(frozen=True)

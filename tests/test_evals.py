@@ -178,3 +178,89 @@ def test_summarize():
     assert (s["passed"], s["total"]) == (1, 2)
     assert s["failed_checks"] == {"E2": ["count"]}
     assert s["mean_duration_s"] == 45.0 and s["cassette_misses"] == 3
+
+
+# --- versioning, repeats and pass rates ---------------------------------------------------
+
+
+def test_tokens_and_calls_include_the_gate(tmp_path):
+    llm = ScriptedLLM([classify(intent="non_shopping", reply="我只帮你找 Mercari 商品")])
+    result = ev.run_case(CASES["E5"], make_settings(), llm, FakeSource(), tmp_path)
+    assert (result["llm_calls"], result["input_tokens"], result["output_tokens"]) == (1, 10, 5)
+
+
+def test_run_all_repeats_each_case_with_its_own_trace(tmp_path):
+    script = [classify(intent="non_shopping", reply="不是购物")] * 3
+    lines = []
+    results = ev.run_all(
+        [CASES["E5"]], make_settings(), ScriptedLLM(script), FakeSource(), tmp_path,
+        repeat=3, out=lines.append,
+    )  # fmt: skip
+    assert [r["run"] for r in results] == [1, 2, 3]
+    assert sorted(p.name for p in tmp_path.iterdir()) == ["E5-1.jsonl", "E5-2.jsonl", "E5-3.jsonl"]
+    assert any("E5" in line for line in lines)
+
+
+def test_single_run_keeps_the_plain_trace_name(tmp_path):
+    llm = ScriptedLLM([classify(intent="non_shopping", reply="不是购物")])
+    ev.run_all([CASES["E5"]], make_settings(), llm, FakeSource(), tmp_path, out=lambda _: None)
+    assert [p.name for p in tmp_path.iterdir()] == ["E5.jsonl"]
+
+
+def _result(case_id, passed, checks, duration=10.0, tin=100, tout=10, run=1):
+    return {"id": case_id, "run": run, "passed": passed, "checks": checks, "gate_action": "agent",
+            "duration_s": duration, "input_tokens": tin, "output_tokens": tout, "llm_calls": 3,
+            "cassette_misses": 0}  # fmt: skip
+
+
+def test_case_stats_count_passes_per_check():
+    results = [
+        _result("E1", True, {"count": True, "shortfall": None}, duration=10.0),
+        _result("E1", False, {"count": False, "shortfall": None}, duration=20.0, run=2),
+        _result("E1", True, {"count": True, "shortfall": None}, duration=30.0, run=3),
+    ]
+    stats = ev.case_stats(results)["E1"]
+    assert stats["runs"] == 3 and stats["passed"] == 2
+    assert stats["checks"]["count"] == {"pass": 2, "applicable": 3}
+    assert stats["checks"]["shortfall"] == {"pass": 0, "applicable": 0}
+    assert stats["mean_duration_s"] == 20.0 and stats["mean_input_tokens"] == 100
+
+
+def test_summarize_merges_failed_checks_across_repeats():
+    results = [
+        _result("E1", False, {"count": False, "x": True}),
+        _result("E1", False, {"count": True, "x": False}, run=2),
+    ]
+    s = ev.summarize(results)
+    assert s["failed_checks"] == {"E1": ["count", "x"]}
+    assert s["cases"]["E1"]["runs"] == 2
+
+
+def test_git_info_outside_a_repository(tmp_path):
+    assert ev.git_info(tmp_path) == {"commit": None, "dirty": []}
+
+
+def test_git_info_reports_commit_and_modified_files(tmp_path):
+    import subprocess
+
+    def git(*args):
+        subprocess.run(["git", *args], cwd=tmp_path, check=True, capture_output=True)
+
+    git("init", "-q")
+    (tmp_path / "a.md").write_text("v1")
+    git("add", "a.md")
+    git("-c", "user.name=t", "-c", "user.email=t@example.invalid", "commit", "-qm", "init")
+    (tmp_path / "a.md").write_text("v2")
+    (tmp_path / "untracked.json").write_text("{}")  # e.g. a fresh result file: ignored
+    info = ev.git_info(tmp_path)
+    assert len(info["commit"]) == 40 and info["dirty"] == ["a.md"]
+
+
+def test_report_records_versions():
+    settings = make_settings(llm_provider="gemini", llm_model="g", llm_fast_model="g")
+    report = ev.build_report(
+        settings, "20261201-000000", [], repeat=5, git={"commit": "abc", "dirty": []}
+    )
+    assert report["repeat"] == 5 and report["git"]["commit"] == "abc"
+    assert report["fingerprint"]["sha"] and "tools" in report["fingerprint"]["parts"]
+    assert report["model"] == "g" and report["summary"]["total"] == 0

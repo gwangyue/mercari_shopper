@@ -230,3 +230,36 @@ def test_lang_flag_overrides_detected_language():
 )
 def test_guess_language(text, lang):
     assert guess_language(text) == lang
+
+
+# --- the gate's LLM call is traced like the agent's (eval cost and latency) -------------
+
+
+def test_gate_call_is_traced_as_llm_called():
+    from mercari_shopper.events import LLMCalled
+
+    sink = RecordingSink()
+    gate(
+        ScriptedLLM(
+            [
+                reply(
+                    tool_call(CLASSIFY_TOOL, input_language="zh", **SHOPPING),
+                    input_tokens=300,
+                    output_tokens=40,
+                )
+            ]
+        ),
+        sink=sink,
+    )
+    (call,) = sink.of(LLMCalled)
+    assert call.stage == "gate" and call.model == "fast-model"
+    assert call.forced_tool == CLASSIFY_TOOL and call.tool_names == [CLASSIFY_TOOL]
+    assert (call.input_tokens, call.output_tokens) == (300, 40) and call.duration_ms >= 0
+
+
+def test_gate_retry_is_traced_per_attempt():
+    from mercari_shopper.events import LLMCalled
+
+    sink = RecordingSink()
+    gate(ScriptedLLM([reply(text="hmm"), classify(**SHOPPING)]), sink=sink)
+    assert [c.turn for c in sink.of(LLMCalled)] == [0, 1]

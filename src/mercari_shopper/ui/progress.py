@@ -35,6 +35,7 @@ TEXT = {
         "submit": "📝 提交推荐…",
         "done": "✨ 完成（{seconds:.1f} 秒）",
         "llm": "   🤖 第 {turn} 轮 · {ms} ms · tokens {tin}/{tout}",
+        "llm_gate": "   🤖 判定 · {ms} ms · tokens {tin}/{tout}",
         "forced": "（强制提交）",
         "usage": "   共 {calls} 次 LLM 调用 · tokens {tin}/{tout} · 搜索 {q} 次 · 详情 {d} 件",
     },
@@ -50,6 +51,7 @@ TEXT = {
         "submit": "📝 Submitting recommendations…",
         "done": "✨ Done ({seconds:.1f}s)",
         "llm": "   🤖 turn {turn} · {ms} ms · tokens {tin}/{tout}",
+        "llm_gate": "   🤖 gate · {ms} ms · tokens {tin}/{tout}",
         "forced": " (submit forced)",
         "usage": "   {calls} LLM calls · tokens {tin}/{tout} · {q} searches · {d} details",
     },
@@ -65,6 +67,7 @@ TEXT = {
         "submit": "📝 おすすめを提出中…",
         "done": "✨ 完了（{seconds:.1f} 秒）",
         "llm": "   🤖 ターン {turn} · {ms} ms · tokens {tin}/{tout}",
+        "llm_gate": "   🤖 判定 · {ms} ms · tokens {tin}/{tout}",
         "forced": "（提出を強制）",
         "usage": "   LLM {calls} 回 · tokens {tin}/{tout} · 検索 {q} 回 · 詳細 {d} 件",
     },
@@ -165,10 +168,11 @@ class ProgressPrinter:
     def _on_LLMCalled(self, e: LLMCalled) -> None:  # noqa: N802
         if not self.verbose:
             return
+        key = "llm_gate" if e.stage == "gate" else "llm"
         line = self._t(
-            "llm", turn=e.turn + 1, ms=e.duration_ms, tin=e.input_tokens, tout=e.output_tokens
+            key, turn=e.turn + 1, ms=e.duration_ms, tin=e.input_tokens, tout=e.output_tokens
         )
-        if e.forced_tool:
+        if e.forced_tool and e.stage != "gate":
             line += self._t("forced")
         self._line(line, "dim")
         if e.text:

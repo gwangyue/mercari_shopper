@@ -16,7 +16,7 @@ from pydantic import ValidationError  # UserRequest validation failures
 
 from mercari_shopper.agent.prompts import load_prompt
 from mercari_shopper.config import Settings
-from mercari_shopper.events import ClarifyAsked, EventSink, GateDone, NullSink
+from mercari_shopper.events import ClarifyAsked, EventSink, GateDone, LLMCalled, NullSink
 from mercari_shopper.llm.base import LLMClient, Message, ToolResult, ToolSpec
 from mercari_shopper.models import UserRequest
 from mercari_shopper.tools import inline_schema
@@ -85,11 +85,18 @@ def _validation_text(exc: ValidationError) -> str:
     return "invalid classification, fix and call again:\n" + "\n".join(lines)
 
 
-def classify(text: str, llm: LLMClient, settings: Settings) -> UserRequest:
-    """One forced classify_query call, retried once with the validation errors (AC-01-3)."""
+def classify(
+    text: str, llm: LLMClient, settings: Settings, sink: EventSink | None = None
+) -> UserRequest:
+    """One forced classify_query call, retried once with the validation errors (AC-01-3).
+
+    Each attempt is traced as LLMCalled(stage="gate"), so its latency and tokens count.
+    """
+    sink = sink or NullSink()
     system = load_prompt("gate.md")
     messages = [Message("user", text=f"User message:\n{text}")]
-    for _ in range(MAX_ATTEMPTS):
+    for attempt in range(MAX_ATTEMPTS):
+        started = time.monotonic()
         resp = llm.chat(
             model=settings.llm_fast_model,
             system=system,
@@ -97,6 +104,20 @@ def classify(text: str, llm: LLMClient, settings: Settings) -> UserRequest:
             tools=[CLASSIFY_SPEC],
             tool_choice=CLASSIFY_TOOL,
             max_tokens=MAX_TOKENS,
+        )
+        sink.emit(
+            LLMCalled(
+                turn=attempt,
+                model=settings.llm_fast_model,
+                stop_reason=resp.stop_reason,
+                tool_names=[c.name for c in resp.tool_calls],
+                input_tokens=resp.input_tokens,
+                output_tokens=resp.output_tokens,
+                duration_ms=int((time.monotonic() - started) * 1000),
+                forced_tool=CLASSIFY_TOOL,
+                text=resp.text,
+                stage="gate",
+            )
         )
         call = next((c for c in resp.tool_calls if c.name == CLASSIFY_TOOL), None)
         if call is None:
@@ -132,7 +153,7 @@ def run_gate(
     sink = sink or NullSink()
     started = time.monotonic()
     query = raw_input.strip()
-    req = classify(query, llm, settings)
+    req = classify(query, llm, settings, sink)
     rounds = 0
     while (
         interactive
@@ -148,7 +169,7 @@ def run_gate(
         if not answer:
             break
         query = f"{query}\n\nQ: {question}\nA: {answer}"
-        req = classify(query, llm, settings)
+        req = classify(query, llm, settings, sink)
 
     output_lang = lang or req.input_language
     text = _TEXT[output_lang]

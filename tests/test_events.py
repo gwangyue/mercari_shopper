@@ -179,6 +179,14 @@ def test_verbose_shows_issues_tokens_and_timing():
     assert "2000/50" in out and "812 ms" in out
 
 
+def test_verbose_gate_call_line():
+    p, buf = printer(verbose=True)
+    p.emit(LLMCalled(0, "m", "tool_use", ["classify_query"], 300, 40, 950, stage="gate"))
+    out = buf.getvalue()
+    assert "判定" in out and "950 ms" in out and "300/40" in out
+    assert "第 1 轮" not in out
+
+
 def test_llm_lines_hidden_by_default():
     p, buf = printer()
     p.emit(LLMCalled(0, "m", "tool_use", ["search_items"], 2000, 50, 812))

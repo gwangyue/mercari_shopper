@@ -196,8 +196,10 @@ def test_non_shopping_replies_without_searching():
     code, out, _, source = run(["今天天气怎么样"], script)
     assert code == 0 and "我只能帮你在 Mercari 上找商品。" in out
     assert source.queries == [] and source.detail_calls == []
-    events = trace_events(traces()[0])
-    assert "ToolStarted" not in events and "LLMCalled" not in events
+    records = [json.loads(line) for line in traces()[0].read_text("utf-8").splitlines()]
+    events = [r["event"] for r in records]
+    assert "ToolStarted" not in events
+    assert [r["stage"] for r in records if r["event"] == "LLMCalled"] == ["gate"]
 
 
 def test_llm_error_exits_1_and_is_traced():

@@ -12,6 +12,7 @@ import time
 from collections.abc import Sequence
 
 from mercari_shopper.agent.prompts import load_prompt
+from mercari_shopper.config import Settings
 from mercari_shopper.events import LLMCalled
 from mercari_shopper.llm.base import LLMClient, Message
 from mercari_shopper.models import FinalAnswer, Recommendation, UserRequest
@@ -38,7 +39,7 @@ def build_system_prompt(output_lang: str) -> str:
     return f"{system}\n\n{load_prompt('shopping_workflow.md')}"
 
 
-def render_task(request: UserRequest, raw_input: str, ctx: ToolContext) -> str:
+def render_task(request: UserRequest, raw_input: str, settings: Settings, output_lang: str) -> str:
     """The first user message: the user's words plus the parsed request and limits."""
     parsed = {
         "product": request.product,
@@ -47,13 +48,13 @@ def render_task(request: UserRequest, raw_input: str, ctx: ToolContext) -> str:
         "acceptable_condition_ids": request.condition_ids or "any",
         "other_constraints": request.other_constraints,
     }
-    s = ctx.settings
+    s = settings
     return (
         f"User request (their own words):\n{raw_input}\n\n"
         f"Parsed request:\n{json.dumps(parsed, ensure_ascii=False)}\n\n"
         f"Limits: {s.max_queries} search keywords in total, {s.max_details} item details, "
         f"{s.max_turns} turns.\n"
-        f"Write reasons, tags, title glosses and notes in {LANGUAGE_NAMES[ctx.output_lang]}."
+        f"Write reasons, tags, title glosses and notes in {LANGUAGE_NAMES[output_lang]}."
     )
 
 
@@ -72,7 +73,7 @@ def run_agent(
     settings, state = ctx.settings, ctx.state
     system = build_system_prompt(ctx.output_lang)
     tools = executor.specs()
-    messages = [Message("user", text=render_task(request, raw_input, ctx))]
+    messages = [Message("user", text=render_task(request, raw_input, settings, ctx.output_lang))]
 
     for turn in range(settings.max_turns):
         forced = SUBMIT_TOOL if turn >= settings.max_turns - FORCED_TURNS else None

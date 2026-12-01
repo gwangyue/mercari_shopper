@@ -38,3 +38,16 @@
   - 强制调用某个工具的写法不同。
 - ⚠️ **Gemini 不在作业允许的范围内，只用于开发。** 交付前必须用 Claude 跑完整套 eval 并存档（AC-14-3、NFR-10）。README 写明默认 provider 是 anthropic。
 - ⚠️ OpenAI 兼容接口在细节上可能和 OpenAI 本身有差异，比如并行工具调用、`tool_choice` 的支持程度。T4 做冒烟测试时要验证这些差异，发现问题就记进本 ADR。
+
+## T4 冒烟记录（2026-12-01）
+- 👁 **Gemini 对无效的 key 返回 HTTP 400**（`INVALID_ARGUMENT`，"Please pass a valid API key"），不是 401；错误体是一个**列表** `[{"error": {...}}]`，SDK 不会解析它，`exc.message` 只有 "Error code: 400"。
+  - 处理：`openai_llm.error_detail()` 从列表或字典里取出服务端的错误信息；信息里提到 API key 时，按"key 被拒绝"处理并提示 `GEMINI_API_KEY`。
+- 👁 **Gemini 3 系列的 thought_signature**：带思考的模型在 tool call 上附加一个非标准字段 `extra_content.google.thought_signature`（只出现在一批并行调用的**第一个**上），下一轮把对话发回去时**必须原样带上**，否则返回 400 "Function call is missing a thought_signature"。
+  - 处理：`ToolCall` 新增不透明字段 `provider_data`（不参与比较、不打印）。OpenAI adapter 把 tool call 上 SDK 不认识的字段（`model_extra`）存进去，发送时原样合并回 tool call。Agent 代码不读它，轨迹里也不记录它。
+- 👁 `gemini-3.7-flash` 冒烟全部通过（`SMOKE OK`）：
+  - 一次回复里有 **2 个并行工具调用**，id 形如 `call_<19 位数字>`，两两不同；
+  - 工具结果（`role: "tool"`）回传后，正常给出最终文字回答；
+  - `ERROR: ` 前缀的错误结果被理解为失败，模型如实说明拿不到数据；
+  - 强制 `tool_choice={"type": "function", ...}` 生效，返回指定工具的调用；
+  - `max_tokens` 参数名被接受。
+

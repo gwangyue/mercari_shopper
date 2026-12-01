@@ -655,6 +655,19 @@ class EventSink(Protocol):
 
 ---
 
+## 14.1 CLI（`ui/cli.py`，FR-13，T9）
+
+- `python -m mercari_shopper "query"` 或 `mercari-shopper "query"`：单次运行；query 可以不加引号，多个词会用空格拼起来。不给 query 就进入 REPL。
+- **退出码**：0 成功；1 运行时失败（如 `LLMError`）；2 配置或参数错误（缺 key、cassette 名不合法、`--record` 和 `--replay` 同时给出）。启动检查在创建任何组件之前进行，失败时不会生成轨迹文件。
+- **组装**：`build_settings(args, env)` = `Settings.from_env` + CLI 覆盖（`--no-cache`、`--record`、`--replay`）。LLM、数据源和 `ToolExecutor` 每个进程创建一次；每次运行新建 `RunState`、`TraceWriter`（`runs/<时间>-<id>.jsonl`，传入 key 做脱敏）和 `ProgressPrinter`，用 `MultiSink` 合在一起。Gate 用 `llm_fast_model`，Agent 用 `llm_model`。
+- **交互**：默认可以澄清；澄清问题由 CLI 打印到控制台，再读一行回答；读到 EOF 视为没有回答。`--no-interactive` 时从不读输入。
+- **REPL 追问**：从第二个问题起，发给 Gate 的是"Earlier request (may be unrelated): 上一次的需求 / New message: 这次的话"，由 Gate 判断是不是对上一次的细化（如"便宜一点的"）。输入 `exit`、`quit`、`:q` 或 EOF 退出；单次运行出错不会结束 REPL。
+- `--html` 把报告写到 `runs/<同名>.html` 并打印路径；`--verbose` 结束时打印轨迹文件路径。
+- 测试注入点：`main(argv, *, env, llm, source, input_fn, console)`，离线端到端测试用 `ScriptedLLM` + `FakeSource` 走完整的组装路径。
+- 👁 T9 手动真实运行（Gemini `gemini-3.7-flash` + 真实 Mercari，E1，`--no-interactive --html`）：第一行进度在 **0.8 秒**出现（含 Python 启动）；总耗时 **55.1 秒**（6 次 LLM 调用、tokens 37444/619、搜索 3 个关键词、详情 5 件，其中一轮并行 4 件）。满足 NFR-05，但离 60 秒上限只有约 5 秒，P7 的 eval 要重点看耗时。轨迹里 9 次工具调用都有输入和输出，描述最长 300 字符，没有 key。
+
+---
+
 ## 15. 错误处理总表
 
 | 失败 | 处理 | 用户看到的 |

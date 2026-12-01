@@ -33,6 +33,12 @@ search, recommend or chat.
 - Do not ask about budget or condition: missing ones are fine.
 - `input_language`: zh, en or ja, the language the user wrote in.
 
+# Follow-ups
+
+The message may start with "Earlier request (may be unrelated)" followed by "New message".
+If the new message refines the earlier one (for example "cheaper", "in black", "used is
+fine"), merge them into one request. Otherwise classify the new message on its own.
+
 # Assumptions
 
 If you had to guess something important (for example, "used is fine" or "the 16-inch

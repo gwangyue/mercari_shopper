@@ -1,0 +1,164 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m93361420594",
+  "body": null,
+  "recorded_at": 1796128114
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m93361420594",
+   "seller": {
+    "id": 969853891,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2020-05-21 18:44:15",
+    "region_code": "",
+    "created": 1590054255,
+    "num_sell_items": 4,
+    "ratings": {
+     "good": 2,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 2,
+    "score": 2,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "buyer": {
+    "region_code": "",
+    "link": {
+     "title": "自動車車体の購入ガイド",
+     "url": "https://www.mercari.com/jp/guide/car/buy-01/"
+    }
+   },
+   "status": "on_sale",
+   "name": "無印良品１６型幼児用自転車・アイボリー　手渡し",
+   "price": 4000,
+   "description": "無印良品の１６型幼児用自転車・アイボリーです。押し棒や補助輪は捨ててしまいました(..)\n現在小学3年生の子供が４歳位に購入して半年ほど前まで乗ってました。\n毎日乗る機会がなかったので、屋根付きガレージの外置きでしたが比較的きれいです。\nただ点々のサビや経年の汚れはあるのでご理解下さい。\nライトがなかったので100均のライトがついてますが取り外しは可能です。\n直接お渡しできる方で埼玉県県南部が希望ですが、ご相談いただければ前向きに検討をさせて頂きます。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m93361420594_1.jpg?1614917558",
+    "https://static.mercdn.net/item/detail/orig/photos/m93361420594_2.jpg?1614917558",
+    "https://static.mercdn.net/item/detail/orig/photos/m93361420594_3.jpg?1614917558"
+   ],
+   "photo_paths": [
+    "photos/m93361420594_1.jpg",
+    "photos/m93361420594_2.jpg",
+    "photos/m93361420594_3.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m93361420594_1.jpg?1614917558"
+   ],
+   "item_category": {
+    "id": 900,
+    "name": "自転車本体",
+    "display_order": 1,
+    "parent_category_id": 1139,
+    "parent_category_name": "自転車",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車"
+   },
+   "item_category_ntiers": {
+    "id": 9634,
+    "name": "子供用自転車・ジュニアシティ",
+    "display_order": 2,
+    "parent_category_id": 9631,
+    "parent_category_name": "キッズサイクル",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1318,
+     "name": "車・バイク・自転車",
+     "display_order": 0
+    },
+    {
+     "id": 1139,
+     "name": "自転車",
+     "display_order": 0
+    },
+    {
+     "id": 900,
+     "name": "自転車本体",
+     "display_order": 0
+    },
+    {
+     "id": 9631,
+     "name": "キッズサイクル",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 4,
+    "name": "やや傷や汚れあり",
+    "subname": "目につく傷や汚れがある"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 1,
+    "name": "着払い(購入者負担)",
+    "code": "buyer"
+   },
+   "shipping_method": {
+    "id": 1,
+    "name": "未定",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 11,
+    "name": "埼玉県"
+   },
+   "shipping_duration": {
+    "id": 3,
+    "name": "4~7日で発送",
+    "min_days": 4,
+    "max_days": 7
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 16,
+   "num_comments": 9,
+   "registered_prices_count": 0,
+   "updated": 1706881738,
+   "created": 1614917558,
+   "pager_id": 5265218657,
+   "liked": false,
+   "checksum": "398ad4e9197b9ada1cef11b96b67e9fa",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": false,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "無印良品１６型幼児用自転車・アイボリー　手渡し",
+   "meta_subtitle": "やや傷や汚れあり",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

@@ -1,0 +1,451 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "セイコー キングセイコー 5626",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 0,
+    "priceMax": 30000,
+    "itemConditionId": [],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796128206
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "",
+   "previousPageToken": "",
+   "numFound": "10",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "m22563762909",
+    "sellerId": "554835043",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "SEIKO KINGキングセイコー 純正カットガラス 5626-7240",
+    "price": "8000",
+    "created": "1791857995",
+    "updated": "1794825911",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m22563762909_1.jpg?1791857995"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m22563762909_1.jpg?1791857995"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m70746912388",
+    "sellerId": "598316623",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "KS　 VANAC　 キングセイコーバナック用ガラス 　5626-726A未使用",
+    "price": "9800",
+    "created": "1794165247",
+    "updated": "1794165247",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m70746912388_1.jpg?1794165247"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m70746912388_1.jpg?1794165247"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m89870591021",
+    "sellerId": "598316623",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "KS　 VANAC　カットガラス 　5626-6010　270V08GC　未使用",
+    "price": "29800",
+    "created": "1793906350",
+    "updated": "1793906350",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m89870591021_1.jpg?1793906350"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m89870591021_1.jpg?1793906350"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m30415201622",
+    "sellerId": "884190092",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "1974年7月製 セイコー キングセイコー ハイビート 56KS",
+    "price": "27000",
+    "created": "1795850427",
+    "updated": "1796127144",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m30415201622_1.jpg?1795850427"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "5",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m30415201622_1.jpg?1795850427"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m75290777425",
+    "sellerId": "208817706",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "56キングセイコーリューズS.S新品未使用",
+    "price": "5000",
+    "created": "1794917303",
+    "updated": "1795307662",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m75290777425_1.jpg?1794917303"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m75290777425_1.jpg?1794917303"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JX9VUtRcrjLcc2bBYAKCs",
+    "sellerId": "809375602",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "キングセイコー 56KS 用 シースルーバック ミネラルガラス仕様 SEIKO",
+    "price": "13000",
+    "created": "1790081501",
+    "updated": "1795353977",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JY4T8QqjhHwXHQRuFrR5x.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "5686",
+     "name": "Grand Seiko",
+     "subName": "Grand Seiko"
+    },
+    "itemPromotions": [],
+    "shopName": "工房ウメトハナ",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JY4T8QqjhHwXHQRuFrR5x.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "vhdFzSw3RLiRQyNorzjYMJ"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m30460170773",
+    "sellerId": "924668151",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "セイコー ロードマチック カンヌキオサエ 388560 56 キング グランド",
+    "price": "2300",
+    "created": "1782034144",
+    "updated": "1783226243",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m30460170773_1.jpg?1782034144"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "2",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "419",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m30460170773_1.jpg?1782034144"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m62203484908",
+    "sellerId": "208817706",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "56キングセイコーリューズ金色新品未使用",
+    "price": "5500",
+    "created": "1794915573",
+    "updated": "1794918893",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m62203484908_1.jpg?1794915573"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "419",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m62203484908_1.jpg?1794915573"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m70690340867",
+    "sellerId": "188854038",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "S101（55M12N) KING SEIKO VANAC 純正GF リューズ",
+    "price": "6500",
+    "created": "1709174833",
+    "updated": "1786588989",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m70690340867_1.jpg?1709174833"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "13",
+    "categoryId": "414",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m70690340867_1.jpg?1709174833"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JWR6C9hNo8wN7vmzFj9Gd",
+    "sellerId": "809375602",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "キングセイコー 56KS 用 シースルーバック サファイヤガラス仕様 SEIKO",
+    "price": "14500",
+    "created": "1788699721",
+    "updated": "1795354000",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JXzqHTErMwB24GLwRTRNp.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "工房ウメトハナ",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "1732",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JXzqHTErMwB24GLwRTRNp.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "vhdFzSw3RLiRQyNorzjYMJ"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

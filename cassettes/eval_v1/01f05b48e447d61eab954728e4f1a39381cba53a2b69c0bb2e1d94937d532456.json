@@ -1,0 +1,767 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "プロコントローラー ゼルダの伝説 ティアーズ オブ ザ キングダム",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 0,
+    "priceMax": 20000,
+    "itemConditionId": [
+     2,
+     3
+    ],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796128177
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "v1:1",
+   "previousPageToken": "",
+   "numFound": "44",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "m16048071260",
+    "sellerId": "876274016",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch Proコントローラー ゼルダの伝説 エディション",
+    "price": "3000",
+    "created": "1796064235",
+    "updated": "1796117250",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m16048071260_1.jpg?1796064235"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m16048071260_1.jpg?1796064235"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m10707651564",
+    "sellerId": "318890206",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch Proコントローラー　ゼルダの伝説エディジャン",
+    "price": "4800",
+    "created": "1795428436",
+    "updated": "1795428436",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m10707651564_1.jpg?1795428436"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "15487",
+     "name": "任天堂",
+     "subName": "Nintendo"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m10707651564_1.jpg?1795428436"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m26092509674",
+    "sellerId": "464405785",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ゼルダの伝説 ティアーズ オブ ザ キングダム Switch",
+    "price": "4100",
+    "created": "1796053662",
+    "updated": "1796082856",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m26092509674_1.jpg?1796053662"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "2",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "702",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m26092509674_1.jpg?1796053662"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m95676855163",
+    "sellerId": "950556780",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch Proコントローラー ゼルダの伝説",
+    "price": "3500",
+    "created": "1795271506",
+    "updated": "1795598953",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m95676855163_1.jpg?1795271506"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m95676855163_1.jpg?1795271506"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m57620798039",
+    "sellerId": "873477039",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch Proコントローラー ゼルダの伝説 ティアキン",
+    "price": "3500",
+    "created": "1795521310",
+    "updated": "1795521310",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m57620798039_1.jpg?1795521310"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m57620798039_1.jpg?1795521310"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m72528564094",
+    "sellerId": "949585304",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch Proコントローラー",
+    "price": "3333",
+    "created": "1795145750",
+    "updated": "1795233992",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m72528564094_1.jpg?1795145750"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m72528564094_1.jpg?1795145750"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m76484343736",
+    "sellerId": "598407552",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch Proコントローラー ティアキンEdition",
+    "price": "3500",
+    "created": "1794471857",
+    "updated": "1794476612",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m76484343736_1.jpg?1794471857"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m76484343736_1.jpg?1794471857"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m88859641508",
+    "sellerId": "756044682",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【値下げ中】Nintendo Switch Proコントローラー ゼルダの伝説",
+    "price": "3800",
+    "created": "1788265238",
+    "updated": "1792400380",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m88859641508_1.jpg?1788265238"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m88859641508_1.jpg?1788265238"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m42542109488",
+    "sellerId": "684529236",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Switch Proコン ゼルダの伝説 ティアーズ オブ ザ キングダムエディ…",
+    "price": "4300",
+    "created": "1795673090",
+    "updated": "1795740732",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m42542109488_1.jpg?1795673090"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "15487",
+     "name": "任天堂",
+     "subName": "Nintendo"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "706",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m42542109488_1.jpg?1795673090"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m33193245178",
+    "sellerId": "550206924",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch Proコントローラー ゼルダの伝説 エディション",
+    "price": "4000",
+    "created": "1790346572",
+    "updated": "1793244698",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m33193245178_1.jpg?1790346572"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m33193245178_1.jpg?1790346572"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JYUcx2gmTvqXuSSE29GwA",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【中古】ニンテンドースイッチハード Nintendo Switch Proコントローラー ゼルダの伝説 ティアーズ オブ ザ キングダムエディション",
+    "price": "3914",
+    "created": "1792621948",
+    "updated": "1796113282",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JYUcwzomeumYG5L9urGpn.webp@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "3",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "駿河屋 MEGA中筋店",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7012",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JYUcwzomeumYG5L9urGpn.webp@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "2JXYNJmLXYvZWH9QhY3chf"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JYR45Lt2sbJxMs6w4mUJT",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【中古】ニンテンドースイッチハード Nintendo Switch Proコントローラー ゼルダの伝説 ティアーズ オブ ザ キングダムエディション",
+    "price": "4196",
+    "created": "1792502586",
+    "updated": "1795860726",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JYR45KxChMGLqKuxCGtCq.webp@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "3",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "駿河屋 宇都宮テクノ店",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7012",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JYR45KxChMGLqKuxCGtCq.webp@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "2JXYNM5jAdFstgu7yukgei"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JYVfsALXewVJzUFvAa26T",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【中古】ニンテンドースイッチハード Nintendo Switch Proコントローラー ゼルダの伝説 ティアーズ オブ ザ キングダムエディション",
+    "price": "3990",
+    "created": "1792657024",
+    "updated": "1796029613",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JYVfs93ChuRMSX4Vg4QKN.webp@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "3",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "駿河屋 イオンモール旭川駅前店",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7012",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JYVfs93ChuRMSX4Vg4QKN.webp@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "2JXYNQUvmbTnZABuqVDnGK"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m85040143344",
+    "sellerId": "499687717",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ゼルダの伝説 ティアキン Switch Proコントローラー",
+    "price": "6390",
+    "created": "1794295728",
+    "updated": "1795620867",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m85040143344_1.jpg?1794295728"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "706",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m85040143344_1.jpg?1794295728"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m54235523279",
+    "sellerId": "415736002",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch Proコントローラー ゼルダの伝説",
+    "price": "5000",
+    "created": "1786511907",
+    "updated": "1786511907",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m54235523279_1.jpg?1786511907"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m54235523279_1.jpg?1786511907"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m90796591329",
+    "sellerId": "624998386",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch Proコントローラ ゼルダモデル",
+    "price": "8980",
+    "created": "1795862566",
+    "updated": "1795862566",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m90796591329_1.jpg?1795862566"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "15487",
+     "name": "任天堂",
+     "subName": "Nintendo"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m90796591329_1.jpg?1795862566"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m66133571723",
+    "sellerId": "205082809",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【純正】Nintendo Switch Proコン ゼルダの伝説 ティアキン",
+    "price": "4300",
+    "created": "1792935154",
+    "updated": "1793279922",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m66133571723_1.jpg?1792935154"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m66133571723_1.jpg?1792935154"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m38382055385",
+    "sellerId": "472042167",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Switch Proコン ゼルダの伝説 ティアーズ オブ ザ キングダムエディ…",
+    "price": "5500",
+    "created": "1784193571",
+    "updated": "1784193571",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m38382055385_1.jpg?1784193571"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "2",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "706",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m38382055385_1.jpg?1784193571"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m62569038994",
+    "sellerId": "303413442",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch Proコントローラー ゼルダの伝説 エディション",
+    "price": "5999",
+    "created": "1792742216",
+    "updated": "1792742216",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m62569038994_1.jpg?1792742216"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m62569038994_1.jpg?1792742216"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

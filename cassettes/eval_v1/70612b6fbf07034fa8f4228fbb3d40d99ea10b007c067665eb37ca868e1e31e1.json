@@ -1,0 +1,186 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m23399647970",
+  "body": null,
+  "recorded_at": 1796128110
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m23399647970",
+   "seller": {
+    "id": 505921858,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2024-02-24 16:32:58",
+    "region_code": "",
+    "created": 1413083551,
+    "num_sell_items": 1188,
+    "ratings": {
+     "good": 1525,
+     "normal": 1,
+     "bad": 0
+    },
+    "num_ratings": 1526,
+    "score": 1525,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "buyer": {
+    "region_code": "",
+    "link": {
+     "title": "自動車車体の購入ガイド",
+     "url": "https://www.mercari.com/jp/guide/car/buy-01/"
+    }
+   },
+   "status": "on_sale",
+   "name": "子供用自転車　16インチ　自転車あさひ　あさひ",
+   "price": 4999,
+   "description": "子供用自転車\n16インチ\n\nサビあります\n現状にてお渡しとなります\nお写真にてご確認をお願いします",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m23399647970_1.jpg?1796123099",
+    "https://static.mercdn.net/item/detail/orig/photos/m23399647970_2.jpg?1796123099",
+    "https://static.mercdn.net/item/detail/orig/photos/m23399647970_3.jpg?1796123099",
+    "https://static.mercdn.net/item/detail/orig/photos/m23399647970_4.jpg?1796123099",
+    "https://static.mercdn.net/item/detail/orig/photos/m23399647970_5.jpg?1796123099",
+    "https://static.mercdn.net/item/detail/orig/photos/m23399647970_6.jpg?1796123099",
+    "https://static.mercdn.net/item/detail/orig/photos/m23399647970_7.jpg?1796123099",
+    "https://static.mercdn.net/item/detail/orig/photos/m23399647970_8.jpg?1796123099",
+    "https://static.mercdn.net/item/detail/orig/photos/m23399647970_9.jpg?1796123099",
+    "https://static.mercdn.net/item/detail/orig/photos/m23399647970_10.jpg?1796123099",
+    "https://static.mercdn.net/item/detail/orig/photos/m23399647970_11.jpg?1796123099",
+    "https://static.mercdn.net/item/detail/orig/photos/m23399647970_12.jpg?1796123099",
+    "https://static.mercdn.net/item/detail/orig/photos/m23399647970_13.jpg?1796123099",
+    "https://static.mercdn.net/item/detail/orig/photos/m23399647970_14.jpg?1796123099"
+   ],
+   "photo_paths": [
+    "photos/m23399647970_1.jpg",
+    "photos/m23399647970_2.jpg",
+    "photos/m23399647970_3.jpg",
+    "photos/m23399647970_4.jpg",
+    "photos/m23399647970_5.jpg",
+    "photos/m23399647970_6.jpg",
+    "photos/m23399647970_7.jpg",
+    "photos/m23399647970_8.jpg",
+    "photos/m23399647970_9.jpg",
+    "photos/m23399647970_10.jpg",
+    "photos/m23399647970_11.jpg",
+    "photos/m23399647970_12.jpg",
+    "photos/m23399647970_13.jpg",
+    "photos/m23399647970_14.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m23399647970_1.jpg?1796123099"
+   ],
+   "item_category": {
+    "id": 900,
+    "name": "自転車本体",
+    "display_order": 1,
+    "parent_category_id": 1139,
+    "parent_category_name": "自転車",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車"
+   },
+   "item_category_ntiers": {
+    "id": 9632,
+    "name": "幼児用自転車",
+    "display_order": 1,
+    "parent_category_id": 9631,
+    "parent_category_name": "キッズサイクル",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1318,
+     "name": "車・バイク・自転車",
+     "display_order": 0
+    },
+    {
+     "id": 1139,
+     "name": "自転車",
+     "display_order": 0
+    },
+    {
+     "id": 900,
+     "name": "自転車本体",
+     "display_order": 0
+    },
+    {
+     "id": 9631,
+     "name": "キッズサイクル",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 4,
+    "name": "やや傷や汚れあり",
+    "subname": "目につく傷や汚れがある"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 1,
+    "name": "着払い(購入者負担)",
+    "code": "buyer"
+   },
+   "shipping_method": {
+    "id": 1,
+    "name": "未定",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 99,
+    "name": "未定"
+   },
+   "shipping_duration": {
+    "id": 2,
+    "name": "2~3日で発送",
+    "min_days": 2,
+    "max_days": 3
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 2,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796123099,
+   "created": 1796123099,
+   "pager_id": 5808835280,
+   "liked": false,
+   "checksum": "3f0472e20b8108d03045290f9fc7b672",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": false,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "子供用自転車　16インチ　自転車あさひ　あさひ",
+   "meta_subtitle": "やや傷や汚れあり",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

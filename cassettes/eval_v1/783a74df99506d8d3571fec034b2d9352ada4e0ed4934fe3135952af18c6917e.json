@@ -1,0 +1,183 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m53677848004",
+  "body": null,
+  "recorded_at": 1796128091
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m53677848004",
+   "seller": {
+    "id": 776435038,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2026-08-06 22:55:58",
+    "region_code": "",
+    "created": 1786024558,
+    "num_sell_items": 118,
+    "ratings": {
+     "good": 43,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 43,
+    "score": 43,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "【稼働・希少初期】セイコーロードマーベル 23石 彫り文字盤 SD文字盤 手巻き",
+   "price": 29800,
+   "description": "Welcome international buyers!Overseas proxy purchasing services (such as Buyee, FROM JAPAN, etc.) are welcome to purchase immediately.\n\n【グランドセイコー誕生の礎となった歴史的名機・希少な初期彫り込み文字盤】\n\n◎後のグランドセイコー誕生の基盤となったセイコー高級機「ロードマーベル」の初期型モデルです。\n最大の魅力は、文字盤の「Seiko Lord Marvel」ロゴが深く刻まれた「彫り込み文字（彫り文字盤）」仕様である点です。\nさらに6時位置の「Diashock 23 Jewels」の下には、インデックスに14金または18金の無垢素材を使用した高級機の証「SDマーク（Special Dial）」が輝いております。\nリューズには当時オリジナルの「Sマーク」が刻印されており、ドルフィン針と金張りケースが気品ある佇まいを演出します。\n\n【商品の状態】\n現在稼働しており、リューズによる手巻き上げおよび時刻合わせを確認済みです。\n半世紀以上前のアンティーク品のため、ケースや裏蓋には経年使用に伴う擦れや小傷、金張りの変色が見られます。\n文字盤には経年によるシミ、変色、7時位置インデックス周辺の汚れ・ダメージがございます。\n風防ガラスには多数の擦れ傷が見られます。\n\n※長時間の精度（日差）計測やオーバーホール歴の確認は行っておりません。半世紀以上前のアンティーク現状品につき、輸送中の振動等による状態変化や到着後の動作保証・返品対応はいたしかねますので、画像と説明文をご確認の上、メンテナンス前提でご納得いただける方のみご購入をお願いいたします。\n\n【サイズ・素材】\nケース径：約34mm〜35mm\nラグ幅：約18mm〜19mm\n素材：金張りケース（14K GOLD FILLED系）\n駆動方式：手巻き（機械式・23石）\n付属品：なし\n\n【発送について】\n緩衝材で丁寧に保護し、防水対策を施した上で厳重に梱包いたします。\n安心のメルカリ便にて迅速に発送いたします。\n\n#SEIKO #セイコー #ロードマーベル #LordMarvel #彫り文字盤 #SD文字盤 #手巻き腕時計 #アンティーク時計 #ヴィンテージ腕時計 #SeikoLordMarvel",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m53677848004_1.jpg?1795489207",
+    "https://static.mercdn.net/item/detail/orig/photos/m53677848004_2.jpg?1795489207",
+    "https://static.mercdn.net/item/detail/orig/photos/m53677848004_3.jpg?1795489207",
+    "https://static.mercdn.net/item/detail/orig/photos/m53677848004_4.jpg?1795489207",
+    "https://static.mercdn.net/item/detail/orig/photos/m53677848004_5.jpg?1795489207",
+    "https://static.mercdn.net/item/detail/orig/photos/m53677848004_6.jpg?1795489207",
+    "https://static.mercdn.net/item/detail/orig/photos/m53677848004_7.jpg?1795489207",
+    "https://static.mercdn.net/item/detail/orig/photos/m53677848004_8.jpg?1795489207"
+   ],
+   "photo_paths": [
+    "photos/m53677848004_1.jpg",
+    "photos/m53677848004_2.jpg",
+    "photos/m53677848004_3.jpg",
+    "photos/m53677848004_4.jpg",
+    "photos/m53677848004_5.jpg",
+    "photos/m53677848004_6.jpg",
+    "photos/m53677848004_7.jpg",
+    "photos/m53677848004_8.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m53677848004_1.jpg?1795489207"
+   ],
+   "item_category": {
+    "id": 39,
+    "name": "時計",
+    "display_order": 7,
+    "parent_category_id": 2,
+    "parent_category_name": "メンズ",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 1732,
+    "name": "手巻き時計",
+    "display_order": 2,
+    "parent_category_id": 414,
+    "parent_category_name": "腕時計(アナログ)",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 2,
+     "name": "メンズ",
+     "display_order": 0
+    },
+    {
+     "id": 39,
+     "name": "時計",
+     "display_order": 0
+    },
+    {
+     "id": 414,
+     "name": "腕時計(アナログ)",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "item_brand": {
+    "id": 34737,
+    "name": "セイコータイムクリエーション",
+    "sub_name": "Seiko Time Creation"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 99,
+    "name": "未定"
+   },
+   "shipping_duration": {
+    "id": 2,
+    "name": "2~3日で発送",
+    "min_days": 2,
+    "max_days": 3
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 6,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796113003,
+   "created": 1795489207,
+   "pager_id": 5806933604,
+   "liked": false,
+   "checksum": "be80360d94e94bcd95e6daa7b33a1818",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "SEIKO",
+    "セイコー",
+    "ロードマーベル",
+    "LordMarvel",
+    "彫り文字盤",
+    "SD文字盤",
+    "手巻き腕時計",
+    "アンティーク時計",
+    "ヴィンテージ腕時計",
+    "SeikoLordMarvel"
+   ],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "【稼働・希少初期】セイコーロードマーベル 23石 彫り文字盤 SD文字盤 手巻き",
+   "meta_subtitle": "セイコータイムクリエーション・目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

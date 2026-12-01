@@ -1,0 +1,175 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m17027229629",
+  "body": null,
+  "recorded_at": 1796128213
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m17027229629",
+   "seller": {
+    "id": 829688791,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2026-04-04 09:19:41",
+    "region_code": "",
+    "created": 1415841099,
+    "num_sell_items": 311,
+    "ratings": {
+     "good": 507,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 507,
+    "score": 507,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "SEIKO 2559-0020 24石 手巻き 1969年 ヴィンテージ",
+   "price": 7980,
+   "description": "SEIKOのヴィンテージ手巻き腕時計です。\n\nシルバーカラーのシンプルな文字盤にバーインデックスを合わせた、クラシカルで上品なデザインです。\n文字盤には「24 JEWELS」の表記があります。\n\n【商品詳細】\n・ブランド：SEIKO／セイコー\n・型番：2559-0020\n・ムーブメント：手巻き\n・24石\n・文字盤カラー：シルバー系\n・ケース幅：約21.5mm\n・ベルト幅：約9.5mm\n・ベルト：伸縮タイプ(社外品)\n・付属品：なし\n\n裏蓋シリアルおよびムーブメントの製造年代から、1969年8月頃に製造された個体と推定されます。\n1960年代後半のセイコーらしい、シンプルで上品なデザインが魅力のヴィンテージウォッチです。\n\nリューズを巻き上げ、現在24時間以動作していることを確認しております。\n古い時計のため、長時間の精度・日差までは確認しておりません。\n\nケース・風防・ベルトには経年による小傷、スレ、くすみ等があります。\n文字盤にも経年感が見られます。\n状態は写真にてご確認ください。\n\nヴィンテージ時計・中古品にご理解いただける方のご購入をお願いいたします。\n\n古物商許可を取得のうえ、仕入れ・出品しております。\n\nc-522-4",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m17027229629_1.jpg?1796124184",
+    "https://static.mercdn.net/item/detail/orig/photos/m17027229629_2.jpg?1796124184",
+    "https://static.mercdn.net/item/detail/orig/photos/m17027229629_3.jpg?1796124184",
+    "https://static.mercdn.net/item/detail/orig/photos/m17027229629_4.jpg?1796124184",
+    "https://static.mercdn.net/item/detail/orig/photos/m17027229629_5.jpg?1796124184",
+    "https://static.mercdn.net/item/detail/orig/photos/m17027229629_6.jpg?1796124184",
+    "https://static.mercdn.net/item/detail/orig/photos/m17027229629_7.jpg?1796124184",
+    "https://static.mercdn.net/item/detail/orig/photos/m17027229629_8.jpg?1796124184",
+    "https://static.mercdn.net/item/detail/orig/photos/m17027229629_9.jpg?1796124184"
+   ],
+   "photo_paths": [
+    "photos/m17027229629_1.jpg",
+    "photos/m17027229629_2.jpg",
+    "photos/m17027229629_3.jpg",
+    "photos/m17027229629_4.jpg",
+    "photos/m17027229629_5.jpg",
+    "photos/m17027229629_6.jpg",
+    "photos/m17027229629_7.jpg",
+    "photos/m17027229629_8.jpg",
+    "photos/m17027229629_9.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m17027229629_1.jpg?1796124184"
+   ],
+   "item_category": {
+    "id": 24,
+    "name": "時計",
+    "display_order": 13,
+    "parent_category_id": 1,
+    "parent_category_name": "レディース",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 1483,
+    "name": "手巻き時計",
+    "display_order": 3,
+    "parent_category_id": 265,
+    "parent_category_name": "腕時計(アナログ)",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 1,
+     "name": "レディース",
+     "display_order": 0
+    },
+    {
+     "id": 24,
+     "name": "時計",
+     "display_order": 0
+    },
+    {
+     "id": 265,
+     "name": "腕時計(アナログ)",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "item_brand": {
+    "id": 2947,
+    "name": "SEIKO",
+    "sub_name": "SEIKO"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 26,
+    "name": "京都府"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 2,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796124184,
+   "created": 1796124184,
+   "pager_id": 5808838535,
+   "liked": false,
+   "checksum": "e9b11d214a5d18d4da4eb6b1c0c4813d",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "SEIKO 2559-0020 24石 手巻き 1969年 ヴィンテージ",
+   "meta_subtitle": "SEIKO・目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

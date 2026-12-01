@@ -1,0 +1,166 @@
+{
+ "provider": "openai",
+ "model": "gpt-6.1-terra",
+ "fast_model": "gpt-6-luna",
+ "http_mode": "record",
+ "cassette": "eval_v1",
+ "started_at": "20261201-212026",
+ "repeat": 1,
+ "fingerprint": {
+  "sha": "53d875a32710",
+  "parts": {
+   "gate_prompt": "421392f4d2fa",
+   "classify_tool": "16e061a6c130",
+   "system_prompt": "bedcf8cc17f3",
+   "tools": "c58abe8ca317",
+   "task_template": "eb61419823a9",
+   "nudges": "dadc51184f9e"
+  }
+ },
+ "git": {
+  "commit": "6b4c49974d8caed99201e77738370f14c6e228ea",
+  "dirty": [
+   ".gitignore",
+   "CLAUDE.md",
+   "JAPAN_AI_Agent_Dev_Homework.pdf",
+   "basic_design.md -> docs/00_initial_design.md",
+   "docs/01_brief.md",
+   "docs/02_spec.md",
+   "docs/04_design.md",
+   "docs/adr/001-agent-architecture.md",
+   "docs/adr/004-recommendation-output.md",
+   "docs/adr/005-llm-provider-adapter.md",
+   "src/mercari_shopper/llm/__init__.py",
+   "src/mercari_shopper/llm/openai_llm.py",
+   "tests/test_llm_adapters.py"
+  ]
+ },
+ "summary": {
+  "passed": 1,
+  "total": 1,
+  "failed_checks": {},
+  "input_tokens": 32922,
+  "output_tokens": 626,
+  "mean_duration_s": 30.9,
+  "max_duration_s": 30.9,
+  "cassette_misses": 0,
+  "cases": {
+   "E1": {
+    "runs": 1,
+    "passed": 1,
+    "checks": {
+     "count": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "not_degraded": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_lang": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_length": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_concrete": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "shortfall_when_short": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "research_after_insufficient": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "not_starved_by_cassette": {
+      "pass": 0,
+      "applicable": 0
+     }
+    },
+    "mean_duration_s": 30.9,
+    "mean_llm_calls": 6.0,
+    "mean_input_tokens": 32922,
+    "mean_output_tokens": 626,
+    "cassette_misses": 0
+   }
+  }
+ },
+ "cases": [
+  {
+   "id": "E1",
+   "run": 1,
+   "input": "想买二手的 Switch Pro 手柄，2 万日元以内，成色好一点",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null
+   },
+   "error": null,
+   "duration_s": 30.9,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 6,
+   "input_tokens": 32922,
+   "output_tokens": 626,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "pool_size": 58,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m10549566531",
+     "price": 4999,
+     "condition": "未使用に近い",
+     "reason": "4999日元，接近未使用；卖家称已测试，摇杆和按键良好。",
+     "tags": [
+      "原装",
+      "接近未使用",
+      "已测功能"
+     ],
+     "title_gloss": "任天堂原装 Switch Pro 手柄"
+    },
+    {
+     "item_id": "m90134058001",
+     "price": 3499,
+     "condition": "目立った傷や汚れなし",
+     "reason": "3499日元，无明显伤污；附盒和线，有细微磨痕。",
+     "tags": [
+      "原装",
+      "带盒及充电线",
+      "二手"
+     ],
+     "title_gloss": "任天堂原装 Switch Pro 手柄，附盒和 USB 线"
+    },
+    {
+     "item_id": "m59982171409",
+     "price": 3580,
+     "condition": "目立った傷や汚れなし",
+     "reason": "3580日元，无明显伤污；卖家称已拆洗并测试无漂移。",
+     "tags": [
+      "已测功能",
+      "拆洗维护",
+      "二手"
+     ],
+     "title_gloss": "任天堂 Switch Pro 手柄，卖家称功能正常"
+    }
+   ],
+   "trace": "evals/runs/openai-20261201-212026/E1.jsonl"
+  }
+ ]
+}

@@ -1,0 +1,622 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "子供用自転車 16インチ",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 0,
+    "priceMax": 5000,
+    "itemConditionId": [],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796128102
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "v1:1",
+   "previousPageToken": "",
+   "numFound": "260",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "m23399647970",
+    "sellerId": "505921858",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "子供用自転車　16インチ　自転車あさひ　あさひ",
+    "price": "4999",
+    "created": "1796123099",
+    "updated": "1796123099",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m23399647970_1.jpg?1796123099"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9632",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m23399647970_1.jpg?1796123099"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m71306414998",
+    "sellerId": "379546754",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "子供用自転車 キッズサイクル パープル　アサヒ　１６インチ",
+    "price": "5000",
+    "created": "1795708408",
+    "updated": "1795827591",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m71306414998_1.jpg?1795708408"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9634",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m71306414998_1.jpg?1795708408"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m33955741384",
+    "sellerId": "748497577",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "サイクルベースあさひ 子供用 18インチ 愛知 三重 引き取り優先",
+    "price": "3500",
+    "created": "1795574729",
+    "updated": "1796091258",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m33955741384_1.jpg?1795574729"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "18977",
+     "name": "サイクルベースあさひ",
+     "subName": "CYCLE BASE asahi"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9634",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m33955741384_1.jpg?1795574729"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m85051700971",
+    "sellerId": "789945057",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "子供自転車 16インチアルミフレーム手渡しのみ",
+    "price": "3300",
+    "created": "1789981072",
+    "updated": "1795391688",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m85051700971_1.jpg?1789981072"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9634",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m85051700971_1.jpg?1789981072"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m85105981036",
+    "sellerId": "689844117",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Kidmax 幼児用自転車 16インチ ホワイト・ピンク",
+    "price": "4000",
+    "created": "1746350536",
+    "updated": "1791702162",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m85105981036_1.jpg?1746350536"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "9632",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m85105981036_1.jpg?1746350536"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m31671696116",
+    "sellerId": "124458844",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "トロピカル～ジュ！プリキュア 子供用自転車",
+    "price": "3980",
+    "created": "1796118158",
+    "updated": "1796118158",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m31671696116_1.jpg?1796118158"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9634",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m31671696116_1.jpg?1796118158"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m52809819313",
+    "sellerId": "608689136",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "引き取り限定　Mario Kart キッズ自転車 幼児用自転車　16インチ",
+    "price": "2000",
+    "created": "1795849077",
+    "updated": "1795849077",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m52809819313_1.jpg?1795849077"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "6",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "18977",
+     "name": "サイクルベースあさひ",
+     "subName": "CYCLE BASE asahi"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9632",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m52809819313_1.jpg?1795849077"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m28428184319",
+    "sellerId": "812696734",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "土日限定　幼児用自転車 ピンク 花柄 バスケット付き",
+    "price": "3333",
+    "created": "1772716523",
+    "updated": "1791891748",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m28428184319_1.jpg?1772716523"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9632",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m28428184319_1.jpg?1772716523"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m24514476766",
+    "sellerId": "379546754",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "REEDSPORT 子供用自転車 キッズサイクル　１６インチ",
+    "price": "4500",
+    "created": "1795707936",
+    "updated": "1795707936",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m24514476766_1.jpg?1795707936"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "52228",
+     "name": "REEDSPORT",
+     "subName": "REEDSPORT"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9634",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m24514476766_1.jpg?1795707936"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m99207350234",
+    "sellerId": "806561947",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【引取限定／大阪】tokyobike 子供用自転車",
+    "price": "4450",
+    "created": "1795911145",
+    "updated": "1796010404",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m99207350234_1.jpg?1795912266"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "38380",
+     "name": "TOKYOBIKE",
+     "subName": "TOKYOBIKE"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "3551",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m99207350234_1.jpg?1795912266"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m56558010006",
+    "sellerId": "216329069",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【16インチ】キッズ用自転車 ピンク 幼児用 補助輪付き",
+    "price": "2700",
+    "created": "1794180685",
+    "updated": "1796090569",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m56558010006_1.jpg?1794180685"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9632",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m56558010006_1.jpg?1794180685"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m86181580851",
+    "sellerId": "378813444",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【引取り限定】メゾピアノ　自転車 16インチ　補助輪付属",
+    "price": "5000",
+    "created": "1795848540",
+    "updated": "1795848883",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m86181580851_1.jpg?1795848540"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2387",
+     "name": "mezzo piano",
+     "subName": "mezzo piano"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "5",
+    "categoryId": "9634",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m86181580851_1.jpg?1795848540"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m43587058270",
+    "sellerId": "727471002",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "KENT 子供用自転車 16インチ グリーン",
+    "price": "3500",
+    "created": "1792221250",
+    "updated": "1793961101",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m43587058270_1.jpg?1792224022"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "8822",
+     "name": "Kent",
+     "subName": "Kent"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9634",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m43587058270_1.jpg?1792224022"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m90199588415",
+    "sellerId": "190229766",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "XERES 子供用自転車 16インチ",
+    "price": "3000",
+    "created": "1796105322",
+    "updated": "1796105322",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m90199588415_1.jpg?1796105322"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "35114",
+     "name": "XERES",
+     "subName": "XERES"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9634",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m90199588415_1.jpg?1796105322"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m81173511627",
+    "sellerId": "449758838",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "（引き取り限定）幼児用自転車 16インチ　補助輪・補助棒付き",
+    "price": "1900",
+    "created": "1791687764",
+    "updated": "1796010628",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m81173511627_1.jpg?1791687764"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "6",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "42196",
+     "name": "HELLO KITTY",
+     "subName": "HELLO KITTY"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9632",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m81173511627_1.jpg?1791687764"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

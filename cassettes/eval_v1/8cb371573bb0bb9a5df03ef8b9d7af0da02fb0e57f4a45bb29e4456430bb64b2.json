@@ -1,0 +1,196 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m30415201622",
+  "body": null,
+  "recorded_at": 1796128212
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m30415201622",
+   "seller": {
+    "id": 884190092,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2026-10-08 22:04:29",
+    "region_code": "",
+    "created": 1527738926,
+    "num_sell_items": 1626,
+    "ratings": {
+     "good": 2157,
+     "normal": 0,
+     "bad": 6
+    },
+    "num_ratings": 2163,
+    "score": 2151,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "1974年7月製 セイコー キングセイコー ハイビート 56KS",
+   "price": 27000,
+   "description": "1974年7月製\nキングセイコー ハイビート\nRef. 5616-7113\nCal. 5626\nケースサイズ　36mm\nラグ幅　18mm\nベルト 社外ステンレス\n腕周り　19.5cm強\n日差　±25秒前後\n\n56KSの最後期モデルになります。\n日付曜日のクイック変更に問題はありません。ゼンマイの巻止まりもあります。\nOH歴は不明ですが、大変よい精度で動いています。当方直近のデイリーユース機として、朝から晩まで毎日使用していました。\nケース、ガラス風防はポリッシュ済みです。消しきれなかった小傷はありますが、美観をそこねるものではありません。ガラス風防に目視できる傷はありません。\n装着しているオイスターブレスは、当方が出品しているステンレス無垢材のものです。弓カンの調整もしてありますので、しっくりと収まっています。\n\nリューズ操作を含む基本的な動作に不具合はありません。\nリューズ一段引いて日付け曜日クイックです。ケース、ベルトは分解して超音波洗浄済みです。\nタバコ臭や香水臭などはありません。\n\n※発送はゆうパケットminiの予定です。\n\n※偽物だった場合以外には、キャンセル、返品対応していません。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m30415201622_1.jpg?1795850427",
+    "https://static.mercdn.net/item/detail/orig/photos/m30415201622_2.jpg?1795850427",
+    "https://static.mercdn.net/item/detail/orig/photos/m30415201622_3.jpg?1795850427",
+    "https://static.mercdn.net/item/detail/orig/photos/m30415201622_4.jpg?1795850427",
+    "https://static.mercdn.net/item/detail/orig/photos/m30415201622_5.jpg?1795850427",
+    "https://static.mercdn.net/item/detail/orig/photos/m30415201622_6.jpg?1795850427",
+    "https://static.mercdn.net/item/detail/orig/photos/m30415201622_7.jpg?1795850427",
+    "https://static.mercdn.net/item/detail/orig/photos/m30415201622_8.jpg?1795850427",
+    "https://static.mercdn.net/item/detail/orig/photos/m30415201622_9.jpg?1795850427",
+    "https://static.mercdn.net/item/detail/orig/photos/m30415201622_10.jpg?1795850427",
+    "https://static.mercdn.net/item/detail/orig/photos/m30415201622_11.jpg?1795850427",
+    "https://static.mercdn.net/item/detail/orig/photos/m30415201622_12.jpg?1795850427",
+    "https://static.mercdn.net/item/detail/orig/photos/m30415201622_13.jpg?1795850427",
+    "https://static.mercdn.net/item/detail/orig/photos/m30415201622_14.jpg?1795850427",
+    "https://static.mercdn.net/item/detail/orig/photos/m30415201622_15.jpg?1795850427",
+    "https://static.mercdn.net/item/detail/orig/photos/m30415201622_16.jpg?1795850427",
+    "https://static.mercdn.net/item/detail/orig/photos/m30415201622_17.jpg?1795850427",
+    "https://static.mercdn.net/item/detail/orig/photos/m30415201622_18.jpg?1795850427",
+    "https://static.mercdn.net/item/detail/orig/photos/m30415201622_19.jpg?1795850427",
+    "https://static.mercdn.net/item/detail/orig/photos/m30415201622_20.jpg?1795850427"
+   ],
+   "photo_paths": [
+    "photos/m30415201622_1.jpg",
+    "photos/m30415201622_2.jpg",
+    "photos/m30415201622_3.jpg",
+    "photos/m30415201622_4.jpg",
+    "photos/m30415201622_5.jpg",
+    "photos/m30415201622_6.jpg",
+    "photos/m30415201622_7.jpg",
+    "photos/m30415201622_8.jpg",
+    "photos/m30415201622_9.jpg",
+    "photos/m30415201622_10.jpg",
+    "photos/m30415201622_11.jpg",
+    "photos/m30415201622_12.jpg",
+    "photos/m30415201622_13.jpg",
+    "photos/m30415201622_14.jpg",
+    "photos/m30415201622_15.jpg",
+    "photos/m30415201622_16.jpg",
+    "photos/m30415201622_17.jpg",
+    "photos/m30415201622_18.jpg",
+    "photos/m30415201622_19.jpg",
+    "photos/m30415201622_20.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m30415201622_1.jpg?1795850427"
+   ],
+   "item_category": {
+    "id": 39,
+    "name": "時計",
+    "display_order": 7,
+    "parent_category_id": 2,
+    "parent_category_name": "メンズ",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 1733,
+    "name": "自動巻き時計",
+    "display_order": 1,
+    "parent_category_id": 414,
+    "parent_category_name": "腕時計(アナログ)",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 2,
+     "name": "メンズ",
+     "display_order": 0
+    },
+    {
+     "id": 39,
+     "name": "時計",
+     "display_order": 0
+    },
+    {
+     "id": 414,
+     "name": "腕時計(アナログ)",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "item_brand": {
+    "id": 2947,
+    "name": "SEIKO",
+    "sub_name": "SEIKO"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 5,
+    "name": "未定",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 99,
+    "name": "未定"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 2,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796127144,
+   "created": 1795850427,
+   "pager_id": 5808017264,
+   "liked": false,
+   "checksum": "9e2c768d8869e01550d0986a3072c8c3",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": false,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "1974年7月製 セイコー キングセイコー ハイビート 56KS",
+   "meta_subtitle": "SEIKO・目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

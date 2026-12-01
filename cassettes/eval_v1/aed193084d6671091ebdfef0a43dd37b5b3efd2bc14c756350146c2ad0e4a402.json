@@ -1,0 +1,186 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m48721023147",
+  "body": null,
+  "recorded_at": 1796128215
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m48721023147",
+   "seller": {
+    "id": 231762995,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2026-09-04 18:44:41",
+    "region_code": "",
+    "created": 1787315730,
+    "num_sell_items": 157,
+    "ratings": {
+     "good": 89,
+     "normal": 0,
+     "bad": 3
+    },
+    "num_ratings": 92,
+    "score": 86,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 4.5
+   },
+   "status": "on_sale",
+   "name": "【稼動品1968年製】ロードマチック SEIKO 5606-7000",
+   "price": 19800,
+   "description": "【1968年11月製】SEIKO LORD MATIC 25石\n\n初期ロードマチック5606-7000です。\n上品なシルバー文字盤とエッジの効いたケース、SEIKO刻印入り純正ブレスを備えた、当時の姿を色濃く残すフルオリジナル品です。\n\n【商品詳細】\n・ブランド：SEIKO\n・モデル：Lord Matic（ロードマチック）\n・型番：5606-7000\n・製造：諏訪精工舎\n・製造年：1969年\n・ムーブメント：自動巻き（23石）\n・機能：曜日・日付表示（日本語／英語切替）\n・ケース素材：ステンレス\n動作確認済み⚪︎\nご覧いただきありがとうございます。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m48721023147_1.jpg?1794926370",
+    "https://static.mercdn.net/item/detail/orig/photos/m48721023147_2.jpg?1794926370",
+    "https://static.mercdn.net/item/detail/orig/photos/m48721023147_3.jpg?1794926370",
+    "https://static.mercdn.net/item/detail/orig/photos/m48721023147_4.jpg?1794926370",
+    "https://static.mercdn.net/item/detail/orig/photos/m48721023147_5.jpg?1794926370",
+    "https://static.mercdn.net/item/detail/orig/photos/m48721023147_6.jpg?1794926370",
+    "https://static.mercdn.net/item/detail/orig/photos/m48721023147_7.jpg?1794926370",
+    "https://static.mercdn.net/item/detail/orig/photos/m48721023147_8.jpg?1794926370",
+    "https://static.mercdn.net/item/detail/orig/photos/m48721023147_9.jpg?1794926370",
+    "https://static.mercdn.net/item/detail/orig/photos/m48721023147_10.jpg?1794926370",
+    "https://static.mercdn.net/item/detail/orig/photos/m48721023147_11.jpg?1794926370",
+    "https://static.mercdn.net/item/detail/orig/photos/m48721023147_12.jpg?1794926370",
+    "https://static.mercdn.net/item/detail/orig/photos/m48721023147_13.jpg?1794926370",
+    "https://static.mercdn.net/item/detail/orig/photos/m48721023147_14.jpg?1794926370",
+    "https://static.mercdn.net/item/detail/orig/photos/m48721023147_15.jpg?1794926370",
+    "https://static.mercdn.net/item/detail/orig/photos/m48721023147_16.jpg?1794926370",
+    "https://static.mercdn.net/item/detail/orig/photos/m48721023147_17.jpg?1794926370"
+   ],
+   "photo_paths": [
+    "photos/m48721023147_1.jpg",
+    "photos/m48721023147_2.jpg",
+    "photos/m48721023147_3.jpg",
+    "photos/m48721023147_4.jpg",
+    "photos/m48721023147_5.jpg",
+    "photos/m48721023147_6.jpg",
+    "photos/m48721023147_7.jpg",
+    "photos/m48721023147_8.jpg",
+    "photos/m48721023147_9.jpg",
+    "photos/m48721023147_10.jpg",
+    "photos/m48721023147_11.jpg",
+    "photos/m48721023147_12.jpg",
+    "photos/m48721023147_13.jpg",
+    "photos/m48721023147_14.jpg",
+    "photos/m48721023147_15.jpg",
+    "photos/m48721023147_16.jpg",
+    "photos/m48721023147_17.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m48721023147_1.jpg?1794926370"
+   ],
+   "item_category": {
+    "id": 24,
+    "name": "時計",
+    "display_order": 13,
+    "parent_category_id": 1,
+    "parent_category_name": "レディース",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 1484,
+    "name": "自動巻き時計",
+    "display_order": 2,
+    "parent_category_id": 265,
+    "parent_category_name": "腕時計(アナログ)",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 1,
+     "name": "レディース",
+     "display_order": 0
+    },
+    {
+     "id": 24,
+     "name": "時計",
+     "display_order": 0
+    },
+    {
+     "id": 265,
+     "name": "腕時計(アナログ)",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 12,
+    "name": "千葉県"
+   },
+   "shipping_duration": {
+    "id": 3,
+    "name": "4~7日で発送",
+    "min_days": 4,
+    "max_days": 7
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 4,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1795754746,
+   "created": 1794926370,
+   "pager_id": 5805245093,
+   "liked": false,
+   "checksum": "4ffe443711350be907bee4c0533c855c",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "【稼動品1968年製】ロードマチック SEIKO 5606-7000",
+   "meta_subtitle": "目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

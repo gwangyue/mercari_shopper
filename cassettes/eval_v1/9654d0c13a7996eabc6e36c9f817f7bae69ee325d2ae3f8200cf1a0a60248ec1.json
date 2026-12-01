@@ -1,0 +1,763 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "セイコー ロードマチック 5606",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 0,
+    "priceMax": 30000,
+    "itemConditionId": [],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796128205
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "v1:1",
+   "previousPageToken": "",
+   "numFound": "234",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "2JZPty9tdNwhRzG6WFwS2Y",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "SEIKO LORD MATIC セイコー ロードマチック LM 5606-7071 自動巻き 1973年製",
+    "price": "7900",
+    "created": "1794366533",
+    "updated": "1796114905",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JZMvavTUdKBmwy2LFTQnH.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "4",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "株式会社Seems",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JZMvavTUdKBmwy2LFTQnH.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "R5n3Q5UEUxXqW9x7WiwS66"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m90899882834",
+    "sellerId": "353102226",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【稼働】SEIKO LM ロードマチック 5606-8031 グレー文字盤",
+    "price": "28000",
+    "created": "1796038859",
+    "updated": "1796123218",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m90899882834_1.jpg?1796038859"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m90899882834_1.jpg?1796038859"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m89444580016",
+    "sellerId": "928518025",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "セイコー ロードマチック 5606-7071",
+    "price": "10800",
+    "created": "1795829716",
+    "updated": "1795829716",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m89444580016_1.jpg?1795829716"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m89444580016_1.jpg?1795829716"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m45464484488",
+    "sellerId": "118009385",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "SEIKO セイコー ロードマチック 5606-7151 メンズ腕時計 23石",
+    "price": "10000",
+    "created": "1793184651",
+    "updated": "1796034947",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m45464484488_1.jpg?1793184651"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m45464484488_1.jpg?1793184651"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m25695408871",
+    "sellerId": "776812165",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【稼働】セイコー LM ロードマチック　5606-7000 自動巻　デイデイト",
+    "price": "17000",
+    "created": "1796111775",
+    "updated": "1796111775",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m25695408871_1.jpg?1796111775"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m25695408871_1.jpg?1796111775"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m13648033936",
+    "sellerId": "425667590",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "セイコー ロードマチック【稼働/諏訪精工舎】75年製 最終期LM ブラック文字盤",
+    "price": "16500",
+    "created": "1788485575",
+    "updated": "1796020034",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m13648033936_1.jpg?1788485575"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m13648033936_1.jpg?1788485575"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JaHNXuhyro99o7QvXmeGT",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【稼働】SEIKO ロードマチック 5606-5010 自動巻 デイデイト",
+    "price": "16000",
+    "created": "1796050548",
+    "updated": "1796050548",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JaHN5b62vekeGxsGj8D4V.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "4",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "デジタルハント",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JaHN5b62vekeGxsGj8D4V.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "2JR6mfxEEqrReidFq6k76r"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m34445905214",
+    "sellerId": "346272131",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "稼働　セイコー　ロードマチック　23石 自動巻き　腕時計",
+    "price": "23400",
+    "created": "1795824579",
+    "updated": "1796122835",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m34445905214_1.jpg?1795905785"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m34445905214_1.jpg?1795905785"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m92818449290",
+    "sellerId": "340334910",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "★OH済 SEIKO ロードマチック 1969年製 5606-7070 自動巻",
+    "price": "22110",
+    "created": "1795666360",
+    "updated": "1795993239",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m92818449290_1.jpg?1795666420"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m92818449290_1.jpg?1795666420"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m94708905750",
+    "sellerId": "547655301",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【OH済•風防新品】SEIKO ロードマチック 純正ブレス オマケ付き",
+    "price": "25000",
+    "created": "1796092247",
+    "updated": "1796094910",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m94708905750_1.jpg?1796092247"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m94708905750_1.jpg?1796092247"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m11295458056",
+    "sellerId": "576789538",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "71年製/自動巻き/稼働 セイコー ロードマチック リネン文字盤 メンズ 腕時計",
+    "price": "17100",
+    "created": "1795441738",
+    "updated": "1795957073",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m11295458056_1.jpg?1795441738"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m11295458056_1.jpg?1795441738"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m89763578706",
+    "sellerId": "344769916",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "SEIKO セイコー LM 5606-7000 ロードマチック 国鉄刻印　不動品",
+    "price": "5900",
+    "created": "1790547801",
+    "updated": "1796016985",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m89763578706_1.jpg?1790547801"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m89763578706_1.jpg?1790547801"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m12256607437",
+    "sellerId": "654439163",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "美品 稼働品✨SEIKO LM ロードマチック ゴールド 79年製 ヴィンテージ",
+    "price": "13300",
+    "created": "1793354373",
+    "updated": "1795239224",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m12256607437_1.jpg?1793354373"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m12256607437_1.jpg?1793354373"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m31046964599",
+    "sellerId": "908316886",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【稼動】セイコー 5606-7000 ロードマチック 腕時計 メンズ 訳あり",
+    "price": "16600",
+    "created": "1792852385",
+    "updated": "1796124137",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m31046964599_1.jpg?1792852385"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m31046964599_1.jpg?1792852385"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m48037211831",
+    "sellerId": "594925009",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "60s SEIKO ロードマチック 5606-7000 1969年製 ジャンク",
+    "price": "5980",
+    "created": "1795565394",
+    "updated": "1795565394",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m48037211831_1.jpg?1795565394"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "34737",
+     "name": "セイコータイムクリエーション",
+     "subName": "Seiko Time Creation"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m48037211831_1.jpg?1795565394"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m48721023147",
+    "sellerId": "231762995",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【稼動品1968年製】ロードマチック SEIKO 5606-7000",
+    "price": "19800",
+    "created": "1794926370",
+    "updated": "1795754746",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m48721023147_1.jpg?1794926370"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1484",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m48721023147_1.jpg?1794926370"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m49552316624",
+    "sellerId": "528046505",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "SEIKO LM ロードマチック 5606-7000 自動巻 23石 稼働品",
+    "price": "13200",
+    "created": "1795936229",
+    "updated": "1795943724",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m49552316624_1.jpg?1795936229"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m49552316624_1.jpg?1795936229"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m70053625358",
+    "sellerId": "766515981",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【セール価格】SEIKO ロードマチック LM 23石 自動巻き 腕時計",
+    "price": "10000",
+    "created": "1795410549",
+    "updated": "1795868022",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m70053625358_1.jpg?1795507516"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "34737",
+     "name": "セイコータイムクリエーション",
+     "subName": "Seiko Time Creation"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m70053625358_1.jpg?1795507516"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

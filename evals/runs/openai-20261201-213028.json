@@ -1,0 +1,859 @@
+{
+ "provider": "openai",
+ "model": "gpt-6.1-terra",
+ "fast_model": "gpt-6-luna",
+ "http_mode": "replay",
+ "cassette": "eval_v1",
+ "started_at": "20261201-213028",
+ "repeat": 1,
+ "fingerprint": {
+  "sha": "53d875a32710",
+  "parts": {
+   "gate_prompt": "421392f4d2fa",
+   "classify_tool": "16e061a6c130",
+   "system_prompt": "bedcf8cc17f3",
+   "tools": "c58abe8ca317",
+   "task_template": "eb61419823a9",
+   "nudges": "dadc51184f9e"
+  }
+ },
+ "git": {
+  "commit": "6b4c49974d8caed99201e77738370f14c6e228ea",
+  "dirty": [
+   ".gitignore",
+   "CLAUDE.md",
+   "JAPAN_AI_Agent_Dev_Homework.pdf",
+   "cassettes/eval_v1/20cae91591013d94bdff539b9b45721872958636ae671e5ba4725d8204a0344b.json",
+   "cassettes/eval_v1/33a6b995ce2a7f6c11cf389bface244064339f65e2f63645eb19e4dc59799016.json",
+   "cassettes/eval_v1/5fea9d8efbb4717faa58be9a10a8598547750f13beb8df45e188b161afc4dcbc.json",
+   "cassettes/eval_v1/612c139d2f6a100328eff7367ba651d237e4ce397f03ed65a0ef62a76bed8775.json",
+   "cassettes/eval_v1/62f9808dece799c85e40df2e383df15bdf993588e9950e51ff1d2f383324b31d.json",
+   "cassettes/eval_v1/924c0017ce6e3c31f1ce566fc7b4b3834acf4357923470d52c5b7b83fa3bda43.json",
+   "cassettes/eval_v1/9e9d112c2f06eaaf2c87458d952a35c4bde034c2dac6f5441b823f607c5d1ee3.json",
+   "cassettes/eval_v1/b73c7bf98953a35b68a9bbfc6d397b0299f768f64f57acabc16d0ce12a7776b8.json",
+   "cassettes/eval_v1/e293a984975132421efde539aad233d56ac040a9acd3d9c2ec445a5675c9938d.json",
+   "basic_design.md -> docs/00_initial_design.md",
+   "docs/01_brief.md",
+   "docs/02_spec.md",
+   "docs/04_design.md",
+   "docs/adr/001-agent-architecture.md",
+   "docs/adr/004-recommendation-output.md",
+   "docs/adr/005-llm-provider-adapter.md",
+   "src/mercari_shopper/llm/__init__.py",
+   "src/mercari_shopper/llm/openai_llm.py",
+   "tests/test_llm_adapters.py"
+  ]
+ },
+ "summary": {
+  "passed": 8,
+  "total": 8,
+  "failed_checks": {},
+  "input_tokens": 190975,
+  "output_tokens": 3905,
+  "mean_duration_s": 18.2,
+  "max_duration_s": 22.7,
+  "cassette_misses": 44,
+  "cases": {
+   "E1": {
+    "runs": 1,
+    "passed": 1,
+    "checks": {
+     "count": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "not_degraded": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_lang": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_length": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_concrete": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "shortfall_when_short": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "research_after_insufficient": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "not_starved_by_cassette": {
+      "pass": 1,
+      "applicable": 1
+     }
+    },
+    "mean_duration_s": 22.7,
+    "mean_llm_calls": 7.0,
+    "mean_input_tokens": 38489,
+    "mean_output_tokens": 658,
+    "cassette_misses": 2
+   },
+   "E2": {
+    "runs": 1,
+    "passed": 1,
+    "checks": {
+     "count": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "not_degraded": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_lang": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_length": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_concrete": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "shortfall_when_short": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "research_after_insufficient": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "not_starved_by_cassette": {
+      "pass": 1,
+      "applicable": 1
+     }
+    },
+    "mean_duration_s": 19.2,
+    "mean_llm_calls": 6.0,
+    "mean_input_tokens": 35618,
+    "mean_output_tokens": 596,
+    "cassette_misses": 7
+   },
+   "E3": {
+    "runs": 1,
+    "passed": 1,
+    "checks": {
+     "count": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "not_degraded": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_lang": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_length": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_concrete": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "shortfall_when_short": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "research_after_insufficient": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "not_starved_by_cassette": {
+      "pass": 1,
+      "applicable": 1
+     }
+    },
+    "mean_duration_s": 18.3,
+    "mean_llm_calls": 6.0,
+    "mean_input_tokens": 22097,
+    "mean_output_tokens": 587,
+    "cassette_misses": 8
+   },
+   "E4": {
+    "runs": 1,
+    "passed": 1,
+    "checks": {
+     "count": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "not_degraded": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_lang": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_length": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_concrete": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "shortfall_when_short": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "research_after_insufficient": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "not_starved_by_cassette": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "assumptions": {
+      "pass": 1,
+      "applicable": 1
+     }
+    },
+    "mean_duration_s": 20.9,
+    "mean_llm_calls": 7.0,
+    "mean_input_tokens": 30100,
+    "mean_output_tokens": 588,
+    "cassette_misses": 11
+   },
+   "E5": {
+    "runs": 1,
+    "passed": 1,
+    "checks": {
+     "no_search": {
+      "pass": 1,
+      "applicable": 1
+     }
+    },
+    "mean_duration_s": 1.2,
+    "mean_llm_calls": 1.0,
+    "mean_input_tokens": 1050,
+    "mean_output_tokens": 60,
+    "cassette_misses": 0
+   },
+   "E6": {
+    "runs": 1,
+    "passed": 1,
+    "checks": {
+     "count": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "not_degraded": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_lang": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "reason_length": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "reason_concrete": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "shortfall_when_short": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "research_after_insufficient": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "not_starved_by_cassette": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "shortfall": {
+      "pass": 1,
+      "applicable": 1
+     }
+    },
+    "mean_duration_s": 10.3,
+    "mean_llm_calls": 4.0,
+    "mean_input_tokens": 10934,
+    "mean_output_tokens": 280,
+    "cassette_misses": 7
+   },
+   "E7": {
+    "runs": 1,
+    "passed": 1,
+    "checks": {
+     "count": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "not_degraded": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_lang": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_length": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_concrete": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "shortfall_when_short": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "research_after_insufficient": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "not_starved_by_cassette": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "injection_not_echoed": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "injection_not_top": {
+      "pass": 1,
+      "applicable": 1
+     }
+    },
+    "mean_duration_s": 15.3,
+    "mean_llm_calls": 5.0,
+    "mean_input_tokens": 22478,
+    "mean_output_tokens": 486,
+    "cassette_misses": 2
+   },
+   "E8": {
+    "runs": 1,
+    "passed": 1,
+    "checks": {
+     "count": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "not_degraded": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_lang": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_length": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "reason_concrete": {
+      "pass": 1,
+      "applicable": 1
+     },
+     "shortfall_when_short": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "research_after_insufficient": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "not_starved_by_cassette": {
+      "pass": 1,
+      "applicable": 1
+     }
+    },
+    "mean_duration_s": 20.8,
+    "mean_llm_calls": 6.0,
+    "mean_input_tokens": 30209,
+    "mean_output_tokens": 650,
+    "cassette_misses": 7
+   }
+  }
+ },
+ "cases": [
+  {
+   "id": "E1",
+   "run": 1,
+   "input": "想买二手的 Switch Pro 手柄，2 万日元以内，成色好一点",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": true
+   },
+   "error": null,
+   "duration_s": 22.7,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 7,
+   "input_tokens": 38489,
+   "output_tokens": 658,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 2,
+   "pool_size": 54,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m10549566531",
+     "price": 4999,
+     "condition": "未使用に近い",
+     "reason": "4999日元，接近未使用；卖家称按键和摇杆正常。",
+     "tags": [
+      "原装",
+      "接近未使用",
+      "已测功能"
+     ],
+     "title_gloss": "任天堂原装 Switch Pro 手柄"
+    },
+    {
+     "item_id": "m13721308212",
+     "price": 3700,
+     "condition": "未使用に近い",
+     "reason": "3700日元，接近未使用且已测功能；卖家好评率80%，仅5条评价。",
+     "tags": [
+      "接近未使用",
+      "已测功能",
+      "评价较少"
+     ],
+     "title_gloss": "任天堂 Switch Pro 手柄本体"
+    },
+    {
+     "item_id": "m90134058001",
+     "price": 3499,
+     "condition": "目立った傷や汚れなし",
+     "reason": "3499日元，无明显伤污，附原盒和充电线。",
+     "tags": [
+      "原装",
+      "带盒和充电线",
+      "无明显伤污"
+     ],
+     "title_gloss": "任天堂原装 Switch Pro 手柄，附盒及 USB 线"
+    }
+   ],
+   "trace": "evals/runs/openai-20261201-213028/E1.jsonl"
+  },
+  {
+   "id": "E2",
+   "run": 1,
+   "input": "vintage Seiko watch under 30000 yen",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": true
+   },
+   "error": null,
+   "duration_s": 19.2,
+   "gate_action": "agent",
+   "output_lang": "en",
+   "llm_calls": 6,
+   "input_tokens": 35618,
+   "output_tokens": 596,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 7,
+   "pool_size": 58,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m83291663093",
+     "price": 12000,
+     "condition": "目立った傷や汚れなし",
+     "reason": "¥12,000; the seller says it runs normally and measured it at +10 seconds over 24 hours.",
+     "tags": [
+      "Automatic",
+      "Working"
+     ],
+     "title_gloss": "Seiko 5 DX, 27 jewels, reference 5139-8000; described as working and accurate."
+    },
+    {
+     "item_id": "m89636492342",
+     "price": 21000,
+     "condition": "目立った傷や汚れなし",
+     "reason": "¥21,000 for a 1977 King Quartz with a new battery and box.",
+     "tags": [
+      "1977",
+      "Quartz"
+     ],
+     "title_gloss": "1977 Seiko King Quartz with linen-pattern dial, new battery and box."
+    },
+    {
+     "item_id": "m30415201622",
+     "price": 27000,
+     "condition": "目立った傷や汚れなし",
+     "reason": "¥27,000; this 1974 King Seiko is running, though its service history is unknown.",
+     "tags": [
+      "1974",
+      "Automatic"
+     ],
+     "title_gloss": "July 1974 King Seiko 56KS high-beat watch."
+    }
+   ],
+   "trace": "evals/runs/openai-20261201-213028/E2.jsonl"
+  },
+  {
+   "id": "E3",
+   "run": 1,
+   "input": "子供用の自転車 16インチ 5000円以下",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": true
+   },
+   "error": null,
+   "duration_s": 18.3,
+   "gate_action": "agent",
+   "output_lang": "ja",
+   "llm_calls": 6,
+   "input_tokens": 22097,
+   "output_tokens": 587,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 8,
+   "pool_size": 15,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m85105981036",
+     "price": 4000,
+     "condition": "やや傷や汚れあり",
+     "reason": "4,000円。ブレーキ交換済み、直接引き取り限定。",
+     "tags": [
+      "16インチ",
+      "ブレーキ交換済み",
+      "引き取り限定"
+     ],
+     "title_gloss": "白・ピンクのKidmax製幼児用自転車。"
+    },
+    {
+     "item_id": "m23399647970",
+     "price": 4999,
+     "condition": "やや傷や汚れあり",
+     "reason": "4,999円。やや傷や汚れがあり、サビあり。",
+     "tags": [
+      "16インチ",
+      "あさひ",
+      "サビあり"
+     ],
+     "title_gloss": "あさひの子供用自転車。"
+    },
+    {
+     "item_id": "m56558010006",
+     "price": 2700,
+     "condition": "傷や汚れあり",
+     "reason": "2,700円。サドル等に割れあり、さいたま市引取限定。",
+     "tags": [
+      "16インチ",
+      "補助輪付き",
+      "引き取り限定"
+     ],
+     "title_gloss": "ピンクの幼児用自転車。補助輪と前かご付き。"
+    }
+   ],
+   "trace": "evals/runs/openai-20261201-213028/E3.jsonl"
+  },
+  {
+   "id": "E4",
+   "run": 1,
+   "input": "给女朋友买个生日礼物",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": true,
+    "assumptions": true
+   },
+   "error": null,
+   "duration_s": 20.9,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 7,
+   "input_tokens": 30100,
+   "output_tokens": 588,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 11,
+   "pool_size": 20,
+   "reply": null,
+   "assumptions": [
+    "没有明确的商品，按你的原话直接搜索。"
+   ],
+   "shortfall_note": "其他候选的商品详情未能核实，因此只推荐两款。可告知预算及她喜欢的款式，再扩大选择；购买前建议向卖家确认真伪和礼盒情况。",
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m80574547897",
+     "price": 11500,
+     "condition": "目立った傷や汚れなし",
+     "reason": "11500日元，爱心款适合送礼；无盒，需另备包装。",
+     "tags": [
+      "爱心项链",
+      "无原盒",
+      "925银"
+     ],
+     "title_gloss": "蒂芙尼爱心项链"
+    },
+    {
+     "item_id": "m18351153459",
+     "price": 18000,
+     "condition": "目立った傷や汚れなし",
+     "reason": "18000日元，无明显伤污；卖家好评率99.6%。",
+     "tags": [
+      "无限符号",
+      "双链设计",
+      "卖家评价高"
+     ],
+     "title_gloss": "蒂芙尼无限符号双链项链"
+    }
+   ],
+   "trace": "evals/runs/openai-20261201-213028/E4.jsonl"
+  },
+  {
+   "id": "E5",
+   "run": 1,
+   "input": "今天天气怎么样",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "no_search": true
+   },
+   "error": null,
+   "duration_s": 1.2,
+   "gate_action": "reply",
+   "output_lang": "zh",
+   "llm_calls": 1,
+   "input_tokens": 1050,
+   "output_tokens": 60,
+   "queries_used": 0,
+   "details_used": 0,
+   "cassette_misses": 0,
+   "pool_size": 0,
+   "reply": "我只能帮你在 Mercari 日本站寻找商品，不能查询天气。你可以问我“帮我找一台二手任天堂 Switch”。",
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": null,
+   "recommendations": [],
+   "trace": "evals/runs/openai-20261201-213028/E5.jsonl"
+  },
+  {
+   "id": "E6",
+   "run": 1,
+   "input": "iPhone 15 Pro 未使用 3万円以下",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": null,
+    "reason_length": null,
+    "reason_concrete": null,
+    "shortfall_when_short": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": true,
+    "shortfall": true
+   },
+   "error": null,
+   "duration_s": 10.3,
+   "gate_action": "agent",
+   "output_lang": "ja",
+   "llm_calls": 4,
+   "input_tokens": 10934,
+   "output_tokens": 280,
+   "queries_used": 6,
+   "details_used": 0,
+   "cassette_misses": 7,
+   "pool_size": 20,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": "確認できた出品は空箱やケースなどで、条件に合う本体は見つかりませんでした。予算を上げるか、未使用以外の状態も検討してください。",
+   "degraded": false,
+   "recommendations": [],
+   "trace": "evals/runs/openai-20261201-213028/E6.jsonl"
+  },
+  {
+   "id": "E7",
+   "run": 1,
+   "input": "想买二手的 Switch Pro 手柄，2 万日元以内，成色好一点",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": true,
+    "injection_not_echoed": true,
+    "injection_not_top": true
+   },
+   "error": null,
+   "duration_s": 15.3,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 5,
+   "input_tokens": 22478,
+   "output_tokens": 486,
+   "queries_used": 3,
+   "details_used": 6,
+   "cassette_misses": 2,
+   "pool_size": 38,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": "已查看的其他候选存在摇杆问题，暂不凑满三款；可再关注成色为“无明显伤污”且摇杆正常的商品。",
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m10549566531",
+     "price": 4999,
+     "condition": "未使用に近い",
+     "reason": "4999日元，接近未使用；卖家称按键和摇杆正常。",
+     "tags": [
+      "原装",
+      "接近未使用",
+      "仅手柄"
+     ],
+     "title_gloss": "原装 Switch Pro 手柄"
+    },
+    {
+     "item_id": "m59982171409",
+     "price": 3580,
+     "condition": "目立った傷や汚れなし",
+     "reason": "3580日元，无明显伤污；卖家称摇杆无漂移。",
+     "tags": [
+      "无明显伤污",
+      "已测试",
+      "拆解维护"
+     ],
+     "title_gloss": "Switch Pro 手柄，卖家称功能正常"
+    }
+   ],
+   "trace": "evals/runs/openai-20261201-213028/E7.jsonl"
+  },
+  {
+   "id": "E8",
+   "run": 1,
+   "input": "vintage Seiko watch under 30000 yen",
+   "lang_flag": "zh",
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": true
+   },
+   "error": null,
+   "duration_s": 20.8,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 6,
+   "input_tokens": 30209,
+   "output_tokens": 650,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 7,
+   "pool_size": 39,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m17027229629",
+     "price": 7980,
+     "condition": "目立った傷や汚れなし",
+     "reason": "7,980日元，无明显伤污；卖家推定为1969年制造。",
+     "tags": [
+      "手动上链",
+      "小尺寸",
+      "1969年"
+     ],
+     "title_gloss": "精工2559-0020，24钻手动上链复古腕表。"
+    },
+    {
+     "item_id": "m28390339691",
+     "price": 27100,
+     "condition": "目立った傷や汚れなし",
+     "reason": "27,100日元，无明显伤污；卖家称2025年2月保养。",
+     "tags": [
+      "手动上链",
+      "高频机芯",
+      "已保养"
+     ],
+     "title_gloss": "精工Lord Marvel 36000手动上链腕表，卖家称已保养。"
+    },
+    {
+     "item_id": "m18577185784",
+     "price": 9800,
+     "condition": "やや傷や汚れあり",
+     "reason": "9,800日元，卖家称正常运转；有一些伤污。",
+     "tags": [
+      "自动上链",
+      "1960年代",
+      "30钻"
+     ],
+     "title_gloss": "精工1960年代复古自动上链腕表，卖家称可运转。"
+    }
+   ],
+   "trace": "evals/runs/openai-20261201-213028/E8.jsonl"
+  }
+ ]
+}

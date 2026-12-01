@@ -1,0 +1,180 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m55355637617",
+  "body": null,
+  "recorded_at": 1796128216
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m55355637617",
+   "seller": {
+    "id": 261355157,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2023-03-06 16:00:49",
+    "region_code": "",
+    "created": 1678086049,
+    "num_sell_items": 1033,
+    "ratings": {
+     "good": 752,
+     "normal": 0,
+     "bad": 11
+    },
+    "num_ratings": 763,
+    "score": 741,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 4.5
+   },
+   "status": "on_sale",
+   "name": "稼働品 SEIKO セイコー レディース腕時計 手巻き ヴィンテージ",
+   "price": 3500,
+   "description": "こちらの商品はお値引き可能です。 Immediate purchase OK. All items are guaranteed authentic, so please feel at ease when purchasing.\r\nフォロワー様は全商品5%オフにてご案内しております。\r\n\r\nご覧いただきありがとうございます。\r\n当店は正式な許可を得て中古ブランド品を扱っており、時計を中心に出品しています。\r\nコンディションの良いアイテムを厳選し、相場よりもお得にお届けできるよう努めています。幅広いブランドの商品も随時追加しています。\r\n気持ちの良いお取引を心がけていますので、ご質問や価格のご相談、まとめ買いなどお気軽にコメントください。\r\n\r\n〜商品について〜\r\n中古のお品が中心ですが、信頼できる業者ルートで仕入れた真贋確認済みの正規品のみを扱っています。安心してご検討ください。\r\n\r\n〜価格交渉について〜\r\nできる範囲で調整いたします。「この金額なら即購入したい」という希望があればコメントにてお知らせください。大幅なお値下げもご相談のうえ対応します。\r\n\r\n〜発送について〜\r\n丁寧に梱包し、日本郵便にて発送いたします。\r\n\r\n〜商品状態〜\r\n稼働確認済みの稼働品です。文字盤の「Solar」は1960年代セイコーのモデル名であり、太陽電池ではなく手巻き式の機械式です。電池は使用しません。機械式のため精度の保証はいたしかねます。現状渡しでのお届けとなりますので、画像をよくご確認のうえご検討ください。\r\n\r\n〜仕様〜\r\n手巻き\r\n\r\n〜付属品〜\r\n画像を確認してください。\r\n\r\n〜サイズ〜\r\n画像を確認してください。\r\n\r\n〜ブランド〜\r\nSEIKO／Solar\r\n\r\n〜素材〜\r\nゴールドメッキ\r\n\r\n〜カラー〜\r\nシルバー\r\n\r\n3020960 M691 53",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m55355637617_1.jpg?1795576660",
+    "https://static.mercdn.net/item/detail/orig/photos/m55355637617_2.jpg?1795576660",
+    "https://static.mercdn.net/item/detail/orig/photos/m55355637617_3.jpg?1795576660",
+    "https://static.mercdn.net/item/detail/orig/photos/m55355637617_4.jpg?1795576660",
+    "https://static.mercdn.net/item/detail/orig/photos/m55355637617_5.jpg?1795576660",
+    "https://static.mercdn.net/item/detail/orig/photos/m55355637617_6.jpg?1795576660",
+    "https://static.mercdn.net/item/detail/orig/photos/m55355637617_7.jpg?1795576660",
+    "https://static.mercdn.net/item/detail/orig/photos/m55355637617_8.jpg?1795576660",
+    "https://static.mercdn.net/item/detail/orig/photos/m55355637617_9.jpg?1795576660",
+    "https://static.mercdn.net/item/detail/orig/photos/m55355637617_10.jpg?1795576660",
+    "https://static.mercdn.net/item/detail/orig/photos/m55355637617_11.jpg?1795576660",
+    "https://static.mercdn.net/item/detail/orig/photos/m55355637617_12.jpg?1795576660"
+   ],
+   "photo_paths": [
+    "photos/m55355637617_1.jpg",
+    "photos/m55355637617_2.jpg",
+    "photos/m55355637617_3.jpg",
+    "photos/m55355637617_4.jpg",
+    "photos/m55355637617_5.jpg",
+    "photos/m55355637617_6.jpg",
+    "photos/m55355637617_7.jpg",
+    "photos/m55355637617_8.jpg",
+    "photos/m55355637617_9.jpg",
+    "photos/m55355637617_10.jpg",
+    "photos/m55355637617_11.jpg",
+    "photos/m55355637617_12.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m55355637617_1.jpg?1795576660"
+   ],
+   "item_category": {
+    "id": 24,
+    "name": "時計",
+    "display_order": 13,
+    "parent_category_id": 1,
+    "parent_category_name": "レディース",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 1483,
+    "name": "手巻き時計",
+    "display_order": 3,
+    "parent_category_id": 265,
+    "parent_category_name": "腕時計(アナログ)",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 1,
+     "name": "レディース",
+     "display_order": 0
+    },
+    {
+     "id": 24,
+     "name": "時計",
+     "display_order": 0
+    },
+    {
+     "id": 265,
+     "name": "腕時計(アナログ)",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "item_brand": {
+    "id": 2947,
+    "name": "SEIKO",
+    "sub_name": "SEIKO"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 5,
+    "name": "未定",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 99,
+    "name": "未定"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 2,
+   "num_comments": 1,
+   "registered_prices_count": 0,
+   "updated": 1796120224,
+   "created": 1795576660,
+   "pager_id": 5807195963,
+   "liked": false,
+   "checksum": "2aa450056b08b07b1ed790e0479de1f0",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": false,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "稼働品 SEIKO セイコー レディース腕時計 手巻き ヴィンテージ",
+   "meta_subtitle": "SEIKO・目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

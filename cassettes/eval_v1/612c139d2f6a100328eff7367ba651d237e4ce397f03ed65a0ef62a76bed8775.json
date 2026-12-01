@@ -3,7 +3,7 @@
   "method": "GET",
   "url": "https://api.mercari.jp/items/get?id=m90134058001",
   "body": null,
-  "recorded_at": 1796111547
+  "recorded_at": 1796128188
  },
  "data": {
   "result": "OK",
@@ -17,12 +17,12 @@
     "created": 1513069427,
     "num_sell_items": 59,
     "ratings": {
-     "good": 170,
+     "good": 171,
      "normal": 1,
      "bad": 3
     },
-    "num_ratings": 174,
-    "score": 167,
+    "num_ratings": 175,
+    "score": 168,
     "is_official": false,
     "quick_shipper": false,
     "is_followable": true,

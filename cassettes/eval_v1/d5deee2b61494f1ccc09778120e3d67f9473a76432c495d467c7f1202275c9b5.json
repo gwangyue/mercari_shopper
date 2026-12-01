@@ -1,0 +1,800 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "セイコー ロードマーベル",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 0,
+    "priceMax": 30000,
+    "itemConditionId": [],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796128079
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "v1:1",
+   "previousPageToken": "",
+   "numFound": "82",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "m17209108353",
+    "sellerId": "674316022",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "セイコーマーベル 17JEWELS 手巻き 60年代 美品 風防きれい OH済み",
+    "price": "24000",
+    "created": "1795768494",
+    "updated": "1796124928",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m17209108353_1.jpg?1795768494"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1732",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m17209108353_1.jpg?1795768494"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m62728459717",
+    "sellerId": "393440623",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "1960s セイコー ロードマーベル 5740-1990 23石 手巻き",
+    "price": "17000",
+    "created": "1792802809",
+    "updated": "1795835518",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m62728459717_1.jpg?1792802809"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "6",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1732",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m62728459717_1.jpg?1792802809"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m48112544735",
+    "sellerId": "298750224",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "14K SEIKO ロードマーベル 23石 5740-1990 14金張 手巻き",
+    "price": "26800",
+    "created": "1795071368",
+    "updated": "1795781610",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m48112544735_1.jpg?1795071368"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1732",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m48112544735_1.jpg?1795071368"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m49668596904",
+    "sellerId": "139482015",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "☆SEIKO ロードマーベル36000 5740-8000 稼働品 10振動",
+    "price": "28000",
+    "created": "1795961922",
+    "updated": "1795961922",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m49668596904_1.jpg?1795961922"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1732",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m49668596904_1.jpg?1795961922"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m99850670738",
+    "sellerId": "597396710",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "SEIKOロードマーベル 36000 手巻き 【ジャンク品】",
+    "price": "18000",
+    "created": "1794052745",
+    "updated": "1795923760",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m99850670738_1.jpg?1794738645"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1732",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m99850670738_1.jpg?1794738645"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m28390339691",
+    "sellerId": "839908453",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "セイコー ロードマーベル36000手巻き時計 2025年2月OH済み",
+    "price": "27100",
+    "created": "1795240244",
+    "updated": "1795944423",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m28390339691_1.jpg?1795240244"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1732",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m28390339691_1.jpg?1795240244"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m77132824600",
+    "sellerId": "659348999",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "希少　14金張り　セイコー ロードマーベル　超初期モデル　Ref.15007",
+    "price": "29184",
+    "created": "1792935273",
+    "updated": "1796044943",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m77132824600_1.jpg?1792935273"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m77132824600_1.jpg?1792935273"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m39625080909",
+    "sellerId": "910680148",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "セイコー ロードマーベル 36000 ビンテージ",
+    "price": "27000",
+    "created": "1785203135",
+    "updated": "1793754497",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m39625080909_1.jpg?1785203135"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1732",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m39625080909_1.jpg?1785203135"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m21672776204",
+    "sellerId": "875420977",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "セイコー ロードマーベル 手巻き　稼動品",
+    "price": "18900",
+    "created": "1792102949",
+    "updated": "1795758185",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m21672776204_1.jpg?1792102949"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1732",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m21672776204_1.jpg?1792102949"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m12727183400",
+    "sellerId": "136134820",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "SEIKO Lord Marvel ロードマーベル 手巻き",
+    "price": "13333",
+    "created": "1796104278",
+    "updated": "1796104621",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m12727183400_1.jpg?1796104621"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "34737",
+     "name": "セイコータイムクリエーション",
+     "subName": "Seiko Time Creation"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1732",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m12727183400_1.jpg?1796104621"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m86915615364",
+    "sellerId": "516821803",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "セイコー　ロードマーベル　5740-8000 代用品　リューズ　金色　新品",
+    "price": "3500",
+    "created": "1795505258",
+    "updated": "1795505258",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m86915615364_1.jpg?1795505258"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "419",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m86915615364_1.jpg?1795505258"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m73536735510",
+    "sellerId": "765190871",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "セイコーロードマーベル23石K14 オール金張り美品",
+    "price": "30000",
+    "created": "1791890136",
+    "updated": "1791893135",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m73536735510_1.jpg?1791890136"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1732",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m73536735510_1.jpg?1791890136"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "gg9CVPGbn3HaxyX8Rp7wVW",
+    "sellerId": "809375602",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "セイコー ロードマーベル 5740-8000 用 シースルーバック 型番刻印入り サファイヤガラス仕様 SEIKO",
+    "price": "15000",
+    "created": "1757469241",
+    "updated": "1792848371",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JQ24VRQMPqF9hGC7yMURN.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "工房ウメトハナ",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "1732",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JQ24VRQMPqF9hGC7yMURN.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "vhdFzSw3RLiRQyNorzjYMJ"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m12325652149",
+    "sellerId": "475700108",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "SEIKO セイコー ロードマーベル 5740-8000 36000 手巻き",
+    "price": "15000",
+    "created": "1762142218",
+    "updated": "1793150331",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m12325652149_1.jpg?1762142218"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "419",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m12325652149_1.jpg?1762142218"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m62080088974",
+    "sellerId": "296265409",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "未使用品【SEIKO】19mm 純正 時計 ブレス ベルト バンド",
+    "price": "11800",
+    "created": "1795821548",
+    "updated": "1795821548",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m62080088974_1.jpg?1795821548"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "418",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m62080088974_1.jpg?1795821548"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m53255131897",
+    "sellerId": "949894872",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "SEIKO ロードマーベル 5740-0010 25",
+    "price": "19500",
+    "created": "1790065982",
+    "updated": "1795439319",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m53255131897_1.jpg?1790065982"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "6",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "34737",
+     "name": "セイコータイムクリエーション",
+     "subName": "Seiko Time Creation"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1732",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m53255131897_1.jpg?1790065982"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m53677848004",
+    "sellerId": "776435038",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【稼働・希少初期】セイコーロードマーベル 23石 彫り文字盤 SD文字盤 手巻き",
+    "price": "29800",
+    "created": "1795489207",
+    "updated": "1796113003",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m53677848004_1.jpg?1795489207"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "34737",
+     "name": "セイコータイムクリエーション",
+     "subName": "Seiko Time Creation"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1732",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m53677848004_1.jpg?1795489207"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m78666724280",
+    "sellerId": "238062717",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "✨SEIKO✨セイコー✨LORDMARVEL✨5740-8000✨腕時計✨",
+    "price": "14000",
+    "created": "1774500531",
+    "updated": "1795659274",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m78666724280_1.jpg?1774500531"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "916",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m78666724280_1.jpg?1774500531"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m73333166901",
+    "sellerId": "555734899",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "SEIKO セイコー ロードマーベル36000 タツノオトシゴ",
+    "price": "25740",
+    "created": "1761442115",
+    "updated": "1795953081",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m73333166901_1.jpg?1761442687"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "419",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m73333166901_1.jpg?1761442687"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

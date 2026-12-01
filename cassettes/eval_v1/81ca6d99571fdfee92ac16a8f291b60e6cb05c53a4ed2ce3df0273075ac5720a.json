@@ -1,0 +1,268 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "プロコン 任天堂 スプラトゥーン",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 0,
+    "priceMax": 20000,
+    "itemConditionId": [
+     1,
+     2,
+     3
+    ],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796128055
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "v1:1",
+   "previousPageToken": "",
+   "numFound": "534",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "m93711755211",
+    "sellerId": "996862125",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ニンテンドースイッチ 純正 switch プロコン スプラトゥーン3エディション",
+    "price": "8999",
+    "created": "1795937604",
+    "updated": "1795937604",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m93711755211_1.jpg?1795937604"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m93711755211_1.jpg?1795937604"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m66796407972",
+    "sellerId": "501952058",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Switchプロコン",
+    "price": "3000",
+    "created": "1795951604",
+    "updated": "1796097151",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m66796407972_1.jpg?1795951604"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m66796407972_1.jpg?1795951604"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m19002348575",
+    "sellerId": "173932822",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch　純正プロコン　スプラトゥーン3ver",
+    "price": "3880",
+    "created": "1795599322",
+    "updated": "1796031897",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m19002348575_1.jpg?1795599322"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m19002348575_1.jpg?1795599322"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m61861214751",
+    "sellerId": "694031041",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch プロコントローラー スプラトゥーン3エディション",
+    "price": "3200",
+    "created": "1793788348",
+    "updated": "1794590039",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m61861214751_1.jpg?1793788348"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "15487",
+     "name": "任天堂",
+     "subName": "Nintendo"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m61861214751_1.jpg?1793788348"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m78417753909",
+    "sellerId": "497767716",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch プロコン　スプラトゥーン3 純正",
+    "price": "4500",
+    "created": "1795326782",
+    "updated": "1795326782",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m78417753909_1.jpg?1795326782"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m78417753909_1.jpg?1795326782"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "-1",
+    "savedSearchSuggestion": {
+     "title": "条件を保存すると新着通知を受け取れます",
+     "body": "お探しの商品は**直近3日間で1個以上**出品されています",
+     "intervalInHours": "50"
+    }
+   },
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

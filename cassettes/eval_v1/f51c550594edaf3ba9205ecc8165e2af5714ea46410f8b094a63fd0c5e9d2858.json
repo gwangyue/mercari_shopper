@@ -1,0 +1,788 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "iPhone15プロ スマートフォン",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 15000,
+    "priceMax": 30000,
+    "itemConditionId": [
+     1
+    ],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796128158
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "v1:1",
+   "previousPageToken": "",
+   "numFound": "285",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "m33963102664",
+    "sellerId": "839720261",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【新品•未使用】Supreme mophie Qi2 Powerstation",
+    "price": "16499",
+    "created": "1795679295",
+    "updated": "1795679295",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m33963102664_1.jpg?1795679295"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "1620",
+     "name": "SUPREME",
+     "subName": "SUPREME"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "863",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m33963102664_1.jpg?1795679295"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m71969829949",
+    "sellerId": "470086546",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "LISA X ARC iPhone 15 Pro CASE / BLACK",
+    "price": "15000",
+    "created": "1742819535",
+    "updated": "1769326096",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m71969829949_1.jpg?1742819535"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m71969829949_1.jpg?1742819535"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m47690546611",
+    "sellerId": "865232102",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "GUCCI グッチ iPhone 15 pro ケース GGスプリーム新品未使用",
+    "price": "17800",
+    "created": "1781356354",
+    "updated": "1781356354",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m47690546611_1.jpg?1781356354"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "474",
+     "name": "GUCCI",
+     "subName": "GUCCI"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m47690546611_1.jpg?1781356354"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "ba5WSc9FK9dS259tKmiQ4D",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "新品 トゥミ TUMI iPhone15 Pro モバイルアクセサリー ブラック",
+    "price": "15010",
+    "created": "1734055246",
+    "updated": "1795578400",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/ExPEgZkSQUwVi7P4xpEjT8.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "6775",
+     "name": "TUMI",
+     "subName": "TUMI"
+    },
+    "itemPromotions": [],
+    "shopName": "ブランドストリートリング",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/ExPEgZkSQUwVi7P4xpEjT8.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "ZUtaoXD74Ynpp5Gx4Ayine"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m39126021120",
+    "sellerId": "617857702",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【新品】URBAN SOPHISTICATION iPhone15ProMax",
+    "price": "15000",
+    "created": "1779789575",
+    "updated": "1795849147",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m39126021120_1.jpg?1779789656"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m39126021120_1.jpg?1779789656"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m12899234840",
+    "sellerId": "133543443",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ROKFORM iPhone 15 Pro Max",
+    "price": "17500",
+    "created": "1725238175",
+    "updated": "1754277538",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m12899234840_1.jpg?1725238175"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "54147",
+     "name": "ROKFORM",
+     "subName": "ROKFORM"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "986",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m12899234840_1.jpg?1725238175"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m99803044346",
+    "sellerId": "110030489",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ASCENE iPhoneケース ストラップセット　iPhone15Pro",
+    "price": "15500",
+    "created": "1791429773",
+    "updated": "1791771028",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m99803044346_1.jpg?1791430667"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "10718",
+     "name": "A SCENE",
+     "subName": "A SCENE"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m99803044346_1.jpg?1791430667"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m88885687241",
+    "sellerId": "816090401",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "iPhone14 pro ケース Bottega ボッテガ ブラック 黒",
+    "price": "15000",
+    "created": "1790031174",
+    "updated": "1790031174",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m88885687241_1.jpg?1790031174"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "1133",
+     "name": "Bottega Veneta",
+     "subName": "Bottega Veneta"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m88885687241_1.jpg?1790031174"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "Ti4MjMwu8aT85rYET3tXdX",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "iPhone 15 Pro フロントパネル ディスプレイ 修理用 交換用 画面 ガラス 互換品 有機EL 黒",
+    "price": "17831",
+    "created": "1723914267",
+    "updated": "1765199771",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/cW8npytQgPXJgprPFzi5iB.png@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "UNION PARTS",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "3649",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/cW8npytQgPXJgprPFzi5iB.png@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "RMEak3LmzrtnEF67gBdDhj"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m57464718628",
+    "sellerId": "839419772",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【Bottega Veneta】iPhoneケース 15pro max 黒 新品",
+    "price": "15200",
+    "created": "1785307314",
+    "updated": "1795085436",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m57464718628_1.jpg?1785307314"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "1133",
+     "name": "Bottega Veneta",
+     "subName": "Bottega Veneta"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m57464718628_1.jpg?1785307314"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m56938922990",
+    "sellerId": "759688075",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Bonaventura iPhone 15 Pro Max Case NEW!!",
+    "price": "20000",
+    "created": "1793425810",
+    "updated": "1793698922",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m56938922990_1.jpg?1793425810"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "57681",
+     "name": "BONAVENTURA",
+     "subName": "BONAVENTURA"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "3643",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m56938922990_1.jpg?1793425810"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m21716895663",
+    "sellerId": "385059405",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "iPhone15promax用部品 液晶パネル",
+    "price": "20000",
+    "created": "1726271846",
+    "updated": "1726271846",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m21716895663_1.jpg?1726271846"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "3647",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m21716895663_1.jpg?1726271846"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m67614848090",
+    "sellerId": "721306869",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ボッテガヴェネタ iPhone 15 Pro ケース スマホケース ブラック",
+    "price": "22300",
+    "created": "1786332141",
+    "updated": "1795589690",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m67614848090_1.jpg?1786332141"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "1133",
+     "name": "Bottega Veneta",
+     "subName": "Bottega Veneta"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m67614848090_1.jpg?1786332141"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m53287347488",
+    "sellerId": "829240603",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【新品未使用】バラ売りドラゴンボールCASETiFY iPhone15pro",
+    "price": "15555",
+    "created": "1757171985",
+    "updated": "1794989927",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m53287347488_1.jpg?1789464005"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "29009",
+     "name": "CASETiFY",
+     "subName": "CASETiFY"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "8",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m53287347488_1.jpg?1789464005"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2YihWhAqPLdWvADDn2Bexc",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "国内正規品 Arc アーク iPhone 15 Pro iPhone 15 Pro Max Arc Pulse アルミ・チタングレー アルミバンパー アルミニウム合金7075 AC26347i15PR AC26348i15PM",
+    "price": "15990",
+    "created": "1702529894",
+    "updated": "1716691288",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/gy7sh6dDXX794xLNnqRnkH.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "msquall",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/gy7sh6dDXX794xLNnqRnkH.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "xySRWLbReBBjTBVQRzJjHZ"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m50414224358",
+    "sellerId": "848230356",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "iPhone15純正再生パネル15-1116",
+    "price": "18000",
+    "created": "1794790069",
+    "updated": "1794790069",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m50414224358_1.jpg?1794790069"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3272",
+     "name": "Apple",
+     "subName": "Apple"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "859",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m50414224358_1.jpg?1794790069"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "t8mDUZezGzxSd72WFNeQEb",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "新品 トゥミ TUMI iPhone15 Pro Max モバイルアクセサリー ブラック",
+    "price": "15010",
+    "created": "1734055248",
+    "updated": "1795578398",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/Kmbn8wgkQQiQBGuLe8VSym.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "6775",
+     "name": "TUMI",
+     "subName": "TUMI"
+    },
+    "itemPromotions": [],
+    "shopName": "ブランドストリートリング",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/Kmbn8wgkQQiQBGuLe8VSym.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "ZUtaoXD74Ynpp5Gx4Ayine"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m72794643877",
+    "sellerId": "805589398",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "在庫少★iPhone15 Pro ゼロハリバートン 手帳型★シルバー",
+    "price": "18000",
+    "created": "1787734327",
+    "updated": "1795162071",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m72794643877_1.jpg?1792387499"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "3643",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m72794643877_1.jpg?1792387499"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m12682240073",
+    "sellerId": "278185975",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ガラスフィルム iPhone15ProMax用 強化ガラス 保護フィルム 2枚",
+    "price": "17000",
+    "created": "1741151462",
+    "updated": "1796088460",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m12682240073_1.jpg?1741151462"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "3648",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m12682240073_1.jpg?1741151462"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

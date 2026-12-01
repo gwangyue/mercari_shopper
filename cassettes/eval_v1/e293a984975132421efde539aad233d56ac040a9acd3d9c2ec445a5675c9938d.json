@@ -3,7 +3,7 @@
   "method": "GET",
   "url": "https://api.mercari.jp/items/get?id=m13721308212",
   "body": null,
-  "recorded_at": 1796111546
+  "recorded_at": 1796128184
  },
  "data": {
   "result": "OK",

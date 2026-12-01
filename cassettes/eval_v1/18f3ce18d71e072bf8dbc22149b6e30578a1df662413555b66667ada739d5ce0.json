@@ -1,0 +1,194 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m28390339691",
+  "body": null,
+  "recorded_at": 1796128086
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m28390339691",
+   "seller": {
+    "id": 839908453,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2019-01-05 08:07:38",
+    "region_code": "",
+    "created": 1546643258,
+    "num_sell_items": 224,
+    "ratings": {
+     "good": 1189,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 1189,
+    "score": 1189,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "セイコー ロードマーベル36000手巻き時計 2025年2月OH済み",
+   "price": 27100,
+   "description": "1967年10月頃に製造されたSeikoロードマーベル36000（5740-8000）手巻き腕時計の出品です。\n\n　国産初の10振動（毎時36000振動）のハイビートムーブメント「Cal.5740c」を搭載した 当時の高級機です。\n　通常の時計より、テンプが速く揺れるため、秒針が滑るようになめらかに動くのが視覚的に大きな特徴です。\n\n状態\n　2025年2月にオーバーホールを行なっていますので、今現在 何の問題もなく良好に稼働しています。\n　日差も10秒以内で快調です。（日差は気温や使用状況の違いで変わりますので、保証するものではありません）\n　文字盤、インデックスはOH時に月面を目標に リダンをしています。\n\nサイズ\n　横幅　　約34mmリューズ含まず\n　厚さ　　約10mm\n　ラグ幅　約19mm\n\nベルト\n　茶色のレザーベルト（美品）です。\n\n値引きにつきましては、良識の範囲内で 購入希望価格を提示して下さい。\n\n50年以上前のヴィンテージ時計です。\n\n宜しくお願い致します。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m28390339691_1.jpg?1795240244",
+    "https://static.mercdn.net/item/detail/orig/photos/m28390339691_2.jpg?1795240244",
+    "https://static.mercdn.net/item/detail/orig/photos/m28390339691_3.jpg?1795240244",
+    "https://static.mercdn.net/item/detail/orig/photos/m28390339691_4.jpg?1795240244",
+    "https://static.mercdn.net/item/detail/orig/photos/m28390339691_5.jpg?1795240244",
+    "https://static.mercdn.net/item/detail/orig/photos/m28390339691_6.jpg?1795240244",
+    "https://static.mercdn.net/item/detail/orig/photos/m28390339691_7.jpg?1795240244",
+    "https://static.mercdn.net/item/detail/orig/photos/m28390339691_8.jpg?1795240244",
+    "https://static.mercdn.net/item/detail/orig/photos/m28390339691_9.jpg?1795240244",
+    "https://static.mercdn.net/item/detail/orig/photos/m28390339691_10.jpg?1795240244",
+    "https://static.mercdn.net/item/detail/orig/photos/m28390339691_11.jpg?1795240244",
+    "https://static.mercdn.net/item/detail/orig/photos/m28390339691_12.jpg?1795240244",
+    "https://static.mercdn.net/item/detail/orig/photos/m28390339691_13.jpg?1795240244",
+    "https://static.mercdn.net/item/detail/orig/photos/m28390339691_14.jpg?1795240244",
+    "https://static.mercdn.net/item/detail/orig/photos/m28390339691_15.jpg?1795240244",
+    "https://static.mercdn.net/item/detail/orig/photos/m28390339691_16.jpg?1795240244",
+    "https://static.mercdn.net/item/detail/orig/photos/m28390339691_17.jpg?1795240244",
+    "https://static.mercdn.net/item/detail/orig/photos/m28390339691_18.jpg?1795240244",
+    "https://static.mercdn.net/item/detail/orig/photos/m28390339691_19.jpg?1795240244"
+   ],
+   "photo_paths": [
+    "photos/m28390339691_1.jpg",
+    "photos/m28390339691_2.jpg",
+    "photos/m28390339691_3.jpg",
+    "photos/m28390339691_4.jpg",
+    "photos/m28390339691_5.jpg",
+    "photos/m28390339691_6.jpg",
+    "photos/m28390339691_7.jpg",
+    "photos/m28390339691_8.jpg",
+    "photos/m28390339691_9.jpg",
+    "photos/m28390339691_10.jpg",
+    "photos/m28390339691_11.jpg",
+    "photos/m28390339691_12.jpg",
+    "photos/m28390339691_13.jpg",
+    "photos/m28390339691_14.jpg",
+    "photos/m28390339691_15.jpg",
+    "photos/m28390339691_16.jpg",
+    "photos/m28390339691_17.jpg",
+    "photos/m28390339691_18.jpg",
+    "photos/m28390339691_19.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m28390339691_1.jpg?1795240244"
+   ],
+   "item_category": {
+    "id": 39,
+    "name": "時計",
+    "display_order": 7,
+    "parent_category_id": 2,
+    "parent_category_name": "メンズ",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 1732,
+    "name": "手巻き時計",
+    "display_order": 2,
+    "parent_category_id": 414,
+    "parent_category_name": "腕時計(アナログ)",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 2,
+     "name": "メンズ",
+     "display_order": 0
+    },
+    {
+     "id": 39,
+     "name": "時計",
+     "display_order": 0
+    },
+    {
+     "id": 414,
+     "name": "腕時計(アナログ)",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "item_brand": {
+    "id": 2947,
+    "name": "SEIKO",
+    "sub_name": "SEIKO"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 99,
+    "name": "未定"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 10,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1795944423,
+   "created": 1795240244,
+   "pager_id": 5806186715,
+   "liked": false,
+   "checksum": "ff8e3d39604fe739a9a967c01165d961",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "セイコー ロードマーベル36000手巻き時計 2025年2月OH済み",
+   "meta_subtitle": "SEIKO・目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

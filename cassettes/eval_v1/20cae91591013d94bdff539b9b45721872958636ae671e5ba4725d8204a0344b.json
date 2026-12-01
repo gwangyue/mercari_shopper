@@ -3,7 +3,7 @@
   "method": "GET",
   "url": "https://api.mercari.jp/items/get?id=m23303255399",
   "body": null,
-  "recorded_at": 1796111380
+  "recorded_at": 1796128133
  },
  "data": {
   "result": "OK",
@@ -132,7 +132,7 @@
     "total_fee": 0,
     "is_pickup": false
    },
-   "num_likes": 30,
+   "num_likes": 31,
    "num_comments": 0,
    "registered_prices_count": 0,
    "updated": 1796090481,

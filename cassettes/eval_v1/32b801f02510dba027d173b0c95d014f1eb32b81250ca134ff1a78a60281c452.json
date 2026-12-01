@@ -1,0 +1,739 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "HAC-A-FSSKA",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 0,
+    "priceMax": 20000,
+    "itemConditionId": [
+     1,
+     2,
+     3
+    ],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796128047
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "v1:1",
+   "previousPageToken": "",
+   "numFound": "49",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "yNttMMcrxF3fQ3ubusJu7g",
+    "sellerId": "316986074",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "マルチ充電器 ニンテンドー対応 2DS 3DS CTR-001 CTR-003 互換品",
+    "price": "918",
+    "created": "1752458442",
+    "updated": "1790740571",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/vSzHg97r3yFMJ92XnPpbbR.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "バッテリーショップ",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7028",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/vSzHg97r3yFMJ92XnPpbbR.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "c2E7DZHBTGAoiiFNL3QaCD"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JSERJThfygooPYLvYsNpk",
+    "sellerId": "434652731",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "新品【大容量+2000mAh】CTR-001 CTR-003 任天堂 New2DSLL 2DS 3DS リチュウム電池（容量UP）3.87V PSE認証  長時間使用できます",
+    "price": "1080",
+    "created": "1780735634",
+    "updated": "1792899155",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JWfeM48jSdm3RxVf57Vhu.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "TOP.CO.,LTD",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7028",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JWfeM48jSdm3RxVf57Vhu.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "zLdFNYhrJNeynGrYLexEYc"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m36592442978",
+    "sellerId": "772639549",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch Proコントローラー",
+    "price": "6960",
+    "created": "1795925898",
+    "updated": "1796122479",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m36592442978_1.jpg?1795925898"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m36592442978_1.jpg?1795925898"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m53488997446",
+    "sellerId": "141608668",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch Proコントローラー 空箱",
+    "price": "999",
+    "created": "1795511876",
+    "updated": "1795511876",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m53488997446_1.jpg?1795511876"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m53488997446_1.jpg?1795511876"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m57397044219",
+    "sellerId": "638959641",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【美品】Nintendo Switch Proコントローラー 本体",
+    "price": "3966",
+    "created": "1790434417",
+    "updated": "1795663543",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m57397044219_1.jpg?1790434417"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m57397044219_1.jpg?1790434417"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JZYfYKcixrBYZkKE79HzS",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【中古】ニンテンドースイッチハード Nintendo Switch Proコントローラー",
+    "price": "3109",
+    "created": "1794658992",
+    "updated": "1795870452",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JZYfYJhDdnE2STs6hzvdJ.webp@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "3",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "駿河屋 矢板店",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7012",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JZYfYJhDdnE2STs6hzvdJ.webp@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "2JXYNPV94Suk69RPwNFav5"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JYQsUQ4dr8hcG5oN6SmEy",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【中古】ニンテンドースイッチハード Nintendo Switch Proコントローラー",
+    "price": "3055",
+    "created": "1792496969",
+    "updated": "1796120873",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JYVYqH5mWkHZqKRrZeSH4.webp@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "3",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "駿河屋 天文館店",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7012",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JYVYqH5mWkHZqKRrZeSH4.webp@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "2JXYNKLWxurh7RxxsSSqfc"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JWfq7oZhHbXMvjYCbwEwF",
+    "sellerId": "316986074",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "コンパクト マルチ充電器 ニンテンドー対応 2DS 3DS CTR-001 CTR-003 USB充電 USBケーブル付 Type C タイプC LCD液晶 互換品",
+    "price": "918",
+    "created": "1789192021",
+    "updated": "1790739696",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JWfo7wZ3a8b9ZmvBn9dZq.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "バッテリーショップ",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7028",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JWfo7wZ3a8b9ZmvBn9dZq.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "c2E7DZHBTGAoiiFNL3QaCD"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JYQuKZS6uMFFb9h8qrLZT",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【中古】ニンテンドースイッチハード Nintendo Switch Proコントローラー",
+    "price": "2903",
+    "created": "1792498049",
+    "updated": "1795921478",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JYQuKYZRPbghHgMDaZuNh.webp@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "3",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "駿河屋 秋田オーパ店",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7012",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JYQuKYZRPbghHgMDaZuNh.webp@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "2JXYNMzCW9NCFsRJbjB4mE"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JNExBEsv2HoFMajMhRMLg",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【中古】ニンテンドースイッチハード Nintendo Switch Proコントローラー",
+    "price": "3690",
+    "created": "1773145496",
+    "updated": "1795483933",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JNExBE6gzaxMyi58mZq8s.webp@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "3",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "駿河屋メルカリ店",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7012",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JNExBE6gzaxMyi58mZq8s.webp@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "YoUQXX6TT8X6C47LxjRZbH"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JYVzpdHRrYte5iVk4chXT",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【中古】ニンテンドースイッチハード Nintendo Switch Proコントローラー",
+    "price": "3164",
+    "created": "1792668121",
+    "updated": "1794569485",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JYXLBKmnXz5AShY7azdr3.webp@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "3",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "駿河屋 千葉駅前店",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7012",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JYXLBKmnXz5AShY7azdr3.webp@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "2JXYNMLDAjzo2pAmtCSkze"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m17521201495",
+    "sellerId": "655396405",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【純正】Nintendo Switch Proコントローラー ブラック",
+    "price": "4200",
+    "created": "1764682105",
+    "updated": "1778734280",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m17521201495_1.jpg?1764682105"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m17521201495_1.jpg?1764682105"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m13451449679",
+    "sellerId": "160840017",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "スイッチ プロコン ゼルダ カスタム　ホールエフェクトスティック 純正 63",
+    "price": "6780",
+    "created": "1786094658",
+    "updated": "1788956851",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m13451449679_1.jpg?1786094658"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m13451449679_1.jpg?1786094658"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JYSiFhCAAxguoRy9JXgSr",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【中古】ニンテンドースイッチハード Nintendo Switch Proコントローラー",
+    "price": "3522",
+    "created": "1792558308",
+    "updated": "1795963811",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JYSiFg7A75Q5fT3h78d3R.webp@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "3",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "駿河屋 鴻巣吹上店",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7012",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JYSiFg7A75Q5fT3h78d3R.webp@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "2JXYNJeqionAmbgMFp6wGs"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JYQhz2TZX3Kzxak7h6auL",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【中古】ニンテンドースイッチハード Nintendo Switch Proコントローラー",
+    "price": "2903",
+    "created": "1792491419",
+    "updated": "1795840635",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JYUHBotfwQD3yn4J8L99K.webp@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "3",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "駿河屋 町田旭町店",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7012",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JYUHBotfwQD3yn4J8L99K.webp@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "2JXYNJ9xpgEwN6BSTMZCcP"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JYWaeoDhfJtj97YAaWZsh",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【中古】ニンテンドースイッチハード Nintendo Switch Proコントローラー",
+    "price": "4218",
+    "created": "1792687339",
+    "updated": "1795489218",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JYWaemxqkXx9L6sttpvVT.webp@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "3",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "駿河屋 名古屋新開橋店",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7012",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JYWaemxqkXx9L6sttpvVT.webp@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "2JXYNLny5V9LyFeP5ZZBcw"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JUzdHwwoDFA34cpKH4d29",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【新品】 Nintendo Switch Proコントローラー スイッチ プロコン HAC-A-FSSKA 任天堂",
+    "price": "10450",
+    "created": "1786015012",
+    "updated": "1786015012",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JUzdChWkj7CFXKr4UtBnK.png@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "15487",
+     "name": "任天堂",
+     "subName": "Nintendo"
+    },
+    "itemPromotions": [],
+    "shopName": "premiumvalueインボイス登録店",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JUzdChWkj7CFXKr4UtBnK.png@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "Xy6H5RmRizhMCSCXgAFcdT"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m36838542805",
+    "sellerId": "754462124",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch Pro コントローラー",
+    "price": "6000",
+    "created": "1750419707",
+    "updated": "1782344143",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m36838542805_1.jpg?1750419707"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m36838542805_1.jpg?1750419707"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

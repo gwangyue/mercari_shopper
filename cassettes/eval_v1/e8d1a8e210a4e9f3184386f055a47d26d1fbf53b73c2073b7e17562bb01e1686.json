@@ -1,0 +1,794 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "セイコー キングセイコー",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 0,
+    "priceMax": 30000,
+    "itemConditionId": [],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796128080
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "v1:1",
+   "previousPageToken": "",
+   "numFound": "242",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "m11221694076",
+    "sellerId": "980713480",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【TK】SEIKO KS キングセイコー 5625-7040 自動巻き 腕時計",
+    "price": "25600",
+    "created": "1789278877",
+    "updated": "1795935014",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m11221694076_1.jpg?1789278877"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m11221694076_1.jpg?1789278877"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m19697140740",
+    "sellerId": "499023735",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "激レアSEIKO キングクォーツ　純正ベルト　美品　稼働",
+    "price": "18000",
+    "created": "1793539152",
+    "updated": "1796108605",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m19697140740_1.jpg?1793539727"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1731",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m19697140740_1.jpg?1793539727"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m89636492342",
+    "sellerId": "204236903",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "箱付 1977年製 セイコー キングクォーツ 雪目(リネン)ダイヤル 新品電池",
+    "price": "21000",
+    "created": "1788076784",
+    "updated": "1795602956",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m89636492342_1.jpg?1788079769"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1731",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m89636492342_1.jpg?1788079769"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m22563762909",
+    "sellerId": "554835043",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "SEIKO KINGキングセイコー 純正カットガラス 5626-7240",
+    "price": "8000",
+    "created": "1791857995",
+    "updated": "1794825911",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m22563762909_1.jpg?1791857995"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m22563762909_1.jpg?1791857995"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m82480111326",
+    "sellerId": "795636743",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "KING SEIKO キングセイコー　メンズ腕時計",
+    "price": "7900",
+    "created": "1788091747",
+    "updated": "1795857218",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m82480111326_1.jpg?1788091771"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "419",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m82480111326_1.jpg?1788091771"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m51307056965",
+    "sellerId": "360040577",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "44KS キングセイコー 風防 4408-8000 未使用品",
+    "price": "4900",
+    "created": "1795703345",
+    "updated": "1796111736",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m51307056965_1.jpg?1795703345"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "2",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "419",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m51307056965_1.jpg?1795703345"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m68082911001",
+    "sellerId": "660613184",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "KING SEIKO 純正 ステンレスベルト キングセイコー　19ミリ",
+    "price": "18600",
+    "created": "1794095386",
+    "updated": "1796087549",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m68082911001_1.jpg?1794095386"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "5686",
+     "name": "Grand Seiko",
+     "subName": "Grand Seiko"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "418",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m68082911001_1.jpg?1794095386"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m88218004573",
+    "sellerId": "208817706",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "SEIKO 純正部品 キングセイコー 5625-7110用文字盤未使用品",
+    "price": "15000",
+    "created": "1793097856",
+    "updated": "1795693900",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m88218004573_1.jpg?1793097856"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "34737",
+     "name": "セイコータイムクリエーション",
+     "subName": "Seiko Time Creation"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "419",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m88218004573_1.jpg?1793097856"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m73757673023",
+    "sellerId": "305100329",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "最終値下げ　45キングセイコー　4502-7000番ケース　ベゼル無し",
+    "price": "21000",
+    "created": "1790050934",
+    "updated": "1795944933",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m73757673023_1.jpg?1790050934"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "419",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m73757673023_1.jpg?1790050934"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "cfoNTcinFnogqFZyFUTVqC",
+    "sellerId": "809375602",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "グランドセイコー  45GS 45KS 用 シースルーバック サファイガラス仕様 キングセイコー　SEIKO",
+    "price": "14500",
+    "created": "1745975159",
+    "updated": "1795871743",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JXe8JDtkYX8nK3fpXbcPW.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "5686",
+     "name": "Grand Seiko",
+     "subName": "Grand Seiko"
+    },
+    "itemPromotions": [],
+    "shopName": "工房ウメトハナ",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "1732",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JXe8JDtkYX8nK3fpXbcPW.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "vhdFzSw3RLiRQyNorzjYMJ"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m83291663093",
+    "sellerId": "680810372",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "SEIKO 5 DX 27石 5139-8000／美品・稼働・高精度・動作正常",
+    "price": "12000",
+    "created": "1796046022",
+    "updated": "1796092304",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m83291663093_1.jpg?1796046022"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "14297",
+     "name": "SEIKO 5",
+     "subName": "SEIKO 5"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m83291663093_1.jpg?1796046022"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m30415201622",
+    "sellerId": "884190092",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "1974年7月製 セイコー キングセイコー ハイビート 56KS",
+    "price": "27000",
+    "created": "1795850427",
+    "updated": "1796127144",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m30415201622_1.jpg?1795850427"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "5",
+    "categoryId": "1733",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m30415201622_1.jpg?1795850427"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m53058790145",
+    "sellerId": "333654654",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ヨシダ　腕時計用風防 S151 キングセイコー　ロードマチック",
+    "price": "1800",
+    "created": "1791244753",
+    "updated": "1794197221",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m53058790145_1.jpg?1791244753"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "419",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m53058790145_1.jpg?1791244753"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m93013813321",
+    "sellerId": "781524428",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Grand Seiko 44GS KS 裏蓋4420-9000 グランドセイコー",
+    "price": "18000",
+    "created": "1795348828",
+    "updated": "1795348828",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m93013813321_1.jpg?1795348828"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1732",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m93013813321_1.jpg?1795348828"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m31515370421",
+    "sellerId": "158742734",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "SEIKO 56キングセイコー　リューズ　シルバー　新品未使用　未開封",
+    "price": "5000",
+    "created": "1780987541",
+    "updated": "1790315536",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m31515370421_1.jpg?1780987541"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "419",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m31515370421_1.jpg?1780987541"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m32931711123",
+    "sellerId": "516821803",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "腕時計 キングセイコー　4402用　リュー芯 巻真 時計部品 新品",
+    "price": "2500",
+    "created": "1784100546",
+    "updated": "1784100546",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m32931711123_1.jpg?1784100546"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "2",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "419",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m32931711123_1.jpg?1784100546"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m57042864455",
+    "sellerId": "775429418",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "互換品【新品・未使用】キングセイコー 45KS 社外品 ステンレス ブレスレット",
+    "price": "9800",
+    "created": "1784724357",
+    "updated": "1790706599",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m57042864455_1.jpg?1784724357"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1732",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m57042864455_1.jpg?1784724357"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JYufikPjEYuZ6fZkLPvb2",
+    "sellerId": "851392767",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "キングセイコー 純正ベルト シルバーカラー 18mm用 メンズ腕時計 NSK NAM",
+    "price": "29000",
+    "created": "1793457802",
+    "updated": "1795965119",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JZQfy3TBHWqAiJC4C94LL.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "5",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "USED-TOKYO-NO1",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "418",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JZQfy3TBHWqAiJC4C94LL.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "KiJfGMpUKRA3Lm6SDbfcPH"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m14762253660",
+    "sellerId": "265774012",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "セイコー ミネラル風防 31x1.8mm カスタム用「SMFC3118.D」",
+    "price": "4180",
+    "created": "1795504572",
+    "updated": "1795504572",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m14762253660_1.jpg?1795504572"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "5",
+    "categoryId": "419",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m14762253660_1.jpg?1795504572"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

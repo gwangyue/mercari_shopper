@@ -1,0 +1,192 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m71260211617",
+  "body": null,
+  "recorded_at": 1796128137
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m71260211617",
+   "seller": {
+    "id": 957502689,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2017-08-17 15:51:12",
+    "region_code": "",
+    "created": 1502952672,
+    "num_sell_items": 962,
+    "ratings": {
+     "good": 1048,
+     "normal": 2,
+     "bad": 1
+    },
+    "num_ratings": 1051,
+    "score": 1047,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "【数量限定】DIORホリデーコフレ豪華4点✰限定紙袋【新品未開封】✰2026",
+   "price": 13500,
+   "description": "#DIORコフレ　<数量限定> \n【新品未開封】　　✰店頭確認済✰\n2026/11/20百貨店Dior購入\n#限定紙袋付　<ギフト仕様>\n                 ✰ ✰✰✰✰DIOR✰✰✰✰✰✰\n♡ホリデーシーズンを彩る限定ポーチに収めらたDior王道コスメ達♡\n♡大切な方へのプレゼントに最適♡誰でも使えるグロスとリップグロウ\nキラキラ✨リボンポーチが素敵過ぎます♡\n\n【セット内容】\n①ディオール アディクト リップ マキシマイザー 001 ピンク (現品)\nうるおいとふっくらとしたボリューム感¹をもたらす大人気のケア リップ プランパー。90%²自然由来の処方にチェリー オイル³とヒアルロン酸⁴を配合し、うるおいが長時間持続します♡\n②ディオール アディクト リップ グロウ 001 ピンク (現品)\nリップケアとメイクアップを融合させたディオールを代表するリップ バーム。唇のpH値に応じて発色するテクノロジーにより、一人ひとりに合った血色感と輝きを引き出します♡\n③ディオール カプチュール クレーム 15mL\n独自の有用成分「OX-C トリートメント⁵」に「ヒアルロン酸デュオ⁶」を融合したクリーム。豊かなうるおいと引き締まったハリをもたらします♡\n④オリジナル ポーチ(10cm×16cm×7cm)\n　　　　♡キラキラリボン♡\n\n■プロフ画像説明を必ずご覧下さい。\nこだわり神経質な方はご遠慮下さい。\n■お値引きは承っておりません。\n\n#ディオールク　　　　#グロス\n#リップグロウ　#ディオールポーチ　　\n#限定品\n#クリスマスコフレ　　　　#ムエット\n#クリスマスプレゼント\n#女性プレゼント\n#デパコス　　#ディオールオファー\n#SNS人気\n#Dior          #ディオールショッパー\n#芸能人愛用　#豪華セット#キラキラリボン\n#彼女プレゼント",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m71260211617_1.jpg?1796107042",
+    "https://static.mercdn.net/item/detail/orig/photos/m71260211617_2.jpg?1796105855",
+    "https://static.mercdn.net/item/detail/orig/photos/m71260211617_3.jpg?1795207370",
+    "https://static.mercdn.net/item/detail/orig/photos/m71260211617_4.jpg?1795311327",
+    "https://static.mercdn.net/item/detail/orig/photos/m71260211617_5.jpg?1795311327",
+    "https://static.mercdn.net/item/detail/orig/photos/m71260211617_6.jpg?1795207746",
+    "https://static.mercdn.net/item/detail/orig/photos/m71260211617_7.jpg?1795204945",
+    "https://static.mercdn.net/item/detail/orig/photos/m71260211617_8.jpg?1795210454",
+    "https://static.mercdn.net/item/detail/orig/photos/m71260211617_9.jpg?1795301013",
+    "https://static.mercdn.net/item/detail/orig/photos/m71260211617_10.jpg?1795301013",
+    "https://static.mercdn.net/item/detail/orig/photos/m71260211617_11.jpg?1795437721",
+    "https://static.mercdn.net/item/detail/orig/photos/m71260211617_12.jpg?1795437721"
+   ],
+   "photo_paths": [
+    "photos/m71260211617_1.jpg",
+    "photos/m71260211617_2.jpg",
+    "photos/m71260211617_3.jpg",
+    "photos/m71260211617_4.jpg",
+    "photos/m71260211617_5.jpg",
+    "photos/m71260211617_6.jpg",
+    "photos/m71260211617_7.jpg",
+    "photos/m71260211617_8.jpg",
+    "photos/m71260211617_9.jpg",
+    "photos/m71260211617_10.jpg",
+    "photos/m71260211617_11.jpg",
+    "photos/m71260211617_12.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m71260211617_1.jpg?1796107042"
+   ],
+   "item_category": {
+    "id": 1283,
+    "name": "リップグロス",
+    "display_order": 6,
+    "parent_category_id": 1387,
+    "parent_category_name": "メイクアップ",
+    "root_category_id": 6,
+    "root_category_name": "コスメ・美容",
+    "brand_group_id": 1
+   },
+   "item_category_ntiers": {
+    "id": 1283,
+    "name": "リップグロス",
+    "display_order": 6,
+    "parent_category_id": 1387,
+    "parent_category_name": "メイクアップ",
+    "root_category_id": 6,
+    "root_category_name": "コスメ・美容",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 6,
+     "name": "コスメ・美容",
+     "display_order": 0
+    },
+    {
+     "id": 1387,
+     "name": "メイクアップ",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "item_brand": {
+    "id": 495,
+    "name": "Christian Dior",
+    "sub_name": "Christian Dior"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 27,
+    "name": "大阪府"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 20,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796107042,
+   "created": 1795204945,
+   "pager_id": 5806080818,
+   "liked": false,
+   "checksum": "50080a2b33200172a4b1cfefad316c05",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "DIORコフレ",
+    "限定紙袋付",
+    "ディオールク",
+    "グロス",
+    "リップグロウ",
+    "ディオールポーチ",
+    "限定品",
+    "クリスマスコフレ",
+    "ムエット",
+    "クリスマスプレゼント",
+    "女性プレゼント",
+    "デパコス",
+    "ディオールオファー",
+    "SNS人気",
+    "Dior",
+    "ディオールショッパー",
+    "芸能人愛用",
+    "豪華セット",
+    "キラキラリボン",
+    "彼女プレゼント"
+   ],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "【数量限定】DIORホリデーコフレ豪華4点✰限定紙袋【新品未開封】✰2026",
+   "meta_subtitle": "Christian Dior・新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

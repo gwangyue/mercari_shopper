@@ -1,0 +1,719 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "キッズバイク 16インチ",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 0,
+    "priceMax": 5000,
+    "itemConditionId": [],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796128104
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "v1:1",
+   "previousPageToken": "",
+   "numFound": "93",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "m99207350234",
+    "sellerId": "806561947",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【引取限定／大阪】tokyobike 子供用自転車",
+    "price": "4450",
+    "created": "1795911145",
+    "updated": "1796010404",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m99207350234_1.jpg?1795912266"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "38380",
+     "name": "TOKYOBIKE",
+     "subName": "TOKYOBIKE"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "3551",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m99207350234_1.jpg?1795912266"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m43216007964",
+    "sellerId": "385328669",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "キックバイク　バランスバイク　マリオカート",
+    "price": "4900",
+    "created": "1794710761",
+    "updated": "1794711812",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m43216007964_1.jpg?1794710761"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "5",
+    "categoryId": "9638",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m43216007964_1.jpg?1794710761"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m81375473092",
+    "sellerId": "228476655",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【引取限定】LOUIS GARNEAU 子供用自転車 水色　16インチ",
+    "price": "5000",
+    "created": "1794123860",
+    "updated": "1794169124",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m81375473092_1.jpg?1794123860"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "6",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3584",
+     "name": "LOUIS GARNEAU",
+     "subName": "LOUIS GARNEAU"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9634",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m81375473092_1.jpg?1794123860"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m85086371588",
+    "sellerId": "676020207",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【未使用】TREK トレック 純正 補助輪のみ　Precaliber 16インチ",
+    "price": "3600",
+    "created": "1795839740",
+    "updated": "1795839740",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m85086371588_1.jpg?1795839740"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "10477",
+     "name": "TREK Bicycle",
+     "subName": "TREK Bicycle"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "9632",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m85086371588_1.jpg?1795839740"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m60895561903",
+    "sellerId": "267619193",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Jeep 子供用自転車　16インチ　青",
+    "price": "5000",
+    "created": "1781665675",
+    "updated": "1793759587",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m60895561903_1.jpg?1781665675"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9632",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m60895561903_1.jpg?1781665675"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JYfKkztpnLqdcjhifxxPF",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "子供用 自転車キックスタンド ピンク (16インチ)  サイドスタンド 片足スタンド クロスバイク マウンテンバイク かわいい [ゆうパケット発送、送料無料]mer008",
+    "price": "780",
+    "created": "1792978946",
+    "updated": "1792980612",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JYfKhjTTCHwEXfPe9qVZb.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "ユウショウメルカリ",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "9788",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JYfKhjTTCHwEXfPe9qVZb.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "yX44xjvnHtSxJkorN988Z5"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JVfupgcWiSBBxsgesZWm9",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "子供用自転車サドル ミントグリーン ポスト一体型 訳あり サビあり パーツ 交換用 修理用 リペア 自転車部品 キッズバイク 幼児 14インチ 16インチ 18インチ シートポスト 緑 パステルカラー レトロ 変旧 予備 部品取り アサヒ トキオバイク",
+    "price": "1800",
+    "created": "1787292729",
+    "updated": "1795762804",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JVfttQ6dcYBX5LFLgaJbh.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "4",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "SCC　ショウワメルカリshops",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "9698",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JVfttQ6dcYBX5LFLgaJbh.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "2JKVRBNNRGwok8BbuA5DCr"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m49762391369",
+    "sellerId": "242178523",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "補助輪 16インチ用 自転車練習用 美品",
+    "price": "2000",
+    "created": "1785631508",
+    "updated": "1785631508",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m49762391369_1.jpg?1785631508"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "2",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "5",
+    "categoryId": "9632",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m49762391369_1.jpg?1785631508"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m53117423021",
+    "sellerId": "604706386",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【引取限定】16インチDucati 自転車青森八戸 バイク 要整備 スタンド仕様",
+    "price": "2325",
+    "created": "1763329369",
+    "updated": "1796124208",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m53117423021_1.jpg?1763329369"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9634",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m53117423021_1.jpg?1763329369"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m63145425941",
+    "sellerId": "667209118",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【引き取り限定】SCHWINN GREMLIN 幼児用自転車 16インチ",
+    "price": "5000",
+    "created": "1754700379",
+    "updated": "1762039788",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m63145425941_1.jpg?1754700379"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3396",
+     "name": "SCHWINN",
+     "subName": "SCHWINN"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9632",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m63145425941_1.jpg?1754700379"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m50332760545",
+    "sellerId": "773070391",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【9/24杉並区受取限定】d-bike キッズバイク 青",
+    "price": "5000",
+    "created": "1758503780",
+    "updated": "1758503780",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m50332760545_1.jpg?1758503780"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9632",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m50332760545_1.jpg?1758503780"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m69640376733",
+    "sellerId": "714934866",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "bmx、16インチリム",
+    "price": "3800",
+    "created": "1756607693",
+    "updated": "1756607693",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m69640376733_1.jpg?1756607693"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9642",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m69640376733_1.jpg?1756607693"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m65214337431",
+    "sellerId": "611039705",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ブリヂストン(BRIDGESTONE) 自転車(子ども用) サイドホイール",
+    "price": "1372",
+    "created": "1680399203",
+    "updated": "1794854016",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m65214337431_1.jpg?1680399203"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "5",
+    "categoryId": "1345",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m65214337431_1.jpg?1680399203"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m78712585256",
+    "sellerId": "854971500",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "★꧁限定出品꧂16インチ 自転車 キックスタンド ゴム保護カバー 子供用",
+    "price": "1299",
+    "created": "1715035584",
+    "updated": "1731097961",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m78712585256_1.jpg?1715035584"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "2",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "9788",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m78712585256_1.jpg?1715035584"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m76096029949",
+    "sellerId": "158351670",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "キッズMTB ハンドル サドル グリップ ペダル 4点セット 未使用",
+    "price": "3900",
+    "created": "1790996932",
+    "updated": "1796011889",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m76096029949_1.jpg?1790996932"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "42204",
+     "name": "HARO BIKES",
+     "subName": "HARO BIKES"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "8821",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m76096029949_1.jpg?1790996932"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m26039428383",
+    "sellerId": "873470224",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "自転車 1.2ミリ肉厚チューブ 16インチ × 1.50 〜 1.75 2本",
+    "price": "1655",
+    "created": "1792628603",
+    "updated": "1792628603",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m26039428383_1.jpg?1792628603"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "9654",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m26039428383_1.jpg?1792628603"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m24570532117",
+    "sellerId": "984698175",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "自転車",
+    "price": "1500",
+    "created": "1590024533",
+    "updated": "1706898952",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m24570532117_1.jpg?1590024533"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m24570532117_1.jpg?1590024533"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m69188868159",
+    "sellerId": "885425663",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "自転車キックスタンド 子供用自転車キックスタンド 16インチ",
+    "price": "2000",
+    "created": "1780351224",
+    "updated": "1780351224",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m69188868159_1.jpg?1780351224"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "9737",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m69188868159_1.jpg?1780351224"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

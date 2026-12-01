@@ -1,0 +1,163 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m10171261780",
+  "body": null,
+  "recorded_at": 1796127651
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m10171261780",
+   "seller": {
+    "id": 136929919,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2024-08-09 14:12:30",
+    "region_code": "",
+    "created": 1704702144,
+    "num_sell_items": 68,
+    "ratings": {
+     "good": 105,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 105,
+    "score": 105,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "Nintendo Switch プロコン 純正 グレー",
+   "price": 2777,
+   "description": "動作確認済みです！\n左スティックの押し込みが少し弱いですが、動作には問題ないです！\n目立った傷なども無いと思います。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m10171261780_1.jpg?1796012202",
+    "https://static.mercdn.net/item/detail/orig/photos/m10171261780_2.jpg?1796012202",
+    "https://static.mercdn.net/item/detail/orig/photos/m10171261780_3.jpg?1796012202"
+   ],
+   "photo_paths": [
+    "photos/m10171261780_1.jpg",
+    "photos/m10171261780_2.jpg",
+    "photos/m10171261780_3.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m10171261780_1.jpg?1796012202"
+   ],
+   "item_category": {
+    "id": 7002,
+    "name": "Nintendo Switch",
+    "display_order": 10,
+    "parent_category_id": 76,
+    "parent_category_name": "テレビゲーム",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ"
+   },
+   "item_category_ntiers": {
+    "id": 7009,
+    "name": "コントローラー",
+    "display_order": 3,
+    "parent_category_id": 7007,
+    "parent_category_name": "周辺機器",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1328,
+     "name": "ゲーム・おもちゃ・グッズ",
+     "display_order": 0
+    },
+    {
+     "id": 76,
+     "name": "テレビゲーム",
+     "display_order": 0
+    },
+    {
+     "id": 7002,
+     "name": "Nintendo Switch",
+     "display_order": 0
+    },
+    {
+     "id": 7007,
+     "name": "周辺機器",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "item_brand": {
+    "id": 7572,
+    "name": "Nintendo Switch",
+    "sub_name": "Nintendo Switch"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 99,
+    "name": "未定"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 1,
+   "num_comments": 1,
+   "registered_prices_count": 0,
+   "updated": 1796012592,
+   "created": 1796012202,
+   "pager_id": 5808502589,
+   "liked": false,
+   "checksum": "2bd6b25c1bd870351f89c1cdcee3e5d2",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "Nintendo Switch プロコン 純正 グレー",
+   "meta_subtitle": "Nintendo Switch・目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

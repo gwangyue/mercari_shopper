@@ -1,0 +1,758 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "幼児用自転車 16型",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 0,
+    "priceMax": 5000,
+    "itemConditionId": [],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796128103
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "v1:1",
+   "previousPageToken": "",
+   "numFound": "64",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "m86181580851",
+    "sellerId": "378813444",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【引取り限定】メゾピアノ　自転車 16インチ　補助輪付属",
+    "price": "5000",
+    "created": "1795848540",
+    "updated": "1795848883",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m86181580851_1.jpg?1795848540"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2387",
+     "name": "mezzo piano",
+     "subName": "mezzo piano"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "5",
+    "categoryId": "9634",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m86181580851_1.jpg?1795848540"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m67303496896",
+    "sellerId": "721851550",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "自転車用補助車 14型・16型対応",
+    "price": "1200",
+    "created": "1757168488",
+    "updated": "1781602987",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m67303496896_1.jpg?1757168488"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "9769",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m67303496896_1.jpg?1757168488"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JYdSpZcznTv8eCE62u5nt",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【未使用】昭和インダストリーズ SHOWA INDUSTRIES 幼児用自転車 正爪用両立スタンド 変速機なし・内装変速機用 両立スタンド W-4 16 ED 16型 カチオンブラック",
+    "price": "1280",
+    "created": "1792916342",
+    "updated": "1796050992",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JYdSpYMsr8xZtR64yjaCE.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "33012",
+     "name": "昭和インダストリーズ",
+     "subName": "SHOWA INDUSTRIES"
+    },
+    "itemPromotions": [],
+    "shopName": "リステーション＠クーポン発行中",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "9789",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JYdSpYMsr8xZtR64yjaCE.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "CBrSmRbw2L9BrYMqz2YRBP"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m50689410773",
+    "sellerId": "141750638",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【新品】昭和インダストリーズ 幼児用自転車 正爪用両立スタンド　16号",
+    "price": "1555",
+    "created": "1788103656",
+    "updated": "1793543432",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m50689410773_1.jpg?1788103656"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "9789",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m50689410773_1.jpg?1788103656"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m48991438662",
+    "sellerId": "261804178",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "自転車用安全スタンド 16型子供自転車",
+    "price": "1350",
+    "created": "1737785614",
+    "updated": "1737785614",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m48991438662_1.jpg?1737785614"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "9788",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m48991438662_1.jpg?1737785614"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m94849208940",
+    "sellerId": "886222522",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "サギサカ ポンプアダプター 12-16型幼児車用 空気入れ　ポンプアダプター",
+    "price": "1000",
+    "created": "1795934520",
+    "updated": "1795934520",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m94849208940_1.jpg?1795934520"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "30387",
+     "name": "SAGISAKA",
+     "subName": "SAGISAKA"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "8828",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m94849208940_1.jpg?1795934520"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m23790011034",
+    "sellerId": "943482752",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "キッズプロテクターセット 自転車スタンド16型　青",
+    "price": "1333",
+    "created": "1743662955",
+    "updated": "1751787653",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m23790011034_1.jpg?1743662955"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "5",
+    "categoryId": "7981",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m23790011034_1.jpg?1743662955"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JVfupgcWiSBBxsgesZWm9",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "子供用自転車サドル ミントグリーン ポスト一体型 訳あり サビあり パーツ 交換用 修理用 リペア 自転車部品 キッズバイク 幼児 14インチ 16インチ 18インチ シートポスト 緑 パステルカラー レトロ 変旧 予備 部品取り アサヒ トキオバイク",
+    "price": "1800",
+    "created": "1787292729",
+    "updated": "1795762804",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JVfttQ6dcYBX5LFLgaJbh.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "4",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "SCC　ショウワメルカリshops",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "9698",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JVfttQ6dcYBX5LFLgaJbh.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "2JKVRBNNRGwok8BbuA5DCr"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JHpKAUAUjoYMhRBxVZEQE",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "自転車スタンド 幼児用 1本 スタンド S-700 昭和インダストリー 12インチ 14インチ 16インチ 18インチ 子ども用 CP シルバー  補助輪を外した後に（ゆ）さ",
+    "price": "1100",
+    "created": "1764748121",
+    "updated": "1792335880",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JWrBurn8SmooDRKGKsezB.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "自転車のメイト（土日祝日休業）",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "9791",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JWrBurn8SmooDRKGKsezB.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "TvvebtKGHmBetSyNird2Ro"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m10237215276",
+    "sellerId": "642399536",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "SHOWA INDUSTRIES 自転車用1本スタンド 16型",
+    "price": "700",
+    "created": "1790556352",
+    "updated": "1792975327",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m10237215276_1.jpg?1790556352"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "9788",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m10237215276_1.jpg?1790556352"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "zNsqAf5PRUogwxSDcV7Ywh",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ヘルメット 自転車 子供用 キッズ用ヘルメット＆プロテクターセット 軽量 ジュニア スケボー ダイヤル式 サイズ調整機能付 CEマーク 自転車用 キックボード かわいい おしゃれ 男の子 j014-16set",
+    "price": "2580",
+    "created": "1757401704",
+    "updated": "1773287405",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JNKDZLtva3SupmYtHjFc6.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "スポーツ用品やおもちゃ　clever",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "9769",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JNKDZLtva3SupmYtHjFc6.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "AmyoAANbJZMM3ppDuvwURP"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m65681753628",
+    "sellerId": "502520675",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "自転車用 1本スタンド 16型",
+    "price": "1480",
+    "created": "1788583019",
+    "updated": "1788612521",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m65681753628_1.jpg?1788583019"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "2",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "9788",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m65681753628_1.jpg?1788583019"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m93361420594",
+    "sellerId": "969853891",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "無印良品１６型幼児用自転車・アイボリー　手渡し",
+    "price": "4000",
+    "created": "1614917558",
+    "updated": "1706881738",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m93361420594_1.jpg?1614917558"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9634",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m93361420594_1.jpg?1614917558"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m80386195642",
+    "sellerId": "345282091",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "自転車用1本スタンド S-700 16型 クロムメッキ",
+    "price": "1000",
+    "created": "1792071192",
+    "updated": "1792071192",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m80386195642_1.jpg?1792071192"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "9788",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m80386195642_1.jpg?1792071192"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m99395954976",
+    "sellerId": "423651264",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "無印良品 16型両脚スタンド 自転車パーツ",
+    "price": "2500",
+    "created": "1794467108",
+    "updated": "1794467159",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m99395954976_1.jpg?1794467108"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "1892",
+     "name": "無印良品",
+     "subName": "MUJI"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "6886",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m99395954976_1.jpg?1794467108"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m26156007937",
+    "sellerId": "937570018",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "子供サイクル＆スポーツヘルメット安全基準OGKブラウンマット 頭周60cmＭ",
+    "price": "1050",
+    "created": "1782209400",
+    "updated": "1791529935",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m26156007937_1.jpg?1782209400"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "25078",
+     "name": "OGK",
+     "subName": "OGK"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "9769",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m26156007937_1.jpg?1782209400"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m90835618448",
+    "sellerId": "112788059",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "防水★自転車カバー サイクルカバー 雨避け 厚手 300D生地 子供用 グリーン",
+    "price": "1480",
+    "created": "1792504677",
+    "updated": "1795876049",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m90835618448_1.jpg?1792504677"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "9832",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m90835618448_1.jpg?1792504677"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m58150429320",
+    "sellerId": "809764419",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "自転車 ヘルメット 男女兼用 帽子型 キャップ型 8cmのつば 超軽量 サイズL",
+    "price": "3200",
+    "created": "1795362403",
+    "updated": "1795362403",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m58150429320_1.jpg?1795362403"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "9776",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m58150429320_1.jpg?1795362403"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m63228257260",
+    "sellerId": "108144089",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "◾️子ども用◾️ヘルメット◾️流線型◾️膝あて◾️肘あて◾️自転車◾️安全に◾️防御◾️熊対策に◾️",
+    "price": "1600",
+    "created": "1753500997",
+    "updated": "1790840653",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m63228257260_1.jpg?1753500997"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7976",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m63228257260_1.jpg?1753500997"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

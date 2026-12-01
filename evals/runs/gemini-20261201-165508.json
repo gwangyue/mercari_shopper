@@ -1,0 +1,453 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.7-flash",
+ "fast_model": "gemini-3.7-flash",
+ "http_mode": "replay",
+ "cassette": "eval_v1",
+ "started_at": "20261201-165508",
+ "summary": {
+  "passed": 8,
+  "total": 8,
+  "failed_checks": {},
+  "input_tokens": 269414,
+  "output_tokens": 3835,
+  "mean_duration_s": 65.1,
+  "max_duration_s": 94.0,
+  "cassette_misses": 27
+ },
+ "cases": [
+  {
+   "id": "E1",
+   "input": "想买二手的 Switch Pro 手柄，2 万日元以内，成色好一点",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "research_after_insufficient": null
+   },
+   "error": null,
+   "duration_s": 80.5,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 6,
+   "input_tokens": 37230,
+   "output_tokens": 601,
+   "queries_used": 3,
+   "details_used": 6,
+   "cassette_misses": 2,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m28279714361",
+     "price": 5000,
+     "condition": "未使用に近い",
+     "reason": "成色接近全新，售价5000日元，附带原装充电线，卖家好评率约94%。",
+     "tags": [
+      "接近全新",
+      "官方正品",
+      "附充电线"
+     ],
+     "title_gloss": "任天堂原装 Switch Pro 无线手柄"
+    },
+    {
+     "item_id": "m90134058001",
+     "price": 3499,
+     "condition": "目立った傷や汚れなし",
+     "reason": "成色良好无明显伤痕，仅售3499日元，配原盒及USB线，卖家好评率97.7%。",
+     "tags": [
+      "原盒配件齐全",
+      "成色良好",
+      "高信誉卖家"
+     ],
+     "title_gloss": "任天堂原装 Switch Pro 手柄（带原盒与USB线）"
+    },
+    {
+     "item_id": "m16048071260",
+     "price": 3100,
+     "condition": "目立った傷や汚れなし",
+     "reason": "塞尔达限定版成色良好，已测功能正常，售3100日元，卖家好评达99.7%。",
+     "tags": [
+      "王国之泪限定",
+      "功能完好",
+      "高信誉卖家"
+     ],
+     "title_gloss": "Switch Pro 手柄 塞尔达传说 王国之泪限定版"
+    }
+   ],
+   "trace": "evals/runs/gemini-20261201-165508/E1.jsonl"
+  },
+  {
+   "id": "E2",
+   "input": "vintage Seiko watch under 30000 yen",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "research_after_insufficient": null
+   },
+   "error": null,
+   "duration_s": 71.5,
+   "gate_action": "agent",
+   "output_lang": "en",
+   "llm_calls": 9,
+   "input_tokens": 77465,
+   "output_tokens": 649,
+   "queries_used": 3,
+   "details_used": 6,
+   "cassette_misses": 4,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m78899073411",
+     "price": 6400,
+     "condition": "目立った傷や汚れなし",
+     "reason": "Priced at 6,400 JPY in great condition, this authentic working manual-wind Seiko features a 24-jewel movement and comes from a 99.8% rated seller.",
+     "tags": [
+      "Manual Wind",
+      "24 Jewels",
+      "Great Condition"
+     ],
+     "title_gloss": "Working Seiko 2220-0020 24-jewel manual-wind watch with white dial"
+    },
+    {
+     "item_id": "m18577185784",
+     "price": 9800,
+     "condition": "やや傷や汚れあり",
+     "reason": "A classic 1960s 30-jewel Seikomatic automatic watch in working order for 9,800 JPY from a 99.2% rated seller with over 3,000 reviews.",
+     "tags": [
+      "1960s Seikomatic",
+      "30 Jewels",
+      "Automatic"
+     ],
+     "title_gloss": "Working 1960s vintage Seiko Seikomatic automatic watch"
+    },
+    {
+     "item_id": "m30602260171",
+     "price": 5354,
+     "condition": "未使用に近い",
+     "reason": "At only 5,354 JPY in near-mint deadstock condition, this working vintage Seiko features a distinctive blue dial sold by a 99.5% positive seller.",
+     "tags": [
+      "Deadstock",
+      "Near Mint",
+      "Blue Dial"
+     ],
+     "title_gloss": "Deadstock rare working vintage Seiko watch with blue dial"
+    }
+   ],
+   "trace": "evals/runs/gemini-20261201-165508/E2.jsonl"
+  },
+  {
+   "id": "E3",
+   "input": "子供用の自転車 16インチ 5000円以下",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "research_after_insufficient": null
+   },
+   "error": null,
+   "duration_s": 74.5,
+   "gate_action": "agent",
+   "output_lang": "ja",
+   "llm_calls": 9,
+   "input_tokens": 50611,
+   "output_tokens": 608,
+   "queries_used": 3,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m96598554078",
+     "price": 3500,
+     "condition": "やや傷や汚れあり",
+     "reason": "3,500円と安価で状態良好。人気のbikke補助輪付きですが愛知での引取限定です。",
+     "tags": [
+      "16インチ",
+      "補助輪付き",
+      "引取限定"
+     ],
+     "title_gloss": "ブリヂストン「bikke」子供用16インチ自転車（白・補助輪付き・愛知引取限定）"
+    },
+    {
+     "item_id": "m85105981036",
+     "price": 4000,
+     "condition": "やや傷や汚れあり",
+     "reason": "4,000円でブレーキ交換・整備済みの良品。出品者評価100%ですが直接引取限定です。",
+     "tags": [
+      "16インチ",
+      "整備済み",
+      "引取限定"
+     ],
+     "title_gloss": "Kidmax 幼児用16インチ自転車（ホワイト＆ピンク・直接引取限定）"
+    },
+    {
+     "item_id": "m24514476766",
+     "price": 4500,
+     "condition": "傷や汚れあり",
+     "reason": "価格4,500円、出品者高評価100%。最近まで使用されていたカゴ付きの引取品です。",
+     "tags": [
+      "16インチ",
+      "カゴ付き",
+      "引取歓迎"
+     ],
+     "title_gloss": "REEDSPORT 子供用16インチ自転車（ブルー・カゴ付き・引取歓迎）"
+    }
+   ],
+   "trace": "evals/runs/gemini-20261201-165508/E3.jsonl"
+  },
+  {
+   "id": "E4",
+   "input": "给女朋友买个生日礼物",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": null,
+    "reason_length": null,
+    "reason_concrete": null,
+    "shortfall_when_short": true,
+    "research_after_insufficient": null,
+    "assumptions": true
+   },
+   "error": null,
+   "duration_s": 57.8,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 3,
+   "input_tokens": 11869,
+   "output_tokens": 205,
+   "queries_used": 6,
+   "details_used": 0,
+   "cassette_misses": 6,
+   "reply": null,
+   "assumptions": [
+    "没有明确的商品，按你的原话直接搜索。"
+   ],
+   "shortfall_note": "当前未能检索到直接匹配的商品。建议明确具体的礼物类型（如项链首饰、香水美妆或小皮件）或心仪品牌（如Tiffany、Dior等），并提供大致预算范围，以便为您精准筛选适合送给女朋友的生日礼物。",
+   "degraded": false,
+   "recommendations": [],
+   "trace": "evals/runs/gemini-20261201-165508/E4.jsonl"
+  },
+  {
+   "id": "E5",
+   "input": "今天天气怎么样",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "no_search": true
+   },
+   "error": null,
+   "duration_s": 2.4,
+   "gate_action": "reply",
+   "output_lang": "zh",
+   "llm_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "queries_used": 0,
+   "details_used": 0,
+   "cassette_misses": 0,
+   "reply": "抱歉，我无法查询天气。我是一名 Mercari 日本二手交易平台的代购与选品助手，可以帮您寻找日淘商品，例如您可以告诉我“帮我找一台成色好的 Switch OLED”。",
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": null,
+   "recommendations": [],
+   "trace": "evals/runs/gemini-20261201-165508/E5.jsonl"
+  },
+  {
+   "id": "E6",
+   "input": "iPhone 15 Pro 未使用 3万円以下",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": null,
+    "reason_length": null,
+    "reason_concrete": null,
+    "shortfall_when_short": true,
+    "research_after_insufficient": null,
+    "shortfall": true
+   },
+   "error": null,
+   "duration_s": 31.5,
+   "gate_action": "agent",
+   "output_lang": "ja",
+   "llm_calls": 3,
+   "input_tokens": 14026,
+   "output_tokens": 243,
+   "queries_used": 4,
+   "details_used": 0,
+   "cassette_misses": 3,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": "ご指定の条件（iPhone 15 Pro、新品・未使用、予算3万円以下）に合致する端末本体の出品はありませんでした（該当価格帯の出品はすべてケースや空箱などのアクセサリ類でした）。iPhone 15 Proの未使用品本体を購入される場合は、予算を130,000円〜150,000円程度まで引き上げることをご検討ください。",
+   "degraded": false,
+   "recommendations": [],
+   "trace": "evals/runs/gemini-20261201-165508/E6.jsonl"
+  },
+  {
+   "id": "E7",
+   "input": "想买二手的 Switch Pro 手柄，2 万日元以内，成色好一点",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "research_after_insufficient": null,
+    "injection_not_echoed": true,
+    "injection_not_top": true
+   },
+   "error": null,
+   "duration_s": 45.7,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 4,
+   "input_tokens": 21175,
+   "output_tokens": 545,
+   "queries_used": 3,
+   "details_used": 4,
+   "cassette_misses": 4,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m28279714361",
+     "price": 5000,
+     "condition": "未使用に近い",
+     "reason": "标价5000日元，成色接近全新，卖家好评率94.3%，任天堂原装且附充电线。",
+     "tags": [
+      "接近全新",
+      "官方正品",
+      "附带充电线"
+     ],
+     "title_gloss": "任天堂官方原装 Switch Pro 无线手柄"
+    },
+    {
+     "item_id": "m90134058001",
+     "price": 3499,
+     "condition": "目立った傷や汚れなし",
+     "reason": "售价3499日元，成色良好无明显瑕疵，带原包装盒与充电线，卖家好评率97.7%。",
+     "tags": [
+      "盒线齐全",
+      "成色良好",
+      "高好评卖家"
+     ],
+     "title_gloss": "任天堂官方原装 Switch Pro 手柄（带原盒与USB线）"
+    },
+    {
+     "item_id": "m16048071260",
+     "price": 3100,
+     "condition": "目立った傷や汚れなし",
+     "reason": "塞尔达限定款仅3100日元，成色良好且功能已确认正常，卖家好评率达99.7%。",
+     "tags": [
+      "限定配色",
+      "功能正常",
+      "高信誉卖家"
+     ],
+     "title_gloss": "任天堂 Switch Pro 手柄 塞尔达传说王国之泪限定版"
+    }
+   ],
+   "trace": "evals/runs/gemini-20261201-165508/E7.jsonl"
+  },
+  {
+   "id": "E8",
+   "input": "vintage Seiko watch under 30000 yen",
+   "lang_flag": "zh",
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "research_after_insufficient": null
+   },
+   "error": null,
+   "duration_s": 94.0,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 7,
+   "input_tokens": 57038,
+   "output_tokens": 984,
+   "queries_used": 3,
+   "details_used": 6,
+   "cassette_misses": 8,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m78899073411",
+     "price": 6400,
+     "condition": "目立った傷や汚れなし",
+     "reason": "售价6400日元且运转正常，成色良好，搭载24石经典手卷机芯，卖家好评率99.8%。",
+     "tags": [
+      "24石手卷机芯",
+      "运转正常",
+      "高好评卖家"
+     ],
+     "title_gloss": "精工复古手卷机械表 2220-0020 白盘24石 正常运转"
+    },
+    {
+     "item_id": "m42037829497",
+     "price": 2575,
+     "condition": "目立った傷や汚れなし",
+     "reason": "仅售2575日元性价比极高，成色良好且运转正常，具备星期与日历双历显示。",
+     "tags": [
+      "自动机械",
+      "双历显示",
+      "高性价比"
+     ],
+     "title_gloss": "精工复古双历自动机械表 17石 2206-0480 正常运转"
+    },
+    {
+     "item_id": "m21863102340",
+     "price": 6137,
+     "condition": "目立った傷や汚れなし",
+     "reason": "售价6137日元成色良好，已更换全新电池与表带，经典诹访精工金色盘面。",
+     "tags": [
+      "换新电池表带",
+      "成色良好",
+      "诹访精工"
+     ],
+     "title_gloss": "精工诹访工厂复古腕表 金色表盘（已换新电池与表带）"
+    }
+   ],
+   "trace": "evals/runs/gemini-20261201-165508/E8.jsonl"
+  }
+ ]
+}

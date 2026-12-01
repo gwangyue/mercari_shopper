@@ -1,0 +1,2 @@
+{"ts": "2026-12-01T07:59:53.123+00:00", "event": "RunStarted", "query": "今天天气怎么样", "provider": "gemini", "model": "gemini-3.7-flash", "fast_model": "gemini-3.7-flash", "http_mode": "replay", "cassette": "eval_v1"}
+{"ts": "2026-12-01T07:59:55.565+00:00", "event": "GateDone", "intent": "non_shopping", "action": "reply", "product": null, "output_lang": "zh", "assumptions": [], "clarify_rounds": 0, "duration_ms": 2441}

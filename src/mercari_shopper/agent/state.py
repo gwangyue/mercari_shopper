@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import threading
 from collections.abc import Iterable
 from dataclasses import dataclass, field
 
@@ -110,4 +111,8 @@ class RunState:
     pool: CandidatePool
     queries_used: int = 0
     details_used: int = 0
+    detailed: set[str] = field(default_factory=set)  # ids whose details were fetched
     final: FinalAnswer | None = None
+    # Tools in one turn may run in parallel (run_parallel): budget counters and
+    # pool updates are done while holding this lock.
+    lock: threading.Lock = field(default_factory=threading.Lock, repr=False, compare=False)

@@ -488,6 +488,29 @@ class ToolContext:                         # 每次运行一个，工具通过�
 
 "理由要引用具体数据"放在 eval 里检查（AC-09-2）。
 
+### 9.4.1 实现细节（T5）
+- **schema 内联**：`ToolExecutor.specs()` 用 `inline_schema()` 把 pydantic 生成的 schema 里的 `$ref`/`$defs` 展开、去掉 `title`、把 `Optional`（`anyOf [X, null]`）折叠成 `X`，因为有些 OpenAI 兼容服务端不支持这些写法。👁 T5 用 Gemini（`gemini-3.7-flash`）发送全部 4 个 spec 并强制 `search_items`，被接受，参数合理（日文关键词、`price_max`、`condition_ids=[1,2,3]`）。
+- **参数校验失败**：is_error 内容为 `invalid arguments for <tool>:` 加逐条 `- <字段>: <原因>`；`_invalid_json`（T4 adapter 的标记）单独提示"不是合法 JSON"；未知工具名会列出可用的工具。
+- **事件**：每次调用发出 `ToolStarted(call_id, name, arguments)` 和 `ToolFinished(call_id, name, is_error, duration_ms, summary)`，`summary` 是给进度行用的一行摘要，不是完整结果。T5 只建了 `events.py` 的这两个事件、`EventSink` Protocol 和 `NullSink`，其余在 T8 补齐。
+- **并发**：`run_parallel` 用 `ThreadPoolExecutor(3)`，结果按调用顺序返回。`RunState.lock` 保护预算计数和候选池的修改；网络请求在锁外进行。
+- `search_items`：
+  - 关键词先去空白、去重（保持顺序）；全是空白时参数校验报错；`price_min > price_max` 报错。
+  - 预算**在请求前按关键词数一次性扣除**，失败的子 query 也算（请求已经发出）；剩余不够时整次调用拒绝，提示还剩几次。
+  - 子 query 抛 `SourceError`（包括回放时的 `CassetteMiss`）只在 `per_query[].error` 里标出；**全部失败**时整次调用返回 is_error，列出每个子 query 的错误。
+  - `overlap_ratio` 保留两位小数。
+- `rank_candidates`：`top_n` 默认 10，再受 `settings.rank_top_n` 限制；返回里带 `rank`、`seller_rating`、`score`、`breakdown` 和补全后的 `priorities`；没有合格商品时返回空列表和 `note`（提示重搜或用 `include_unqualified`）；候选池为空时 is_error。
+- `get_item_details`：
+  - 同一件商品**第二次查询免费**，直接返回已有结果（`RunState.detailed` 记录已拉过详情的 id）；
+  - Shops 商品在**发请求前**就拒绝，不占预算；
+  - 预算在请求前预留，`SourceError` 也算一次；`DetailUnavailable` 转成可读的 is_error；
+  - 返回在商品视图基础上加 `status`、`description`（净化并截断到 `desc_max_chars`）、`seller_rating`、`seller_review_count`、`details_left`。
+- `submit_recommendations`：
+  - 结构性限制（最多 3 件、tags 2–3 个）写在 schema 里；其余问题**一次全部列出**（`submission rejected:` + 逐条 `- ...`）；
+  - 额外规则：**不合格**（超预算或不在售）的商品不能提交；`relaxed` 和带风险标记的可以，但理由里要说明；
+  - reason 长度：`output_lang` 为 en 时按空白分词 ≤ 30 词，否则按字符 ≤ 50；空理由报错；
+  - 通过后写入 `state.final`（`assumptions`、`degraded` 由 loop 补充），返回 `{"accepted": true, "count": n}`。
+- `sanitize()`：制表符转空格，去掉 Unicode 类别为 C* 的字符（控制字符、零宽字符、双向覆盖符等，保留换行），`<` `>` 转全角，超长时截断并以 `…` 结尾（总长不超过上限）。商品标题上限 120 字符，描述上限 `desc_max_chars`（300）。
+
 ### 9.5 代码强制的限额
 | 限额 | 值 | 超限时的提示 |
 |---|---|---|

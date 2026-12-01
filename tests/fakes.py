@@ -1,4 +1,4 @@
-"""Test doubles: ScriptedLLM (T4). FakeSource is added in T5."""
+"""Test doubles: ScriptedLLM (T4), FakeSource and RecordingSink (T5)."""
 
 from __future__ import annotations
 
@@ -9,6 +9,8 @@ from dataclasses import dataclass, field
 from typing import Any
 
 from mercari_shopper.llm.base import LLMResponse, Message, ToolCall, ToolSpec
+from mercari_shopper.models import Item
+from mercari_shopper.sources.base import SearchPage, SearchQuery
 
 _ids = itertools.count(1)
 
@@ -78,3 +80,55 @@ class ScriptedLLM:
     @property
     def exhausted(self) -> bool:
         return len(self.calls) == len(self.script)
+
+
+class FakeSource:
+    """SearchSource over canned data; records every query and detail id.
+
+    `pages` maps a keyword to items (or an exception to raise); unknown
+    keywords return an empty page. `details` maps an id to the detailed Item
+    (or an exception); unknown ids raise KeyError, which a test should not hit.
+    """
+
+    name = "fake"
+
+    def __init__(
+        self,
+        pages: dict[str, list[Item] | Exception] | None = None,
+        details: dict[str, Item | Exception] | None = None,
+        total_found: dict[str, int] | None = None,
+    ) -> None:
+        self.pages = pages or {}
+        self.details = details or {}
+        self.total_found = total_found or {}
+        self.queries: list[SearchQuery] = []
+        self.detail_calls: list[str] = []
+
+    def search(self, q: SearchQuery) -> SearchPage:
+        self.queries.append(q)
+        result = self.pages.get(q.keyword, [])
+        if isinstance(result, Exception):
+            raise result
+        return SearchPage(
+            items=list(result), total_found=self.total_found.get(q.keyword, len(result))
+        )
+
+    def get_detail(self, item_id: str) -> Item:
+        self.detail_calls.append(item_id)
+        result = self.details[item_id]
+        if isinstance(result, Exception):
+            raise result
+        return result
+
+
+class RecordingSink:
+    """EventSink that keeps every event."""
+
+    def __init__(self) -> None:
+        self.events: list[Any] = []
+
+    def emit(self, event: Any) -> None:
+        self.events.append(event)
+
+    def of(self, kind: type) -> list[Any]:
+        return [e for e in self.events if isinstance(e, kind)]

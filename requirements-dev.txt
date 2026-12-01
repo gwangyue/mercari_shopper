@@ -1,3 +1,4 @@
-# Dev-only tools (not part of the delivered runtime requirements.txt)
-pytest==9.2.0   # test runner; tests run offline against fixtures
-ruff==0.17.6    # linter + formatter
+# Dev-only tools (not part of the delivered runtime requirements.txt).
+# Install: .venv/bin/pip install -r requirements-dev.txt
+pytest==9.2.0   # test runner; default run is offline (fixtures + scripted LLM)
+ruff==0.17.6    # linter + formatter (config in pyproject.toml)

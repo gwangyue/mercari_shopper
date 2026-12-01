@@ -150,6 +150,8 @@ requirements.txt         # 运行时依赖，每行注明用途
 | `llm_provider` | `LLM_PROVIDER` | `anthropic` | FR-14 |
 | `llm_model` | `LLM_MODEL` | anthropic → `claude-sonnet-5-5`；openai、gemini → 必填（不猜模型 ID） | FR-14 |
 | `llm_fast_model` | `LLM_FAST_MODEL` | 和 `llm_model` 相同 | SPEC §5 |
+| `api_key` | `ANTHROPIC_API_KEY` / `OPENAI_API_KEY` / `GEMINI_API_KEY`（按 provider 取一个） | 必填；`repr=False`，不会出现在日志或轨迹里 | NFR-02 |
+| `use_cache` | — | `True`；CLI 的 `--no-cache` 用 `dataclasses.replace` 关掉 | NFR-08 |
 | `source` / `ranker` / `judge` | — | `mercari` / `weighted` / `rule` | AC-08-2 |
 | `max_turns` | — | 10 | SPEC §5 |
 | `max_queries` | — | 6（每次调用最多 3 个子 query，大约两轮） | FR-04 |
@@ -163,7 +165,7 @@ requirements.txt         # 运行时依赖，每行注明用途
 | `risk_words` | — | ジャンク、部品取り、動作未確認、訳あり | FR-08 |
 | `runs_dir` | — | `runs/` | NFR-04 |
 
-如果对应 provider 的 key 缺失，或者 openai、gemini 没有配 `LLM_MODEL`，在启动时就报一条可读的错误。
+如果对应 provider 的 key 缺失，或者 openai、gemini 没有配 `LLM_MODEL`，在启动时就报一条可读的错误（`ConfigError`）。`from_env(env)` 只读传入的 mapping（默认 `os.environ`），把 `.env` 加载进环境变量是 CLI 的事。
 
 ---
 

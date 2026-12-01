@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mercari-shopper"
+version = "0.1.0"
+description = "Tool-calling AI shopping agent for Mercari Japan"
+readme = "CLAUDE.md"
+requires-python = ">=3.10"
+dynamic = ["dependencies"]
+
+[project.scripts]
+mercari-shopper = "mercari_shopper.ui.cli:main"
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"mercari_shopper.agent.prompts" = ["*.md"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = ["live: calls the real Mercari / LLM APIs (run with -m live)"]
+addopts = "-m 'not live'"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+# spikes/ is throwaway code; docs/ and coach/ markdown code blocks are pseudo-code.
+extend-exclude = ["spikes", "docs", "coach"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]

@@ -1,0 +1,9 @@
+# Runtime dependencies only (dev tools are in requirements-dev.txt).
+# pyproject.toml reads this file, so it is the single source of truth.
+anthropic==2.15.0        # Claude API client (delivery default provider)
+openai==3.61.0           # OpenAI API client; also Gemini's OpenAI-compatible endpoint (dev only)
+httpx==0.29.0            # HTTP client for Mercari's internal API; MockTransport in tests
+cryptography==50.0.2     # P-256 key pair and ES256 signatures for DPoP proofs
+pydantic==2.14.4         # data models, tool argument validation, tool JSON Schemas
+rich==15.0.0             # terminal progress lines and recommendation cards
+python-dotenv==1.2.4     # load .env into the process environment

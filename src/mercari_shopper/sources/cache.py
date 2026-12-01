@@ -33,7 +33,7 @@ class FileCache:
     def _path(self, key: str) -> Path:
         return self.directory / f"{key}.json"
 
-    def get(self, key: str) -> Any | None:
+    def get(self, key: str, meta: dict[str, Any] | None = None) -> Any | None:
         try:
             entry = json.loads(self._path(key).read_text("utf-8"))
             saved_at = float(entry["saved_at"])
@@ -44,7 +44,7 @@ class FileCache:
             return None
         return data
 
-    def set(self, key: str, data: Any) -> None:
+    def set(self, key: str, data: Any, meta: dict[str, Any] | None = None) -> None:
         self.directory.mkdir(parents=True, exist_ok=True)
         path = self._path(key)
         tmp = path.with_suffix(".tmp")

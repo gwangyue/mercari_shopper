@@ -1,0 +1,153 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m26076762201",
+  "body": null,
+  "recorded_at": 1796107244
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m26076762201",
+   "seller": {
+    "id": 560370496,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2023-09-22 08:10:15",
+    "region_code": "",
+    "created": 1695337815,
+    "num_sell_items": 137,
+    "ratings": {
+     "good": 295,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 295,
+    "score": 295,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "Switch2 Pro コントローラー 純正プロコン",
+   "price": 6000,
+   "description": "Nintendo Switch 2用の純正プロコントローラーです。快適な操作性とワイヤレス接続に対応しています。\n\n- メーカー: Nintendo\n- 対応機種: Nintendo Switch 2\n- 色: ブラック\n\nご覧いただきありがとうございます。\n\n配送後のキャンセル不可のお品物となります。\n動作確認済み\n\nご不明な点がございましたら、\nお気軽にお声掛けください。\n\n喫煙者、ペットおりません。\nよろしくお願いいたします。\nプロコン2\nSwitch2\nバイオ\nぽこポケ\n時のオカリナ",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m26076762201_1.jpg?1796095314"
+   ],
+   "photo_paths": [
+    "photos/m26076762201_1.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m26076762201_1.jpg?1796095314"
+   ],
+   "item_category": {
+    "id": 7002,
+    "name": "Nintendo Switch",
+    "display_order": 10,
+    "parent_category_id": 76,
+    "parent_category_name": "テレビゲーム",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ"
+   },
+   "item_category_ntiers": {
+    "id": 7009,
+    "name": "コントローラー",
+    "display_order": 3,
+    "parent_category_id": 7007,
+    "parent_category_name": "周辺機器",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1328,
+     "name": "ゲーム・おもちゃ・グッズ",
+     "display_order": 0
+    },
+    {
+     "id": 76,
+     "name": "テレビゲーム",
+     "display_order": 0
+    },
+    {
+     "id": 7002,
+     "name": "Nintendo Switch",
+     "display_order": 0
+    },
+    {
+     "id": 7007,
+     "name": "周辺機器",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 13,
+    "name": "東京都"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 13,
+   "num_comments": 1,
+   "registered_prices_count": 0,
+   "updated": 1796105616,
+   "created": 1796095314,
+   "pager_id": 5808751925,
+   "liked": false,
+   "checksum": "00d456cb0149426adaa4440beaa9a3c4",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "Switch2 Pro コントローラー 純正プロコン",
+   "meta_subtitle": "目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

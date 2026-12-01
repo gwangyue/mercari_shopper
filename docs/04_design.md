@@ -118,6 +118,8 @@ tests/
   fakes.py               # ScriptedLLM、FakeSource
   test_*.py
 cassettes/                # 录制好的 Mercari 原始响应（已脱敏，提交进仓库）：demo/、eval_v1/
+scripts/
+  record_demo.py         # 录制 demo cassette（FR-15）
 evals/
   cases.json             # E1–E8
   run_evals.py           # 跑用例、自动检查、把结果存到 evals/runs/
@@ -298,16 +300,25 @@ class ResultJudge(Protocol):
 缓存、录制、回放**都实现同一个存储接口**，挂在 `_fetch()` 的同一个钩子上（先查存储 → 没命中就访问网络 → 写回存储）：
 
 ```python
-class RawStore(Protocol):                  # FileCache 已经满足这个接口
-    def get(self, key: str) -> Any | None: ...
+class RawStore(Protocol):                  # sources/base.py；FileCache 也实现它
+    # meta = {"method", "url", "body"}，body 是不含 searchSessionId 的请求体；key 由它算出
+    def get(self, key: str, meta: dict | None = None) -> Any | None: ...
     def set(self, key: str, data: Any, meta: dict | None = None) -> None: ...
 
 class CassetteStore:                       # cassettes/<name>/<key>.json，不过期
     def __init__(self, directory: Path, mode: Literal["record", "replay"]): ...
     # record：get() 永远返回 None，强制访问网络；set() 先 scrub_detail() 再写入
     #         写入内容是 {"meta": {method, url, body, recorded_at}, "data": ...}
-    # replay：get() 命中就返回；没命中抛出 CassetteMiss(SourceError)，消息里写明 url 和录制名
+    # replay：get() 命中就返回；没命中抛出 CassetteMiss(SourceError)，消息里写明 url（搜索还写关键词）和录制名
+    #         set() 抛 RuntimeError（replay 是只读的）
+
+class NoNetworkTransport(httpx.BaseTransport):   # 任何请求都抛 NetworkDisabled(SourceError)，calls 计数
 ```
+
+- `scrub_detail(response)`：返回脱敏后的**副本**，去掉 `data.comments` 和 `seller` 的 `name`、`photo_url`、`photo_thumbnail_url`；搜索响应原样返回。
+- 配置校验在 `Settings.__post_init__` 里做，所以 CLI 用 `dataclasses.replace` 设置时也会校验：`http_mode` 不合法、record/replay 没给 cassette、live 模式给了 cassette、cassette 名不是 `[A-Za-z0-9][A-Za-z0-9_-]{0,63}`（防止路径穿越）都报 `ConfigError`。`Settings.cassette_path = cassette_dir / cassette`。
+- `make_source(settings, *, transport=None)`：`transport` 供测试注入 MockTransport；replay 模式**忽略**它，总是用 `NoNetworkTransport`。
+- `scripts/record_demo.py`：录制 E1 的 3 个子 query 和 2 件商品详情到 `cassettes/demo/`（T2b 录制，脱敏后提交进仓库）。
 
 `make_source(settings)` 按 `http_mode` 组装：
 

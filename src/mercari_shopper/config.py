@@ -8,6 +8,7 @@ the process environment is the CLI's job; `from_env` only reads a mapping.
 from __future__ import annotations
 
 import os
+import re
 from collections.abc import Mapping
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -20,6 +21,8 @@ API_KEY_VARS = {
     "gemini": "GEMINI_API_KEY",
 }
 DEFAULT_RISK_WORDS = ("ジャンク", "部品取り", "動作未確認", "訳あり")
+HTTP_MODES = ("live", "record", "replay")
+CASSETTE_NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]{0,63}")
 
 
 class ConfigError(ValueError):
@@ -57,8 +60,38 @@ class Settings:
     timeout_s: float = 10
     retries: int = 2
 
+    # Record / replay of Mercari data (FR-15, ADR-007)
+    http_mode: str = "live"
+    cassette: str | None = None
+    cassette_dir: Path = Path("cassettes")
+
     # Observability (NFR-04)
     runs_dir: Path = Path("runs")
+
+    def __post_init__(self) -> None:
+        # Runs on dataclasses.replace() too, so CLI overrides are validated here.
+        if self.http_mode not in HTTP_MODES:
+            raise ConfigError(
+                f"http_mode={self.http_mode!r} is not supported; "
+                f"use one of: {', '.join(HTTP_MODES)}."
+            )
+        if self.http_mode == "live":
+            if self.cassette is not None:
+                raise ConfigError("a cassette name only applies to --record / --replay.")
+            return
+        if not self.cassette:
+            raise ConfigError(
+                f"--{self.http_mode} needs a cassette name, e.g. --{self.http_mode} demo."
+            )
+        if not CASSETTE_NAME.fullmatch(self.cassette):
+            raise ConfigError(
+                f"cassette name {self.cassette!r} is invalid; use letters, digits, '_' or '-' "
+                "(at most 64 characters)."
+            )
+
+    @property
+    def cassette_path(self) -> Path | None:
+        return self.cassette_dir / self.cassette if self.cassette else None
 
     @classmethod
     def from_env(cls, env: Mapping[str, str] | None = None) -> Settings:

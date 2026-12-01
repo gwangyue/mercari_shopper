@@ -1,0 +1,817 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "プロコン",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 0,
+    "priceMax": 20000,
+    "itemConditionId": [
+     1,
+     2,
+     3
+    ],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796107241
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "v1:1",
+   "previousPageToken": "",
+   "numFound": "1775",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "m68312483513",
+    "sellerId": "168339495",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "プロコン　wireless controller for N-Switch",
+    "price": "1450",
+    "created": "1796055337",
+    "updated": "1796055337",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m68312483513_1.jpg?1796055337"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m68312483513_1.jpg?1796055337"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m26076762201",
+    "sellerId": "560370496",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Switch2 Pro コントローラー 純正プロコン",
+    "price": "6000",
+    "created": "1796095314",
+    "updated": "1796105616",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m26076762201_1.jpg?1796095314"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m26076762201_1.jpg?1796095314"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m66796407972",
+    "sellerId": "501952058",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Switchプロコン",
+    "price": "3000",
+    "created": "1795951604",
+    "updated": "1796097151",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m66796407972_1.jpg?1795951604"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m66796407972_1.jpg?1795951604"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m22373146776",
+    "sellerId": "108534538",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "NintendoSwitch　 プロコン　ゼルダ",
+    "price": "3300",
+    "created": "1795865442",
+    "updated": "1795865884",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m22373146776_1.jpg?1795865442"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m22373146776_1.jpg?1795865442"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m39654362040",
+    "sellerId": "542339816",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Switchプロコン　純正品",
+    "price": "3450",
+    "created": "1795964100",
+    "updated": "1796034230",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m39654362040_1.jpg?1795964100"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "15487",
+     "name": "任天堂",
+     "subName": "Nintendo"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m39654362040_1.jpg?1795964100"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m14367974377",
+    "sellerId": "691151734",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Switch プロコン　ジャンク品",
+    "price": "1999",
+    "created": "1796080056",
+    "updated": "1796080097",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m14367974377_1.jpg?1796080056"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m14367974377_1.jpg?1796080056"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m60726573207",
+    "sellerId": "232758953",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【完動品】Nintendo Switch 純正 プロコン Proコントローラー",
+    "price": "3300",
+    "created": "1796088995",
+    "updated": "1796088995",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m60726573207_1.jpg?1796088995"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m60726573207_1.jpg?1796088995"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m76994333368",
+    "sellerId": "684083380",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Switch PC対応 ワイヤレスコントローラー プロコン RGBライト",
+    "price": "1700",
+    "created": "1790369597",
+    "updated": "1796034333",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m76994333368_1.jpg?1790369597"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "5",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m76994333368_1.jpg?1790369597"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m59982171409",
+    "sellerId": "374728768",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "23●完動品●ニンテンドースイッチ　プロコントローラー　プロコン",
+    "price": "3580",
+    "created": "1796032102",
+    "updated": "1796032102",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m59982171409_1.jpg?1796032102"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m59982171409_1.jpg?1796032102"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m38436257948",
+    "sellerId": "258693704",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "74 Nintendo Switch 純正プロコン",
+    "price": "3300",
+    "created": "1791765251",
+    "updated": "1796078381",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m38436257948_1.jpg?1791765251"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m38436257948_1.jpg?1791765251"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m59532149926",
+    "sellerId": "825469001",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "プロコン ニンテンドースイッチ switch プロコントローラー 純正",
+    "price": "3200",
+    "created": "1795823480",
+    "updated": "1795823480",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m59532149926_1.jpg?1795823480"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m59532149926_1.jpg?1795823480"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m65104874304",
+    "sellerId": "173033915",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "プロコン 箱付き　ニンテンドースイッチ switch プロコントローラー 純正",
+    "price": "3611",
+    "created": "1795424870",
+    "updated": "1796062405",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m65104874304_1.jpg?1795424870"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m65104874304_1.jpg?1795424870"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m22928931003",
+    "sellerId": "565521302",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "PowerA ルメクトラ アドバンテージ プロコン　Switch2",
+    "price": "3500",
+    "created": "1795496625",
+    "updated": "1796043443",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m22928931003_1.jpg?1795496625"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "2",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "42230",
+     "name": "PowerA",
+     "subName": "PowerA"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m22928931003_1.jpg?1795496625"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m93711755211",
+    "sellerId": "996862125",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ニンテンドースイッチ 純正 switch プロコン スプラトゥーン3エディション",
+    "price": "8999",
+    "created": "1795937604",
+    "updated": "1795937604",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m93711755211_1.jpg?1795937604"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m93711755211_1.jpg?1795937604"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m35566859172",
+    "sellerId": "407078104",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "純正品 Switchプロコン",
+    "price": "4555",
+    "created": "1795942339",
+    "updated": "1796106272",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m35566859172_1.jpg?1795942339"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "2",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m35566859172_1.jpg?1795942339"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m84192676882",
+    "sellerId": "390784605",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "任天堂　Switch2 Pro コントローラー 純正プロコン",
+    "price": "8500",
+    "created": "1795700312",
+    "updated": "1795700312",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m84192676882_1.jpg?1795700312"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "2",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m84192676882_1.jpg?1795700312"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m10171261780",
+    "sellerId": "136929919",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch プロコン 純正 グレー",
+    "price": "2777",
+    "created": "1796012202",
+    "updated": "1796012592",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m10171261780_1.jpg?1796012202"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m10171261780_1.jpg?1796012202"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m16960329309",
+    "sellerId": "753394079",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "WIRELESS PRO CONTROLLER クリア 本体",
+    "price": "1800",
+    "created": "1791782519",
+    "updated": "1793327402",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m16960329309_1.jpg?1791782519"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "2",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m16960329309_1.jpg?1791782519"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m50490796571",
+    "sellerId": "879380562",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【中古品】Nintendo Switch Proコントローラー 純正　プロコン",
+    "price": "3500",
+    "created": "1795967863",
+    "updated": "1796039923",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m50490796571_1.jpg?1795967863"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7012",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m50490796571_1.jpg?1795967863"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m20727065371",
+    "sellerId": "749062570",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "スイッチ プロコン 純正 プロコントローラー switch i5-4",
+    "price": "3579",
+    "created": "1795998413",
+    "updated": "1795998413",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m20727065371_1.jpg?1795998413"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m20727065371_1.jpg?1795998413"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

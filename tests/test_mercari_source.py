@@ -72,10 +72,10 @@ def clock() -> FakeClock:
     return FakeClock()
 
 
-def make(settings, clock, responses, cache=None):
+def make(settings, clock, responses, store=None):
     server = Server(clock, responses)
     client = httpx.Client(transport=httpx.MockTransport(server))
-    src = MercariSource(settings, client=client, cache=cache, clock=clock, sleep=clock.sleep)
+    src = MercariSource(settings, client=client, store=store, clock=clock, sleep=clock.sleep)
     return src, server
 
 
@@ -240,7 +240,7 @@ def test_first_request_does_not_wait(settings, clock):
 
 def test_cache_hit_sends_no_request(settings, clock, tmp_path):
     cache = FileCache(tmp_path, ttl_s=60)
-    src, server = make(settings, clock, [ok(SEARCH_JSON)], cache=cache)
+    src, server = make(settings, clock, [ok(SEARCH_JSON)], store=cache)
     first = src.search(SearchQuery(keyword="プロコン", price_max=5000))
     second = src.search(SearchQuery(keyword="プロコン", price_max=5000))
     assert len(server.requests) == 1
@@ -250,7 +250,7 @@ def test_cache_hit_sends_no_request(settings, clock, tmp_path):
 
 
 def test_detail_is_cached(settings, clock, tmp_path):
-    src, server = make(settings, clock, [ok(DETAIL_JSON)], cache=FileCache(tmp_path, ttl_s=60))
+    src, server = make(settings, clock, [ok(DETAIL_JSON)], store=FileCache(tmp_path, ttl_s=60))
     src.get_detail("m56298972556")
     src.get_detail("m56298972556")
     assert len(server.requests) == 1
@@ -259,7 +259,7 @@ def test_detail_is_cached(settings, clock, tmp_path):
 def test_cache_expiry_refetches(settings, clock, tmp_path):
     wall = [0.0]
     cache = FileCache(tmp_path, ttl_s=60, clock=lambda: wall[0])
-    src, server = make(settings, clock, [ok(SEARCH_JSON)], cache=cache)
+    src, server = make(settings, clock, [ok(SEARCH_JSON)], store=cache)
     src.search(SearchQuery(keyword="x"))
     wall[0] = 61.0
     src.search(SearchQuery(keyword="x"))
@@ -268,7 +268,7 @@ def test_cache_expiry_refetches(settings, clock, tmp_path):
 
 def test_errors_are_not_cached(settings, clock, tmp_path):
     src, server = make(
-        settings, clock, [httpx.Response(401), ok(SEARCH_JSON)], cache=FileCache(tmp_path, 60)
+        settings, clock, [httpx.Response(401), ok(SEARCH_JSON)], store=FileCache(tmp_path, 60)
     )
     with pytest.raises(SourceError):
         src.search(SearchQuery(keyword="x"))
@@ -278,9 +278,9 @@ def test_errors_are_not_cached(settings, clock, tmp_path):
 
 def test_make_source_respects_no_cache(settings, tmp_path):
     with_cache = make_source(dataclasses.replace(settings, cache_dir=tmp_path))
-    assert isinstance(with_cache, MercariSource) and with_cache.cache is not None
+    assert isinstance(with_cache, MercariSource) and with_cache.store is not None
     no_cache = make_source(dataclasses.replace(settings, use_cache=False, cache_dir=tmp_path))
-    assert no_cache.cache is None
+    assert no_cache.store is None
 
 
 def test_make_source_unknown_name(settings):

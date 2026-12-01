@@ -109,3 +109,40 @@ def test_replace_for_overrides():
     s2 = dataclasses.replace(s, use_cache=False)
     assert s2.use_cache is False
     assert s.use_cache is True
+
+
+# --- record / replay (FR-15) ---------------------------------------------------
+
+
+def _base() -> Settings:
+    return Settings.from_env({"ANTHROPIC_API_KEY": "k"})
+
+
+def test_http_mode_defaults_to_live():
+    s = _base()
+    assert (s.http_mode, s.cassette, s.cassette_dir) == ("live", None, Path("cassettes"))
+    assert s.cassette_path is None
+
+
+@pytest.mark.parametrize("mode", ["record", "replay"])
+def test_record_and_replay_need_a_cassette(mode):
+    with pytest.raises(ConfigError, match=mode):
+        dataclasses.replace(_base(), http_mode=mode)
+    s = dataclasses.replace(_base(), http_mode=mode, cassette="eval_v1")
+    assert s.cassette_path == Path("cassettes/eval_v1")
+
+
+def test_unknown_http_mode_rejected():
+    with pytest.raises(ConfigError, match="http_mode"):
+        dataclasses.replace(_base(), http_mode="offline")
+
+
+@pytest.mark.parametrize("name", ["../etc", "a/b", "", ".hidden", "x" * 65, "日本"])
+def test_cassette_name_must_be_a_safe_directory_name(name):
+    with pytest.raises(ConfigError):
+        dataclasses.replace(_base(), http_mode="replay", cassette=name)
+
+
+def test_cassette_without_mode_rejected():
+    with pytest.raises(ConfigError, match="cassette"):
+        dataclasses.replace(_base(), cassette="demo")

@@ -1,8 +1,9 @@
 """MercariSource: Mercari Japan's internal web API (design §7, ADR-002).
 
 Responsibilities: DPoP-signed requests, a thread-safe minimum interval between
-requests, retries with exponential backoff, an optional TTL file cache, and
-turning every failure into a readable SourceError.
+requests, retries with exponential backoff, an optional raw-JSON store (TTL
+cache, or a cassette for record/replay, ADR-007), and turning every failure
+into a readable SourceError.
 """
 
 from __future__ import annotations
@@ -17,8 +18,14 @@ import httpx  # HTTP client for api.mercari.jp
 
 from mercari_shopper.config import Settings
 from mercari_shopper.models import Item, ItemParseError, parse_detail_item, parse_search_item
-from mercari_shopper.sources.base import DetailUnavailable, SearchPage, SearchQuery, SourceError
-from mercari_shopper.sources.cache import FileCache, cache_key
+from mercari_shopper.sources.base import (
+    DetailUnavailable,
+    RawStore,
+    SearchPage,
+    SearchQuery,
+    SourceError,
+)
+from mercari_shopper.sources.cache import cache_key
 from mercari_shopper.sources.dpop import DPoP
 
 SEARCH_URL = "https://api.mercari.jp/v2/entities:search"
@@ -42,12 +49,12 @@ class MercariSource:
         settings: Settings,
         *,
         client: httpx.Client | None = None,
-        cache: FileCache | None = None,
+        store: RawStore | None = None,
         clock: Callable[[], float] = time.monotonic,
         sleep: Callable[[float], None] = time.sleep,
     ) -> None:
         self.settings = settings
-        self.cache = cache
+        self.store = store
         self._client = client or httpx.Client(timeout=settings.timeout_s)
         self._dpop = DPoP()
         self._clock = clock
@@ -59,13 +66,12 @@ class MercariSource:
 
     def search(self, q: SearchQuery) -> SearchPage:
         body = self._search_body(q)
-        key = cache_key("POST", SEARCH_URL, body)
-        # searchSessionId is random per request, so it is kept out of the cache key.
+        # searchSessionId is random per request, so it is kept out of the store key.
         data = self._fetch(
             "search",
             "POST",
             SEARCH_URL,
-            key,
+            key_body=body,
             json_body={**body, "searchSessionId": uuid.uuid4().hex},
         )
         items = []
@@ -88,7 +94,7 @@ class MercariSource:
             )
         url = f"{DETAIL_URL}?id={item_id}"
         try:
-            data = self._fetch("item detail", "GET", url, cache_key("GET", url))
+            data = self._fetch("item detail", "GET", url)
         except _NotFound as exc:
             raise DetailUnavailable(f"item {item_id} was not found (deleted or private)") from exc
         try:
@@ -160,16 +166,19 @@ class MercariSource:
         label: str,
         method: str,
         url: str,
-        key: str,
+        key_body: dict[str, Any] | None = None,
         json_body: dict[str, Any] | None = None,
     ) -> dict[str, Any]:
-        if self.cache is not None:
-            cached = self.cache.get(key)
-            if cached is not None:
-                return cached
+        """Store lookup -> network on a miss -> write back (the hook ADR-007 relies on)."""
+        key = cache_key(method, url, key_body)
+        meta = {"method": method, "url": url, "body": key_body}
+        if self.store is not None:
+            stored = self.store.get(key, meta)
+            if stored is not None:
+                return stored
         data = self._request_with_retry(label, method, url, json_body)
-        if self.cache is not None:
-            self.cache.set(key, data)
+        if self.store is not None:
+            self.store.set(key, data, meta)
         return data
 
     def _request_with_retry(

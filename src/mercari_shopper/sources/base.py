@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import Protocol
+from typing import Any, Protocol
 
 from mercari_shopper.models import CONDITION_NAMES, Item
 
@@ -46,3 +46,15 @@ class SearchSource(Protocol):
     def search(self, q: SearchQuery) -> SearchPage: ...
 
     def get_detail(self, item_id: str) -> Item: ...
+
+
+class RawStore(Protocol):
+    """Where `_fetch` looks up and writes back raw response JSON (ADR-007).
+
+    `meta` is {"method", "url", "body"} of the request; `key` is derived from it.
+    Implementations: FileCache (TTL cache), CassetteStore (record / replay).
+    """
+
+    def get(self, key: str, meta: dict[str, Any] | None = None) -> Any | None: ...
+
+    def set(self, key: str, data: Any, meta: dict[str, Any] | None = None) -> None: ...

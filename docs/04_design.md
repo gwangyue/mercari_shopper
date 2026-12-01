@@ -281,10 +281,11 @@ class ResultJudge(Protocol):
 ## 7. Mercari 数据源（`sources/`，ADR-002）
 
 - `DPoP`：每个进程生成一对 P-256 密钥。签名用 raw r‖s；`htu` 不带 query；payload 里放 `iat`、`jti`、`htu`、`htm`、`uuid`。
-- `search`：`POST /v2/entities:search`。sort 的映射是 `relevance→SORT_SCORE`、`price_asc→SORT_PRICE+ASC`、`newest→SORT_CREATED_TIME`（T2 验证）。
-- `get_detail`：`GET /items/get?id=`。Shops 商品如果不支持，就抛出 `DetailUnavailable`（T2 验证）。
+- `search`：`POST /v2/entities:search`。sort 的映射是 `relevance→SORT_SCORE`、`price_asc→SORT_PRICE+ASC`、`newest→SORT_CREATED_TIME`（👁 T2：实际按 `updated` 降序）。`searchSessionId` 每次随机，不计入缓存 key。
+- `get_detail`：`GET /items/get?id=`。👁 T2：Shops 商品返回 400，所以不以 `m` 开头的 id 直接抛 `DetailUnavailable`（不发请求）；404 也转成 `DetailUnavailable`。返回值由 `models.parse_detail_item` 解析成完整的 `Item`。
 - **限速**：用一把锁加上次请求时间，保证任意两个请求的间隔 ≥ 1 秒，线程安全。
-- **重试**：遇到超时、5xx、429 时指数退避（1s、2s），最多重试 2 次；遇到 4xx 直接失败。
+- **重试**：遇到超时、网络错误、5xx、429 时指数退避（1s、2s），最多重试 2 次；遇到 4xx 直接失败。
+- **缓存命中不占用限速**；只缓存成功的响应。
 - **错误**：统一转成 `SourceError(message)`，消息要人能看懂。
 - **缓存**：`FileCache` 缓存原始 JSON，key 是 `sha256(method + url + body)`；`--no-cache` 时跳过缓存。
 

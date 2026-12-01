@@ -60,7 +60,7 @@ POST https://api.mercari.jp/v2/entities:search
 | `price_min` / `price_max` | `priceMin` / `priceMax` | int 日元；0 表示不限 |
 | `item_condition_id=1,2,3` | `itemConditionId: [1,2,3]` | 见第 5 节 |
 | `status=on_sale` | `status: ["STATUS_ON_SALE"]` | |
-| `sort=price&order=asc` | `sort: "SORT_PRICE"`, `order: "ORDER_ASC"` | 👁 `SORT_PRICE`、`SORT_DEFAULT`、`SORT_SCORE`（spike 用过，200）；💭 `SORT_CREATED_TIME` |
+| `sort=price&order=asc` | `sort: "SORT_PRICE"`, `order: "ORDER_ASC"` | 👁 `SORT_PRICE`、`SORT_DEFAULT`、`SORT_SCORE`（spike 用过，200）；👁 `SORT_CREATED_TIME`（T2）：返回 200，实际按 `updated` 降序（网站上的「新しい順」），`order` 参数被忽略，`created` 并不单调 |
 
 **响应结构**（👁）
 ```
@@ -85,7 +85,8 @@ items[]              每页最多 pageSize 件（👁 请求 120，实际返回 
 
 ⚠️ **Mercari Shops 商品**：在一次搜索的 102 件结果里，有 38 件是 `ITEM_TYPE_BEYOND`（企业卖家）。它们的 id 不以 `m` 开头（例如 `2JZQKPEjwouJNB5y2PKTFP`）。
 - 💭 商品 URL 应该是 `https://jp.mercari.com/shops/product/<id>`，普通商品是 `https://jp.mercari.com/item/<id>`
-- 💭 `items/get` 很可能不支持 Shops 商品，第一期只对 `ITEM_TYPE_MERCARI` 拉详情（P6 验证）
+- 👁 `items/get` **不支持** Shops 商品（T2 验证）：`id=2JaJwYmMpUc5HeyzbYtaRP` 返回 HTTP 400 `InvalidArgument`。代码对不以 `m` 开头的 id 直接抛 `DetailUnavailable`，不发请求。
+- 👁 不存在的普通商品（`m00000000000`）返回 HTTP 404 `RecordNotFoundException` → 同样转成 `DetailUnavailable`。
 
 ---
 
@@ -129,13 +130,13 @@ GET https://api.mercari.jp/items/get?id=<item_id>
 | ID | 名称 | 来源 |
 |---|---|---|
 | 1 | 新品、未使用 | 👁 详情接口 |
-| 2 | 未使用に近い | 💭 |
-| 3 | 目立った傷や汚れなし | 💭 |
-| 4 | やや傷や汚れあり | 💭 |
-| 5 | 傷や汚れあり | 💭 |
-| 6 | 全体的に状態が悪い | 💭 |
+| 2 | 未使用に近い | 👁 itemConditions 接口 |
+| 3 | 目立った傷や汚れなし | 👁 itemConditions 接口 |
+| 4 | やや傷や汚れあり | 👁 itemConditions 接口 |
+| 5 | 傷や汚れあり | 👁 itemConditions 接口 |
+| 6 | 全体的に状態が悪い | 👁 itemConditions 接口 |
 
-💭 页面启动时会调 `services/master/v1/itemConditions`，P6 可以用它验证这张表，或者直接作为数据源。
+👁 `GET services/master/v1/itemConditions`（同样带 DPoP）返回的 6 条名称和上表完全一致（T2 验证，2026-12-01）。表格写死在 `models.CONDITION_NAMES`，不在运行时调用这个接口。
 
 ---
 

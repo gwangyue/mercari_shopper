@@ -224,3 +224,32 @@ def merge_detail(item: Item, raw_detail: dict[str, Any]) -> Item:
         update["seller_review_count"] = review_count
 
     return item.model_copy(update=update)
+
+
+def parse_detail_item(raw_detail: dict[str, Any]) -> Item:
+    """Build a full Item from the detail API's `data` object alone.
+
+    The detail API only serves regular items (Shops items return HTTP 400), so
+    the item is never a Shops item. Seller stats and description come from
+    `merge_detail`.
+    """
+    item_id = str(_required(raw_detail, "id"))
+    name = str(_required(raw_detail, "name"))
+    price = _to_int(_required(raw_detail, "price"))
+    if price is None:
+        raise ItemParseError(f"item {item_id}: price {raw_detail['price']!r} is not a number")
+    thumbnails = raw_detail.get("thumbnails") or []
+    brand = raw_detail.get("item_brand") or {}
+    base = Item(
+        id=item_id,
+        name=name,
+        price=price,
+        condition_id=None,
+        condition=None,
+        status=_normalise_status(raw_detail.get("status")),
+        url=ITEM_URL.format(id=item_id),
+        thumbnail_url=thumbnails[0] if thumbnails else None,
+        is_shop=False,
+        brand=(brand.get("name") or None) if isinstance(brand, dict) else None,
+    )
+    return merge_detail(base, raw_detail)

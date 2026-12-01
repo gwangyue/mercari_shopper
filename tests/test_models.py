@@ -20,6 +20,7 @@ from mercari_shopper.models import (
     UserRequest,
     condition_name,
     merge_detail,
+    parse_detail_item,
     parse_search_item,
 )
 
@@ -175,6 +176,23 @@ def test_merge_detail_rejects_other_item(first_raw, detail):
     first_raw["id"] = "m00000000000"
     with pytest.raises(ItemParseError, match="id"):
         merge_detail(parse_search_item(first_raw), detail)
+
+
+def test_parse_detail_item_alone_matches_search_plus_merge(first_raw, detail):
+    from_detail = parse_detail_item(detail)
+    merged = merge_detail(parse_search_item(first_raw), detail)
+    assert from_detail.id == merged.id and from_detail.url == merged.url
+    assert from_detail.price == 3400 and from_detail.condition_id == 3
+    assert from_detail.seller_rating == pytest.approx(625 / 631)
+    assert from_detail.thumbnail_url == detail["thumbnails"][0]
+    assert from_detail.is_shop is False and from_detail.brand is None
+
+
+def test_parse_detail_item_missing_price_raises(detail):
+    d = copy.deepcopy(detail)
+    del d["price"]
+    with pytest.raises(ItemParseError, match="price"):
+        parse_detail_item(d)
 
 
 # --- condition table ---------------------------------------------------------

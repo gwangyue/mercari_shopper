@@ -243,6 +243,16 @@ class CandidatePool:
 
 - **合格判定统一按用户的原始需求来做**，不按每次搜索的参数。LLM 放宽条件后搜到的商品，判定为 `relaxed`，保留在池子里，但要让 LLM 知道。
 - 不相关的商品（比如手柄保护壳）也留在池子里。第一期由 LLM 在挑选时排除；以后换成 `LLMJudge` 时，可以直接把它们标记为不相关。
+- 实现细节（T3）：
+  - `add()` 遇到已在池中的 id **保留第一份**（它可能已经补过详情）；`AddStats` = `returned`、`new_unique_count`、`overlap_ratio`（已在池中的占比，返回 0 件时为 0）、`new_ids`。
+  - `update_detail()` 用详情版的 `Item` 替换旧的，详情里为 None 的字段保留搜索时的值，然后重新判定；id 不在池中时抛 `KeyError`。
+  - `QueryStats`（每个子 query 的统计，含 `error`）也定义在 `agent/state.py`，由 `search_items` 用 `QueryStats.from_add()` 生成。
+  - `RunState` = `pool`、`queries_used`、`details_used`、`final`。
+
+**`qualify(item, request, risk_words)`**（`ranking/qualify.py`）：
+- `qualified` = 价格在 `[budget_min, budget_max]` 内（低于 `budget_min` 也算不满足预算）**并且** `status == "on_sale"`；
+- `relaxed=["condition"]`：只在成色**差于**用户接受的最差成色时标记（`condition_id > max(condition_ids)`），比要求更好的不算；用户指定了成色而商品成色未知时也标记；
+- `risk_flags`：在标题和描述里找配置的风险词（不区分大小写）。
 
 ---
 
@@ -271,16 +281,22 @@ class ResultJudge(Protocol):
   - 成色 ID 越小越好；
   - 卖家评分越高越好，没有评分时记 0.5 中性分。
 - 扣分：`relaxed` 每项扣 0.15；有风险标记扣 0.3。
-- 默认只对合格的商品排序。
+- 默认只对合格的商品排序；价格的 min-max 只在参与排序的候选里计算（不合格的高价商品不会拉伸尺度），只有一件或价格全相同时价格分记满分。
+- `priorities` 可以只给前一两项，缺的按默认顺序 `condition, price, seller_rating` 补齐；未知的键或重复的键报 `ValueError`。
+- 分数相同时按价格从低到高，再按 id 排序，保证结果可以复现。
 
 **RuleJudge**（第一期）：
 - `qualified < judge_min_qualified` → `insufficient`；
 - 某个子 query `new_unique == 0` → 提示"和已有关键词重复"；
 - 某个子 query `found == 0` → 提示"太窄"；
-- 合格商品的价格分布全部贴近预算上限 → 提示"预算可能偏紧"。
+- 合格商品的价格分布全部贴近预算上限（最低价 ≥ 预算上限的 80%）→ 提示"预算可能偏紧"；
+- 候选池里超过一半的商品超出预算上限 → 提示"N of M items exceed the budget"；
+- 某个子 query 出错 → 提示 `'<keyword>' failed: <错误信息>`；
+- `qualified` 按 `pool.qualified()` 计数（满足预算并在售，`relaxed` 的也算）；`price_range` 是合格商品的 min / median / max，没有合格商品时为 None。
+- `Verdict` 是 pydantic 模型，`model_dump()` 后直接放进工具结果。
 - 配件过多这类**语义问题，RuleJudge 不判断**，交给 LLM 自己读标题。以后的 `LLMJudge` 会补上这一块（ADR-006）。
 
-`make_source`、`make_ranker`、`make_judge` 按配置名选择实现。**Agent 和工具 schema 看不到具体是哪个实现。**
+`make_source`、`make_ranker`、`make_judge` 按配置名选择实现，未知名称报出可选项。`ranking/base.py` 和 `rule_judge.py` 只在类型注解里引用 `CandidatePool`（`TYPE_CHECKING`），因为 `agent/state.py` 要 import `ranking.qualify`，否则会循环导入。**Agent 和工具 schema 看不到具体是哪个实现。**
 
 ---
 

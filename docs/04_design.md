@@ -178,7 +178,7 @@ class Item(BaseModel):
     price: int                     # 日元；搜索接口返回的是字符串 → int
     condition_id: int | None       # 1–6；搜索接口返回的是字符串 → int
     condition: str | None          # 成色名称（日文）
-    status: str                    # on_sale / sold_out / ...
+    status: str                    # 统一成 on_sale / trading / sold_out；搜索接口的 ITEM_STATUS_ON_SALE 去前缀转小写；缺失为 unknown
     url: str                       # 普通商品：/item/<id>；Shops 商品：/shops/product/<id>
     thumbnail_url: str | None
     is_shop: bool                  # ITEM_TYPE_BEYOND
@@ -218,6 +218,9 @@ class FinalAnswer(BaseModel):
 ```
 
 解析函数：`parse_search_item(raw) -> Item` 和 `merge_detail(item, raw_detail) -> Item`。可选字段缺失时用 None，**不能因此报错**（AC-06-1）。
+- `Item` 是 frozen 的；`merge_detail` 返回新对象，详情里没有的字段保留搜索时的值。
+- 必填字段（`id`、`name`、`price`）缺失或价格不是数字时抛 `ItemParseError`（调用方跳过该商品）；成色 ID 不在 1–6 内时当作 None。
+- `seller_review_count` 取 `seller.num_ratings`，没有时用 good+normal+bad 之和；评价总数为 0 时 `seller_rating` 为 None。
 
 ---
 

@@ -8,6 +8,23 @@ from typing import Any, Protocol
 
 
 @dataclass(frozen=True)
+class ClarifyAsked:
+    round: int
+    question: str
+
+
+@dataclass(frozen=True)
+class GateDone:
+    intent: str
+    action: str  # "reply" | "agent"
+    product: str | None
+    output_lang: str
+    assumptions: list[str]
+    clarify_rounds: int
+    duration_ms: int
+
+
+@dataclass(frozen=True)
 class ToolStarted:
     call_id: str
     name: str

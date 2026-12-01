@@ -204,6 +204,7 @@ class UserRequest(BaseModel):          # Gate 的输出（判定结果和槽位�
     input_language: Literal["zh", "en", "ja"]
     clarifying_question: str | None
     reply: str | None                  # non_shopping 时给用户的回复
+    assumptions: list[str]             # T7 新增：LLM 不得不猜的地方（非交互模式下展示，FR-02）
 
 class Qualification(BaseModel):        # qualify() 的输出（FR-08）
     qualified: bool                    # 满足预算并且在售
@@ -588,6 +589,16 @@ def run_agent(request: UserRequest, raw_input: str, ctx: ToolContext,
     - 非交互模式下把合理假设写进 `assumptions`，然后继续（AC-02-2）。
   - 预算、成色等其他槽位缺失时**不澄清**，直接交给 Agent。
 - 输出语言：`--lang` 优先，否则用 `input_language`（FR-12）。
+
+实现细节（T7）：
+- `run_gate(raw_input, llm, settings, *, interactive, ask, lang, sink) -> GateResult`，`GateResult` = `action`（reply | agent）、`request`、`output_lang`、`query`（拼上澄清问答后的用户原话）、`reply`、`assumptions`、`clarify_rounds`。
+- `classify_query` 的 schema 就是 `UserRequest` 的 JSON Schema（用 `inline_schema` 内联），字段的 `description` 写着给 LLM 的规则（例如"成色好"→ [1, 2, 3]）；完整规则在 `prompts/gate.md`。
+- **重试**：没有调用工具，或者 pydantic 校验失败（成色超出 1–6、`budget_min > budget_max` 等），就把错误作为 is_error 的工具结果发回去再调一次；两次都失败 → `intent=unclear`，`input_language` 按文字猜（有假名 → ja，有汉字 → zh，否则 en）。
+- **澄清**：`intent == unclear` 或者 shopping 但 `product` 为空时才问；问题用 LLM 给的 `clarifying_question`，没有就用默认问句；用户回答为空时停止澄清；用户的回答以 `Q: … / A: …` 拼到原话后面重新判定。
+- 澄清用完或者非交互模式下仍然没有商品：继续交给 Agent，并追加一条假设"没有明确的商品，按原话搜索"。LLM 自己给的 `assumptions` 也会带上。
+- non_shopping 没有给 `reply` 时用三语的默认回复。
+- 👁 T7 用 Gemini 跑了 E1、E2、E4、E5：E4（"给女朋友买个生日礼物"）的 `product` 被返回成**字符串 `"null"`**，导致不会澄清。修复：`UserRequest` 在校验前把 `""`、`"null"`、`"none"`、`"n/a"`、`"unknown"` 当作 None（`product`、`clarifying_question`、`reply`）。
+- 发出 `ClarifyAsked(round, question)` 和 `GateDone(intent, action, product, output_lang, assumptions, clarify_rounds, duration_ms)` 事件。
 
 ---
 

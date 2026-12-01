@@ -55,5 +55,12 @@ def test_prompts_are_packaged_in_the_wheel(tmp_path, monkeypatch):
     monkeypatch.chdir(project)  # build in a copy so build/ never lands in the repo
     wheel = build_meta.build_wheel(str(out))
     names = zipfile.ZipFile(out / wheel).namelist()
-    for prompt in ("system.md", "shopping_workflow.md"):
+    for prompt in ("system.md", "shopping_workflow.md", "gate.md"):
         assert f"mercari_shopper/agent/prompts/{prompt}" in names
+
+
+def test_gate_prompt_covers_routing_and_condition_mapping():
+    text = load_prompt("gate.md")
+    assert "classify_query" in text and "non_shopping" in text
+    assert "[1, 2, 3]" in text  # "good condition"
+    assert "clarifying_question" in text

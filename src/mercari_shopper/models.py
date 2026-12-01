@@ -11,7 +11,13 @@ from __future__ import annotations
 
 from typing import Any, Literal
 
-from pydantic import BaseModel, ConfigDict, Field, field_validator  # typed models and validation
+from pydantic import (  # typed models and validation
+    BaseModel,
+    ConfigDict,
+    Field,
+    field_validator,
+    model_validator,
+)
 
 ITEM_URL = "https://jp.mercari.com/item/{id}"
 SHOP_ITEM_URL = "https://jp.mercari.com/shops/product/{id}"
@@ -51,19 +57,60 @@ class Item(BaseModel):
     seller_review_count: int | None = None
 
 
-class UserRequest(BaseModel):
-    """Gate output: intent and slots (FR-01, FR-02)."""
+NULL_STRINGS = {"", "null", "none", "n/a", "unknown"}
 
-    intent: Literal["shopping", "non_shopping", "unclear"]
-    product: str | None = None
-    budget_min: int | None = Field(default=None, ge=0)
-    budget_max: int | None = Field(default=None, ge=0)
-    condition_ids: list[int] = Field(default_factory=list)  # empty = any condition
-    other_constraints: list[str] = Field(default_factory=list)
-    missing_slots: list[str] = Field(default_factory=list)
-    input_language: Literal["zh", "en", "ja"]
-    clarifying_question: str | None = None
-    reply: str | None = None  # reply to the user when non_shopping
+
+class UserRequest(BaseModel):
+    """Gate output: intent and slots (FR-01, FR-02).
+
+    Its JSON Schema is the `classify_query` tool's input schema, so the field
+    descriptions are instructions to the gate LLM.
+    """
+
+    intent: Literal["shopping", "non_shopping", "unclear"] = Field(
+        description="shopping: wants to buy something on Mercari; non_shopping: anything else; "
+        "unclear: cannot tell yet"
+    )
+    product: str | None = Field(
+        default=None, description="What to buy, as a short concrete noun phrase; null if unknown"
+    )
+    budget_min: int | None = Field(default=None, ge=0, description="Minimum price in JPY")
+    budget_max: int | None = Field(
+        default=None, ge=0, description="Maximum price in JPY, e.g. 2万円 -> 20000"
+    )
+    condition_ids: list[int] = Field(
+        default_factory=list,
+        description="Acceptable Mercari condition ids 1-6 (1=new ... 6=poor); "
+        "'good condition' -> [1, 2, 3]; empty = any condition",
+    )
+    other_constraints: list[str] = Field(
+        default_factory=list, description="Soft needs, e.g. colour, gift, Japanese version"
+    )
+    missing_slots: list[str] = Field(
+        default_factory=list, description="Important slots the user did not give, e.g. product"
+    )
+    input_language: Literal["zh", "en", "ja"] = Field(description="Language the user wrote in")
+    clarifying_question: str | None = Field(
+        default=None,
+        description="One short question in the user's language when the product is unknown",
+    )
+    reply: str | None = Field(
+        default=None,
+        description="For non_shopping only: a polite reply in the user's language that says "
+        "what you can help with",
+    )
+    assumptions: list[str] = Field(
+        default_factory=list,
+        description="Reasonable assumptions in the user's language if you had to guess",
+    )
+
+    @field_validator("product", "clarifying_question", "reply", mode="before")
+    @classmethod
+    def _placeholder_is_none(cls, value: object) -> object:
+        # Observed live (T7, Gemini): a missing product sent as the string "null".
+        if isinstance(value, str) and value.strip().lower() in NULL_STRINGS:
+            return None
+        return value
 
     @field_validator("condition_ids")
     @classmethod
@@ -72,6 +119,16 @@ class UserRequest(BaseModel):
         if bad:
             raise ValueError(f"condition_ids must be within 1-6, got {bad}")
         return value
+
+    @model_validator(mode="after")
+    def _budget_order(self) -> UserRequest:
+        if (
+            self.budget_min is not None
+            and self.budget_max is not None
+            and self.budget_min > self.budget_max
+        ):
+            raise ValueError("budget_min must not exceed budget_max")
+        return self
 
 
 class Qualification(BaseModel):

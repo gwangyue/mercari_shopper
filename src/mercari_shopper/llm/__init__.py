@@ -13,6 +13,7 @@ from mercari_shopper.llm.openai_llm import OpenAILLM
 GEMINI_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai/"
 SDK_RETRIES = 1  # design §8: one retry on network errors, 429 and 5xx
 TIMEOUT_S = 60.0
+OPENAI_REASONING_EFFORT = "none"
 
 
 def make_llm(settings: Settings) -> LLMClient:
@@ -25,7 +26,9 @@ def make_llm(settings: Settings) -> LLMClient:
         return AnthropicLLM(client)
     if provider == "openai":
         client = openai.OpenAI(api_key=settings.api_key, max_retries=SDK_RETRIES, timeout=TIMEOUT_S)
-        return OpenAILLM(client, provider="openai")
+        # Chat Completions rejects function tools while reasoning is on (gpt-6.x, verified
+        # 2026-12-01), and every call here has tools: turn reasoning off (ADR-005).
+        return OpenAILLM(client, provider="openai", reasoning_effort=OPENAI_REASONING_EFFORT)
     if provider == "gemini":
         client = openai.OpenAI(
             api_key=settings.api_key,

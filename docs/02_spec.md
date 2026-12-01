@@ -171,6 +171,7 @@
 - 配置：`LLM_PROVIDER`（anthropic | openai | gemini）、`LLM_MODEL`、可选的 `LLM_FAST_MODEL`。
 - 手写适配层：内部统一消息和工具调用的格式，每个 provider 一个 adapter；**不用 LiteLLM 这类库**。
 - 交付默认：anthropic / `claude-sonnet-5-5`。Gemini 走 OpenAI 兼容接口，只用于开发。
+  - 修订（2026-12-01）：Claude API 没开通，交付改用 openai（`gpt-6.1-terra` + 快速模型 `gpt-6-luna`），见 ADR-005。代码在未设置 `LLM_PROVIDER` 时的默认值不变。
 - **AC**
   - AC-14-1：每个 adapter 都有格式转换的单元测试（不需要 key）。
   - AC-14-2：只改 `.env` 就能切换 provider，代码不用改。

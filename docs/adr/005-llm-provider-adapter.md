@@ -51,3 +51,19 @@
   - 强制 `tool_choice={"type": "function", ...}` 生效，返回指定工具的调用；
   - `max_tokens` 参数名被接受。
 
+## 修订：交付改用 OpenAI（2026-12-01，P7 之前）
+- 背景：Claude API 没能开通，开发者现在只有 OpenAI 的 key。OpenAI 同样在 H2 允许范围内，所以**交付改用 openai**。Anthropic adapter 保留（有单元测试），但没有用真实 key 跑过。
+- 👁 **实测：Chat Completions 上"推理 + 函数工具"不能同时用**。gpt-6.x 系列默认开启推理，带 `tools` 的请求返回 HTTP 400："Function tools with reasoning_effort are not supported ... use /v1/responses or set reasoning_effort to 'none'"。逐个模型探测：
+
+  | 模型 | `reasoning_effort=none` | `low` |
+  |---|---|---|
+  | `gpt-6.2-sol` | ❌ 不支持 `none` | ❌ 不允许带工具 |
+  | `gpt-6.1-terra` | ✅ 调用了工具（2.1 秒） | ❌ |
+  | `gpt-6-luna` | ✅ 调用了工具（1.0 秒） | ❌ |
+
+- 决定：
+  - OpenAI 请求固定带 `reasoning_effort="none"`（`llm/__init__.py` 的 `OPENAI_REASONING_EFFORT`）；Gemini 不发这个参数，行为不变。我们的每次调用都带工具，所以不需要按调用切换。
+  - 不为 Sol/Astra 写 Responses API adapter：工作量大，而这个任务关掉推理的模型就够用，成本也低得多。将来要用推理模型，再加一个 Responses adapter（仍然只改 `llm/`）。
+  - 交付配置：`LLM_MODEL=gpt-6.1-terra`（$1/$5 每 1M tokens）、`LLM_FAST_MODEL=gpt-6-luna`（$0.10/$0.50）。按 T10 的用量估算，8 个用例一轮约 $0.3。
+- 冒烟（关掉推理后）：terra 和 luna 都 `SMOKE OK`，并行 2 个工具调用、工具结果回传、错误结果、强制 `tool_choice` 都正常。
+- ⚠️ AC-14-3 改为：交付前用 **OpenAI** 跑完整套 eval 并存档。

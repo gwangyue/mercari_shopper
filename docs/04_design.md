@@ -135,7 +135,7 @@ requirements.txt         # 运行时依赖，每行注明用途
 
 | 库 | 用途 |
 |---|---|
-| `anthropic` | Claude API（交付默认） |
+| `anthropic` | Claude API（代码默认；交付改用 openai，见 ADR-005 修订） |
 | `openai` | OpenAI API；也用来调 Gemini 的 OpenAI 兼容接口（只用于开发） |
 | `httpx` | 调用 Mercari 内部 API；测试时用自带的 `MockTransport` |
 | `cryptography` | 生成 DPoP 用的 P-256 密钥和 ES256 签名 |
@@ -388,6 +388,7 @@ class LLMClient(Protocol):
 | 工具结果 | 放在 user 消息里的 `tool_result` block，带 `is_error` | 每个结果一条 `{"role": "tool", "tool_call_id"}` 消息；没有 is_error 字段，所以在 content 前面加 `ERROR: ` |
 | 强制调用某个工具 | `tool_choice={"type": "tool", "name": n}` | `tool_choice={"type": "function", "function": {"name": n}}` |
 | token 用量 | `usage.input_tokens/output_tokens` | `usage.prompt_tokens/completion_tokens` |
+| 推理开关 | 不发送 | OpenAI 固定 `reasoning_effort="none"`（Chat Completions 不允许推理和函数工具同时用，ADR-005 修订）；Gemini 不发送 |
 
 Gemini：`OpenAI(base_url="https://generativelanguage.googleapis.com/v1beta/openai/", api_key=GEMINI_API_KEY)`。
 `LLMError`：在 adapter 内部做 1 次重试（网络错误、429、5xx）。还失败就抛出，由 CLI 给出可读的提示。

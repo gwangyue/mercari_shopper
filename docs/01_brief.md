@@ -11,7 +11,7 @@
 | ID | 约束 | 原文依据 | 本项目的落实方式 |
 |---|---|---|---|
 | H1 | Python 3.10 或以上 | "Python 3.10 or later" | 本地 3.13；代码不用 3.11+ 才有的语法，保证 3.10 也能跑 |
-| H2 | LLM 只能用 OpenAI API 或 Anthropic Claude API | "either the OpenAI API or the Anthropic Claude API" | **交付默认 Claude**；Gemini 只用于开发（R-001） |
+| H2 | LLM 只能用 OpenAI API 或 Anthropic Claude API | "either the OpenAI API or the Anthropic Claude API" | ~~交付默认 Claude~~ → **交付用 OpenAI**（Claude API 没开通，见 ADR-005 修订）；Gemini 只用于开发（R-001） |
 | H3 | **必须是 tool calling 实现的 Agent** | "must implement an agent using the tool-calling mechanism" | 核心是 tool-use loop，由 LLM 决定调用哪个工具 |
 | H4 | **禁止第三方 Agent 框架** | "not permitted to use high-level AI agent frameworks" | 不用 LangChain、LangGraph、LlamaIndex 以及**类似的库**；LLM 适配层也自己手写 |
 | H5 | **每个库都要在代码里注明用途** | "Clearly document the purpose of each library in your code" | import 处加注释；README 里附依赖表 |

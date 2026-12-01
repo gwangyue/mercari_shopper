@@ -72,12 +72,15 @@ def build_request(
     tool_choice: str | None,
     max_tokens: int,
     max_tokens_param: str = "max_completion_tokens",
+    reasoning_effort: str | None = None,
 ) -> dict[str, Any]:
     req: dict[str, Any] = {
         "model": model,
         "messages": to_provider_messages(system, messages),
         max_tokens_param: max_tokens,
     }
+    if reasoning_effort:
+        req["reasoning_effort"] = reasoning_effort
     if tools:
         req["tools"] = tools_to_provider(tools)
     choice = tool_choice_to_provider(tool_choice)
@@ -144,11 +147,13 @@ class OpenAILLM:
         *,
         provider: str = "openai",
         max_tokens_param: str = "max_completion_tokens",
+        reasoning_effort: str | None = None,
     ) -> None:
         # Retries (network, 429, 5xx) are the SDK's own; make_llm sets max_retries=1.
         self.client = client
         self.provider = provider
         self.max_tokens_param = max_tokens_param
+        self.reasoning_effort = reasoning_effort  # None: the parameter is not sent
 
     def _readable(self, exc: openai.APIError) -> str:
         name = self.provider.capitalize()
@@ -179,7 +184,14 @@ class OpenAILLM:
         max_tokens: int = 2048,
     ) -> LLMResponse:
         req = build_request(
-            model, system, messages, tools, tool_choice, max_tokens, self.max_tokens_param
+            model,
+            system,
+            messages,
+            tools,
+            tool_choice,
+            max_tokens,
+            self.max_tokens_param,
+            self.reasoning_effort,
         )
         try:
             resp = self.client.chat.completions.create(**req)

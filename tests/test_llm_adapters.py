@@ -288,6 +288,22 @@ def test_openai_tools_and_forced_choice():
     assert req["max_completion_tokens"] == 500
 
 
+def test_openai_reasoning_effort_only_when_set():
+    """Chat Completions rejects function tools with reasoning on (gpt-6.x, 2026-12):
+    OpenAI requests carry reasoning_effort="none"; Gemini requests carry nothing."""
+    req = O.build_request("m", "S", CONVERSATION, [SPEC], None, 500, reasoning_effort="none")
+    assert req["reasoning_effort"] == "none"
+    assert "reasoning_effort" not in O.build_request("m", "S", CONVERSATION, [SPEC], None, 500)
+
+
+def test_openai_adapter_sends_its_reasoning_effort():
+    client = FakeOpenAIClient(completion({"role": "assistant", "content": "ok"}, "stop"))
+    OpenAILLM(client, provider="openai", reasoning_effort="none").chat(
+        model="m", system="S", messages=CONVERSATION, tools=[SPEC], max_tokens=99
+    )
+    assert client.chat.completions.kwargs["reasoning_effort"] == "none"
+
+
 def test_openai_max_tokens_param_is_configurable_for_gemini():
     req = O.build_request("g", "S", CONVERSATION, [], None, 500, max_tokens_param="max_tokens")
     assert req["max_tokens"] == 500 and "max_completion_tokens" not in req
@@ -511,10 +527,12 @@ def test_make_llm_picks_adapter_by_provider():
     o = make_llm(settings_for("openai"))
     assert isinstance(o, OpenAILLM) and o.provider == "openai"
     assert o.max_tokens_param == "max_completion_tokens"
+    assert o.reasoning_effort == "none"
     g = make_llm(settings_for("gemini"))
     assert isinstance(g, OpenAILLM) and g.provider == "gemini"
     assert str(g.client.base_url).rstrip("/") == GEMINI_BASE_URL.rstrip("/")
     assert g.max_tokens_param == "max_tokens"
+    assert g.reasoning_effort is None
 
 
 def test_make_llm_sdk_retries_once():

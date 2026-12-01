@@ -1,0 +1,40 @@
+# ADR-005：手写 LLM provider 适配层
+
+- 状态：已采纳（2026-12-01）
+- 对应：H2、H4、R-001、C7、C8；FR-14；NFR-10
+
+## 背景
+- 作业要求 LLM 只能用 OpenAI 或 Anthropic（H2），并且禁止使用高层 Agent 框架（H4）。
+- 开发者手上没有 Claude 的 API key，只有 Gemini 的（R-001）。
+- 结论是：**用 Gemini 开发，交付时默认用 Claude**。因此模型必须可以配置、可以切换。
+
+## 选项
+| 选项 | 问题 |
+|---|---|
+| A. 只写 Anthropic | 开发阶段没法运行 |
+| B. LiteLLM 之类的统一调用库 | 可能被认为属于 H4 说的"类似的库"；而且把 tool calling 的格式差异隐藏起来，面试时讲不清楚底层原理 |
+| **C. 手写内部接口，每个 provider 一个 adapter** | 要自己维护格式转换，大约 150 行 |
+
+## 决定
+采用 **C**。
+- 内部类型：`Message`、`ToolSpec`、`ToolCall`、`ToolResult`、`LLMResponse`，以及 `LLMClient` Protocol（见 design 第 8 节）。
+- adapter：
+  - `AnthropicLLM`：使用官方 `anthropic` SDK；
+  - `OpenAILLM`：使用官方 `openai` SDK；
+  - **Gemini 复用 `OpenAILLM`**，只把 `base_url` 换成 Google 的 OpenAI 兼容接口。
+- 配置：
+  - `LLM_PROVIDER`：anthropic | openai | gemini；
+  - `LLM_MODEL`：anthropic 默认 `claude-sonnet-5-5`，openai 和 gemini 必须显式填写，不猜模型 ID；
+  - `LLM_FAST_MODEL`：可选，不填就和主模型相同。
+- **agent、gate、tools 都只 import `llm.base`**，不能 import 任何 provider 的 SDK。这一点由 P8 审查和一个 grep 测试来保证。
+
+## 后果
+- ✅ 只改 `.env` 就能切换 provider（AC-14-2）。
+- ✅ 格式转换是纯函数，不需要 key 就能做单元测试（AC-14-1）。
+- ✅ 面试时可以讲清楚两家 API 在 tool calling 上的差异：
+  - 工具结果的位置不同；
+  - `arguments` 一个是对象，一个是 JSON 字符串；
+  - `is_error` 字段只有 Anthropic 有；
+  - 强制调用某个工具的写法不同。
+- ⚠️ **Gemini 不在作业允许的范围内，只用于开发。** 交付前必须用 Claude 跑完整套 eval 并存档（AC-14-3、NFR-10）。README 写明默认 provider 是 anthropic。
+- ⚠️ OpenAI 兼容接口在细节上可能和 OpenAI 本身有差异，比如并行工具调用、`tool_choice` 的支持程度。T4 做冒烟测试时要验证这些差异，发现问题就记进本 ADR。

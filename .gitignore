@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Secrets: never commit real keys
+.env
+
+# Build / delivery artifacts
+*.zip
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

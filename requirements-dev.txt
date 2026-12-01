@@ -1,0 +1,3 @@
+# Dev-only tools (not part of the delivered runtime requirements.txt)
+pytest==9.2.0   # test runner; tests run offline against fixtures
+ruff==0.17.6    # linter + formatter

@@ -1,0 +1,177 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m30602260171",
+  "body": null,
+  "recorded_at": 1796111218
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m30602260171",
+   "seller": {
+    "id": 659348999,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2017-07-11 21:33:16",
+    "region_code": "",
+    "created": 1499776396,
+    "num_sell_items": 1605,
+    "ratings": {
+     "good": 1752,
+     "normal": 3,
+     "bad": 5
+    },
+    "num_ratings": 1760,
+    "score": 1747,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "デッドストック　希少　稼働　SEIKO セイコー ブルー　オールド　ヴィンテージ",
+   "price": 5354,
+   "description": "こちらの商品はお値引き可能です。\nImmediate purchase OK.\nAll items are guaranteed authentic, so please feel at ease when purchasing.\n\nフォロワー様は全商品5%オフにてご案内しております。\n\nご覧いただきありがとうございます。\n店は正式な許可を得て中古ブランド品を扱っており、時計を中心に出品しています。\n\nコンディションの良いアイテムを厳選し、相場よりもお得にお届けできるよう努めています。幅広いブランドの商品も随時追加しています。\n\n気持ちの良いお取引を心がけていますので、ご質問や価格のご相談、まとめ買いなどお気軽にコメント、ください。\n\n〜商品について〜\n中古のお品が中心ですが、頼できる業者ルートで仕入れた真贋確認済みの正規品のみを扱っています。\n\n安心してご検討ください。\n\n〜価格交渉について〜\nできる範囲で調整いたします。「この金額なら即購入したい」という希望があればコメントにてお知らせください。大幅なお値下げもご相談のうえ対応します。\n\n\r\n\n〜商品状態〜\n\n稼働品\n\n〜仕様〜\n\n自動巻き\nオートマティック\n\n\n〜サイズ〜\n\n16.5cm\n\n〜ブランド〜\n\nセイコー、SEIKO\n\n～素材～\n\nステンレス\n\n～カラー～\n\nシルバー、ブルー\n\n10nn  69",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m30602260171_1.jpg?1790756682",
+    "https://static.mercdn.net/item/detail/orig/photos/m30602260171_2.jpg?1790756682",
+    "https://static.mercdn.net/item/detail/orig/photos/m30602260171_3.jpg?1790756682",
+    "https://static.mercdn.net/item/detail/orig/photos/m30602260171_4.jpg?1790756682",
+    "https://static.mercdn.net/item/detail/orig/photos/m30602260171_5.jpg?1790756682",
+    "https://static.mercdn.net/item/detail/orig/photos/m30602260171_6.jpg?1790756682",
+    "https://static.mercdn.net/item/detail/orig/photos/m30602260171_7.jpg?1790756682",
+    "https://static.mercdn.net/item/detail/orig/photos/m30602260171_8.jpg?1790756682",
+    "https://static.mercdn.net/item/detail/orig/photos/m30602260171_9.jpg?1790756682",
+    "https://static.mercdn.net/item/detail/orig/photos/m30602260171_10.jpg?1790756682"
+   ],
+   "photo_paths": [
+    "photos/m30602260171_1.jpg",
+    "photos/m30602260171_2.jpg",
+    "photos/m30602260171_3.jpg",
+    "photos/m30602260171_4.jpg",
+    "photos/m30602260171_5.jpg",
+    "photos/m30602260171_6.jpg",
+    "photos/m30602260171_7.jpg",
+    "photos/m30602260171_8.jpg",
+    "photos/m30602260171_9.jpg",
+    "photos/m30602260171_10.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m30602260171_1.jpg?1790756682"
+   ],
+   "item_category": {
+    "id": 24,
+    "name": "時計",
+    "display_order": 13,
+    "parent_category_id": 1,
+    "parent_category_name": "レディース",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 1484,
+    "name": "自動巻き時計",
+    "display_order": 2,
+    "parent_category_id": 265,
+    "parent_category_name": "腕時計(アナログ)",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 1,
+     "name": "レディース",
+     "display_order": 0
+    },
+    {
+     "id": 24,
+     "name": "時計",
+     "display_order": 0
+    },
+    {
+     "id": 265,
+     "name": "腕時計(アナログ)",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 2,
+    "name": "未使用に近い",
+    "subname": "数回使用し、あまり使用感がない"
+   },
+   "item_brand": {
+    "id": 17722,
+    "name": "ahkahblanc",
+    "sub_name": "ahkahblanc"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 11,
+    "name": "埼玉県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 19,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796046273,
+   "created": 1790756682,
+   "pager_id": 5792736029,
+   "liked": false,
+   "checksum": "6df269da5b668f1e1e8f68c3dfd3c3be",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "デッドストック　希少　稼働　SEIKO セイコー ブルー　オールド　ヴィンテージ",
+   "meta_subtitle": "ahkahblanc・未使用に近い",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m39695895268",
+  "body": null,
+  "recorded_at": 1796111564
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m39695895268",
+   "seller": {
+    "id": 289290738,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2026-10-02 16:40:30",
+    "region_code": "",
+    "created": 1790926758,
+    "num_sell_items": 27,
+    "ratings": {
+     "good": 2,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 2,
+    "score": 2,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "Nintendo Switch Proコントローラー 本体 箱付き",
+   "price": 3888,
+   "description": "長時間のプレイでも快適なグリップ形状を採用した、Nintendo Switch対応のワイヤレスコントローラーです。\n\n- ブランド: Nintendo\n- アイテム: Proコントローラー\n- カラー: ブラック（スケルトン）\n\nご覧いただきありがとうございます。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m39695895268_1.jpg?1795617269",
+    "https://static.mercdn.net/item/detail/orig/photos/m39695895268_2.jpg?1795617269",
+    "https://static.mercdn.net/item/detail/orig/photos/m39695895268_3.jpg?1795617269",
+    "https://static.mercdn.net/item/detail/orig/photos/m39695895268_4.jpg?1795617269",
+    "https://static.mercdn.net/item/detail/orig/photos/m39695895268_5.jpg?1795617269",
+    "https://static.mercdn.net/item/detail/orig/photos/m39695895268_6.jpg?1795617269",
+    "https://static.mercdn.net/item/detail/orig/photos/m39695895268_7.jpg?1795617269"
+   ],
+   "photo_paths": [
+    "photos/m39695895268_1.jpg",
+    "photos/m39695895268_2.jpg",
+    "photos/m39695895268_3.jpg",
+    "photos/m39695895268_4.jpg",
+    "photos/m39695895268_5.jpg",
+    "photos/m39695895268_6.jpg",
+    "photos/m39695895268_7.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m39695895268_1.jpg?1795617269"
+   ],
+   "item_category": {
+    "id": 7002,
+    "name": "Nintendo Switch",
+    "display_order": 10,
+    "parent_category_id": 76,
+    "parent_category_name": "テレビゲーム",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ"
+   },
+   "item_category_ntiers": {
+    "id": 7009,
+    "name": "コントローラー",
+    "display_order": 3,
+    "parent_category_id": 7007,
+    "parent_category_name": "周辺機器",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1328,
+     "name": "ゲーム・おもちゃ・グッズ",
+     "display_order": 0
+    },
+    {
+     "id": 76,
+     "name": "テレビゲーム",
+     "display_order": 0
+    },
+    {
+     "id": 7002,
+     "name": "Nintendo Switch",
+     "display_order": 0
+    },
+    {
+     "id": 7007,
+     "name": "周辺機器",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 2,
+    "name": "未使用に近い",
+    "subname": "数回使用し、あまり使用感がない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 1,
+    "name": "着払い(購入者負担)",
+    "code": "buyer"
+   },
+   "shipping_method": {
+    "id": 1,
+    "name": "未定",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 99,
+    "name": "未定"
+   },
+   "shipping_duration": {
+    "id": 2,
+    "name": "2~3日で発送",
+    "min_days": 2,
+    "max_days": 3
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 0,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1795880159,
+   "created": 1795617269,
+   "pager_id": 5807317790,
+   "liked": false,
+   "checksum": "e62e4560fc403d95c5775f588d13971e",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": false,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "Nintendo Switch Proコントローラー 本体 箱付き",
+   "meta_subtitle": "未使用に近い",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

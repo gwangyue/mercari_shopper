@@ -1,0 +1,165 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m13721308212",
+  "body": null,
+  "recorded_at": 1796111546
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m13721308212",
+   "seller": {
+    "id": 557525594,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2026-10-22 02:20:13",
+    "region_code": "",
+    "created": 1792603152,
+    "num_sell_items": 11,
+    "ratings": {
+     "good": 4,
+     "normal": 0,
+     "bad": 1
+    },
+    "num_ratings": 5,
+    "score": 3,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 4
+   },
+   "status": "on_sale",
+   "name": "Nintendo Switch Proコントローラー 本体",
+   "price": 3700,
+   "description": "握りやすいグリップ形状と直感的な操作性を備えた、Nintendo Switch用ワイヤレスコントローラーです。\n\n- ブランド: 任天堂\n- 製品名: Nintendo Switch Proコントローラー\n- カラー: ブラック\n動作確認済み⭕️純正規品\n即日発送⭕️ 丁寧梱包\n即購入OK・コメントなしOK\n素人保管のため神経質な方はご遠慮ください。\nご覧いただきありがとうございます。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m13721308212_1.jpg?1795133624",
+    "https://static.mercdn.net/item/detail/orig/photos/m13721308212_2.jpg?1795133624",
+    "https://static.mercdn.net/item/detail/orig/photos/m13721308212_3.jpg?1795133624",
+    "https://static.mercdn.net/item/detail/orig/photos/m13721308212_4.jpg?1795133624"
+   ],
+   "photo_paths": [
+    "photos/m13721308212_1.jpg",
+    "photos/m13721308212_2.jpg",
+    "photos/m13721308212_3.jpg",
+    "photos/m13721308212_4.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m13721308212_1.jpg?1795133624"
+   ],
+   "item_category": {
+    "id": 7002,
+    "name": "Nintendo Switch",
+    "display_order": 10,
+    "parent_category_id": 76,
+    "parent_category_name": "テレビゲーム",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ"
+   },
+   "item_category_ntiers": {
+    "id": 7009,
+    "name": "コントローラー",
+    "display_order": 3,
+    "parent_category_id": 7007,
+    "parent_category_name": "周辺機器",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1328,
+     "name": "ゲーム・おもちゃ・グッズ",
+     "display_order": 0
+    },
+    {
+     "id": 76,
+     "name": "テレビゲーム",
+     "display_order": 0
+    },
+    {
+     "id": 7002,
+     "name": "Nintendo Switch",
+     "display_order": 0
+    },
+    {
+     "id": 7007,
+     "name": "周辺機器",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 2,
+    "name": "未使用に近い",
+    "subname": "数回使用し、あまり使用感がない"
+   },
+   "item_brand": {
+    "id": 15487,
+    "name": "任天堂",
+    "sub_name": "Nintendo"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 99,
+    "name": "未定"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 7,
+   "num_comments": 6,
+   "registered_prices_count": 0,
+   "updated": 1795133692,
+   "created": 1795133624,
+   "pager_id": 5805866855,
+   "liked": false,
+   "checksum": "78891fb47d205df047b739e00e9934f3",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "Nintendo Switch Proコントローラー 本体",
+   "meta_subtitle": "任天堂・未使用に近い",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m50839126979",
+  "body": null,
+  "recorded_at": 1796111383
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m50839126979",
+   "seller": {
+    "id": 783528610,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2026-09-17 21:07:55",
+    "region_code": "",
+    "created": 1526957914,
+    "num_sell_items": 47,
+    "ratings": {
+     "good": 25,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 25,
+    "score": 25,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "Dior ディオール ミニ香水5本セット ギフトBOX・ショッパー付き",
+   "price": 8980,
+   "description": "Dior（クリスチャン ディオール）の人気フレグランスを集めた、華やかでエレガントなミニ香水5本セットです。\n\nディオールならではの洗練された香りと、美しいミニチュアボトルのデザインをお楽しみいただけます。\n\nその日の気分やシーンに合わせて香りを使い分けるのはもちろん、インテリアやコレクションとしても素敵なお品です。\n\n【セット内容】\n・ミス ディオール ブルーミング ブーケ 5ml × 1本\n・ミス ディオール オードゥ パルファン 5ml × 1本\n・ディオール アディクト オー フレッシュ 5ml × 1本\n・ジャドール オードゥ パルファン 5ml × 2本\n\n合計5本（25ml）\nフランス製\n\n【付属品】\n・ブラックリボン付きギフトボックス\n・Dior ショッパー（紙袋）\n\nゴールドとブラックを基調とした上品なギフトボックス入りで、特別感のあるセットです。\n\n新品です。ディオールがお好きな方、さまざまな香りを少しずつ楽しみたい方におすすめです。\n\n丁寧に梱包して発送いたします。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m50839126979_1.jpg?1796022639",
+    "https://static.mercdn.net/item/detail/orig/photos/m50839126979_2.jpg?1796022639",
+    "https://static.mercdn.net/item/detail/orig/photos/m50839126979_3.jpg?1796022639",
+    "https://static.mercdn.net/item/detail/orig/photos/m50839126979_4.jpg?1796022639"
+   ],
+   "photo_paths": [
+    "photos/m50839126979_1.jpg",
+    "photos/m50839126979_2.jpg",
+    "photos/m50839126979_3.jpg",
+    "photos/m50839126979_4.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m50839126979_1.jpg?1796022639"
+   ],
+   "item_category": {
+    "id": 783,
+    "name": "香水(女性用)",
+    "display_order": 2,
+    "parent_category_id": 87,
+    "parent_category_name": "香水",
+    "root_category_id": 6,
+    "root_category_name": "コスメ・美容",
+    "brand_group_id": 1
+   },
+   "item_category_ntiers": {
+    "id": 783,
+    "name": "香水(女性用)",
+    "display_order": 2,
+    "parent_category_id": 87,
+    "parent_category_name": "香水",
+    "root_category_id": 6,
+    "root_category_name": "コスメ・美容",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 6,
+     "name": "コスメ・美容",
+     "display_order": 0
+    },
+    {
+     "id": 87,
+     "name": "香水",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "item_brand": {
+    "id": 495,
+    "name": "Christian Dior",
+    "sub_name": "Christian Dior"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 40,
+    "name": "福岡県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 5,
+   "num_comments": 2,
+   "registered_prices_count": 0,
+   "updated": 1796022639,
+   "created": 1796022639,
+   "pager_id": 5808533900,
+   "liked": false,
+   "checksum": "4885358af1575973c4699d392c7f73ed",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "Dior ディオール ミニ香水5本セット ギフトBOX・ショッパー付き",
+   "meta_subtitle": "Christian Dior・新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

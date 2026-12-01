@@ -1,0 +1,509 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "子供 自転車 16インチ",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 0,
+    "priceMax": 5000,
+    "itemConditionId": [],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796111280
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "v1:1",
+   "previousPageToken": "",
+   "numFound": "417",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "m85105981036",
+    "sellerId": "689844117",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Kidmax 幼児用自転車 16インチ ホワイト・ピンク",
+    "price": "4000",
+    "created": "1746350536",
+    "updated": "1791702162",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m85105981036_1.jpg?1746350536"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "9632",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m85105981036_1.jpg?1746350536"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m24514476766",
+    "sellerId": "379546754",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "REEDSPORT 子供用自転車 キッズサイクル　１６インチ",
+    "price": "4500",
+    "created": "1795707936",
+    "updated": "1795707936",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m24514476766_1.jpg?1795707936"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "52228",
+     "name": "REEDSPORT",
+     "subName": "REEDSPORT"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9634",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m24514476766_1.jpg?1795707936"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m33955741384",
+    "sellerId": "748497577",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "サイクルベースあさひ 子供用 18インチ 愛知 三重 引き取り優先",
+    "price": "3500",
+    "created": "1795574729",
+    "updated": "1796091258",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m33955741384_1.jpg?1795574729"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "18977",
+     "name": "サイクルベースあさひ",
+     "subName": "CYCLE BASE asahi"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9634",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m33955741384_1.jpg?1795574729"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m42459384848",
+    "sellerId": "303114595",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "小物(91)ブリヂストン 一輪車 SCARE CROW 16インチ",
+    "price": "2800",
+    "created": "1795893693",
+    "updated": "1795993349",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m42459384848_1.jpg?1795893693"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3514",
+     "name": "BRIDGESTONE",
+     "subName": "BRIDGESTONE"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "5",
+    "categoryId": "9637",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m42459384848_1.jpg?1795893693"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m28428184319",
+    "sellerId": "812696734",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "土日限定　幼児用自転車 ピンク 花柄 バスケット付き",
+    "price": "3333",
+    "created": "1772716523",
+    "updated": "1791891748",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m28428184319_1.jpg?1772716523"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9632",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m28428184319_1.jpg?1772716523"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m90199588415",
+    "sellerId": "190229766",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "XERES 子供用自転車 16インチ",
+    "price": "3000",
+    "created": "1796105322",
+    "updated": "1796105322",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m90199588415_1.jpg?1796105322"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "35114",
+     "name": "XERES",
+     "subName": "XERES"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9634",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m90199588415_1.jpg?1796105322"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m85051700971",
+    "sellerId": "789945057",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "子供自転車 16インチアルミフレーム手渡しのみ",
+    "price": "3300",
+    "created": "1789981072",
+    "updated": "1795391688",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m85051700971_1.jpg?1789981072"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9634",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m85051700971_1.jpg?1789981072"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m99207350234",
+    "sellerId": "806561947",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【引取限定／大阪】tokyobike 子供用自転車",
+    "price": "4450",
+    "created": "1795911145",
+    "updated": "1796010404",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m99207350234_1.jpg?1795912266"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "38380",
+     "name": "TOKYOBIKE",
+     "subName": "TOKYOBIKE"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "3551",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m99207350234_1.jpg?1795912266"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m65974982510",
+    "sellerId": "829495105",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ブリヂストン 一輪車 スケアクロウ 16インチ ライトブルー　スタンド付き",
+    "price": "3000",
+    "created": "1795957437",
+    "updated": "1795957492",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m65974982510_1.jpg?1795957437"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3514",
+     "name": "BRIDGESTONE",
+     "subName": "BRIDGESTONE"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "9637",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m65974982510_1.jpg?1795957437"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m96598554078",
+    "sellerId": "795352112",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "引き取り限定　bikke 子供用自転車 ホワイト16インチ補助輪付",
+    "price": "3500",
+    "created": "1796022839",
+    "updated": "1796022839",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m96598554078_1.jpg?1796022839"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9627",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m96598554078_1.jpg?1796022839"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m56558010006",
+    "sellerId": "216329069",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【16インチ】キッズ用自転車 ピンク 幼児用 補助輪付き",
+    "price": "2700",
+    "created": "1794180685",
+    "updated": "1796090569",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m56558010006_1.jpg?1794180685"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9632",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m56558010006_1.jpg?1794180685"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m71306414998",
+    "sellerId": "379546754",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "子供用自転車 キッズサイクル パープル　アサヒ　１６インチ",
+    "price": "5000",
+    "created": "1795708408",
+    "updated": "1795827591",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m71306414998_1.jpg?1795708408"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "1",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "1",
+    "categoryId": "9634",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m71306414998_1.jpg?1795708408"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

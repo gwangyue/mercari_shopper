@@ -1,0 +1,168 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m85051700971",
+  "body": null,
+  "recorded_at": 1796111302
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m85051700971",
+   "seller": {
+    "id": 789945057,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2019-06-09 21:30:44",
+    "region_code": "",
+    "created": 1451190376,
+    "num_sell_items": 82,
+    "ratings": {
+     "good": 121,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 121,
+    "score": 121,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "buyer": {
+    "region_code": "",
+    "link": {
+     "title": "自動車車体の購入ガイド",
+     "url": "https://www.mercari.com/jp/guide/car/buy-01/"
+    }
+   },
+   "status": "on_sale",
+   "name": "子供自転車 16インチアルミフレーム手渡しのみ",
+   "price": 3300,
+   "description": "16インチのキッズ自転車です。\n説明書などはありません。\n\nサイクルベースあさひusedで購入\n本体自体はメンテナンスもしていただきましたが現在、タイヤはパンクしています。修理して使っていただける方にお譲りしたいと思っています。\n年長の子供が使っていました。\n屋内にて保管しておりました。\n\nメーカーなどは写真にてご確認ください。スタンド付きです。ボディはアルミ製です☆\n\n京都駅3km圏内目安にて、直接引き渡し可能な方限定でお願いします。\n基本的に土日でお願いしたいです。\n\nよろしくお願いします(*^^*)\n\n子供用自転車\n16インチ\nキッズ自転車\nサイクルベースあさひ",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m85051700971_1.jpg?1789981072",
+    "https://static.mercdn.net/item/detail/orig/photos/m85051700971_2.jpg?1789981072",
+    "https://static.mercdn.net/item/detail/orig/photos/m85051700971_3.jpg?1789981072",
+    "https://static.mercdn.net/item/detail/orig/photos/m85051700971_4.jpg?1789981072",
+    "https://static.mercdn.net/item/detail/orig/photos/m85051700971_5.jpg?1789981072"
+   ],
+   "photo_paths": [
+    "photos/m85051700971_1.jpg",
+    "photos/m85051700971_2.jpg",
+    "photos/m85051700971_3.jpg",
+    "photos/m85051700971_4.jpg",
+    "photos/m85051700971_5.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m85051700971_1.jpg?1789981072"
+   ],
+   "item_category": {
+    "id": 900,
+    "name": "自転車本体",
+    "display_order": 1,
+    "parent_category_id": 1139,
+    "parent_category_name": "自転車",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車"
+   },
+   "item_category_ntiers": {
+    "id": 9634,
+    "name": "子供用自転車・ジュニアシティ",
+    "display_order": 2,
+    "parent_category_id": 9631,
+    "parent_category_name": "キッズサイクル",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1318,
+     "name": "車・バイク・自転車",
+     "display_order": 0
+    },
+    {
+     "id": 1139,
+     "name": "自転車",
+     "display_order": 0
+    },
+    {
+     "id": 900,
+     "name": "自転車本体",
+     "display_order": 0
+    },
+    {
+     "id": 9631,
+     "name": "キッズサイクル",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 4,
+    "name": "やや傷や汚れあり",
+    "subname": "目につく傷や汚れがある"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 1,
+    "name": "着払い(購入者負担)",
+    "code": "buyer"
+   },
+   "shipping_method": {
+    "id": 1,
+    "name": "未定",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 26,
+    "name": "京都府"
+   },
+   "shipping_duration": {
+    "id": 2,
+    "name": "2~3日で発送",
+    "min_days": 2,
+    "max_days": 3
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 15,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1795391688,
+   "created": 1789981072,
+   "pager_id": 5790409199,
+   "liked": false,
+   "checksum": "3161d297f41c09d1d8dec1b24abcaea1",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": false,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "子供自転車 16インチアルミフレーム手渡しのみ",
+   "meta_subtitle": "やや傷や汚れあり",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

@@ -69,9 +69,9 @@ class GateResult:
 
 def guess_language(text: str) -> str:
     """Script-based fallback when the classifier fails: kana -> ja, CJK -> zh, else en."""
-    if any("぀" <= ch <= "ヿ" for ch in text):
+    if any(0x3040 <= ord(ch) <= 0x30FF for ch in text):  # hiragana or katakana
         return "ja"
-    if any("一" <= ch <= "鿿" for ch in text):
+    if any(0x4E00 <= ord(ch) <= 0x9FFF for ch in text):  # CJK unified ideographs
         return "zh"
     return "en"
 

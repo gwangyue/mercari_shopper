@@ -1,0 +1,173 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m24514476766",
+  "body": null,
+  "recorded_at": 1796111311
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m24514476766",
+   "seller": {
+    "id": 379546754,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2026-02-02 23:36:03",
+    "region_code": "",
+    "created": 1498261521,
+    "num_sell_items": 35,
+    "ratings": {
+     "good": 112,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 112,
+    "score": 112,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "buyer": {
+    "region_code": "",
+    "link": {
+     "title": "自動車車体の購入ガイド",
+     "url": "https://www.mercari.com/jp/guide/car/buy-01/"
+    }
+   },
+   "status": "on_sale",
+   "name": "REEDSPORT 子供用自転車 キッズサイクル　１６インチ",
+   "price": 4500,
+   "description": "鮮やかなブルーのフレームにホワイトのフェンダーとバスケットを備えた、練習用に最適な子供用自転車です。\n最近まで乗ってました。\n\n- ブランド: REEDSPORT\n- カラー: ブルー\n- 付属品: フロントバスケット\n\nご覧いただきありがとうございます。\n\n引き取り歓迎\n兵庫県丹波篠山市になります。\n相談していただけたら近県待ち合わせ可能です。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m24514476766_1.jpg?1795707936",
+    "https://static.mercdn.net/item/detail/orig/photos/m24514476766_2.jpg?1795707936",
+    "https://static.mercdn.net/item/detail/orig/photos/m24514476766_3.jpg?1795707936",
+    "https://static.mercdn.net/item/detail/orig/photos/m24514476766_4.jpg?1795707936",
+    "https://static.mercdn.net/item/detail/orig/photos/m24514476766_5.jpg?1795707936"
+   ],
+   "photo_paths": [
+    "photos/m24514476766_1.jpg",
+    "photos/m24514476766_2.jpg",
+    "photos/m24514476766_3.jpg",
+    "photos/m24514476766_4.jpg",
+    "photos/m24514476766_5.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m24514476766_1.jpg?1795707936"
+   ],
+   "item_category": {
+    "id": 900,
+    "name": "自転車本体",
+    "display_order": 1,
+    "parent_category_id": 1139,
+    "parent_category_name": "自転車",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車"
+   },
+   "item_category_ntiers": {
+    "id": 9634,
+    "name": "子供用自転車・ジュニアシティ",
+    "display_order": 2,
+    "parent_category_id": 9631,
+    "parent_category_name": "キッズサイクル",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1318,
+     "name": "車・バイク・自転車",
+     "display_order": 0
+    },
+    {
+     "id": 1139,
+     "name": "自転車",
+     "display_order": 0
+    },
+    {
+     "id": 900,
+     "name": "自転車本体",
+     "display_order": 0
+    },
+    {
+     "id": 9631,
+     "name": "キッズサイクル",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 5,
+    "name": "傷や汚れあり",
+    "subname": "多くの人が見てわかるような傷や汚れがある"
+   },
+   "item_brand": {
+    "id": 52228,
+    "name": "REEDSPORT",
+    "sub_name": "REEDSPORT"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 1,
+    "name": "着払い(購入者負担)",
+    "code": "buyer"
+   },
+   "shipping_method": {
+    "id": 1,
+    "name": "未定",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 28,
+    "name": "兵庫県"
+   },
+   "shipping_duration": {
+    "id": 3,
+    "name": "4~7日で発送",
+    "min_days": 4,
+    "max_days": 7
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 6,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1795707936,
+   "created": 1795707936,
+   "pager_id": 5807589791,
+   "liked": false,
+   "checksum": "60cd57e750410a0dfe39e1bd95c6abb5",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": false,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "REEDSPORT 子供用自転車 キッズサイクル　１６インチ",
+   "meta_subtitle": "REEDSPORT・傷や汚れあり",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

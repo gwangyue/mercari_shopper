@@ -1,0 +1,179 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m70097272647",
+  "body": null,
+  "recorded_at": 1796111230
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m70097272647",
+   "seller": {
+    "id": 657354617,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2025-10-01 16:01:25",
+    "region_code": "",
+    "created": 1565612225,
+    "num_sell_items": 4390,
+    "ratings": {
+     "good": 4017,
+     "normal": 0,
+     "bad": 26
+    },
+    "num_ratings": 4043,
+    "score": 3991,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "80s 【Vintage】 SEIKO セイコー 腕時計 新品電池　スモセコ",
+   "price": 3300,
+   "description": "◎稼働品 / battery OK\r\n◎正規品 / genuine product\r\n◎クリーニング済み/ Cleaned and sanitized!\r\n◎新品電池交換済/NEW Battery\r\n・動作確認済み\r\n→ 到着後すぐにご利用いただけます！\r\n\r\n【詳細】\r\n・メーカー：SEIKO　セイコー\r\n・サイズ　：約2.3cm（リューズ含まず）\r\n・腕周り　：約17.5cm（最大サイズ）\r\n・ベルト　：新品ベルト交換済み（社外品）\r\n・カラー　：シルバー　ブラック\r\n・形状　　：ラウンド\r\n・付属品　：なし\r\n・型番　　：1428-0010\r\n・機能　　：スモセコ　スモールセコンド\r\n・ムーブメント：クォーツ　QZ\r\n・新品電池交換済み\r\n・ヴィンテージ　Vintage\r\n\r\n【状態】\r\n\r\n若干の擦り傷やガラス面のスレはございますが\r\n使用上問題となるようなダメージは見られず\r\nご使用には差し支えのないコンディションです\r\n\r\n※コマタイプの腕周りは上記サイズ以下であれば調整可能です\r\nご希望の方はコメントください　※付属品にコマがあれば大きくもできます\r\n\r\n【安心のお取引保証】\r\n・正規品／鑑定済み\r\n・神奈川県公安委員会 古物商許可証 取得済み\r\n・古物市場から仕入れた商品です\r\n\r\n【正規品保証】\r\n※過去一度もございませんがコピー品であった場合\r\n返品・返金にて対応させていただきます。\r\n\r\n【ご案内】\r\n#時計屋のセイコー\r\n#つぎの時計屋さん\r\n　　　　↑\r\n空白＋ブランド名（例：セイコー）で検索できます⌚️\r\nご不明点はお気軽にコメントください♪\r\n\r\n【取扱商品】\r\nウォッチ／ヴィンテージ／アンティーク\r\nメンズ／レディース／ユニセックス／男女兼用\r\nボーイズサイズ\r\nお取引に関するご案内はプロフィールにもまとめております。\r\n11906",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m70097272647_1.jpg?1792236730",
+    "https://static.mercdn.net/item/detail/orig/photos/m70097272647_2.jpg?1792236730",
+    "https://static.mercdn.net/item/detail/orig/photos/m70097272647_3.jpg?1792236730",
+    "https://static.mercdn.net/item/detail/orig/photos/m70097272647_4.jpg?1792236730",
+    "https://static.mercdn.net/item/detail/orig/photos/m70097272647_5.jpg?1792236730",
+    "https://static.mercdn.net/item/detail/orig/photos/m70097272647_6.jpg?1792236730",
+    "https://static.mercdn.net/item/detail/orig/photos/m70097272647_7.jpg?1792236730",
+    "https://static.mercdn.net/item/detail/orig/photos/m70097272647_8.jpg?1792236730",
+    "https://static.mercdn.net/item/detail/orig/photos/m70097272647_9.jpg?1792236730",
+    "https://static.mercdn.net/item/detail/orig/photos/m70097272647_10.jpg?1792236730"
+   ],
+   "photo_paths": [
+    "photos/m70097272647_1.jpg",
+    "photos/m70097272647_2.jpg",
+    "photos/m70097272647_3.jpg",
+    "photos/m70097272647_4.jpg",
+    "photos/m70097272647_5.jpg",
+    "photos/m70097272647_6.jpg",
+    "photos/m70097272647_7.jpg",
+    "photos/m70097272647_8.jpg",
+    "photos/m70097272647_9.jpg",
+    "photos/m70097272647_10.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m70097272647_1.jpg?1792236730"
+   ],
+   "item_category": {
+    "id": 24,
+    "name": "時計",
+    "display_order": 13,
+    "parent_category_id": 1,
+    "parent_category_name": "レディース",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 1482,
+    "name": "腕時計(クォーツ)",
+    "display_order": 1,
+    "parent_category_id": 265,
+    "parent_category_name": "腕時計(アナログ)",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 1,
+     "name": "レディース",
+     "display_order": 0
+    },
+    {
+     "id": 24,
+     "name": "時計",
+     "display_order": 0
+    },
+    {
+     "id": 265,
+     "name": "腕時計(アナログ)",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "item_brand": {
+    "id": 2947,
+    "name": "SEIKO",
+    "sub_name": "SEIKO"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 14,
+    "name": "神奈川県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 30,
+   "num_comments": 1,
+   "registered_prices_count": 0,
+   "updated": 1796048228,
+   "created": 1792236730,
+   "pager_id": 5797176173,
+   "liked": false,
+   "checksum": "f056f87204006dba990b7c9ee627e9af",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "時計屋のセイコー",
+    "つぎの時計屋さん"
+   ],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "80s 【Vintage】 SEIKO セイコー 腕時計 新品電池　スモセコ",
+   "meta_subtitle": "SEIKO・目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

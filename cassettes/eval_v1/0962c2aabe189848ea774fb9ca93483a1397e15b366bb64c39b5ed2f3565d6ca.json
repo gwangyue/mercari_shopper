@@ -1,0 +1,189 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m68748354965",
+  "body": null,
+  "recorded_at": 1796111647
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m68748354965",
+   "seller": {
+    "id": 547559190,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2014-09-03 11:05:07",
+    "region_code": "",
+    "created": 1409709907,
+    "num_sell_items": 363,
+    "ratings": {
+     "good": 276,
+     "normal": 2,
+     "bad": 0
+    },
+    "num_ratings": 278,
+    "score": 276,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "1359【新品電池】セイコー 70〜80年代 オールドクォーツ メンズ時計　レア",
+   "price": 6480,
+   "description": "ご覧いただきありがとうございます！\r\n\r\nSEIKO（セイコー）の1970〜80年代ヴィンテージ・オールドクォーツ腕時計（型番：7903-0110）です。\r\n\r\n70〜80年代当時の味があるオールドセイコー！\r\n鮮やかなブルーグラデーション文字盤とレトロなケースデザインが非常に魅力的で、便利な日付・曜日（デイデイト）表示機能付きです。\r\n\r\n★おすすめポイント★\r\n\r\n・新品電池に交換済み！到着後すぐにご使用いただけます。\r\n\r\n・人気の高まっている70〜80年代セイコー（オールドクォーツ）。\r\n\r\n・レトロな雰囲気が魅力的なブルーグラデーション文字盤＆実用的なデイデイト付き！\r\n\r\n【商品詳細】\r\n・ブランド：SEIKO（セイコー）\r\n・年代：1970〜1980年代\r\n・型番：7903-0110\r\n・文字盤カラー：ブルーグラデーション\r\n・ケースサイズ（横幅）：約26.4mm（リューズ除く）\r\n・腕周り：約14.0cm（純正ステンレスブレス）\r\n・駆動方式：クォーツ（新品電池交換済み）\r\n・機能：デイデイト（日付・曜日表示）\r\n\r\n【コンディション】\r\n・文字盤：綺麗な状態です。\r\n・風防（ガラス）：全体的にキズ・スレが見られます。\r\n・ケース：全体的にキズ・スレが見られます。\r\n・ベルト：純正品。若干の使用感・スレはございますが、まだまだお使いいただけます。\r\n・動作：正常稼働中（時刻合わせ・カレンダー操作もスムーズです）。\r\n\r\n【発送・注意事項】\r\n・緩衝材（プチプチ）で丁寧に梱包し、迅速に発送いたします。\r\n・撮影の都合上、光や影が写り込む場合がございます。\r\n・中古品につき現状渡し（防水性保証なし）となります。腕周りサイズ（約14.0cm）および全体の状態を写真にてご確認の上、ご購入をお願いいたします。\r\n\r\n即購入OKです！よろしくお願いいたします。\r\n\r\n#SEIKO #セイコー #オールドクォーツ #ヴィンテージ腕時計 #レトロウォッチ #ブルーグラデーション #デイデイト #70年代 #80年代 #新品電池 #79030110",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m68748354965_1.jpg?1793004505",
+    "https://static.mercdn.net/item/detail/orig/photos/m68748354965_2.jpg?1793004505",
+    "https://static.mercdn.net/item/detail/orig/photos/m68748354965_3.jpg?1793004505",
+    "https://static.mercdn.net/item/detail/orig/photos/m68748354965_4.jpg?1793004505",
+    "https://static.mercdn.net/item/detail/orig/photos/m68748354965_5.jpg?1793004505",
+    "https://static.mercdn.net/item/detail/orig/photos/m68748354965_6.jpg?1793004505",
+    "https://static.mercdn.net/item/detail/orig/photos/m68748354965_7.jpg?1793004505",
+    "https://static.mercdn.net/item/detail/orig/photos/m68748354965_8.jpg?1793004505",
+    "https://static.mercdn.net/item/detail/orig/photos/m68748354965_9.jpg?1793004505",
+    "https://static.mercdn.net/item/detail/orig/photos/m68748354965_10.jpg?1793004505"
+   ],
+   "photo_paths": [
+    "photos/m68748354965_1.jpg",
+    "photos/m68748354965_2.jpg",
+    "photos/m68748354965_3.jpg",
+    "photos/m68748354965_4.jpg",
+    "photos/m68748354965_5.jpg",
+    "photos/m68748354965_6.jpg",
+    "photos/m68748354965_7.jpg",
+    "photos/m68748354965_8.jpg",
+    "photos/m68748354965_9.jpg",
+    "photos/m68748354965_10.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m68748354965_1.jpg?1793004505"
+   ],
+   "item_category": {
+    "id": 24,
+    "name": "時計",
+    "display_order": 13,
+    "parent_category_id": 1,
+    "parent_category_name": "レディース",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 1482,
+    "name": "腕時計(クォーツ)",
+    "display_order": 1,
+    "parent_category_id": 265,
+    "parent_category_name": "腕時計(アナログ)",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 1,
+     "name": "レディース",
+     "display_order": 0
+    },
+    {
+     "id": 24,
+     "name": "時計",
+     "display_order": 0
+    },
+    {
+     "id": 265,
+     "name": "腕時計(アナログ)",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "item_brand": {
+    "id": 2947,
+    "name": "SEIKO",
+    "sub_name": "SEIKO"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 27,
+    "name": "大阪府"
+   },
+   "shipping_duration": {
+    "id": 2,
+    "name": "2~3日で発送",
+    "min_days": 2,
+    "max_days": 3
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 3,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1795869945,
+   "created": 1793004505,
+   "pager_id": 5799479498,
+   "liked": false,
+   "checksum": "6726cbce1bada6161227ff7956a9992e",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "SEIKO",
+    "セイコー",
+    "オールドクォーツ",
+    "ヴィンテージ腕時計",
+    "レトロウォッチ",
+    "ブルーグラデーション",
+    "デイデイト",
+    "70年代",
+    "80年代",
+    "新品電池",
+    "79030110"
+   ],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "1359【新品電池】セイコー 70〜80年代 オールドクォーツ メンズ時計　レア",
+   "meta_subtitle": "SEIKO・目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

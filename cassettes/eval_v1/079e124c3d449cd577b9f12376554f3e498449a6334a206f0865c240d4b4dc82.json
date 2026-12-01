@@ -1,0 +1,139 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "iPhone 15 Pro 256GB",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 10000,
+    "priceMax": 30000,
+    "itemConditionId": [
+     1
+    ],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796111468
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "",
+   "previousPageToken": "",
+   "numFound": "2",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "m70210309765",
+    "sellerId": "530675367",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Yottamaster外付けSSD 1TB、最大460MB/s・USB-C/A",
+    "price": "19840",
+    "created": "1772629940",
+    "updated": "1772629940",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m70210309765_1.jpg?1772629940"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "878",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m70210309765_1.jpg?1772629940"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JZcMyQyWHp64mfuow5Nzn",
+    "sellerId": "966358058",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【新品】 Monster Storage PicoGo 超小型外付けSSD 256GB USB3.2 Gen1 Type-C 直挿し 最大読出450 MB/s・書込400 MB/s わずか2.8 g",
+    "price": "12193",
+    "created": "1794782189",
+    "updated": "1796088766",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JZcMyNR3mWCdnTgU8JF8J.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "とくとくマート",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "3763",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JZcMyNR3mWCdnTgU8JF8J.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "ykovnBFdxUDtBMfLgbKLfZ"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

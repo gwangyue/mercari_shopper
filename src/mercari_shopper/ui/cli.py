@@ -19,13 +19,21 @@ from collections.abc import Callable, Mapping
 from dotenv import find_dotenv, load_dotenv  # load .env into the process environment
 from rich.console import Console  # terminal output
 
-from mercari_shopper.agent.gate import guess_language, run_gate
+from mercari_shopper.agent.gate import GateResult, guess_language, run_gate
 from mercari_shopper.agent.loop import run_agent
 from mercari_shopper.agent.state import CandidatePool, RunState
 from mercari_shopper.config import ConfigError, Settings
-from mercari_shopper.events import FinalReady, MultiSink, RunError, RunStarted, TraceWriter
+from mercari_shopper.events import (
+    EventSink,
+    FinalReady,
+    MultiSink,
+    RunError,
+    RunStarted,
+    TraceWriter,
+)
 from mercari_shopper.llm import make_llm
 from mercari_shopper.llm.base import LLMClient, LLMError
+from mercari_shopper.models import FinalAnswer
 from mercari_shopper.ranking import make_judge, make_ranker
 from mercari_shopper.sources import make_source
 from mercari_shopper.sources.base import SearchSource
@@ -76,6 +84,63 @@ def build_settings(args: argparse.Namespace, env: Mapping[str, str]) -> Settings
 
 
 @dataclasses.dataclass
+class Outcome:
+    """Result of one run: a reply (final is None) or the agent's answer."""
+
+    gate: GateResult
+    final: FinalAnswer | None = None
+    state: RunState | None = None
+    duration_ms: int = 0
+
+
+def execute(
+    query: str,
+    *,
+    settings: Settings,
+    llm: LLMClient,
+    source: SearchSource,
+    executor: ToolExecutor,
+    sink: EventSink,
+    interactive: bool,
+    ask: InputFn | None = None,
+    lang: str | None = None,
+) -> Outcome:
+    """Gate then agent, emitting RunStarted ... FinalReady. Shared by the CLI and the
+    eval runner so both exercise exactly the same pipeline. LLMError propagates."""
+    started = time.monotonic()
+    sink.emit(RunStarted.from_settings(settings, query))
+    gate = run_gate(query, llm, settings, interactive=interactive, ask=ask, lang=lang, sink=sink)
+    if gate.action == "reply":
+        return Outcome(gate=gate, duration_ms=int((time.monotonic() - started) * 1000))
+
+    ctx = ToolContext(
+        settings=settings,
+        source=source,
+        ranker=make_ranker(settings),
+        judge=make_judge(settings),
+        request=gate.request,
+        state=RunState(pool=CandidatePool(gate.request, settings.risk_words)),
+        sink=sink,
+        output_lang=gate.output_lang,
+    )
+    final = run_agent(gate.request, gate.query, ctx, llm, executor, gate.assumptions)
+    state = ctx.state
+    duration_ms = int((time.monotonic() - started) * 1000)
+    sink.emit(
+        FinalReady(
+            final=final,
+            duration_ms=duration_ms,
+            llm_calls=state.llm_calls,
+            input_tokens=state.input_tokens,
+            output_tokens=state.output_tokens,
+            queries_used=state.queries_used,
+            details_used=state.details_used,
+        )
+    )
+    return Outcome(gate=gate, final=final, state=state, duration_ms=duration_ms)
+
+
+@dataclasses.dataclass
 class App:
     """Components shared by every run in this process."""
 
@@ -103,47 +168,23 @@ class App:
             self.console, lang=args.lang or guess_language(query), verbose=args.verbose
         )
         sink = MultiSink(printer, trace)
-        started = time.monotonic()
         try:
-            sink.emit(RunStarted.from_settings(settings, query))
-            gate = run_gate(
+            outcome = execute(
                 query,
-                self.llm,
-                settings,
+                settings=settings,
+                llm=self.llm,
+                source=self.source,
+                executor=self.executor,
+                sink=sink,
                 interactive=not args.no_interactive,
                 ask=self.ask,
                 lang=args.lang,
-                sink=sink,
             )
-            if gate.action == "reply":
+            gate = outcome.gate
+            if outcome.final is None or outcome.state is None:
                 self.console.print(gate.reply or "", markup=False, highlight=False)
                 return EXIT_OK, gate.query
-
-            ctx = ToolContext(
-                settings=settings,
-                source=self.source,
-                ranker=make_ranker(settings),
-                judge=make_judge(settings),
-                request=gate.request,
-                state=RunState(pool=CandidatePool(gate.request, settings.risk_words)),
-                sink=sink,
-                output_lang=gate.output_lang,
-            )
-            final = run_agent(
-                gate.request, gate.query, ctx, self.llm, self.executor, gate.assumptions
-            )
-            state = ctx.state
-            sink.emit(
-                FinalReady(
-                    final=final,
-                    duration_ms=int((time.monotonic() - started) * 1000),
-                    llm_calls=state.llm_calls,
-                    input_tokens=state.input_tokens,
-                    output_tokens=state.output_tokens,
-                    queries_used=state.queries_used,
-                    details_used=state.details_used,
-                )
-            )
+            final, state = outcome.final, outcome.state
             print_answer(self.console, final, state.pool.items, state.pool.quals, gate.output_lang)
             if args.html:
                 path = write_html(

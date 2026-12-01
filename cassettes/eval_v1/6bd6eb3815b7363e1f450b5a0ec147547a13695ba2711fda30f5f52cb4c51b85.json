@@ -1,0 +1,656 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "ティファニー ネックレス",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 0,
+    "priceMax": 0,
+    "itemConditionId": [
+     1
+    ],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796111371
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "v1:1",
+   "previousPageToken": "",
+   "numFound": "4570",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "m77813928240",
+    "sellerId": "465469532",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【Tiffany & Co. 】ティファニー インフィニティ ネックレス",
+    "price": "19800",
+    "created": "1795920423",
+    "updated": "1795920447",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m77813928240_1.jpg?1795920447"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "809",
+     "name": "TIFFANY",
+     "subName": "TIFFANY"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "226",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m77813928240_1.jpg?1795920447"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m66854219389",
+    "sellerId": "274117857",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "TIFFANY&CO. ジュエリーケース ショップ袋",
+    "price": "5500",
+    "created": "1795689511",
+    "updated": "1795689511",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m66854219389_1.jpg?1795689511"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "809",
+     "name": "TIFFANY",
+     "subName": "TIFFANY"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "226",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m66854219389_1.jpg?1795689511"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m37817261045",
+    "sellerId": "139469979",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Tiffany & Co. ソリティアダイヤモンドペンダント",
+    "price": "140000",
+    "created": "1795934714",
+    "updated": "1795980112",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m37817261045_1.jpg?1795949582"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "809",
+     "name": "TIFFANY",
+     "subName": "TIFFANY"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "226",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m37817261045_1.jpg?1795949582"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m22087426379",
+    "sellerId": "677415377",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Tiffany ティファニージュエリーボックス 空箱ネックレスケース保存箱キズ有",
+    "price": "5000",
+    "created": "1795985229",
+    "updated": "1795992814",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m22087426379_1.jpg?1795985283"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "809",
+     "name": "TIFFANY",
+     "subName": "TIFFANY"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "236",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m22087426379_1.jpg?1795985283"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m80430754041",
+    "sellerId": "626851492",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "TIFFANY&Co. ネックレス 名古屋ウィメンズ完走賞2024",
+    "price": "17880",
+    "created": "1795744492",
+    "updated": "1795945824",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m80430754041_1.jpg?1795744492"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "809",
+     "name": "TIFFANY",
+     "subName": "TIFFANY"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "226",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m80430754041_1.jpg?1795744492"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m21570114378",
+    "sellerId": "200266437",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "TIFFANY☆エレサペレッティ ネックレス18K ☆試着のみ新品☆ティファニー",
+    "price": "108000",
+    "created": "1795964466",
+    "updated": "1796006770",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m21570114378_1.jpg?1795976460"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "809",
+     "name": "TIFFANY",
+     "subName": "TIFFANY"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "226",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m21570114378_1.jpg?1795976460"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m83457922646",
+    "sellerId": "135739721",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "未使用 正規品 ティファニー ネックレスチェーン 51cm シルバー Ag925",
+    "price": "15800",
+    "created": "1791091004",
+    "updated": "1795945110",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m83457922646_1.jpg?1791091004"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "809",
+     "name": "TIFFANY",
+     "subName": "TIFFANY"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "226",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m83457922646_1.jpg?1791091004"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m79876001243",
+    "sellerId": "367415229",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ティファニー新品未使用　ネックレス",
+    "price": "15000",
+    "created": "1756276246",
+    "updated": "1794461445",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m79876001243_1.jpg?1756276246"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "809",
+     "name": "TIFFANY",
+     "subName": "TIFFANY"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "226",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m79876001243_1.jpg?1756276246"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m77374169072",
+    "sellerId": "516647880",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Tiffanyティファニー　チェーンネックレスAg925 40cm",
+    "price": "14500",
+    "created": "1790607321",
+    "updated": "1795824606",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m77374169072_1.jpg?1790607321"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "809",
+     "name": "TIFFANY",
+     "subName": "TIFFANY"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "226",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m77374169072_1.jpg?1790607321"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m76237510723",
+    "sellerId": "363615416",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "新品ティファニー（Tiffany & Co. ）オープンハートネックレス7mm",
+    "price": "31000",
+    "created": "1795830219",
+    "updated": "1796037414",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m76237510723_1.jpg?1795830219"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "809",
+     "name": "TIFFANY",
+     "subName": "TIFFANY"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "226",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m76237510723_1.jpg?1795830219"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m37089048903",
+    "sellerId": "739843265",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "TIFFANY&CO オープンハート",
+    "price": "11000",
+    "created": "1493738797",
+    "updated": "1493738797",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m37089048903_1.jpg?1493738797"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "809",
+     "name": "TIFFANY",
+     "subName": "TIFFANY"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "226",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m37089048903_1.jpg?1493738797"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m79884863786",
+    "sellerId": "562402500",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ティファニー　ネックレス用　空箱　アクセサリーケース",
+    "price": "5500",
+    "created": "1796068775",
+    "updated": "1796068775",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m79884863786_1.jpg?1796068775"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "809",
+     "name": "TIFFANY",
+     "subName": "TIFFANY"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "4516",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m79884863786_1.jpg?1796068775"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m99837376539",
+    "sellerId": "805127676",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Tiffany & Co. ショップ袋 巾着セット",
+    "price": "1200",
+    "created": "1796043734",
+    "updated": "1796043734",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m99837376539_1.jpg?1796043734"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "809",
+     "name": "TIFFANY",
+     "subName": "TIFFANY"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "222",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m99837376539_1.jpg?1796043734"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m35927355239",
+    "sellerId": "956049112",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "トリーバーチ パヴェロゴネックレス ローズゴールド",
+    "price": "2980",
+    "created": "1795522167",
+    "updated": "1795970344",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m35927355239_1.jpg?1795522167"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "846",
+     "name": "Tory Burch",
+     "subName": "Tory Burch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "5",
+    "categoryId": "226",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m35927355239_1.jpg?1795522167"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m35597169517",
+    "sellerId": "496690780",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Tiffany & Co スターリングシルバー チェーン",
+    "price": "23000",
+    "created": "1787746602",
+    "updated": "1795767807",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m35597169517_1.jpg?1787746602"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "226",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m35597169517_1.jpg?1787746602"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "productArticle": {
+      "articles": [
+       {
+        "bannerUri": "https://campaign.jp.mercari.com/pages/images/B1_SearchBanner_all_20260904.282c9b0983ea9ec1c1c15aba9a26a091.png",
+        "articleUri": "https://campaign.jp.mercari.com/pages/item_authentication/index.html",
+        "openMode": "ARTICLE_LINK_OPEN_MODE_IN_APP_WEBVIEW"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

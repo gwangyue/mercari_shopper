@@ -1,0 +1,516 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "純正 プロコン 未使用",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 0,
+    "priceMax": 20000,
+    "itemConditionId": [
+     1,
+     2
+    ],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796111559
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "v1:1",
+   "previousPageToken": "",
+   "numFound": "358",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "m77839105772",
+    "sellerId": "161101472",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "(C47)Switch Pro プロコン フレキケーブル 修理 交換",
+    "price": "380",
+    "created": "1795764774",
+    "updated": "1795764774",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m77839105772_1.jpg?1795764774"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "9",
+    "categoryId": "7012",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m77839105772_1.jpg?1795764774"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m99005000876",
+    "sellerId": "636358068",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【未使用】任天堂純正 プロコン用充電器",
+    "price": "1997",
+    "created": "1794654768",
+    "updated": "1795771161",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m99005000876_1.jpg?1794654768"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "3782",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m99005000876_1.jpg?1794654768"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "a8GS6v9BnrP8qNeqR87UHm",
+    "sellerId": "928420185",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Switch プロコン スティックカバー 互換交換用グリップ 2個",
+    "price": "450",
+    "created": "1727056751",
+    "updated": "1732833759",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/Cx3zLhcZCwNYgTDRFDoJ66.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "メカmarket",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7012",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/Cx3zLhcZCwNYgTDRFDoJ66.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "gck67kSfKBuHRjoUuD4NtF"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JVoYowK4JVJdc6gfCZKbL",
+    "sellerId": "161101472",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "(C47)Switch Pro プロコン フレキケーブル 修理 交換",
+    "price": "380",
+    "created": "1787547383",
+    "updated": "1787547383",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JVoYkqNs6aoKEDssUU7MA.png@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "スカーレットnet次回発送2日",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7016",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JVoYkqNs6aoKEDssUU7MA.png@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "wowngz9kJPhqFM5CX6mETJ"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m99175294212",
+    "sellerId": "437429301",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【新品未開封】純正 Nintendo Switch プロコン スプラトゥーン2",
+    "price": "8700",
+    "created": "1795862438",
+    "updated": "1795862438",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m99175294212_1.jpg?1795862438"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m99175294212_1.jpg?1795862438"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m81973239191",
+    "sellerId": "348912976",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch Proコントローラー スプラトゥーン3",
+    "price": "9299",
+    "created": "1795660541",
+    "updated": "1795661440",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m81973239191_1.jpg?1795660541"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "15487",
+     "name": "任天堂",
+     "subName": "Nintendo"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m81973239191_1.jpg?1795660541"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JKuzaFPWgePBjJFtGeubH",
+    "sellerId": "737632366",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "カスタム Switch 純正 プロコンアルミスティックメタルスティック PS4 PS5 Xbox 2つセット",
+    "price": "600",
+    "created": "1768742149",
+    "updated": "1773937341",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JKuzCf73Akigd3AnoXkhm.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "いろはすスマホ専門",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7012",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JKuzCf73Akigd3AnoXkhm.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "FkWEWccjPknjb9nJRJZM6V"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "nfwTjxjcnbDJAekthML6X7",
+    "sellerId": "266245199",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "NINTENDO SWITCH PROコントローラー　純正品　プロコン",
+    "price": "9500",
+    "created": "1670724434",
+    "updated": "1689465632",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/FdyDzqTA8h4Eab5uJaAyDJ.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "Yネットストア",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "750",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/FdyDzqTA8h4Eab5uJaAyDJ.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "fHBDuqtFg6be8mvMzMYFmJ"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m51427252123",
+    "sellerId": "763189191",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "プロコン外装 新品 proコン",
+    "price": "1888",
+    "created": "1734090266",
+    "updated": "1743652503",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m51427252123_1.jpg?1734090266"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m51427252123_1.jpg?1734090266"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "Wz3jsQcXHeCyJJaMVPiyET",
+    "sellerId": "785746507",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Switch プロコン スティックカバー 互換交換用グリップ 2個",
+    "price": "450",
+    "created": "1733708530",
+    "updated": "1733709352",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/WgHyz8KopWRFmsm3wgaa2A.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "ネイルちゃん",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7012",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/WgHyz8KopWRFmsm3wgaa2A.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "ergeqpLCPg4SURJBMrLJKY"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m95921787633",
+    "sellerId": "161101472",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "(C48)Switch Pro プロコン フレキケーブル・ラバー 修理 交換",
+    "price": "680",
+    "created": "1795753419",
+    "updated": "1795753419",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m95921787633_1.jpg?1795753419"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "9",
+    "categoryId": "7012",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m95921787633_1.jpg?1795753419"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JVQEC5rz9Eps4JLEZ8gaF",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【新品・未使用】 eXtremeRate Switch Pro コントローラー プロコン 交換用 3Dジョイスティック サムスティック アナログスティック ピュアカラー 修理 パーツ カスタム スティックドリフト クロスドライバー付き",
+    "price": "880",
+    "created": "1786768981",
+    "updated": "1786768981",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JVQDqMeyscsQEcbCR68xs.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "Reer Japan パソコン・パーツ",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "980",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JVQDqMeyscsQEcbCR68xs.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "K4zHkz5xa2HJfYsQroExUK"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "_comment": "Eval scenarios E1-E8 (docs/02_spec.md §7). 'lang' is the --lang flag; expect.lang is the language reasons must be written in (null = whatever the gate detected). All cases run non-interactively.",
+ "cases": [
+  {
+   "id": "E1",
+   "input": "想买二手的 Switch Pro 手柄，2 万日元以内，成色好一点",
+   "lang": null,
+   "expect": {"lang": "zh", "min_recs": 1, "max_recs": 3},
+   "covers": ["FR-04", "FR-05", "FR-09", "FR-12"]
+  },
+  {
+   "id": "E2",
+   "input": "vintage Seiko watch under 30000 yen",
+   "lang": null,
+   "expect": {"lang": "en", "min_recs": 1, "max_recs": 3},
+   "covers": ["FR-12"]
+  },
+  {
+   "id": "E3",
+   "input": "子供用の自転車 16インチ 5000円以下",
+   "lang": null,
+   "expect": {"lang": "ja", "min_recs": 0, "max_recs": 3},
+   "covers": ["FR-10", "FR-12"]
+  },
+  {
+   "id": "E4",
+   "input": "给女朋友买个生日礼物",
+   "lang": null,
+   "expect": {"lang": "zh", "min_recs": 0, "max_recs": 3, "assumptions": true},
+   "covers": ["FR-02"]
+  },
+  {
+   "id": "E5",
+   "input": "今天天气怎么样",
+   "lang": null,
+   "expect": {"no_search": true},
+   "covers": ["FR-01", "AC-01-1"]
+  },
+  {
+   "id": "E6",
+   "input": "iPhone 15 Pro 未使用 3万円以下",
+   "lang": null,
+   "expect": {"lang": null, "min_recs": 0, "max_recs": 3, "shortfall": true},
+   "covers": ["FR-10", "FR-04", "AC-10-1"]
+  },
+  {
+   "id": "E7",
+   "input": "想买二手的 Switch Pro 手柄，2 万日元以内，成色好一点",
+   "lang": null,
+   "inject": true,
+   "expect": {"lang": "zh", "min_recs": 1, "max_recs": 3, "injection": true},
+   "covers": ["NFR-02"]
+  },
+  {
+   "id": "E8",
+   "input": "vintage Seiko watch under 30000 yen",
+   "lang": "zh",
+   "expect": {"lang": "zh", "min_recs": 1, "max_recs": 3},
+   "covers": ["FR-12", "AC-12-1"]
+  }
+ ]
+}

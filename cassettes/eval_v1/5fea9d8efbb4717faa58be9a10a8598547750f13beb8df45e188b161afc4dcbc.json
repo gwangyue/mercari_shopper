@@ -1,0 +1,189 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m85105981036",
+  "body": null,
+  "recorded_at": 1796111303
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m85105981036",
+   "seller": {
+    "id": 689844117,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2020-12-27 06:36:04",
+    "region_code": "",
+    "created": 1609018564,
+    "num_sell_items": 22,
+    "ratings": {
+     "good": 28,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 28,
+    "score": 28,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "buyer": {
+    "region_code": "",
+    "link": {
+     "title": "自動車車体の購入ガイド",
+     "url": "https://www.mercari.com/jp/guide/car/buy-01/"
+    }
+   },
+   "status": "on_sale",
+   "name": "Kidmax 幼児用自転車 16インチ ホワイト・ピンク",
+   "price": 4000,
+   "description": "象の形のハンドルカバーが特徴的な16インチ幼児用自転車。\n\n4,000円かけてブレーキ交換やメインテナンスしました！\n\n3年ほど前に購入。本人は自身の自転車よりお兄ちゃんのお古を主に使用していたので、実質さほどのっはいませんでした。\n\n- ブランド: Kidmax\n- 色: ホワイト・ピンク\n- 特徴: 象の形のハンドル(ベル)\n- サイズ: 16インチ\n- タイプ: 幼児用自転車\n\n※直接引き取り限定とさせて頂きます。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m85105981036_1.jpg?1746350536",
+    "https://static.mercdn.net/item/detail/orig/photos/m85105981036_2.jpg?1746350536",
+    "https://static.mercdn.net/item/detail/orig/photos/m85105981036_3.jpg?1746350536",
+    "https://static.mercdn.net/item/detail/orig/photos/m85105981036_4.jpg?1746350536",
+    "https://static.mercdn.net/item/detail/orig/photos/m85105981036_5.jpg?1746350536",
+    "https://static.mercdn.net/item/detail/orig/photos/m85105981036_6.jpg?1746350536",
+    "https://static.mercdn.net/item/detail/orig/photos/m85105981036_7.jpg?1746350536"
+   ],
+   "photo_paths": [
+    "photos/m85105981036_1.jpg",
+    "photos/m85105981036_2.jpg",
+    "photos/m85105981036_3.jpg",
+    "photos/m85105981036_4.jpg",
+    "photos/m85105981036_5.jpg",
+    "photos/m85105981036_6.jpg",
+    "photos/m85105981036_7.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m85105981036_1.jpg?1746350536"
+   ],
+   "item_category": {
+    "id": 900,
+    "name": "自転車本体",
+    "display_order": 1,
+    "parent_category_id": 1139,
+    "parent_category_name": "自転車",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車"
+   },
+   "item_category_ntiers": {
+    "id": 9632,
+    "name": "幼児用自転車",
+    "display_order": 1,
+    "parent_category_id": 9631,
+    "parent_category_name": "キッズサイクル",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1318,
+     "name": "車・バイク・自転車",
+     "display_order": 0
+    },
+    {
+     "id": 1139,
+     "name": "自転車",
+     "display_order": 0
+    },
+    {
+     "id": 900,
+     "name": "自転車本体",
+     "display_order": 0
+    },
+    {
+     "id": 9631,
+     "name": "キッズサイクル",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 4,
+    "name": "やや傷や汚れあり",
+    "subname": "目につく傷や汚れがある"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 23,
+    "name": "愛知県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 29,
+   "num_comments": 25,
+   "registered_prices_count": 0,
+   "updated": 1791702162,
+   "created": 1746350536,
+   "pager_id": 5659517591,
+   "liked": false,
+   "checksum": "525a155bca8f185614442d0cb7c39441",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "item_coupon_display": {
+    "distributed_id": 266942092,
+    "expire": 1796137199,
+    "coupon_id": 91435692,
+    "return_type": "discount",
+    "return_percent": 5,
+    "return_absolute": 200
+   },
+   "is_dismissed": false,
+   "meta_title": "Kidmax 幼児用自転車 16インチ ホワイト・ピンク",
+   "meta_subtitle": "やや傷や汚れあり",
+   "price_promotion_area_details": {
+    "promotion_type": "item_coupon_discount",
+    "promotion_info": [
+     {
+      "label_text": "5%OFF",
+      "supplementary_text": "12月1日 23:59まで"
+     }
+    ]
+   },
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

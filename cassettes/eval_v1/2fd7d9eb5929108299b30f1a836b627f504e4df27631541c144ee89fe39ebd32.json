@@ -1,0 +1,184 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m48198398374",
+  "body": null,
+  "recorded_at": 1796111217
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m48198398374",
+   "seller": {
+    "id": 340334910,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2025-06-09 12:12:25",
+    "region_code": "",
+    "created": 1671348908,
+    "num_sell_items": 3081,
+    "ratings": {
+     "good": 2947,
+     "normal": 0,
+     "bad": 4
+    },
+    "num_ratings": 2951,
+    "score": 2943,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "【OH済/1974年製】SEIKO 絹目文字盤 手巻 17石 日本製 ASGP",
+   "price": 7670,
+   "description": "他にもヴィンテージ アンティーク 腕時計の良品在庫が多数ございます→#nekoneko\nご購入前にプロフィールをご一読ください。\n\n●商品説明\n【美品・OH済・クラシック】\nSEIKOのレディース用ヴィンテージ手巻きモデル「17-0730」です。\n\nゴールドカラーのラウンドケースに、絹目調（リネンダイヤル）の繊細なクロスラインが施されたシルバー文字盤を合わせたクラシカルなデザイン。\n視認性の高い手書き風のアラビア数字インデックスが可憐でアンティーク感あふれる表情を演出してくれます。\n\n2026年8月にオーバーホールを行っており、タイムグラファー計測でも日差+10秒前後と良好に稼働中。\n社外新品ベルトに交換済みですので届いてすぐ清潔・安心にお使いいただけます。\n\n●詳細情報\n・モデル名: SEIKO\n・型番: 17-0730\n・ケース素材：ASGP（金メッキ） / SS裏蓋\n・文字盤色：シルバー（絹目調仕上げ）\n・製造：日本製 (MADE IN JAPAN)\n・製造年：1974年製\n・ムーブメント: Cal.17（手巻き / 17石）\n\n●サイズ\nケース幅: 約24mm (リューズ除く)\nラグ幅: 約11mm\n(多少の誤差はご容赦ください)\n\n●特徴\n・レトロで温かみのある「全アラビア数字インデックス」\n・表情豊かな「絹目調クロスライン文字盤」\n・オーバーホール済み・社外新品レザーベルト装着\n\n●商品の状態\n・外装： 年代物に伴う薄いスレや微細な小傷はございますが、メッキの剥がれもなく半世紀前のヴィンテージ品としては大変きれいなコンディションです。\n・風防： 透明感があり、文字盤の視認性を損なうような大きな傷はありません。\n・ベルト： 社外新品の黒レザーベルトを装着しております。\n・機能： 2026年8月にオーバーホールを実施。リューズによる手巻き操作および時刻合わせもスムーズで、タイムグラファー上でも大変安定して稼働しております。\n\n●写真に写し切れない傷や汚れがついている場合もあります。\nまた品物の程度の評価は私の主観ですので個人差があるかと思います。\n内容説明や写真を参照いただきご検討下さい。\n\n●発送はできるだけ速やか且つ丁寧な梱包で行います。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m48198398374_1.jpg?1792514857",
+    "https://static.mercdn.net/item/detail/orig/photos/m48198398374_2.jpg?1792514857",
+    "https://static.mercdn.net/item/detail/orig/photos/m48198398374_3.jpg?1792514857",
+    "https://static.mercdn.net/item/detail/orig/photos/m48198398374_4.jpg?1792514857",
+    "https://static.mercdn.net/item/detail/orig/photos/m48198398374_5.jpg?1792514857",
+    "https://static.mercdn.net/item/detail/orig/photos/m48198398374_6.jpg?1792514857",
+    "https://static.mercdn.net/item/detail/orig/photos/m48198398374_7.jpg?1792514857",
+    "https://static.mercdn.net/item/detail/orig/photos/m48198398374_8.jpg?1792514857",
+    "https://static.mercdn.net/item/detail/orig/photos/m48198398374_9.jpg?1792514857",
+    "https://static.mercdn.net/item/detail/orig/photos/m48198398374_10.jpg?1792514857",
+    "https://static.mercdn.net/item/detail/orig/photos/m48198398374_11.jpg?1792514857",
+    "https://static.mercdn.net/item/detail/orig/photos/m48198398374_12.jpg?1792514857",
+    "https://static.mercdn.net/item/detail/orig/photos/m48198398374_13.jpg?1792514857"
+   ],
+   "photo_paths": [
+    "photos/m48198398374_1.jpg",
+    "photos/m48198398374_2.jpg",
+    "photos/m48198398374_3.jpg",
+    "photos/m48198398374_4.jpg",
+    "photos/m48198398374_5.jpg",
+    "photos/m48198398374_6.jpg",
+    "photos/m48198398374_7.jpg",
+    "photos/m48198398374_8.jpg",
+    "photos/m48198398374_9.jpg",
+    "photos/m48198398374_10.jpg",
+    "photos/m48198398374_11.jpg",
+    "photos/m48198398374_12.jpg",
+    "photos/m48198398374_13.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m48198398374_1.jpg?1792514857"
+   ],
+   "item_category": {
+    "id": 24,
+    "name": "時計",
+    "display_order": 13,
+    "parent_category_id": 1,
+    "parent_category_name": "レディース",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 1483,
+    "name": "手巻き時計",
+    "display_order": 3,
+    "parent_category_id": 265,
+    "parent_category_name": "腕時計(アナログ)",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 1,
+     "name": "レディース",
+     "display_order": 0
+    },
+    {
+     "id": 24,
+     "name": "時計",
+     "display_order": 0
+    },
+    {
+     "id": 265,
+     "name": "腕時計(アナログ)",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 4,
+    "name": "やや傷や汚れあり",
+    "subname": "目につく傷や汚れがある"
+   },
+   "item_brand": {
+    "id": 2947,
+    "name": "SEIKO",
+    "sub_name": "SEIKO"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 23,
+    "name": "愛知県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 7,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796036764,
+   "created": 1792514857,
+   "pager_id": 5798010554,
+   "liked": false,
+   "checksum": "81d780d652ada385a190d8b8fcc4252b",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "nekoneko"
+   ],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "【OH済/1974年製】SEIKO 絹目文字盤 手巻 17石 日本製 ASGP",
+   "meta_subtitle": "SEIKO・やや傷や汚れあり",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

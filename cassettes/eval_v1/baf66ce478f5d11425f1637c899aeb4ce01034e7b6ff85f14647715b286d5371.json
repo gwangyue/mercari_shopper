@@ -1,0 +1,804 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "ディオール ギフトセット",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 0,
+    "priceMax": 0,
+    "itemConditionId": [
+     1
+    ],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796111370
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "v1:1",
+   "previousPageToken": "",
+   "numFound": "2438",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "m30213563590",
+    "sellerId": "548515224",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "♡ChristianDior♡ ポーチ& 香水サンプル2種つき ギフトセット",
+    "price": "4300",
+    "created": "1795694546",
+    "updated": "1796037966",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m30213563590_1.jpg?1795694546"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "495",
+     "name": "Christian Dior",
+     "subName": "Christian Dior"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "216",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m30213563590_1.jpg?1795694546"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m98635452554",
+    "sellerId": "497453329",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Diorギフトボックス2個セット",
+    "price": "1100",
+    "created": "1796109689",
+    "updated": "1796109689",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m98635452554_1.jpg?1796109689"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "495",
+     "name": "Christian Dior",
+     "subName": "Christian Dior"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "5463",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m98635452554_1.jpg?1796109689"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m61914989812",
+    "sellerId": "363549119",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "❰Miss Dior❱ トラベルセット",
+    "price": "3980",
+    "created": "1796107775",
+    "updated": "1796107775",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m61914989812_1.jpg?1796107775"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "495",
+     "name": "Christian Dior",
+     "subName": "Christian Dior"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "785",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m61914989812_1.jpg?1796107775"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m55904969866",
+    "sellerId": "383266655",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Dior ディオール 2026ホリデー限定　ギフトボックス ショッパーセット",
+    "price": "1500",
+    "created": "1795682446",
+    "updated": "1796092702",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m55904969866_1.jpg?1795682446"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "495",
+     "name": "Christian Dior",
+     "subName": "Christian Dior"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "5463",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m55904969866_1.jpg?1795682446"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m66821002742",
+    "sellerId": "585222117",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Dior 香水 サンプル リップ セット",
+    "price": "2211",
+    "created": "1795842674",
+    "updated": "1796095882",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m66821002742_1.jpg?1795842674"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "783",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m66821002742_1.jpg?1795842674"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m18737300072",
+    "sellerId": "930349334",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Diorショッパー＋ギフトBOX2点セット",
+    "price": "650",
+    "created": "1795999887",
+    "updated": "1795999887",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m18737300072_1.jpg?1795999887"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "495",
+     "name": "Christian Dior",
+     "subName": "Christian Dior"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "222",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m18737300072_1.jpg?1795999887"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m23303255399",
+    "sellerId": "474822399",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【新品】Dior ディオール コスメ ギフトセット 箱・ショッパー付 プレゼント",
+    "price": "11000",
+    "created": "1795878969",
+    "updated": "1796090481",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m23303255399_1.jpg?1795878969"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "495",
+     "name": "Christian Dior",
+     "subName": "Christian Dior"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "3507",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m23303255399_1.jpg?1795878969"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m33427403902",
+    "sellerId": "850906576",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Dior ディオール ホリデー限定 ギフトボックス （大）ショッパー （大）2点",
+    "price": "1180",
+    "created": "1796099960",
+    "updated": "1796099960",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m33427403902_1.jpg?1796099960"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "495",
+     "name": "Christian Dior",
+     "subName": "Christian Dior"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "222",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m33427403902_1.jpg?1796099960"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m50839126979",
+    "sellerId": "783528610",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Dior ディオール ミニ香水5本セット ギフトBOX・ショッパー付き",
+    "price": "8980",
+    "created": "1796022639",
+    "updated": "1796022639",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m50839126979_1.jpg?1796022639"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "495",
+     "name": "Christian Dior",
+     "subName": "Christian Dior"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "783",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m50839126979_1.jpg?1796022639"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m18217368336",
+    "sellerId": "659392126",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "DIOR ショップ袋 2点セット リボン付き(リップ用)",
+    "price": "440",
+    "created": "1795573075",
+    "updated": "1796043890",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m18217368336_1.jpg?1795573075"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "495",
+     "name": "Christian Dior",
+     "subName": "Christian Dior"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "222",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m18217368336_1.jpg?1795573075"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m14780788625",
+    "sellerId": "957034313",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Dior ショッパー 巾着 セット",
+    "price": "400",
+    "created": "1795934881",
+    "updated": "1795947196",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m14780788625_1.jpg?1795934881"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "495",
+     "name": "Christian Dior",
+     "subName": "Christian Dior"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "222",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m14780788625_1.jpg?1795934881"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m57302943297",
+    "sellerId": "203393025",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【新品】メゾン クリスチャン ディオール ミニチュア 香水7.5ml 4本セット",
+    "price": "7500",
+    "created": "1795862937",
+    "updated": "1796024335",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m57302943297_1.jpg?1795862937"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "495",
+     "name": "Christian Dior",
+     "subName": "Christian Dior"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "783",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m57302943297_1.jpg?1795862937"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m45638715315",
+    "sellerId": "767127144",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Diorモンテーニュコフレ（数量限定品）2023ミニチュア",
+    "price": "6800",
+    "created": "1795873193",
+    "updated": "1795955474",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m45638715315_1.jpg?1795873193"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "495",
+     "name": "Christian Dior",
+     "subName": "Christian Dior"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "785",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m45638715315_1.jpg?1795873193"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m35337716694",
+    "sellerId": "339159017",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【完売人気品】DIOR ショップ袋 ギフトボックス セット❤❤❤",
+    "price": "1500",
+    "created": "1795601772",
+    "updated": "1795739455",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m35337716694_1.jpg?1795601923"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "495",
+     "name": "Christian Dior",
+     "subName": "Christian Dior"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "222",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m35337716694_1.jpg?1795601923"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m13014240190",
+    "sellerId": "857763329",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Dior 2026 ホリデー限定 ショッパー＆ギフトBOX",
+    "price": "999",
+    "created": "1795992696",
+    "updated": "1795992696",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m13014240190_1.jpg?1795992696"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "495",
+     "name": "Christian Dior",
+     "subName": "Christian Dior"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "222",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m13014240190_1.jpg?1795992696"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m13294236103",
+    "sellerId": "730947939",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "DIOR ジュエリーボックス プラチナ会員2026ウェルカムギフト",
+    "price": "4200",
+    "created": "1795840540",
+    "updated": "1795840540",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m13294236103_1.jpg?1795840540"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "495",
+     "name": "Christian Dior",
+     "subName": "Christian Dior"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "264",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m13294236103_1.jpg?1795840540"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m91508638840",
+    "sellerId": "979954135",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Christian Dior ギフトボックス 巾着袋セット",
+    "price": "700",
+    "created": "1782699843",
+    "updated": "1795614022",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m91508638840_1.jpg?1782701322"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "495",
+     "name": "Christian Dior",
+     "subName": "Christian Dior"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "5463",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m91508638840_1.jpg?1782701322"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m92120695218",
+    "sellerId": "275301900",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ディオール ジュエリーボックス 香水 ギフトボックスホリデー 未使用　2026",
+    "price": "5000",
+    "created": "1792601429",
+    "updated": "1794730850",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m92120695218_1.jpg?1792601429"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "495",
+     "name": "Christian Dior",
+     "subName": "Christian Dior"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "5463",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m92120695218_1.jpg?1792601429"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m58766879079",
+    "sellerId": "575951039",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Dior ミスディオール トラベルセット クリスタル会員　バースデーギフト",
+    "price": "5500",
+    "created": "1795857049",
+    "updated": "1795857049",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m58766879079_1.jpg?1795857049"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "495",
+     "name": "Christian Dior",
+     "subName": "Christian Dior"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1273",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m58766879079_1.jpg?1795857049"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

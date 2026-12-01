@@ -1,0 +1,177 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m68056286369",
+  "body": null,
+  "recorded_at": 1796111646
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m68056286369",
+   "seller": {
+    "id": 559812093,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2019-08-08 17:45:07",
+    "region_code": "",
+    "created": 1478009334,
+    "num_sell_items": 720,
+    "ratings": {
+     "good": 779,
+     "normal": 1,
+     "bad": 7
+    },
+    "num_ratings": 787,
+    "score": 772,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "稼働 SEIKO オールドクォーツ シャリオ ドレスウォッチ 希少",
+   "price": 10500,
+   "description": "こちらの商品はお値引き可能です。即購入歓迎。\r\nImmediate purchase OK.\r\nAll items are guaranteed authentic, so please feel at ease when purchasing.\r\nBundle purchases are welcome. Feel free to request a bundle.\r\n\r\nご覧いただきありがとうございます。\r\n当店は【古物商許可取得済み】のショップとして厳選したヴィンテージやブランド品を扱っており、時計を中心に出品しています。\r\n中古のお品が中心ですが、信頼できる業者ルートで仕入れた真贋確認済みの正規品のみを扱っています。安心してご検討ください。\r\n他にも腕時計を出品しています。まとめ買いをご希望の方は、まとめ買い依頼機能からご相談ください。\r\n\r\n★ 商品詳細\r\n【メーカー】：SEIKO　セイコー\r\n【モデル】　：シャリオ Chariot\r\n【サイズ】　：約3.18cm（リューズ含まず）\r\n【腕周り】　：約18.0cm（最大サイズ）\r\n　　　　　：約14.0cm（最小サイズ）\r\n【ベルト】　：純正\r\n【カラー】　：シルバー　ホワイト　ブラック\r\n【付属品】　：なし\r\n【型番】　　：5P31-8000\r\n【ムーブメント】：クォーツ\r\n\r\n★ コンディション・状態\r\n新品電池に交換済みです（11月1日交換）\r\n社外品の新品ベルトに交換済です\r\n使用感は少なく、全体的に綺麗な状態です\r\n風防にも目立つ傷は見受けられず\r\n中古品としては非常に良好なコンディションで\r\n美品といえるお品物です\r\n\r\n・動作確認済み\r\n→ 到着後すぐにご利用いただけます！\r\n\r\n※中古品のためお客様の方で必ず状態確認をお願いいたします。\r\n説明文や写真の追加依頼なども受け付けておりますので遠慮なくコメントください！\r\n※万が一、コピー品であった場合\r\n返品・返金にて対応させていただきます。\r\n\r\nフォロワー様は【全商品5%OFF】にてご案内しております。\r\nご購入前に「フォロー割希望」とコメントをお願いします。\r\n\r\n気持ちの良いお取引を心がけていますので、ご質問や価格のご相談、まとめ買いなどお気軽にコメントください！\r\n\r\n管理番号:A-005",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m68056286369_1.jpg?1794050512",
+    "https://static.mercdn.net/item/detail/orig/photos/m68056286369_2.jpg?1794050512",
+    "https://static.mercdn.net/item/detail/orig/photos/m68056286369_3.jpg?1794050512",
+    "https://static.mercdn.net/item/detail/orig/photos/m68056286369_4.jpg?1794050512",
+    "https://static.mercdn.net/item/detail/orig/photos/m68056286369_5.jpg?1794050512",
+    "https://static.mercdn.net/item/detail/orig/photos/m68056286369_6.jpg?1794050512",
+    "https://static.mercdn.net/item/detail/orig/photos/m68056286369_7.jpg?1794050512",
+    "https://static.mercdn.net/item/detail/orig/photos/m68056286369_8.jpg?1794050512",
+    "https://static.mercdn.net/item/detail/orig/photos/m68056286369_9.jpg?1794050512",
+    "https://static.mercdn.net/item/detail/orig/photos/m68056286369_10.jpg?1794050512"
+   ],
+   "photo_paths": [
+    "photos/m68056286369_1.jpg",
+    "photos/m68056286369_2.jpg",
+    "photos/m68056286369_3.jpg",
+    "photos/m68056286369_4.jpg",
+    "photos/m68056286369_5.jpg",
+    "photos/m68056286369_6.jpg",
+    "photos/m68056286369_7.jpg",
+    "photos/m68056286369_8.jpg",
+    "photos/m68056286369_9.jpg",
+    "photos/m68056286369_10.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m68056286369_1.jpg?1794050512"
+   ],
+   "item_category": {
+    "id": 39,
+    "name": "時計",
+    "display_order": 7,
+    "parent_category_id": 2,
+    "parent_category_name": "メンズ",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 1731,
+    "name": "腕時計(クォーツ)",
+    "display_order": 3,
+    "parent_category_id": 414,
+    "parent_category_name": "腕時計(アナログ)",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 2,
+     "name": "メンズ",
+     "display_order": 0
+    },
+    {
+     "id": 39,
+     "name": "時計",
+     "display_order": 0
+    },
+    {
+     "id": 414,
+     "name": "腕時計(アナログ)",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "item_brand": {
+    "id": 2947,
+    "name": "SEIKO",
+    "sub_name": "SEIKO"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 13,
+    "name": "東京都"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 43,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1795864816,
+   "created": 1794050512,
+   "pager_id": 5802617519,
+   "liked": false,
+   "checksum": "4d027d98e0f58abaebec3e161ff11084",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "稼働 SEIKO オールドクォーツ シャリオ ドレスウォッチ 希少",
+   "meta_subtitle": "SEIKO・目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

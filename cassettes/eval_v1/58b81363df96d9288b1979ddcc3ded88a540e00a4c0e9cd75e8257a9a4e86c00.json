@@ -1,0 +1,256 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "iPhone 15 Pro 128GB",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 10000,
+    "priceMax": 30000,
+    "itemConditionId": [
+     1
+    ],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796111467
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "",
+   "previousPageToken": "",
+   "numFound": "5",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "m70210309765",
+    "sellerId": "530675367",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Yottamaster外付けSSD 1TB、最大460MB/s・USB-C/A",
+    "price": "19840",
+    "created": "1772629940",
+    "updated": "1772629940",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m70210309765_1.jpg?1772629940"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "878",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m70210309765_1.jpg?1772629940"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m84947860072",
+    "sellerId": "484131924",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Biwin 外付SSD PD450 500GB 最大読出430MB/s 23ga",
+    "price": "18780",
+    "created": "1794982540",
+    "updated": "1795416014",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m84947860072_1.jpg?1794982540"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "3763",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m84947860072_1.jpg?1794982540"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JZcMyQyWHp64mfuow5Nzn",
+    "sellerId": "966358058",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【新品】 Monster Storage PicoGo 超小型外付けSSD 256GB USB3.2 Gen1 Type-C 直挿し 最大読出450 MB/s・書込400 MB/s わずか2.8 g",
+    "price": "12193",
+    "created": "1794782189",
+    "updated": "1796088766",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JZcMyNR3mWCdnTgU8JF8J.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "とくとくマート",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "3763",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JZcMyNR3mWCdnTgU8JF8J.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "ykovnBFdxUDtBMfLgbKLfZ"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JWJNEuijgDKxP2LWPuZ6o",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Aqara J200セット スマートロック指紋認証パッド キーボード付属、交通系ICカード/Suicaカード解錠 工具不要 取付カンタン",
+    "price": "27889",
+    "created": "1788475531",
+    "updated": "1788475531",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JWJNEtzK5ypRpZwAa3c6D.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "globalforest",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "9704",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JWJNEtzK5ypRpZwAa3c6D.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "98LbqYuB2Fm9rhQyEntZ8b"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JVQcSTm9EMT9ub5kkmjJ2",
+    "sellerId": "908182400",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【新品】 GravaStar ALPHA65 PD 充電器 65W ロボット 急速充電器 Type-C 3台同時充電 ACアダプター PSE認証済 イエロー 1",
+    "price": "10237",
+    "created": "1786782009",
+    "updated": "1796070446",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JVQcSSJJN4jYdBYJP26VT.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "AZULAND",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7010",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JVQcSSJJN4jYdBYJP26VT.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "pWjXdUsbfMh2ENzyt79duP"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "-1",
+    "savedSearchSuggestion": {
+     "title": "条件を保存すると新着通知を受け取れます",
+     "body": "お探しの商品は**直近14日間で1個以上**出品されています",
+     "intervalInHours": "314"
+    }
+   },
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

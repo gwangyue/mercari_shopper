@@ -1,0 +1,183 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m78899073411",
+  "body": null,
+  "recorded_at": 1796111618
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m78899073411",
+   "seller": {
+    "id": 660013634,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2019-11-10 03:52:26",
+    "region_code": "",
+    "created": 1428581450,
+    "num_sell_items": 2504,
+    "ratings": {
+     "good": 2373,
+     "normal": 2,
+     "bad": 3
+    },
+    "num_ratings": 2378,
+    "score": 2370,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "稼働 SEIKO 腕時計 手巻き 2220-0020 ホワイト文字盤 24石",
+   "price": 6400,
+   "description": "セイコーの手巻き。アラビア数字の見やすいホワイト文字盤で、小ぶりなケースが手もとになじみます。\r\n24石のヴィンテージです。\r\n━━━━━━━━━━━━━━━\r\n    即購入OK\r\n　全品 鑑定済み正規品\r\n　フォロワー様 5%OFF (事前コメント要)\r\n━━━━━━━━━━━━━━━\r\n\r\n数ある中からご覧いただき、ありがとうございます。\r\n\r\n★ WELCOME OVERSEAS BUYERS ★\r\n・Buy It Now OK (no comment needed)\r\n・100% Authentic Guaranteed — we never handle fakes\r\n・Retail & bulk buyers both welcome\r\n・Same-day to next-day shipping on weekdays\r\n・Carefully packed to arrive in perfect condition\r\nShips from Japan. Please use a forwarding service (Buyee / ZenMarket / Tenso, etc.)\r\n\r\n\r\n古物商許可証取得済み。\r\n信頼できる業者ルートで仕入れた真贋確認済みの正規品のみを取り扱っております。ご不安なことやご質問等お気軽にコメントください。\r\n一点一点、状態をしっかり確認したうえでご紹介しています。\r\n\r\n▎価格交渉\r\n　対応可能な場合がございます。\r\n    希望価格をコメント、または価格の相談ボタンにてご相談ください。\r\n　おまとめ買いにも対応いたします。\r\n\r\n▎発送\r\n　なるべく丁寧、迅速を心がけております。\r\n\r\n▎商品情報　腕時計\r\n　状態　：稼動品、 \r\n　仕様　： 手巻き\r\n　サイズ：画像をご確認ください\r\n　ブランド： SEIKO（セイコー）\r\n気持ちの良いお取引を心がけております。\r\nご縁がありましたら嬉しいです。\r\n\r\n   W2611-223",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m78899073411_1.jpg?1796101749",
+    "https://static.mercdn.net/item/detail/orig/photos/m78899073411_2.jpg?1796101749",
+    "https://static.mercdn.net/item/detail/orig/photos/m78899073411_3.jpg?1796101749",
+    "https://static.mercdn.net/item/detail/orig/photos/m78899073411_4.jpg?1796101749",
+    "https://static.mercdn.net/item/detail/orig/photos/m78899073411_5.jpg?1796101749",
+    "https://static.mercdn.net/item/detail/orig/photos/m78899073411_6.jpg?1796101749",
+    "https://static.mercdn.net/item/detail/orig/photos/m78899073411_7.jpg?1796101749",
+    "https://static.mercdn.net/item/detail/orig/photos/m78899073411_8.jpg?1796101749",
+    "https://static.mercdn.net/item/detail/orig/photos/m78899073411_9.jpg?1796101749",
+    "https://static.mercdn.net/item/detail/orig/photos/m78899073411_10.jpg?1796101749",
+    "https://static.mercdn.net/item/detail/orig/photos/m78899073411_11.jpg?1796101749",
+    "https://static.mercdn.net/item/detail/orig/photos/m78899073411_12.jpg?1796101749",
+    "https://static.mercdn.net/item/detail/orig/photos/m78899073411_13.jpg?1796101749"
+   ],
+   "photo_paths": [
+    "photos/m78899073411_1.jpg",
+    "photos/m78899073411_2.jpg",
+    "photos/m78899073411_3.jpg",
+    "photos/m78899073411_4.jpg",
+    "photos/m78899073411_5.jpg",
+    "photos/m78899073411_6.jpg",
+    "photos/m78899073411_7.jpg",
+    "photos/m78899073411_8.jpg",
+    "photos/m78899073411_9.jpg",
+    "photos/m78899073411_10.jpg",
+    "photos/m78899073411_11.jpg",
+    "photos/m78899073411_12.jpg",
+    "photos/m78899073411_13.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m78899073411_1.jpg?1796101749"
+   ],
+   "item_category": {
+    "id": 24,
+    "name": "時計",
+    "display_order": 13,
+    "parent_category_id": 1,
+    "parent_category_name": "レディース",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 1483,
+    "name": "手巻き時計",
+    "display_order": 3,
+    "parent_category_id": 265,
+    "parent_category_name": "腕時計(アナログ)",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 1,
+     "name": "レディース",
+     "display_order": 0
+    },
+    {
+     "id": 24,
+     "name": "時計",
+     "display_order": 0
+    },
+    {
+     "id": 265,
+     "name": "腕時計(アナログ)",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "item_brand": {
+    "id": 2947,
+    "name": "SEIKO",
+    "sub_name": "SEIKO"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 31,
+    "name": "鳥取県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 0,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796101749,
+   "created": 1796101749,
+   "pager_id": 5808771230,
+   "liked": false,
+   "checksum": "11a3dd8ddb2f73f4819727cbfbd03f38",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "稼働 SEIKO 腕時計 手巻き 2220-0020 ホワイト文字盤 24石",
+   "meta_subtitle": "SEIKO・目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

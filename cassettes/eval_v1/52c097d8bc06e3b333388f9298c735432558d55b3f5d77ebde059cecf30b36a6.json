@@ -1,0 +1,181 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m92712467930",
+  "body": null,
+  "recorded_at": 1796111617
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m92712467930",
+   "seller": {
+    "id": 589294703,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2026-03-12 13:00:01",
+    "region_code": "",
+    "created": 1546830146,
+    "num_sell_items": 295,
+    "ratings": {
+     "good": 184,
+     "normal": 0,
+     "bad": 1
+    },
+    "num_ratings": 185,
+    "score": 183,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "【希少】稼働 美品 SEIKO Cronos セイコー クロノス 21石 手巻き",
+   "price": 15000,
+   "description": "SEIKOのアンティーク腕時計、Cronos（クロノス）です。文字盤には「Diashock 21jewels」の表記があります。長年愛用されてきたヴィンテージ品特有の風合いがあり、クラシックなデザインが魅力です。\n\n【ブランド】SEIKO\n【モデル】Cronos\n【型番】J14037\n【年式】1950年〜1960年\n【ムーブメント】手巻き\n【石数】21石\n【状態】経年による文字盤の変色やケースの小傷など、アンティーク品相応の使用感があります。\n【腕周り】約14.5cm\n【サイズケース】横約3.5cmx 縦4cm\n(リューズ含まない)\n【機能】3針式\n【付属品】本体のみ\n【ランク】B\n【コンディション】\n稼働品、リューズ問題なし(動作確認済み)\n使用に伴うスレや小傷はあります。\n(写真をご参考ください)\n\n状態は写真で確認していただけると幸いでございます。\n中古品の為、ご理解いただける方のみ入札よろしくお願い致します。\n\n☆USED商品は稼働品、ジャンク品にかかわらず、メンテナンスが必要な場合は購入者様でお願い致します。\n\n☆掲載写真は、実際の色合いと異なる場合が御座いますので、ご了承願います。\n\n☆購入後のキャンセル、返品、クレーム等は一切お受け出来ませんので慎重にご検討願います。\n\n☆不明な点は購入前にご質問願います。但し過度なご質問等に関しましてはご返答しかねますので、宜しくお願い致します。\n\n☆こちらの物品は他のサイトでも出品している為売り切れ次第終了となりますので、ご了承のほどよろしくお願い致します。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m92712467930_1.jpg?1796110760",
+    "https://static.mercdn.net/item/detail/orig/photos/m92712467930_2.jpg?1796110760",
+    "https://static.mercdn.net/item/detail/orig/photos/m92712467930_3.jpg?1796110760",
+    "https://static.mercdn.net/item/detail/orig/photos/m92712467930_4.jpg?1796110760",
+    "https://static.mercdn.net/item/detail/orig/photos/m92712467930_5.jpg?1796110760",
+    "https://static.mercdn.net/item/detail/orig/photos/m92712467930_6.jpg?1796110760",
+    "https://static.mercdn.net/item/detail/orig/photos/m92712467930_7.jpg?1796110760",
+    "https://static.mercdn.net/item/detail/orig/photos/m92712467930_8.jpg?1796110760",
+    "https://static.mercdn.net/item/detail/orig/photos/m92712467930_9.jpg?1796110760",
+    "https://static.mercdn.net/item/detail/orig/photos/m92712467930_10.jpg?1796110760",
+    "https://static.mercdn.net/item/detail/orig/photos/m92712467930_11.jpg?1796110760",
+    "https://static.mercdn.net/item/detail/orig/photos/m92712467930_12.jpg?1796110760"
+   ],
+   "photo_paths": [
+    "photos/m92712467930_1.jpg",
+    "photos/m92712467930_2.jpg",
+    "photos/m92712467930_3.jpg",
+    "photos/m92712467930_4.jpg",
+    "photos/m92712467930_5.jpg",
+    "photos/m92712467930_6.jpg",
+    "photos/m92712467930_7.jpg",
+    "photos/m92712467930_8.jpg",
+    "photos/m92712467930_9.jpg",
+    "photos/m92712467930_10.jpg",
+    "photos/m92712467930_11.jpg",
+    "photos/m92712467930_12.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m92712467930_1.jpg?1796110760"
+   ],
+   "item_category": {
+    "id": 39,
+    "name": "時計",
+    "display_order": 7,
+    "parent_category_id": 2,
+    "parent_category_name": "メンズ",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 1732,
+    "name": "手巻き時計",
+    "display_order": 2,
+    "parent_category_id": 414,
+    "parent_category_name": "腕時計(アナログ)",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 2,
+     "name": "メンズ",
+     "display_order": 0
+    },
+    {
+     "id": 39,
+     "name": "時計",
+     "display_order": 0
+    },
+    {
+     "id": 414,
+     "name": "腕時計(アナログ)",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "item_brand": {
+    "id": 2947,
+    "name": "SEIKO",
+    "sub_name": "SEIKO"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 27,
+    "name": "大阪府"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 0,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796110760,
+   "created": 1796110760,
+   "pager_id": 5808798263,
+   "liked": false,
+   "checksum": "fd380da23cdcc98037263550188092be",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "【希少】稼働 美品 SEIKO Cronos セイコー クロノス 21石 手巻き",
+   "meta_subtitle": "SEIKO・目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

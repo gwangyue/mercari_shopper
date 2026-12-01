@@ -1,0 +1,163 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m86028150150",
+  "body": null,
+  "recorded_at": 1796111619
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m86028150150",
+   "seller": {
+    "id": 477828302,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2017-05-31 22:22:16",
+    "region_code": "",
+    "created": 1496236936,
+    "num_sell_items": 78,
+    "ratings": {
+     "good": 522,
+     "normal": 2,
+     "bad": 0
+    },
+    "num_ratings": 524,
+    "score": 522,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "SEIKO SilverWave クォーツ腕時計 ★ビンテージウォッチ",
+   "price": 2850,
+   "description": "八角形のケースとメッシュベルトが特徴的な、SEIKO SilverWaveのクォーツ腕時計です。\nベルトはフリーサイズです！\n※電池交換が必要です。現在は電池切れの為動いていません。動いていたので電池交換をすれば動くと思います。古い時計なので保証は出来ませんが！！\n\n- ブランド: SEIKO\n- モデル: SilverWave\n- 文字盤色: ブラック\n- ベルトタイプ: メッシュベルト\n\nご覧いただきありがとうございます。\nご検討よろしくお願いいたします。\n\n※Ai情報を利用しています！ご了承下さい。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m86028150150_1.jpg?1793221772",
+    "https://static.mercdn.net/item/detail/orig/photos/m86028150150_2.jpg?1793221772",
+    "https://static.mercdn.net/item/detail/orig/photos/m86028150150_3.jpg?1793221772"
+   ],
+   "photo_paths": [
+    "photos/m86028150150_1.jpg",
+    "photos/m86028150150_2.jpg",
+    "photos/m86028150150_3.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m86028150150_1.jpg?1793221772"
+   ],
+   "item_category": {
+    "id": 24,
+    "name": "時計",
+    "display_order": 13,
+    "parent_category_id": 1,
+    "parent_category_name": "レディース",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 1482,
+    "name": "腕時計(クォーツ)",
+    "display_order": 1,
+    "parent_category_id": 265,
+    "parent_category_name": "腕時計(アナログ)",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 1,
+     "name": "レディース",
+     "display_order": 0
+    },
+    {
+     "id": 24,
+     "name": "時計",
+     "display_order": 0
+    },
+    {
+     "id": 265,
+     "name": "腕時計(アナログ)",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "item_brand": {
+    "id": 34737,
+    "name": "セイコータイムクリエーション",
+    "sub_name": "Seiko Time Creation"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 11,
+    "name": "埼玉県"
+   },
+   "shipping_duration": {
+    "id": 3,
+    "name": "4~7日で発送",
+    "min_days": 4,
+    "max_days": 7
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 6,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796074989,
+   "created": 1793221772,
+   "pager_id": 5800131299,
+   "liked": false,
+   "checksum": "11e3a956177ff6c0857b608a550f53b9",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "SEIKO SilverWave クォーツ腕時計 ★ビンテージウォッチ",
+   "meta_subtitle": "セイコータイムクリエーション・目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

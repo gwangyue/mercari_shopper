@@ -1,0 +1,807 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "iPhone 15 Pro 本体",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 0,
+    "priceMax": 30000,
+    "itemConditionId": [
+     1
+    ],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796111448
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "v1:1",
+   "previousPageToken": "",
+   "numFound": "15000",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "m76390831147",
+    "sellerId": "348640289",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【空箱】iPhone15 Pro空箱＆純正付属品一式",
+    "price": "999",
+    "created": "1764978143",
+    "updated": "1796089809",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m76390831147_1.jpg?1764978143"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3272",
+     "name": "Apple",
+     "subName": "Apple"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "3649",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m76390831147_1.jpg?1764978143"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m66673936722",
+    "sellerId": "919917355",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Apple iPhone 15 Pro 空箱 USB-CケーブルSIMピン付き",
+    "price": "900",
+    "created": "1795919272",
+    "updated": "1795943228",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m66673936722_1.jpg?1795919272"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3272",
+     "name": "Apple",
+     "subName": "Apple"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "3649",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m66673936722_1.jpg?1795919272"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m52953338084",
+    "sellerId": "443355173",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "iPhone15pro 空箱　付属品セット(本体はありません)",
+    "price": "1250",
+    "created": "1795963920",
+    "updated": "1795963920",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m52953338084_1.jpg?1795963920"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3272",
+     "name": "Apple",
+     "subName": "Apple"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "3649",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m52953338084_1.jpg?1795963920"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m54343237952",
+    "sellerId": "529168109",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【未使用】iPhone 空き箱セット iPhone17Pro iPhone15",
+    "price": "1000",
+    "created": "1795850030",
+    "updated": "1795993379",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m54343237952_1.jpg?1795850241"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3272",
+     "name": "Apple",
+     "subName": "Apple"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "3649",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m54343237952_1.jpg?1795850241"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m11200633265",
+    "sellerId": "795968327",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "エレコム iPhone15Pro ケース カバー ブラック998",
+    "price": "599",
+    "created": "1796111162",
+    "updated": "1796111162",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m11200633265_1.jpg?1796111162"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3908",
+     "name": "ELECOM",
+     "subName": "ELECOM"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m11200633265_1.jpg?1796111162"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m44819447397",
+    "sellerId": "232011949",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "iPhone 14 Pro Max 用 ウッド調ケース マグネット対応",
+    "price": "2500",
+    "created": "1795854440",
+    "updated": "1795854440",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m44819447397_1.jpg?1795854440"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m44819447397_1.jpg?1795854440"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m25984686154",
+    "sellerId": "791582043",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "iPhone 15 Pro ハイブリッドケース 360度保護 ネイビー",
+    "price": "610",
+    "created": "1795504563",
+    "updated": "1796100345",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m25984686154_1.jpg?1795504563"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m25984686154_1.jpg?1795504563"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m19714239660",
+    "sellerId": "587535000",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "iPhone15pro クリアケース 角落ち防御 一体型レンズ保護ソフトケース3",
+    "price": "399",
+    "created": "1796050820",
+    "updated": "1796050820",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m19714239660_1.jpg?1796050820"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "3646",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m19714239660_1.jpg?1796050820"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m36826915599",
+    "sellerId": "188201257",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "iPhone15 Pro ソフトケース　MagSafe対応　ピンク",
+    "price": "999",
+    "created": "1795906209",
+    "updated": "1796075025",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m36826915599_1.jpg?1795906209"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m36826915599_1.jpg?1795906209"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JSQUSxSJpjbx6rRYqETSg",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "iPhone15 Pro カメラフィルム アルミ合金製 iPhone 15Pro カメラレンズカバー アイフォン15 Pro レンズカバー カメラ保護フィルム 全面保護 一体型 RYECHER",
+    "price": "930",
+    "created": "1781071171",
+    "updated": "1796008517",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JSQU8WdsrgW7WFhVxHyYK.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "RYECHER JAPAN",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "3648",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JSQU8WdsrgW7WFhVxHyYK.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "PXoCfprUeUwacR2Xo6y2bE"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m41064208356",
+    "sellerId": "929232788",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "iPhone 17 pro 用ケース ガラスフイルム付き 半透明 滑り止め",
+    "price": "600",
+    "created": "1758160171",
+    "updated": "1796097029",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m41064208356_1.jpg?1758160171"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m41064208356_1.jpg?1758160171"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m55734466389",
+    "sellerId": "915308381",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【新品】iPhone15Pro ケース MagSafe対応カメラ保護 耐衝撃 緑",
+    "price": "1080",
+    "created": "1787912661",
+    "updated": "1796053466",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m55734466389_1.jpg?1787912661"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m55734466389_1.jpg?1787912661"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JaJYyXquPvBQiYBELwAi4",
+    "sellerId": "841351364",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "iPhone16 iphone15 ケース iPhone16Pro iPhone15ProMax iPhone16ProMax iPhone15Pro iPhone15Plus iPhone16Plus マグセーフ ラメ入り スタンド クリア 耐衝撃★〇♪",
+    "price": "1280",
+    "created": "1796090035",
+    "updated": "1796100881",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JYBmhoPPRAc9vmEqaXAfZ.png@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "Smart Selection Shop",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JYBmhoPPRAc9vmEqaXAfZ.png@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "Z2WV4ko2jDBZgkZmfvhuLL"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m34815779560",
+    "sellerId": "247409731",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "新品未使用 iFace iPhone 15 Pro ケース クリア",
+    "price": "1300",
+    "created": "1796016457",
+    "updated": "1796092352",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m34815779560_1.jpg?1796016457"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "12547",
+     "name": "iFace",
+     "subName": "iFace"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m34815779560_1.jpg?1796016457"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m33996663346",
+    "sellerId": "922188593",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "iPhone15Pro イーフィットSNOOPYとWoodstock",
+    "price": "850",
+    "created": "1795182919",
+    "updated": "1796079681",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m33996663346_1.jpg?1795182919"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "16426",
+     "name": "gourmandise",
+     "subName": "gourmandise"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m33996663346_1.jpg?1795182919"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m93300612311",
+    "sellerId": "103371923",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "iPhone 17 pro 用ケース ガラスフイルム付き 半透明 滑り止め",
+    "price": "600",
+    "created": "1758160137",
+    "updated": "1796097231",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m93300612311_1.jpg?1758160137"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m93300612311_1.jpg?1758160137"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m28973588198",
+    "sellerId": "750341677",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Premium Style iPhone 15 Pro/Max 保護フィルム",
+    "price": "800",
+    "created": "1795577202",
+    "updated": "1795577441",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m28973588198_1.jpg?1795577202"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "3648",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m28973588198_1.jpg?1795577202"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m17755455206",
+    "sellerId": "496920680",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "iPhone 15 Pro Max用 ケース 2個セット　ライトブルー",
+    "price": "2080",
+    "created": "1794958098",
+    "updated": "1795996154",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m17755455206_1.jpg?1794958098"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m17755455206_1.jpg?1794958098"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JVoLVKv83UfxNrtSVLJvm",
+    "sellerId": "725662314",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "未開封！本体を再現・Magsafe対応　Alphex iPhone 15 Pro ケース iPhone純正色 (ブラックチタニウム専用)",
+    "price": "700",
+    "created": "1787540166",
+    "updated": "1796002216",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/AmjBpuChSWAxrhHbgqfs5P.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "訳あり堂ショップ",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "3644",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/AmjBpuChSWAxrhHbgqfs5P.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "Y2xY2Vv77GzboMy5Q7JGxH"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "UC58vFoexcErUr3Uqrs2pc",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "iPhone15 Plus フィルム iPhone15 Pro Max アイフォン15 プラス プロマックス  PET 保護フィルム 【Color】 ブルーライトカット",
+    "price": "780",
+    "created": "1699967360",
+    "updated": "1796104873",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/CEJiMR9BQbtiwn8bUv9ywP.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3272",
+     "name": "Apple",
+     "subName": "Apple"
+    },
+    "itemPromotions": [],
+    "shopName": "Orancio",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "3648",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/CEJiMR9BQbtiwn8bUv9ywP.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "igptEzrwm3c4xcHU8ixcfS"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

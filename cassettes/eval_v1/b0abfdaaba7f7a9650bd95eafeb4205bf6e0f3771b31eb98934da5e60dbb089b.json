@@ -1,0 +1,168 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m96598554078",
+  "body": null,
+  "recorded_at": 1796111301
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m96598554078",
+   "seller": {
+    "id": 795352112,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2026-09-14 19:14:39",
+    "region_code": "",
+    "created": 1609758214,
+    "num_sell_items": 2573,
+    "ratings": {
+     "good": 2158,
+     "normal": 0,
+     "bad": 17
+    },
+    "num_ratings": 2175,
+    "score": 2141,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "buyer": {
+    "region_code": "",
+    "link": {
+     "title": "自動車車体の購入ガイド",
+     "url": "https://www.mercari.com/jp/guide/car/buy-01/"
+    }
+   },
+   "status": "on_sale",
+   "name": "引き取り限定　bikke 子供用自転車 ホワイト16インチ補助輪付",
+   "price": 3500,
+   "description": "動作確認済み、良好です、豊田市大林町に取りに来られる方はお願い致します。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m96598554078_1.jpg?1796022839",
+    "https://static.mercdn.net/item/detail/orig/photos/m96598554078_2.jpg?1796022839",
+    "https://static.mercdn.net/item/detail/orig/photos/m96598554078_3.jpg?1796022839",
+    "https://static.mercdn.net/item/detail/orig/photos/m96598554078_4.jpg?1796022839",
+    "https://static.mercdn.net/item/detail/orig/photos/m96598554078_5.jpg?1796022839"
+   ],
+   "photo_paths": [
+    "photos/m96598554078_1.jpg",
+    "photos/m96598554078_2.jpg",
+    "photos/m96598554078_3.jpg",
+    "photos/m96598554078_4.jpg",
+    "photos/m96598554078_5.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m96598554078_1.jpg?1796022839"
+   ],
+   "item_category": {
+    "id": 900,
+    "name": "自転車本体",
+    "display_order": 1,
+    "parent_category_id": 1139,
+    "parent_category_name": "自転車",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車"
+   },
+   "item_category_ntiers": {
+    "id": 9627,
+    "name": "シティタイプ",
+    "display_order": 1,
+    "parent_category_id": 9626,
+    "parent_category_name": "電動アシスト自転車",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1318,
+     "name": "車・バイク・自転車",
+     "display_order": 0
+    },
+    {
+     "id": 1139,
+     "name": "自転車",
+     "display_order": 0
+    },
+    {
+     "id": 900,
+     "name": "自転車本体",
+     "display_order": 0
+    },
+    {
+     "id": 9626,
+     "name": "電動アシスト自転車",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 4,
+    "name": "やや傷や汚れあり",
+    "subname": "目につく傷や汚れがある"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 1,
+    "name": "着払い(購入者負担)",
+    "code": "buyer"
+   },
+   "shipping_method": {
+    "id": 1,
+    "name": "未定",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 99,
+    "name": "未定"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 1,
+   "num_comments": 2,
+   "registered_prices_count": 0,
+   "updated": 1796022839,
+   "created": 1796022839,
+   "pager_id": 5808534500,
+   "liked": false,
+   "checksum": "8031252ceed99b425db414a0c79dbd12",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": false,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "引き取り限定　bikke 子供用自転車 ホワイト16インチ補助輪付",
+   "meta_subtitle": "やや傷や汚れあり",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

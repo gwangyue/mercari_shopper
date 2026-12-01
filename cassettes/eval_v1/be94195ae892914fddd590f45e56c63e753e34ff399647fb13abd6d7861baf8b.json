@@ -1,0 +1,175 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m77813928240",
+  "body": null,
+  "recorded_at": 1796111382
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m77813928240",
+   "seller": {
+    "id": 465469532,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2018-09-18 14:38:31",
+    "region_code": "",
+    "created": 1537249111,
+    "num_sell_items": 69,
+    "ratings": {
+     "good": 136,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 136,
+    "score": 136,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "【Tiffany & Co. 】ティファニー インフィニティ ネックレス",
+   "price": 19800,
+   "description": "インフィニティモチーフを中央に配した、繊細なダブルチェーンのネックレスです。\n\nいただきものです。使用してませんが、チェーン部分がやや変色してる箇所があります。\n\n- ブランド: Tiffany & Co.\n- モチーフ: インフィニティ\n- チェーン仕様: ダブルチェーン\n\n長期間自宅保管です、ご理解いただける方よろしくお願いいたします。\n\nご覧いただきありがとうございます。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m77813928240_1.jpg?1795920447",
+    "https://static.mercdn.net/item/detail/orig/photos/m77813928240_2.jpg?1795920447",
+    "https://static.mercdn.net/item/detail/orig/photos/m77813928240_3.jpg?1795920447",
+    "https://static.mercdn.net/item/detail/orig/photos/m77813928240_4.jpg?1795920447",
+    "https://static.mercdn.net/item/detail/orig/photos/m77813928240_5.jpg?1795920447",
+    "https://static.mercdn.net/item/detail/orig/photos/m77813928240_6.jpg?1795920423",
+    "https://static.mercdn.net/item/detail/orig/photos/m77813928240_7.jpg?1795920423",
+    "https://static.mercdn.net/item/detail/orig/photos/m77813928240_8.jpg?1795920423",
+    "https://static.mercdn.net/item/detail/orig/photos/m77813928240_9.jpg?1795920423",
+    "https://static.mercdn.net/item/detail/orig/photos/m77813928240_10.jpg?1795920423",
+    "https://static.mercdn.net/item/detail/orig/photos/m77813928240_11.jpg?1795920423",
+    "https://static.mercdn.net/item/detail/orig/photos/m77813928240_12.jpg?1795920423"
+   ],
+   "photo_paths": [
+    "photos/m77813928240_1.jpg",
+    "photos/m77813928240_2.jpg",
+    "photos/m77813928240_3.jpg",
+    "photos/m77813928240_4.jpg",
+    "photos/m77813928240_5.jpg",
+    "photos/m77813928240_6.jpg",
+    "photos/m77813928240_7.jpg",
+    "photos/m77813928240_8.jpg",
+    "photos/m77813928240_9.jpg",
+    "photos/m77813928240_10.jpg",
+    "photos/m77813928240_11.jpg",
+    "photos/m77813928240_12.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m77813928240_1.jpg?1795920447"
+   ],
+   "item_category": {
+    "id": 21,
+    "name": "アクセサリー",
+    "display_order": 7,
+    "parent_category_id": 1,
+    "parent_category_name": "レディース",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 226,
+    "name": "ネックレス",
+    "display_order": 1,
+    "parent_category_id": 21,
+    "parent_category_name": "アクセサリー",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 1,
+     "name": "レディース",
+     "display_order": 0
+    },
+    {
+     "id": 21,
+     "name": "アクセサリー",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "item_brand": {
+    "id": 809,
+    "name": "TIFFANY",
+    "sub_name": "TIFFANY"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 13,
+    "name": "東京都"
+   },
+   "shipping_duration": {
+    "id": 2,
+    "name": "2~3日で発送",
+    "min_days": 2,
+    "max_days": 3
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 21,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1795920447,
+   "created": 1795920423,
+   "pager_id": 5808227252,
+   "liked": false,
+   "checksum": "5754cdb8b1253441294df32ddcd25817",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "【Tiffany & Co. 】ティファニー インフィニティ ネックレス",
+   "meta_subtitle": "TIFFANY・新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m63183255878",
+  "body": null,
+  "recorded_at": 1796111216
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m63183255878",
+   "seller": {
+    "id": 826013464,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2021-10-06 12:29:48",
+    "region_code": "",
+    "created": 1633490988,
+    "num_sell_items": 200,
+    "ratings": {
+     "good": 209,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 209,
+    "score": 209,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "SEIKO 5 ACTUS 自動巻き 腕時計",
+   "price": 8500,
+   "description": "深みのあるブルーのグラデーション文字盤が特徴的な、レトロな雰囲気漂う自動巻き腕時計です。\n\n- ブランド: SEIKO\n- モデル: 5 ACTUS\n- 駆動方式: 自動巻き\n- 文字盤カラー: ブルーグラデーション\n- ベルト素材: レザー\n文字盤    綺麗です\n風防        硬質ガラス\n日付 曜日  動作確認\n日付           単独動作確認\n平おき24時かん60秒前後\n7019-7010\nラグはば   20mm\nケ-スけい\nたて     41mm\n横         41mm\nアタリへこみはないです\n写真にて判断宜しくお願いします。\nご覧いただきありがとうございます。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m63183255878_1.jpg?1796093212",
+    "https://static.mercdn.net/item/detail/orig/photos/m63183255878_2.jpg?1796093212",
+    "https://static.mercdn.net/item/detail/orig/photos/m63183255878_3.jpg?1796093212",
+    "https://static.mercdn.net/item/detail/orig/photos/m63183255878_4.jpg?1796093212",
+    "https://static.mercdn.net/item/detail/orig/photos/m63183255878_5.jpg?1796093212"
+   ],
+   "photo_paths": [
+    "photos/m63183255878_1.jpg",
+    "photos/m63183255878_2.jpg",
+    "photos/m63183255878_3.jpg",
+    "photos/m63183255878_4.jpg",
+    "photos/m63183255878_5.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m63183255878_1.jpg?1796093212"
+   ],
+   "item_category": {
+    "id": 39,
+    "name": "時計",
+    "display_order": 7,
+    "parent_category_id": 2,
+    "parent_category_name": "メンズ",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 1733,
+    "name": "自動巻き時計",
+    "display_order": 1,
+    "parent_category_id": 414,
+    "parent_category_name": "腕時計(アナログ)",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 2,
+     "name": "メンズ",
+     "display_order": 0
+    },
+    {
+     "id": 39,
+     "name": "時計",
+     "display_order": 0
+    },
+    {
+     "id": 414,
+     "name": "腕時計(アナログ)",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "item_brand": {
+    "id": 34737,
+    "name": "セイコータイムクリエーション",
+    "sub_name": "Seiko Time Creation"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 99,
+    "name": "未定"
+   },
+   "shipping_duration": {
+    "id": 2,
+    "name": "2~3日で発送",
+    "min_days": 2,
+    "max_days": 3
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 4,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796103791,
+   "created": 1796093212,
+   "pager_id": 5808745619,
+   "liked": false,
+   "checksum": "0a08fa687b35cc2c931ef6db8b390299",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "SEIKO 5 ACTUS 自動巻き 腕時計",
+   "meta_subtitle": "セイコータイムクリエーション・目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

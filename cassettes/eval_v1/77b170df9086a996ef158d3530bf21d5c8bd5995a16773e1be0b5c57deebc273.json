@@ -1,0 +1,841 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "セイコー アンティーク 腕時計",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 0,
+    "priceMax": 30000,
+    "itemConditionId": [],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796111602
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "v1:1",
+   "previousPageToken": "",
+   "numFound": "8961",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "m21863102340",
+    "sellerId": "282149868",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【稼動/電池ベルト新品】ヴィンテージ SEIKO 腕時計 諏訪 ゴールド文字盤",
+    "price": "6137",
+    "created": "1795725493",
+    "updated": "1796095158",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m21863102340_1.jpg?1795725493"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1731",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m21863102340_1.jpg?1795725493"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m44906253506",
+    "sellerId": "713584745",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "2020年製 未使用 SEIKO ALBA AQHK441 クォーツ 電池交換済",
+    "price": "2939",
+    "created": "1795054243",
+    "updated": "1796038127",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m44906253506_1.jpg?1795054298"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1482",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m44906253506_1.jpg?1795054298"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JPvLWCePSQB6mEoWywDNe",
+    "sellerId": "493729897",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "SEIKO　セイコー　アンティーク　レディース腕時計　クオーツ　電池切れのため動作未確認　ケースのみ　風防キズあり　文字盤ゴールド　2C21-0070　管理番号KKVHAKO275",
+    "price": "1607",
+    "created": "1776361443",
+    "updated": "1796088693",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JPrQ7N59ZNhNW3ibr62fz.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "5",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "総合買取店ハナハナ鑑定（発送は遅めです）",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "1482",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JPrQ7N59ZNhNW3ibr62fz.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "JJS7MUisTVnK75KG3E6gCY"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m78899073411",
+    "sellerId": "660013634",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "稼働 SEIKO 腕時計 手巻き 2220-0020 ホワイト文字盤 24石",
+    "price": "6400",
+    "created": "1796101749",
+    "updated": "1796101749",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m78899073411_1.jpg?1796101749"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1483",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m78899073411_1.jpg?1796101749"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m36279945737",
+    "sellerId": "224682113",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "稼働品　SEIKO ヴィンテージ腕時計　手巻き　21石　3針　ゴールド",
+    "price": "4600",
+    "created": "1793022124",
+    "updated": "1796036948",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m36279945737_1.jpg?1793022124"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1482",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m36279945737_1.jpg?1793022124"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JaK6Am6tBeW8z7h6FWi8A",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【塩】稼働 SEIKO セイコー 2118-0400 17石 手巻き レディース 1970年 パーツ欠品【26082CK】L01",
+    "price": "2888",
+    "created": "1796107703",
+    "updated": "1796107703",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JaK4x4ZUKzXZnvWfnoBVE.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "5",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "D・Color おまとめ発送不可",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "1483",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JaK4x4ZUKzXZnvWfnoBVE.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "2JGGjLTkWWERhKLfjD9qEZ"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m88942211045",
+    "sellerId": "282149868",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【電池新品/稼働品】SEIKO 腕時計 クォーツ ゴールド ヴィンテージ 亀戸",
+    "price": "4318",
+    "created": "1792537003",
+    "updated": "1796095158",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m88942211045_1.jpg?1792537003"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1482",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m88942211045_1.jpg?1792537003"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m88362136361",
+    "sellerId": "532223017",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "稼働品 SEIKO セイコー 自動巻き 2706-0380 ヴィンテージモデル",
+    "price": "2680",
+    "created": "1794402355",
+    "updated": "1796042328",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m88362136361_1.jpg?1794402355"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1484",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m88362136361_1.jpg?1794402355"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m78554341336",
+    "sellerId": "340334910",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【未使用/稼働後現在不動】SEIKO ソシエ 1977年製 21石 手巻 日本製",
+    "price": "13530",
+    "created": "1795868704",
+    "updated": "1796111046",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m78554341336_1.jpg?1795868859"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1483",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m78554341336_1.jpg?1795868859"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m49162543222",
+    "sellerId": "243058316",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【新品電池】SEIKO 5421-5210 ローマン オクタゴン ゴールド",
+    "price": "6980",
+    "created": "1796105537",
+    "updated": "1796105537",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m49162543222_1.jpg?1796105537"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1482",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m49162543222_1.jpg?1796105537"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m42037829497",
+    "sellerId": "812623744",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【稼働】SEIKO17石自動巻2206-0480 デイデイトvintage腕時計",
+    "price": "2575",
+    "created": "1788569991",
+    "updated": "1796075756",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m42037829497_1.jpg?1788569991"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1484",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m42037829497_1.jpg?1788569991"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m71380759292",
+    "sellerId": "657354617",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "70s 【Vintage】 SEIKO セイコー 腕時計 新品電池　ゴールド",
+    "price": "5300",
+    "created": "1791972236",
+    "updated": "1796048228",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m71380759292_1.jpg?1791972236"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1482",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m71380759292_1.jpg?1791972236"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m92712467930",
+    "sellerId": "589294703",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【希少】稼働 美品 SEIKO Cronos セイコー クロノス 21石 手巻き",
+    "price": "15000",
+    "created": "1796110760",
+    "updated": "1796110760",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m92712467930_1.jpg?1796110760"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1732",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m92712467930_1.jpg?1796110760"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m33936307547",
+    "sellerId": "942627335",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "SEIKO セイコー V701-1930 腕時計 ローマ数字 茶革 クォーツ",
+    "price": "4410",
+    "created": "1795418896",
+    "updated": "1796079829",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m33936307547_1.jpg?1795418896"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1482",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m33936307547_1.jpg?1795418896"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m39124519312",
+    "sellerId": "415219583",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "マイルドセブン　オリジナル　SEIKO 時計",
+    "price": "8500",
+    "created": "1796037928",
+    "updated": "1796038281",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m39124519312_1.jpg?1796037928"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "2",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "2947",
+     "name": "SEIKO",
+     "subName": "SEIKO"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1731",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m39124519312_1.jpg?1796037928"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m31045271118",
+    "sellerId": "341932366",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ベルト無しセイコーレディースアンティーク",
+    "price": "2999",
+    "created": "1796106822",
+    "updated": "1796106862",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m31045271118_1.jpg?1796106822"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "6",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "9",
+    "categoryId": "1484",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m31045271118_1.jpg?1796106822"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m29789692668",
+    "sellerId": "691837635",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "虎目石文字盤SEIKO2418-7001 自動巻き 1974年製 ヴィンテージ",
+    "price": "12800",
+    "created": "1796110459",
+    "updated": "1796110459",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m29789692668_1.jpg?1796110459"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "5",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "34737",
+     "name": "セイコータイムクリエーション",
+     "subName": "Seiko Time Creation"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1483",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m29789692668_1.jpg?1796110459"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m29071200689",
+    "sellerId": "122202478",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "SEIKO セイコー 2320-5290 アンティーク レディース 腕時計",
+    "price": "1899",
+    "created": "1795305236",
+    "updated": "1796029991",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m29071200689_1.jpg?1795305236"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1482",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m29071200689_1.jpg?1795305236"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m62969228788",
+    "sellerId": "297247468",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "稼動　SEIKO レディース 腕時計 ヴィンテージ 手巻き　レトロ　ブレスレット",
+    "price": "4200",
+    "created": "1796103320",
+    "updated": "1796103320",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m62969228788_1.jpg?1796103320"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "4",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "34737",
+     "name": "セイコータイムクリエーション",
+     "subName": "Seiko Time Creation"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "1482",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m62969228788_1.jpg?1796103320"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m37099314838",
+    "sellerId": "714914164",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "[稼働・電池交換済]SEIKO QUARTZ レディース 腕時計 ゴールドカラー",
+    "price": "3500",
+    "created": "1785725251",
+    "updated": "1796096871",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m37099314838_1.jpg?1785725251"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "34737",
+     "name": "セイコータイムクリエーション",
+     "subName": "Seiko Time Creation"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "226",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m37099314838_1.jpg?1785725251"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

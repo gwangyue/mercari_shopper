@@ -1,0 +1,834 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "iPhone 15 Pro 本体",
+    "excludeKeyword": "",
+    "sort": "SORT_PRICE",
+    "order": "ORDER_ASC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 100000,
+    "priceMax": 0,
+    "itemConditionId": [
+     1
+    ],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796111477
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "v1:1",
+   "previousPageToken": "",
+   "numFound": "36",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "2JXCirsURfAtdqygjSdRhk",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "🎀COACH コーチ ソフト タビー ショルダー バッグ 20・クリスタル シグネチャー ジャカード　CFQ99 B4/MS",
+    "price": "108640",
+    "created": "1790189446",
+    "updated": "1795964515",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JXCiepJRA3vXLm379J2XY.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "539",
+     "name": "COACH",
+     "subName": "COACH"
+    },
+    "itemPromotions": [],
+    "shopName": "ITUKLショップ",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "1492",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JXCiepJRA3vXLm379J2XY.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "gcUTrijq6KdPzKE57KBGTZ"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m49416342987",
+    "sellerId": "485934500",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "新品 コーチ ショルダーバッグ",
+    "price": "118800",
+    "created": "1794741421",
+    "updated": "1796033977",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m49416342987_1.jpg?1794741421"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "539",
+     "name": "COACH",
+     "subName": "COACH"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "1492",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m49416342987_1.jpg?1794741421"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m41538735210",
+    "sellerId": "267720335",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【即日発送・未使用品】iPhone15pro 128GB ホワイト",
+    "price": "119800",
+    "created": "1795943079",
+    "updated": "1795943079",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m41538735210_1.jpg?1795943079"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3272",
+     "name": "Apple",
+     "subName": "Apple"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "859",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m41538735210_1.jpg?1795943079"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m46917296283",
+    "sellerId": "817518157",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "最終値下げApple iPhone15 Pro 128GB ナチュラルチタニウム",
+    "price": "120500",
+    "created": "1794363672",
+    "updated": "1795723970",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m46917296283_1.jpg?1794468454"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3272",
+     "name": "Apple",
+     "subName": "Apple"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "859",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m46917296283_1.jpg?1794468454"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m22482940743",
+    "sellerId": "485829557",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "iPhone 15 PRO MAX 本体 新品",
+    "price": "125000",
+    "created": "1795702841",
+    "updated": "1796044007",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m22482940743_1.jpg?1795702841"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3272",
+     "name": "Apple",
+     "subName": "Apple"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "859",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m22482940743_1.jpg?1795702841"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m55156606134",
+    "sellerId": "842012795",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "[美葉品]Apple iPhone 15promax256GB black",
+    "price": "130000",
+    "created": "1778684132",
+    "updated": "1778684132",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m55156606134_1.jpg?1778684132"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "859",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m55156606134_1.jpg?1778684132"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JZ2Woa4HSvcQ5hZQ3Q9cK",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "🎀CHCOA コーチ　タビー ショルダー バッグ 26・リジェネラティブ コットン デニム・ラブド クリスタル シグネチャー　CFQ92 LHBLK",
+    "price": "135606",
+    "created": "1793652799",
+    "updated": "1796045423",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JZ2WX4F4itkUfnGBVtsij.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "539",
+     "name": "COACH",
+     "subName": "COACH"
+    },
+    "itemPromotions": [],
+    "shopName": "ITUKLショップ",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "1492",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JZ2WX4F4itkUfnGBVtsij.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "gcUTrijq6KdPzKE57KBGTZ"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m24768750121",
+    "sellerId": "263127970",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "未使用　Apple iPhone 15 Pro",
+    "price": "139999",
+    "created": "1775290940",
+    "updated": "1787540166",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m24768750121_1.jpg?1775290940"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3272",
+     "name": "Apple",
+     "subName": "Apple"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "859",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m24768750121_1.jpg?1775290940"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m22648124480",
+    "sellerId": "685673969",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "iPhone15Pro本体のみ256GB SIMフリー ブラックチタニウム",
+    "price": "140000",
+    "created": "1794826534",
+    "updated": "1795351751",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m22648124480_1.jpg?1794826534"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3272",
+     "name": "Apple",
+     "subName": "Apple"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "859",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m22648124480_1.jpg?1794826534"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m34761267868",
+    "sellerId": "311842194",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【新品未使用】iPhone 15 Pro 256GB ブルーチタニウム",
+    "price": "145800",
+    "created": "1792224035",
+    "updated": "1794284218",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m34761267868_1.jpg?1792224035"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3272",
+     "name": "Apple",
+     "subName": "Apple"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "860",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m34761267868_1.jpg?1792224035"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m53485188940",
+    "sellerId": "118852104",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【未使用】iPhone 15 ProMax 512GB ブルーチタニウム+おまけ",
+    "price": "155000",
+    "created": "1792359912",
+    "updated": "1795076777",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m53485188940_1.jpg?1792359912"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "859",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m53485188940_1.jpg?1792359912"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m45282325213",
+    "sellerId": "928750581",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Apple iPhone 15 Pro 本体　1TB ホワイトチタニウム",
+    "price": "156000",
+    "created": "1795831222",
+    "updated": "1795917363",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m45282325213_1.jpg?1795831222"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3272",
+     "name": "Apple",
+     "subName": "Apple"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "859",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m45282325213_1.jpg?1795831222"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JXp6kUumRcHBh3fxDNUrA",
+    "sellerId": "0",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "iPhone 15Pro Max 256GB SIMフリー新品未開封",
+    "price": "158800",
+    "created": "1791369601",
+    "updated": "1791369601",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JXp6Sfbww59s4XEMX4Sh9.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3272",
+     "name": "Apple",
+     "subName": "Apple"
+    },
+    "itemPromotions": [],
+    "shopName": "AOI PHONE メルカリ店",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "859",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JXp6Sfbww59s4XEMX4Sh9.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "fS889q8YbbqaXUYP6nziai"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m33664457654",
+    "sellerId": "589089098",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "整備未使用 iPhone 15 Pro 256GB SIMフリー ホワイト 本体",
+    "price": "159380",
+    "created": "1791535254",
+    "updated": "1796101979",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m33664457654_1.jpg?1791535254"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "5",
+    "categoryId": "859",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m33664457654_1.jpg?1791535254"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m35127679575",
+    "sellerId": "589089098",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "整備未使用 iPhone15 Pro 256GB SIMフリー 本体",
+    "price": "159580",
+    "created": "1791623277",
+    "updated": "1796101979",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m35127679575_1.jpg?1791623277"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3272",
+     "name": "Apple",
+     "subName": "Apple"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "5",
+    "categoryId": "859",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m35127679575_1.jpg?1791623277"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m12629673368",
+    "sellerId": "921737537",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Apple iPhone 15 Pro Max 256GB 未開封",
+    "price": "159800",
+    "created": "1793429947",
+    "updated": "1793429947",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m12629673368_1.jpg?1793429947"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3272",
+     "name": "Apple",
+     "subName": "Apple"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "5",
+    "categoryId": "859",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m12629673368_1.jpg?1793429947"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JYtpVQwZ7yyRsyYuTEk7C",
+    "sellerId": "921737537",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "新品・未開封 iPhone 15ProMax 256GB ナチュラル SIMフリー送料無料",
+    "price": "159800",
+    "created": "1793429565",
+    "updated": "1793429565",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JYtpJiy5uF2iwGSbPJmwV.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3272",
+     "name": "Apple",
+     "subName": "Apple"
+    },
+    "itemPromotions": [],
+    "shopName": "ISHOP JAPANメルカリ店",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "859",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JYtpJiy5uF2iwGSbPJmwV.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "sAiMwHiXu7iRUWStShkf58"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m83290045922",
+    "sellerId": "125944432",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Apple iPhone air 516g本体",
+    "price": "160000",
+    "created": "1793244182",
+    "updated": "1795686788",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m83290045922_1.jpg?1793244182"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3272",
+     "name": "Apple",
+     "subName": "Apple"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "859",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m83290045922_1.jpg?1793244182"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JRdPH3x3cbae6FvhELnTX",
+    "sellerId": "921737537",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "新品、未開封 iPhone 15ProMax 256GB ナチュラル 国内版 SIMフリー送料無料",
+    "price": "166800",
+    "created": "1779599891",
+    "updated": "1789538945",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JRdP9mbGuPNm8XZqtzQdF.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "ISHOP JAPANメルカリ店",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "859",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JRdP9mbGuPNm8XZqtzQdF.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "sAiMwHiXu7iRUWStShkf58"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m55641511981",
+    "sellerId": "163380215",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "iPhone 15ProMax 256GB ブラックチタニウム",
+    "price": "167400",
+    "created": "1789012808",
+    "updated": "1795507511",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m55641511981_1.jpg?1789012871"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3272",
+     "name": "Apple",
+     "subName": "Apple"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "859",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m55641511981_1.jpg?1789012871"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

@@ -101,6 +101,7 @@ src/mercari_shopper/
     dpop.py              # DPoP 签名
     mercari.py           # MercariSource：httpx、限速、重试、解析
     cache.py             # FileCache：JSON 文件 + TTL
+    recording.py         # CassetteStore（record/replay）、scrub_detail()、NoNetworkTransport（FR-15）
   ranking/
     __init__.py          # make_ranker(settings)、make_judge(settings)
     base.py              # Ranker Protocol、ResultJudge Protocol、Verdict
@@ -116,6 +117,7 @@ tests/
   fixtures/              # 真实响应（P3）+ 注入样本（T10）
   fakes.py               # ScriptedLLM、FakeSource
   test_*.py
+cassettes/                # 录制好的 Mercari 原始响应（已脱敏，提交进仓库）：demo/、eval_v1/
 evals/
   cases.json             # E1–E8
   run_evals.py           # 跑用例、自动检查、把结果存到 evals/runs/
@@ -161,6 +163,8 @@ requirements.txt         # 运行时依赖，每行注明用途
 | `judge_min_qualified` | — | 5 | FR-08 |
 | `desc_max_chars` | — | 300 | NFR-06 |
 | `cache_ttl_s` / `cache_dir` | — | 1800 / `.cache/` | NFR-08 |
+| `http_mode` / `cassette` | — | `live` / `None`；CLI 的 `--record NAME`、`--replay NAME` 用 `dataclasses.replace` 设置 | FR-15 |
+| `cassette_dir` | — | `cassettes/` | FR-15 |
 | `request_interval_s` / `timeout_s` / `retries` | — | 1.0 / 10 / 2 | NFR-03 |
 | `risk_words` | — | ジャンク、部品取り、動作未確認、訳あり | FR-08 |
 | `runs_dir` | — | `runs/` | NFR-04 |
@@ -288,6 +292,34 @@ class ResultJudge(Protocol):
 - **缓存命中不占用限速**；只缓存成功的响应。
 - **错误**：统一转成 `SourceError(message)`，消息要人能看懂。
 - **缓存**：`FileCache` 缓存原始 JSON，key 是 `sha256(method + url + body)`；`--no-cache` 时跳过缓存。
+
+### 7.1 录制与回放（`sources/recording.py`，FR-15，ADR-007）
+
+缓存、录制、回放**都实现同一个存储接口**，挂在 `_fetch()` 的同一个钩子上（先查存储 → 没命中就访问网络 → 写回存储）：
+
+```python
+class RawStore(Protocol):                  # FileCache 已经满足这个接口
+    def get(self, key: str) -> Any | None: ...
+    def set(self, key: str, data: Any, meta: dict | None = None) -> None: ...
+
+class CassetteStore:                       # cassettes/<name>/<key>.json，不过期
+    def __init__(self, directory: Path, mode: Literal["record", "replay"]): ...
+    # record：get() 永远返回 None，强制访问网络；set() 先 scrub_detail() 再写入
+    #         写入内容是 {"meta": {method, url, body, recorded_at}, "data": ...}
+    # replay：get() 命中就返回；没命中抛出 CassetteMiss(SourceError)，消息里写明 url 和录制名
+```
+
+`make_source(settings)` 按 `http_mode` 组装：
+
+| `http_mode` | 存储 | httpx client |
+|---|---|---|
+| `live` | `FileCache`；`--no-cache` 时为 None | 真实网络 |
+| `record` | `CassetteStore(record)`，**不叠加缓存** | 真实网络 |
+| `replay` | `CassetteStore(replay)` | `NoNetworkTransport`：一旦被调用就抛错，作为双重保险 |
+
+- key 直接复用 `cache_key()`：已经不包含 `searchSessionId`，DPoP 头本来就不参与，所以同一个请求在 record 和 replay 下得到的 key 相同。
+- 回放时如果 Agent 请求了录制里没有的关键词，`CassetteMiss` 在 `search_items` 的 `per_query` 里显示为该子 query 出错，不影响其他子 query。轨迹文件里会记录这个事件，eval 报告里统计它出现的次数。
+- 轨迹文件开头的 `RunStarted` 事件里记录 `http_mode` 和 `cassette`，保证这次运行可以复现。
 
 ---
 
@@ -504,7 +536,7 @@ def run_agent(request: UserRequest, raw_input: str, ctx: ToolContext,
 ## 13. 事件、进度和轨迹（`events.py`、`ui/progress.py`，NFR-04/05）
 
 ```python
-Event = GateDone | ClarifyAsked | ToolStarted | ToolFinished | LLMCalled | FinalReady | Error
+Event = RunStarted | GateDone | ClarifyAsked | ToolStarted | ToolFinished | LLMCalled | FinalReady | Error
 class EventSink(Protocol):
     def emit(self, e: Event) -> None: ...
 ```
@@ -548,6 +580,7 @@ class EventSink(Protocol):
 |---|---|---|
 | 解析 | P3 的真实 fixture | `test_models.py` |
 | 数据源 | `httpx.MockTransport` | 重试、401、超时、限速间隔、缓存命中 |
+| 录制与回放 | `MockTransport` 录制 → `NoNetworkTransport` 回放 | AC-15-1 到 15-4：回放时零网络请求；录制和回放得到相同的 Item；脱敏；record 不读缓存 |
 | DPoP | 用公钥验签 | 签名长度 64 字节、`htu` 不带 query |
 | 合格判定、排序、判定 | 纯函数 + 构造的 Item | `test_qualify.py`、`test_ranker.py`、`test_judge.py` |
 | 候选池 | 构造的 Item | 跨轮去重、重叠率、拉完详情后重新判定 |

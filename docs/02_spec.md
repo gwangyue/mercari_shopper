@@ -8,6 +8,8 @@
 > - `search_items` 一次调用可以带多个子 query；
 > - 新增 `ResultJudge` 插件和累计候选池；
 > - 涉及 FR-03、FR-04、FR-08。原因见 ADR-001、ADR-004、ADR-006。
+>
+> 修订（2026-12-01，P6 期间）：新增 FR-15 录制与回放，原因见 ADR-007。
 
 ---
 
@@ -174,6 +176,21 @@
   - AC-14-2：只改 `.env` 就能切换 provider，代码不用改。
   - AC-14-3：**交付前**用 anthropic 完整跑一遍 eval 集，结果存档（见 NFR-10）。
 
+### FR-15 录制与回放（2026-12-01 新增，ADR-007）
+- **背景**：Mercari 的数据随时在变，商品会卖掉，也会有新商品上架。如果不同模型在不同时刻访问真实数据，eval 结果的差异就分不清是模型造成的还是数据造成的。另外，面试现场演示时可能遇到网络或接口出问题。
+- **三种模式**：
+  - `live`（默认）：访问真实网络，配合 TTL 缓存；
+  - `record <name>`：访问真实网络，把原始响应**脱敏后**存进 `cassettes/<name>/`；
+  - `replay <name>`：**只读录制文件，绝不访问网络**；找不到对应的录制就报错。
+- 只录 Mercari 的数据，**不录 LLM 的响应**：eval 的目的就是让不同模型基于同一份数据重新推理。
+- CLI：`--record NAME` / `--replay NAME`，两者互斥；`evals/run_evals.py` 也支持这两个参数。
+- **AC**
+  - AC-15-1：replay 模式下网络请求数为 0。HTTP client 换成"一旦被调用就报错"的版本，测试会验证它确实没有被调用。找不到录制时抛出 `SourceError`，消息里写明是哪个请求、哪份录制。
+  - AC-15-2：同一个 SearchQuery 和 get_detail，用 record 模式录下后，在 replay 模式下解析出**完全相同**的 Item 列表。
+  - AC-15-3：录制下来的详情文件里**不包含**评论、卖家昵称和头像（脱敏测试）。
+  - AC-15-4：record 模式**不读缓存**，一定访问网络；录制文件的 key 不受随机的 `searchSessionId` 和 DPoP 头影响。
+  - AC-15-5：eval 的结果文件里记录了 provider 和 cassette 名称；不同 provider 用同一份 cassette 回放时，拿到的 Mercari 数据完全一致。
+
 ---
 
 ## 3. 非功能需求
@@ -236,6 +253,8 @@
 ---
 
 ## 7. 初始 eval 场景（P7 会扩充）
+
+> 用 `--record eval_v1` 录一次真实数据，之后所有 provider 都用 `--replay eval_v1` 跑，保证对比公平（FR-15）。
 
 | # | 输入 | 覆盖的需求 |
 |---|---|---|

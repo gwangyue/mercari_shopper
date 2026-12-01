@@ -4,17 +4,27 @@
 > 规则：**一个任务 = 一次 `/clear` + 先写测试 + 实现 + `pytest -q` 全部通过 + ruff 干净 + 读过 diff + 一个 commit。**
 > 测试命令都是 `.venv/bin/pytest -q`，默认离线；需要联网的测试标记为 `live`。
 > 修订（2026-12-01）：改成 `src/` 布局；工具增加到 4 个；新增候选池和 ResultJudge（见 ADR-001、ADR-004、ADR-006）。
+> 修订（2026-12-01，P6 期间）：新增 T2b 录制与回放（FR-15，ADR-007）。
 
 ## 依赖图
 
-```
-T0 ─┬─ T1 ─┬─ T2 ─┐
-    │      ├─ T3 ─┼─ T5 ─┐
-    │      └─ T8 ─┼──────┼─ T9 ─ T10
-    └─ T4 ────────┴─ T6 ─┤
-                  └─ T7 ─┘
-```
+| 任务 | 依赖 | 可以并行的 |
+|---|---|---|
+| T0 脚手架 | — | |
+| T1 数据模型 | T0 | T4 |
+| T2 数据源 | T1 | T3、T4、T8 |
+| T2b 录制与回放 | T2 | T3–T8 |
+| T3 候选池、排序、判定 | T1 | T2、T4 |
+| T4 LLM 层 | T0 | T1–T3 |
+| T5 工具层 | T2、T3 | T7、T8 |
+| T6 Agent loop | T4、T5 | T7、T8 |
+| T7 Gate | T4 | T5、T6 |
+| T8 事件和渲染 | T1 | T2–T7 |
+| T9 CLI | T2b、T6、T7、T8 | |
+| T10 eval | T9 | |
+
 - T4（LLM 层）只依赖 T0，可以和 T1–T3 **并行**，适合放进一个 worktree 会话里做。
+- T2b（录制与回放）只依赖 T2，可以和 T3–T8 并行；T9 的 CLI 参数和 T10 的 eval 回放会用到它。
 - 其余任务按编号顺序做。
 - 下文的路径都相对于 `src/mercari_shopper/`。
 
@@ -75,6 +85,23 @@ T0 ─┬─ T1 ─┬─ T2 ─┐
   - `pytest -m live`：真实搜索返回 > 0 件，真实详情里有 `seller.ratings`。
 - **顺带验证并更新 `docs/03_recon.md`**（把相关条目的 💭 改成 👁）：成色 ID 2–6 的名称、`SORT_CREATED_TIME` 是否可用、Shops 商品能不能拉详情。
 - **依赖**：T1
+
+### T2b 录制与回放（FR-15，ADR-007）
+- **目标**：`live` / `record` / `replay` 三种模式，复用 `_fetch()` 的存储钩子（design §7.1）。
+- **文件**：
+  - `sources/recording.py`：`CassetteStore`、`CassetteMiss`、`scrub_detail()`、`NoNetworkTransport`；
+  - `sources/mercari.py`：`_fetch()` 调用 `store.set()` 时多传一个 meta；
+  - `sources/__init__.py`：`make_source` 按 `http_mode` 组装存储和 client；
+  - `config.py`：新增 `http_mode`、`cassette`、`cassette_dir`；
+  - `tests/test_recording.py`。
+- **验证**：
+  - AC-15-1：replay 模式下注入 `NoNetworkTransport`，搜索和详情都能从录制里拿到数据，transport 被调用的次数为 0；找不到录制时抛出 `CassetteMiss`，消息里有 url 和录制名；
+  - AC-15-2：用 MockTransport 录制一次 search 和 get_detail，换成 replay 后解析出的 `Item` 列表和录制时完全相等；
+  - AC-15-3：录制的详情文件里没有 `comments`，`seller` 里没有 `name`、`photo_url`、`photo_thumbnail_url`；
+  - AC-15-4：record 模式下，即使缓存里有数据，也一定会访问网络；两次请求的 `searchSessionId` 不同，但写进录制的 key 相同；
+  - config：`http_mode` 不合法，或者 record/replay 没有给 cassette 名时，报 `ConfigError`；
+  - **手动录一次真实数据**：用一个 `scripts/record_demo.py`，或者等 T9 完成后用 `--record demo`。录 E1 的 2–3 个关键词和 2 件商品详情，存到 `cassettes/demo/`，检查脱敏结果后提交。
+- **依赖**：T2
 
 ### T3 候选池、合格判定、排序器和判定器
 - **目标**：FR-08 的全部确定性逻辑（design §5、§6）。
@@ -183,11 +210,12 @@ T0 ─┬─ T1 ─┬─ T2 ─┐
 - **目标**：`python -m mercari_shopper` 和 `mercari-shopper` 的 REPL 和单次运行（FR-13）。
 - **文件**：`ui/cli.py`、`__main__.py`、`tests/test_cli.py`
 - **验证**：
-  - AC-13-1：`--help` 列出 `--lang`、`--no-interactive`、`--verbose`、`--html`、`--no-cache`；
+  - AC-13-1：`--help` 列出 `--lang`、`--no-interactive`、`--verbose`、`--html`、`--no-cache`、`--record`、`--replay`；
+  - FR-15：`--record` 和 `--replay` 互斥，同时给出时报错退出；离线端到端测试可以用 `--replay` + 一份测试 cassette 跑完；
   - 离线端到端：注入 FakeSource 和 ScriptedLLM，单次运行退出码为 0，有输出卡片，`runs/` 里有轨迹文件；
   - 启动检查：缺 key 时退出码为 2，并给出可读的提示；
   - **手动真实运行**（Gemini）：`.venv/bin/python -m mercari_shopper "想买二手的 Switch Pro 手柄，2 万日元以内，成色好一点" --no-interactive`，看 1 秒内是否出现第一行进度、总耗时是否在 60 秒内（NFR-05），并读一遍轨迹。
-- **依赖**：T6、T7、T8
+- **依赖**：T6、T7、T8、T2b
 
 ### T10 注入 fixture 和 eval 脚手架
 - **目标**：NFR-02 的第 ⑤ 层；可以重复运行的 eval（为 P7 做准备）。
@@ -200,6 +228,8 @@ T0 ─┬─ T1 ─┬─ T2 ─┐
     - E5 没有调用搜索（AC-01-1）；
     - E6 有 `shortfall_note`（AC-10-1）；
     - judge 第一次返回 insufficient 后，轨迹里有改写重搜的记录（AC-04-2）；
+  - `run_evals.py` 支持 `--record NAME` / `--replay NAME`。eval 结果里记录 provider、cassette 名称和 `CassetteMiss` 的次数（AC-15-5）；
+  - **先用 `--record eval_v1` 录一次**（Gemini 跑），之后所有对比都用 `--replay eval_v1`；
   - 结果写到 `evals/runs/<provider>-<ts>.json`；
   - 在 Gemini 上跑通一遍。**P7 再用 Claude 跑完整套并存档**（AC-14-3、NFR-10）。
 - **依赖**：T9
@@ -231,6 +261,8 @@ T0 ─┬─ T1 ─┬─ T2 ─┐
 | AC-13-1 | T9 |
 | AC-14-1/2 | T4 |
 | AC-14-3 | P7 |
+| AC-15-1/2/3/4 | T2b |
+| AC-15-5 | T10 |
 | NFR-01 合规 | T0（`test_compliance`，持续生效） |
 | NFR-02 安全 | T5、T6、T10 |
 | NFR-03 可靠性 | T2 |

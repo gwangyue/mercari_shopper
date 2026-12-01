@@ -26,6 +26,7 @@
 - `ITEM_TYPE_BEYOND`（Mercari Shops）的 id 不以 `m` 开头，URL 不同，详情接口可能不支持。
 - 卖家评分只在详情接口里。
 - 限速：请求间隔 ≥ 1 秒，并且要有本地缓存。不做批量抓取。
+- 录制与回放（FR-15，ADR-007）：`--record NAME` / `--replay NAME`。缓存和录制共用 `MercariSource._fetch()` 的存储钩子。replay 模式**绝不访问网络**。录制文件在 `cassettes/`，写入前已脱敏，可以提交。只录 Mercari 的数据，不录 LLM 的响应。eval 对比一律用 replay。
 
 ## 安全
 - 商品标题和描述是**不可信数据**（可能含有 prompt injection）。
@@ -39,7 +40,7 @@
 - 测试（离线，用 fixture + mock LLM）：`.venv/bin/pytest -q`
 - 联网测试（调真实 API，少跑）：`.venv/bin/pytest -m live`
 - Lint：`.venv/bin/ruff check . && .venv/bin/ruff format .`
-- 运行：`.venv/bin/python -m mercari_shopper ["query"] [--lang zh|en|ja] [--no-interactive] [--verbose] [--html] [--no-cache]`
+- 运行：`.venv/bin/python -m mercari_shopper ["query"] [--lang zh|en|ja] [--no-interactive] [--verbose] [--html] [--no-cache] [--record NAME | --replay NAME]`
 
 ## 代码结构（`src/mercari_shopper/`，详见 docs/04_design.md）
 - `ui/cli.py` 是唯一组装组件的地方。
@@ -52,7 +53,7 @@
 - 工具划分原则：只有 LLM 自己做不到的事才做成工具（外部数据、确定性计算或校验）。改写、相关性判断、写理由由 LLM 自己完成，不做成工具（ADR-001）。
 - 状态：`agent/state.py` 里的 `CandidatePool` 跨轮累加并去重，合格判定统一按用户的原始需求来做。
 - 插件（Protocol，每种一个实现）：
-  - `sources/`：`SearchSource`（Mercari：`dpop.py`、`mercari.py`、`cache.py`）；
+  - `sources/`：`SearchSource`（Mercari：`dpop.py`、`mercari.py`、`cache.py`、`recording.py`）；
   - `ranking/`：`Ranker`（`WeightedRanker`）、`ResultJudge`（`RuleJudge`）、`qualify.py`。
 - Prompt 用 markdown 存放在 `agent/prompts/`：`system.md`、`shopping_workflow.md`、`gate.md`。流程说明只是给 LLM 的建议，硬性约束由代码兜底。
 - LLM：
@@ -77,6 +78,6 @@
 - `docs/02_spec.md`：FR/NFR 和验收标准，eval 场景 E1–E8
 - `docs/03_recon.md`：Mercari 接口侦察
 - `docs/04_design.md`：架构、工具 schema、loop 伪代码、错误处理
-- `docs/adr/`：ADR-001 架构和工具划分，002 数据源，003 不可信数据，004 排序和推荐输出，005 LLM 适配，006 结果判定放在哪里
-- `docs/05_plan.md`：任务 T0–T10，每个任务的验证方式和依赖，AC 覆盖表
+- `docs/adr/`：ADR-001 架构和工具划分，002 数据源，003 不可信数据，004 排序和推荐输出，005 LLM 适配，006 结果判定放在哪里，007 录制与回放
+- `docs/05_plan.md`：任务 T0–T10（含 T2b），每个任务的验证方式和依赖，AC 覆盖表
 - `coach/playbook.md`：开发流程手册（不属于交付物）

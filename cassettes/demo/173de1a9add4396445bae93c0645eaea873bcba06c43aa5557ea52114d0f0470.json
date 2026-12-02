@@ -1,0 +1,178 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m10549566531",
+  "body": null,
+  "recorded_at": 1796129238
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m10549566531",
+   "seller": {
+    "id": 407078104,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2025-01-02 09:04:34",
+    "region_code": "",
+    "created": 1462857088,
+    "num_sell_items": 543,
+    "ratings": {
+     "good": 1259,
+     "normal": 2,
+     "bad": 7
+    },
+    "num_ratings": 1268,
+    "score": 1252,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "純正品 Switchプロコン",
+   "price": 4999,
+   "description": "純正品。 Switch2対応。本体のみ。使用頻度少ない。動作は確認済み。スティック、ボタン良好。目立つ傷汚れ無し綺麗です。あくまでも人に渡っての中古品になりますので神経質の方はご遠慮下さい。発送前に動作確認して発送致します到着後誤作動がありましたら評価か前に連絡を下さい最後まで迅速に対応致しますのでよろしくお願いします。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m10549566531_1.jpg?1796113353",
+    "https://static.mercdn.net/item/detail/orig/photos/m10549566531_2.jpg?1796113353",
+    "https://static.mercdn.net/item/detail/orig/photos/m10549566531_3.jpg?1796113353",
+    "https://static.mercdn.net/item/detail/orig/photos/m10549566531_4.jpg?1796113353",
+    "https://static.mercdn.net/item/detail/orig/photos/m10549566531_5.jpg?1796113353",
+    "https://static.mercdn.net/item/detail/orig/photos/m10549566531_6.jpg?1796113353",
+    "https://static.mercdn.net/item/detail/orig/photos/m10549566531_7.jpg?1796113353",
+    "https://static.mercdn.net/item/detail/orig/photos/m10549566531_8.jpg?1796113353",
+    "https://static.mercdn.net/item/detail/orig/photos/m10549566531_9.jpg?1796113353",
+    "https://static.mercdn.net/item/detail/orig/photos/m10549566531_10.jpg?1796113353",
+    "https://static.mercdn.net/item/detail/orig/photos/m10549566531_11.jpg?1796113353"
+   ],
+   "photo_paths": [
+    "photos/m10549566531_1.jpg",
+    "photos/m10549566531_2.jpg",
+    "photos/m10549566531_3.jpg",
+    "photos/m10549566531_4.jpg",
+    "photos/m10549566531_5.jpg",
+    "photos/m10549566531_6.jpg",
+    "photos/m10549566531_7.jpg",
+    "photos/m10549566531_8.jpg",
+    "photos/m10549566531_9.jpg",
+    "photos/m10549566531_10.jpg",
+    "photos/m10549566531_11.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m10549566531_1.jpg?1796113353"
+   ],
+   "item_category": {
+    "id": 7002,
+    "name": "Nintendo Switch",
+    "display_order": 10,
+    "parent_category_id": 76,
+    "parent_category_name": "テレビゲーム",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ"
+   },
+   "item_category_ntiers": {
+    "id": 7009,
+    "name": "コントローラー",
+    "display_order": 3,
+    "parent_category_id": 7007,
+    "parent_category_name": "周辺機器",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1328,
+     "name": "ゲーム・おもちゃ・グッズ",
+     "display_order": 0
+    },
+    {
+     "id": 76,
+     "name": "テレビゲーム",
+     "display_order": 0
+    },
+    {
+     "id": 7002,
+     "name": "Nintendo Switch",
+     "display_order": 0
+    },
+    {
+     "id": 7007,
+     "name": "周辺機器",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 2,
+    "name": "未使用に近い",
+    "subname": "数回使用し、あまり使用感がない"
+   },
+   "item_brand": {
+    "id": 7572,
+    "name": "Nintendo Switch",
+    "sub_name": "Nintendo Switch"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 39,
+    "name": "高知県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 4,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796118524,
+   "created": 1796113353,
+   "pager_id": 5808806042,
+   "liked": false,
+   "checksum": "6a0c0294eca4722dfecc948a940b9a73",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "純正品 Switchプロコン",
+   "meta_subtitle": "Nintendo Switch・未使用に近い",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

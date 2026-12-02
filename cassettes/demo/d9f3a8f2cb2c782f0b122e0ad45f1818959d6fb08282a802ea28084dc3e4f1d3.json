@@ -1,0 +1,559 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "スイッチ プロコン HAC-013",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 0,
+    "priceMax": 20000,
+    "itemConditionId": [
+     2,
+     3
+    ],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796129256
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "v1:1",
+   "previousPageToken": "",
+   "numFound": "204",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "m21985282891",
+    "sellerId": "894459403",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch Proコントローラー",
+    "price": "3099",
+    "created": "1795838283",
+    "updated": "1796028603",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m21985282891_1.jpg?1795838283"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "15487",
+     "name": "任天堂",
+     "subName": "Nintendo"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m21985282891_1.jpg?1795838283"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m91700202381",
+    "sellerId": "663228716",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch Proコントローラー プロコン ジャンク品",
+    "price": "1777",
+    "created": "1796124485",
+    "updated": "1796124510",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m91700202381_1.jpg?1796124485"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m91700202381_1.jpg?1796124485"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m32590080573",
+    "sellerId": "522476708",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch Proコントローラー 純正",
+    "price": "3000",
+    "created": "1793785936",
+    "updated": "1793785936",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m32590080573_1.jpg?1793785936"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m32590080573_1.jpg?1793785936"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m50490796571",
+    "sellerId": "879380562",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【中古品】Nintendo Switch Proコントローラー 純正　プロコン",
+    "price": "3500",
+    "created": "1795967863",
+    "updated": "1796039923",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m50490796571_1.jpg?1795967863"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7012",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m50490796571_1.jpg?1795967863"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m15347064038",
+    "sellerId": "118986786",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch 純正 Proコントローラー プロコン",
+    "price": "2180",
+    "created": "1794652366",
+    "updated": "1795006487",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m15347064038_1.jpg?1794652366"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m15347064038_1.jpg?1794652366"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m42351282396",
+    "sellerId": "140183258",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ニンテンドースイッチ　プロコン　Switch　プロコン　PROコン 純正品",
+    "price": "5499",
+    "created": "1795826623",
+    "updated": "1796127458",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m42351282396_1.jpg?1795826623"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m42351282396_1.jpg?1795826623"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m18577602085",
+    "sellerId": "876908148",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "任天堂　Nintendo Switch Proコントローラー",
+    "price": "2999",
+    "created": "1789545837",
+    "updated": "1795904822",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m18577602085_1.jpg?1789545837"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m18577602085_1.jpg?1789545837"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m95745064275",
+    "sellerId": "573099643",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【箱のみ】Nintendo Switch Proコントローラー プロコン",
+    "price": "400",
+    "created": "1795241955",
+    "updated": "1795654976",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m95745064275_1.jpg?1795241955"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "2",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m95745064275_1.jpg?1795241955"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m15412929311",
+    "sellerId": "944162966",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "[動作良好]Nintendo Switch Proコントローラー 純正 プロコン",
+    "price": "4000",
+    "created": "1793383988",
+    "updated": "1795351476",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m15412929311_1.jpg?1793383988"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "2",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m15412929311_1.jpg?1793383988"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m16748252442",
+    "sellerId": "189982490",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch Proコントローラー 純正品",
+    "price": "4670",
+    "created": "1793700852",
+    "updated": "1795957562",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m16748252442_1.jpg?1793700852"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "15487",
+     "name": "任天堂",
+     "subName": "Nintendo"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m16748252442_1.jpg?1793700852"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m33016560854",
+    "sellerId": "258693704",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "47 Nintendo Switch 純正プロコン",
+    "price": "3200",
+    "created": "1794914268",
+    "updated": "1795913596",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m33016560854_1.jpg?1794914268"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m33016560854_1.jpg?1794914268"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m14066082135",
+    "sellerId": "804930363",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【美品】Nintendo Switch用 プロコン 社外品 TURBO",
+    "price": "2999",
+    "created": "1795627403",
+    "updated": "1796124747",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m14066082135_1.jpg?1795627403"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "7572",
+     "name": "Nintendo Switch",
+     "subName": "Nintendo Switch"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m14066082135_1.jpg?1795627403"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m13754872706",
+    "sellerId": "382452616",
+    "buyerId": "",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch Proコントローラー 純正　プロコン",
+    "price": "2600",
+    "created": "1794745262",
+    "updated": "1794745262",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m13754872706_1.jpg?1794745262"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "3",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "7009",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m13754872706_1.jpg?1794745262"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

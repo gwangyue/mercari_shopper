@@ -37,7 +37,7 @@
 ## 后果
 - ✅ 改动小：新增 `sources/recording.py`，大约 60 行；`_fetch()` 的 `set` 多传一个 meta 参数；`make_source` 按模式选择存储。MercariSource 的其余代码，以及工具和 Agent，**完全不用改**。
 - ✅ eval 可以复现：`run_evals.py --replay eval_v1`，结果文件里记录 provider 和 cassette 名称（AC-15-5）。
-- ✅ 面试可以离线演示：`--replay demo`。
+- ✅ 面试可以离线演示：`--replay demo`（演示 query 用 E1；P7 用交付配置录了 3 次，回放稳定给出 3 件推荐，见设计 §7.1）。
 - ⚠️ 回放只能覆盖录制时访问过的请求。如果 Agent 在回放时换了一个录制里没有的关键词，就会触发 `CassetteMiss`，工具把它作为 is_error 返回，Agent 只能用已有的候选继续。
   - 应对：录制 eval 数据时，让**多个 provider 各跑一遍 record**，把覆盖面录全。录制文件里的同一个 key 会被覆盖成最新版本，这是可以接受的。
   - 在 eval 报告里统计 `CassetteMiss` 的次数，作为"覆盖不全"的信号。

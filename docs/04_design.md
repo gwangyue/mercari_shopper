@@ -336,6 +336,7 @@ class NoNetworkTransport(httpx.BaseTransport):   # 任何请求都抛 NetworkDis
 - 配置校验在 `Settings.__post_init__` 里做，所以 CLI 用 `dataclasses.replace` 设置时也会校验：`http_mode` 不合法、record/replay 没给 cassette、live 模式给了 cassette、cassette 名不是 `[A-Za-z0-9][A-Za-z0-9_-]{0,63}`（防止路径穿越）都报 `ConfigError`。`Settings.cassette_path = cassette_dir / cassette`。
 - `make_source(settings, *, transport=None)`：`transport` 供测试注入 MockTransport；replay 模式**忽略**它，总是用 `NoNetworkTransport`。
 - `scripts/record_demo.py`：录制 E1 的 3 个子 query 和 2 件商品详情到 `cassettes/demo/`（T2b 录制，脱敏后提交进仓库）。
+  - P7（2026-12-01）：固定关键词命中不了 LLM 自己选的关键词，所以又用交付配置（OpenAI terra + luna）通过 CLI `--record demo` 把 E1 录了 3 次，并入同一份录制（共 29 个文件）。之后 `--replay demo` 连续 6 次都给出 3 件推荐；每次仍有 1–3 个子 query 和若干商品详情未命中（未命中的商品卡片没有卖家评分），这是 ADR-007 说的固有限制。
 
 `make_source(settings)` 按 `http_mode` 组装：
 

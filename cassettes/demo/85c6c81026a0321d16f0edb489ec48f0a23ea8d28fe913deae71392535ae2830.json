@@ -1,0 +1,160 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m15412929311",
+  "body": null,
+  "recorded_at": 1796129272
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m15412929311",
+   "seller": {
+    "id": 944162966,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2023-06-11 21:53:58",
+    "region_code": "",
+    "created": 1686488038,
+    "num_sell_items": 49,
+    "ratings": {
+     "good": 26,
+     "normal": 0,
+     "bad": 8
+    },
+    "num_ratings": 34,
+    "score": 18,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 2.5
+   },
+   "status": "on_sale",
+   "name": "[動作良好]Nintendo Switch Proコントローラー 純正 プロコン",
+   "price": 4000,
+   "description": "ご覧いただきありがとうございます。\n任天堂純正の「Nintendo Switch Proコントローラー」です。\n新しいコントローラーを購入したため、こちらを出品いたします。\n■ 商品状態\n・動作確認済み（すべてのボタンの反応、左右スティックの動作・ドリフト現象がないことを確認しています）\n・簡易クリーニング・除菌済み。\n・【目立つ傷はありませんが、通常使用に伴う使用感あり 】。状態は写真にてご確認ください。\n■ 付属品\n・【コントローラー本体のみ 】\n※写真に写っているものがすべてとなります。\n\n即購入OKです。\nすり替え防止のため、返品はご遠慮いただいております。\n中古品であることをご理解の上、ご検討よろしくお願いいたします。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m15412929311_1.jpg?1793383988",
+    "https://static.mercdn.net/item/detail/orig/photos/m15412929311_2.jpg?1793383988"
+   ],
+   "photo_paths": [
+    "photos/m15412929311_1.jpg",
+    "photos/m15412929311_2.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m15412929311_1.jpg?1793383988"
+   ],
+   "item_category": {
+    "id": 7002,
+    "name": "Nintendo Switch",
+    "display_order": 10,
+    "parent_category_id": 76,
+    "parent_category_name": "テレビゲーム",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ"
+   },
+   "item_category_ntiers": {
+    "id": 7009,
+    "name": "コントローラー",
+    "display_order": 3,
+    "parent_category_id": 7007,
+    "parent_category_name": "周辺機器",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1328,
+     "name": "ゲーム・おもちゃ・グッズ",
+     "display_order": 0
+    },
+    {
+     "id": 76,
+     "name": "テレビゲーム",
+     "display_order": 0
+    },
+    {
+     "id": 7002,
+     "name": "Nintendo Switch",
+     "display_order": 0
+    },
+    {
+     "id": 7007,
+     "name": "周辺機器",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 2,
+    "name": "未使用に近い",
+    "subname": "数回使用し、あまり使用感がない"
+   },
+   "item_brand": {
+    "id": 7572,
+    "name": "Nintendo Switch",
+    "sub_name": "Nintendo Switch"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 99,
+    "name": "未定"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 8,
+   "num_comments": 4,
+   "registered_prices_count": 0,
+   "updated": 1795351476,
+   "created": 1793383988,
+   "pager_id": 5800617947,
+   "liked": false,
+   "checksum": "6a57239914af156082cb67a9129e0e31",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "[動作良好]Nintendo Switch Proコントローラー 純正 プロコン",
+   "meta_subtitle": "Nintendo Switch・未使用に近い",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

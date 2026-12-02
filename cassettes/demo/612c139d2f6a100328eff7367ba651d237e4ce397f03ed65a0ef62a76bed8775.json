@@ -1,0 +1,167 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m90134058001",
+  "body": null,
+  "recorded_at": 1796129272
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m90134058001",
+   "seller": {
+    "id": 414216124,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2017-12-12 18:03:47",
+    "region_code": "",
+    "created": 1513069427,
+    "num_sell_items": 59,
+    "ratings": {
+     "good": 171,
+     "normal": 1,
+     "bad": 3
+    },
+    "num_ratings": 175,
+    "score": 168,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 4.5
+   },
+   "status": "on_sale",
+   "name": "Nintendo Switch Proコントローラー 純正 箱・USBケーブル付",
+   "price": 3499,
+   "description": "任天堂純正 Nintendo Switch Proコントローラーです。\n\n【商品内容】\n・Nintendo Switch Proコントローラー（HAC-013）\n・USB充電ケーブル\n・純正外箱\n\n使用していた中古品となります。\n本体には通常使用に伴う細かなスレや使用感がありますので、状態は掲載写真をご確認ください。\n\n箱にも保管に伴う多少のスレ・傷みがあります。\n\n写真に写っているものが出品物のすべてです。\n\n中古品であることをご理解いただいたうえで、ご購入をお願いいたします。\n\n丁寧に梱包して発送いたします。\n即購入OKです。\n\n#NintendoSwitch\n#ニンテンドースイッチ\n#Proコントローラー\n#プロコン\n#任天堂\n#純正コントローラー\n#Switch",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m90134058001_1.jpg?1795920526",
+    "https://static.mercdn.net/item/detail/orig/photos/m90134058001_2.jpg?1795920526",
+    "https://static.mercdn.net/item/detail/orig/photos/m90134058001_3.jpg?1795920526",
+    "https://static.mercdn.net/item/detail/orig/photos/m90134058001_4.jpg?1795920526"
+   ],
+   "photo_paths": [
+    "photos/m90134058001_1.jpg",
+    "photos/m90134058001_2.jpg",
+    "photos/m90134058001_3.jpg",
+    "photos/m90134058001_4.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m90134058001_1.jpg?1795920526"
+   ],
+   "item_category": {
+    "id": 7002,
+    "name": "Nintendo Switch",
+    "display_order": 10,
+    "parent_category_id": 76,
+    "parent_category_name": "テレビゲーム",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ"
+   },
+   "item_category_ntiers": {
+    "id": 7009,
+    "name": "コントローラー",
+    "display_order": 3,
+    "parent_category_id": 7007,
+    "parent_category_name": "周辺機器",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1328,
+     "name": "ゲーム・おもちゃ・グッズ",
+     "display_order": 0
+    },
+    {
+     "id": 76,
+     "name": "テレビゲーム",
+     "display_order": 0
+    },
+    {
+     "id": 7002,
+     "name": "Nintendo Switch",
+     "display_order": 0
+    },
+    {
+     "id": 7007,
+     "name": "周辺機器",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 99,
+    "name": "未定"
+   },
+   "shipping_duration": {
+    "id": 2,
+    "name": "2~3日で発送",
+    "min_days": 2,
+    "max_days": 3
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 5,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1795920526,
+   "created": 1795920526,
+   "pager_id": 5808227561,
+   "liked": false,
+   "checksum": "987bf148575514d8060a1e820f229725",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "NintendoSwitch",
+    "ニンテンドースイッチ",
+    "Proコントローラー",
+    "プロコン",
+    "任天堂",
+    "純正コントローラー",
+    "Switch"
+   ],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "Nintendo Switch Proコントローラー 純正 箱・USBケーブル付",
+   "meta_subtitle": "目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

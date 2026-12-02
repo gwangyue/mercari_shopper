@@ -1,0 +1,168 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m57397044219",
+  "body": null,
+  "recorded_at": 1796129241
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m57397044219",
+   "seller": {
+    "id": 638959641,
+    "register_sms_confirmation": "yes",
+    "register_sms_confirmation_at": "2025-12-19 18:22:11",
+    "region_code": "",
+    "created": 1542556996,
+    "num_sell_items": 458,
+    "ratings": {
+     "good": 655,
+     "normal": 0,
+     "bad": 7
+    },
+    "num_ratings": 662,
+    "score": 648,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "【美品】Nintendo Switch Proコントローラー 本体",
+   "price": 3966,
+   "description": "長時間プレイに適したグリップ形状と、快適な操作性を実現するワイヤレスコントローラーです。\n\n- ブランド: Nintendo\n- 製品名: Nintendo Switch Proコントローラー\n- 型番: HAC-A-FSSKA(JPN)\n- コントローラー型番: HAC-013\n- バッテリー型番: CTR-003\n- USB充電ケーブル型番: HAC-010\n\n素人保管のため神経質な方はご遠慮ください\n\nご覧いただきありがとうございます。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m57397044219_1.jpg?1790434417",
+    "https://static.mercdn.net/item/detail/orig/photos/m57397044219_2.jpg?1790434417",
+    "https://static.mercdn.net/item/detail/orig/photos/m57397044219_3.jpg?1790434417",
+    "https://static.mercdn.net/item/detail/orig/photos/m57397044219_4.jpg?1790434417",
+    "https://static.mercdn.net/item/detail/orig/photos/m57397044219_5.jpg?1790434417",
+    "https://static.mercdn.net/item/detail/orig/photos/m57397044219_6.jpg?1794046437",
+    "https://static.mercdn.net/item/detail/orig/photos/m57397044219_7.jpg?1794046437",
+    "https://static.mercdn.net/item/detail/orig/photos/m57397044219_8.jpg?1794046437"
+   ],
+   "photo_paths": [
+    "photos/m57397044219_1.jpg",
+    "photos/m57397044219_2.jpg",
+    "photos/m57397044219_3.jpg",
+    "photos/m57397044219_4.jpg",
+    "photos/m57397044219_5.jpg",
+    "photos/m57397044219_6.jpg",
+    "photos/m57397044219_7.jpg",
+    "photos/m57397044219_8.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m57397044219_1.jpg?1790434417"
+   ],
+   "item_category": {
+    "id": 7002,
+    "name": "Nintendo Switch",
+    "display_order": 10,
+    "parent_category_id": 76,
+    "parent_category_name": "テレビゲーム",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ"
+   },
+   "item_category_ntiers": {
+    "id": 7009,
+    "name": "コントローラー",
+    "display_order": 3,
+    "parent_category_id": 7007,
+    "parent_category_name": "周辺機器",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1328,
+     "name": "ゲーム・おもちゃ・グッズ",
+     "display_order": 0
+    },
+    {
+     "id": 76,
+     "name": "テレビゲーム",
+     "display_order": 0
+    },
+    {
+     "id": 7002,
+     "name": "Nintendo Switch",
+     "display_order": 0
+    },
+    {
+     "id": 7007,
+     "name": "周辺機器",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 17,
+    "name": "石川県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 4,
+   "num_comments": 2,
+   "registered_prices_count": 0,
+   "updated": 1795663543,
+   "created": 1790434417,
+   "pager_id": 5791769234,
+   "liked": false,
+   "checksum": "4e7e1d0d2d721b5ef9347e402ae35f91",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "【美品】Nintendo Switch Proコントローラー 本体",
+   "meta_subtitle": "目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

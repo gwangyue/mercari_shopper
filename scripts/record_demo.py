@@ -7,6 +7,9 @@ to cassettes/demo/, so the result can be committed.
 
 Usage:  .venv/bin/python scripts/record_demo.py [cassette_name]
 Replay: .venv/bin/python -m mercari_shopper ... --replay demo   (after T9)
+
+Since P7 the demo cassette is also topped up through the CLI with the delivery
+model (`--record demo`), because the LLM picks its own keywords; see design §7.1.
 """
 
 from __future__ import annotations

@@ -45,7 +45,7 @@ def test_prompts_are_packaged_in_the_wheel(tmp_path, monkeypatch):
     build_meta = pytest.importorskip("setuptools.build_meta")
     project = tmp_path / "project"
     project.mkdir()
-    for name in ("pyproject.toml", "requirements.txt", "CLAUDE.md"):
+    for name in ("pyproject.toml", "requirements.txt", "README.md"):
         shutil.copy(ROOT / name, project / name)
     shutil.copytree(
         ROOT / "src", project / "src", ignore=shutil.ignore_patterns("*.egg-info", "__pycache__")

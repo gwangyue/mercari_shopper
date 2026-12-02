@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "mercari-shopper"
 version = "0.1.0"
 description = "Tool-calling AI shopping agent for Mercari Japan"
-readme = "CLAUDE.md"
+readme = "README.md"
 requires-python = ">=3.10"
 dynamic = ["dependencies"]
 

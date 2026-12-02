@@ -25,15 +25,17 @@
 
 ## 2. 交付物清单（P9 逐项打勾）
 
-- [ ] `README.md`
-  - [ ] Overview：架构和思路
-  - [ ] Setup Instructions：详细的安装步骤
-  - [ ] Usage Instructions：运行示例和交互示例
-  - [ ] Design Choices：**特别是 LLM 的用法和抓取技术**
-  - [ ] Potential Improvements
-- [ ] 源码：注释充分（Well-commented）
-- [ ] `requirements.txt`：只放运行时依赖
-- [ ] 打包成 ZIP
+> P9（2026-12-02）：全部完成。README 另加 Development Process 和依赖表（H5）；ZIP 用 `git archive` 生成，解压后检查过：没有 `.env`、`.venv`、作业 PDF、`coach/`。
+
+- [x] `README.md`
+  - [x] Overview：架构和思路
+  - [x] Setup Instructions：详细的安装步骤
+  - [x] Usage Instructions：运行示例和交互示例
+  - [x] Design Choices：**特别是 LLM 的用法和抓取技术**
+  - [x] Potential Improvements
+- [x] 源码：注释充分（Well-commented）
+- [x] `requirements.txt`：只放运行时依赖
+- [x] 打包成 ZIP
 
 ---
 

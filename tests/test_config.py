@@ -8,11 +8,12 @@ import pytest
 from mercari_shopper.config import ConfigError, Settings
 
 
-def test_defaults_with_anthropic():
-    s = Settings.from_env({"ANTHROPIC_API_KEY": "k"})
-    assert s.llm_provider == "anthropic"
-    assert s.llm_model == "claude-sonnet-5-5"
-    assert s.llm_fast_model == "claude-sonnet-5-5"
+def test_defaults_to_openai_delivery_models():
+    """No LLM_PROVIDER: the verified delivery setup (OpenAI terra + luna), not Claude."""
+    s = Settings.from_env({"OPENAI_API_KEY": "k"})
+    assert s.llm_provider == "openai"
+    assert s.llm_model == "gpt-6.1-terra"
+    assert s.llm_fast_model == "gpt-6-luna"
     assert (s.source, s.ranker, s.judge) == ("mercari", "weighted", "rule")
     assert s.max_turns == 10
     assert s.max_queries == 6
@@ -31,9 +32,26 @@ def test_defaults_with_anthropic():
     assert s.use_cache is True
 
 
+def test_default_provider_needs_the_openai_key():
+    with pytest.raises(ConfigError, match="OPENAI_API_KEY"):
+        Settings.from_env({"ANTHROPIC_API_KEY": "k"})
+
+
+def test_anthropic_still_has_a_default_model_when_chosen():
+    s = Settings.from_env({"LLM_PROVIDER": "anthropic", "ANTHROPIC_API_KEY": "k"})
+    assert s.llm_model == "claude-sonnet-5-5"
+    assert s.llm_fast_model == "claude-sonnet-5-5"
+
+
+def test_explicit_openai_model_without_fast_model_uses_it_for_both():
+    s = Settings.from_env({"OPENAI_API_KEY": "k", "LLM_MODEL": "gpt-x"})
+    assert (s.llm_model, s.llm_fast_model) == ("gpt-x", "gpt-x")
+
+
 def test_explicit_model_and_fast_model():
     s = Settings.from_env(
         {
+            "LLM_PROVIDER": "anthropic",
             "ANTHROPIC_API_KEY": "k",
             "LLM_MODEL": "claude-opus-5-5",
             "LLM_FAST_MODEL": "claude-haiku-5-5",
@@ -48,13 +66,9 @@ def test_provider_is_case_insensitive_and_trimmed():
     assert s.llm_provider == "anthropic"
 
 
-@pytest.mark.parametrize(
-    ("provider", "key_var"),
-    [("openai", "OPENAI_API_KEY"), ("gemini", "GEMINI_API_KEY")],
-)
-def test_openai_and_gemini_require_model(provider, key_var):
+def test_gemini_requires_model():
     with pytest.raises(ConfigError, match="LLM_MODEL"):
-        Settings.from_env({"LLM_PROVIDER": provider, key_var: "k"})
+        Settings.from_env({"LLM_PROVIDER": "gemini", "GEMINI_API_KEY": "k"})
 
 
 @pytest.mark.parametrize(
@@ -84,8 +98,8 @@ def test_missing_key_names_the_variable(provider, key_var):
 
 
 def test_blank_key_counts_as_missing():
-    with pytest.raises(ConfigError, match="ANTHROPIC_API_KEY"):
-        Settings.from_env({"ANTHROPIC_API_KEY": "  "})
+    with pytest.raises(ConfigError, match="OPENAI_API_KEY"):
+        Settings.from_env({"OPENAI_API_KEY": "  "})
 
 
 def test_unknown_provider():
@@ -94,18 +108,18 @@ def test_unknown_provider():
 
 
 def test_settings_is_frozen():
-    s = Settings.from_env({"ANTHROPIC_API_KEY": "k"})
+    s = Settings.from_env({"OPENAI_API_KEY": "k"})
     with pytest.raises(dataclasses.FrozenInstanceError):
         s.max_turns = 99  # type: ignore[misc]
 
 
 def test_api_key_not_in_repr():
-    s = Settings.from_env({"ANTHROPIC_API_KEY": "sk-secret-value"})
+    s = Settings.from_env({"OPENAI_API_KEY": "sk-secret-value"})
     assert "sk-secret-value" not in repr(s)
 
 
 def test_replace_for_overrides():
-    s = Settings.from_env({"ANTHROPIC_API_KEY": "k"})
+    s = Settings.from_env({"OPENAI_API_KEY": "k"})
     s2 = dataclasses.replace(s, use_cache=False)
     assert s2.use_cache is False
     assert s.use_cache is True
@@ -115,7 +129,7 @@ def test_replace_for_overrides():
 
 
 def _base() -> Settings:
-    return Settings.from_env({"ANTHROPIC_API_KEY": "k"})
+    return Settings.from_env({"OPENAI_API_KEY": "k"})
 
 
 def test_http_mode_defaults_to_live():

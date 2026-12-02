@@ -12,8 +12,8 @@ python -m mercari_shopper "子供用の自転車 16インチ 5000円以下"
 
 - Hand-written agent loop and LLM adapters: no LangChain, LangGraph, LlamaIndex, LiteLLM or
   similar libraries.
-- Runs on OpenAI (delivery configuration) or Anthropic Claude, chosen by one environment
-  variable.
+- Runs on OpenAI by default (the verified configuration). Anthropic Claude is selectable with
+  one environment variable but has not been verified.
 - 519 offline tests (fixtures plus a scripted LLM). An eval suite of 9 scenarios has its results
   committed.
 
@@ -111,19 +111,20 @@ python3 -m venv .venv
 cp .env.example .env
 ```
 
-Then edit `.env`. The delivery configuration, verified end to end, is:
+Then edit `.env`. **The default is OpenAI, and only `OPENAI_API_KEY` is required.** This
+is the only setup verified end to end. The model lines are also the built-in defaults:
 
 ```dotenv
-LLM_PROVIDER=openai
-LLM_MODEL=gpt-6.1-terra        # main model: the agent loop
-LLM_FAST_MODEL=gpt-6-luna      # fast model: the one-shot gate classification
-OPENAI_API_KEY=sk-...
+LLM_PROVIDER=openai            # default
+LLM_MODEL=gpt-6.1-terra        # default main model: the agent loop
+LLM_FAST_MODEL=gpt-6-luna      # default fast model: the one-shot gate classification
+OPENAI_API_KEY=sk-...          # the only required value
 ```
 
 | Provider | Status |
 |---|---|
-| `openai` | **Delivery.** The full eval suite ran on it. Requests always send `reasoning_effort="none"`, because Chat Completions rejects function tools while reasoning is on, so pick models that accept `"none"`. |
-| `anthropic` | Used when `LLM_PROVIDER` is unset (`claude-sonnet-5-5` by default). The adapter is unit-tested but has not been run end to end with a real key. |
+| `openai` | **Default and the only verified provider.** The full eval suite ran on it. Requests always send `reasoning_effort="none"`, because Chat Completions rejects function tools while reasoning is on, so pick models that accept `"none"`. |
+| `anthropic` | **Not verified.** Set `LLM_PROVIDER=anthropic` to use it (`claude-sonnet-5-5` unless `LLM_MODEL` is set). The adapter is unit-tested, but I had no Claude API key, so it has never run end to end. |
 | `gemini` | Development only, through Google's OpenAI-compatible endpoint. It is not an allowed delivery provider. |
 
 Check the LLM connection without touching Mercari. This prints no key.
@@ -419,8 +420,8 @@ Every third-party import has a comment that states its purpose; a test enforces 
 
 | Library | Purpose |
 |---|---|
-| `openai` | OpenAI Chat Completions client (delivery provider); also Gemini's OpenAI-compatible endpoint in development |
-| `anthropic` | Anthropic Claude Messages client (default provider when `LLM_PROVIDER` is unset) |
+| `openai` | OpenAI Chat Completions client (default provider); also Gemini's OpenAI-compatible endpoint in development |
+| `anthropic` | Anthropic Claude Messages client (optional provider, `LLM_PROVIDER=anthropic`; not verified end to end) |
 | `httpx` | HTTP client for Mercari's API; `MockTransport` in tests and a no-network transport in replay |
 | `cryptography` | P-256 key pair and ES256 signatures for DPoP proofs |
 | `pydantic` | Data models, tool-argument validation, and the JSON Schemas sent to the LLM |

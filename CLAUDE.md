@@ -10,7 +10,7 @@
 - **每个第三方库在 import 处用注释写明用途**；`requirements.txt` 只放运行时依赖，每行也注明用途。
 - LLM 选择：`LLM_PROVIDER`（anthropic | openai | gemini）+ `LLM_MODEL` + 可选的 `LLM_FAST_MODEL`。
   - 交付使用 openai：`LLM_MODEL=gpt-6.1-terra`、`LLM_FAST_MODEL=gpt-6-luna`（Claude API 没开通，ADR-005 修订）。OpenAI 请求固定带 `reasoning_effort="none"`：Chat Completions 不允许推理和函数工具同时用。
-  - 代码里未设置 `LLM_PROVIDER` 时仍默认 anthropic / `claude-sonnet-5-5`。
+  - **默认就是 openai**（未设置 `LLM_PROVIDER` 时用 openai / `gpt-6.1-terra` + `gpt-6-luna`，只需要 `OPENAI_API_KEY`）。anthropic 要显式设置，没有真实 key 验证过。
   - gemini 只用于开发，走 Google 的 OpenAI 兼容接口。
   - agent loop 只依赖内部的 LLM 接口，**不能直接 import 任何 provider 的 SDK**。
 - 推荐 0–3 件，`item_id` 必须来自本次搜到的候选集（由代码校验）。

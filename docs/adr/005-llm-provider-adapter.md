@@ -36,7 +36,7 @@
   - `arguments` 一个是对象，一个是 JSON 字符串；
   - `is_error` 字段只有 Anthropic 有；
   - 强制调用某个工具的写法不同。
-- ⚠️ **Gemini 不在作业允许的范围内，只用于开发。** 交付前必须用 Claude 跑完整套 eval 并存档（AC-14-3、NFR-10）。README 写明默认 provider 是 anthropic。
+- ⚠️ **Gemini 不在作业允许的范围内，只用于开发。** 交付前必须用 Claude 跑完整套 eval 并存档（AC-14-3、NFR-10）。README 写明默认 provider 是 anthropic。（两处都已被下面的修订取代：交付和默认都是 openai。）
 - ⚠️ OpenAI 兼容接口在细节上可能和 OpenAI 本身有差异，比如并行工具调用、`tool_choice` 的支持程度。T4 做冒烟测试时要验证这些差异，发现问题就记进本 ADR。
 
 ## T4 冒烟记录（2026-12-01）
@@ -67,3 +67,12 @@
   - 交付配置：`LLM_MODEL=gpt-6.1-terra`（$1/$5 每 1M tokens）、`LLM_FAST_MODEL=gpt-6-luna`（$0.10/$0.50）。按 T10 的用量估算，8 个用例一轮约 $0.3。
 - 冒烟（关掉推理后）：terra 和 luna 都 `SMOKE OK`，并行 2 个工具调用、工具结果回传、错误结果、强制 `tool_choice` 都正常。
 - ⚠️ AC-14-3 改为：交付前用 **OpenAI** 跑完整套 eval 并存档。
+
+## 修订：代码默认值也改成 OpenAI（2026-12-02，P10 之后）
+- 背景：上一次修订只改了交付配置（`.env.example`），代码在不设 `LLM_PROVIDER` 时仍默认 anthropic。可是 Claude 从来没用真实 key 验证过，把它当默认值等于让没配全的人直接走一条没测过的路。
+- 决定（用户裁决）：
+  - `config.py`：`DEFAULT_PROVIDER = "openai"`；`DEFAULT_MODELS` 给出每个 provider 的默认（主模型，快速模型）：openai → (`gpt-6.1-terra`, `gpt-6-luna`)，anthropic → (`claude-sonnet-5-5`, 同上)；gemini 仍然必须填 `LLM_MODEL`。
+  - 只设了 `LLM_MODEL`、没设 `LLM_FAST_MODEL` 时，两者相同（和以前一样）；都不设时用该 provider 的默认快速模型。
+  - 所以最少只需要 `OPENAI_API_KEY` 一项配置。
+  - `.env.example`、README 把"默认 = OpenAI，唯一验证过"放在最显眼的位置；anthropic 标为"未验证"，需要显式设置 `LLM_PROVIDER=anthropic`。
+- 第 39 行"README 写明默认 provider 是 anthropic"作废。

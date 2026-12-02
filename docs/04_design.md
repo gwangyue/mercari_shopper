@@ -135,7 +135,7 @@ requirements.txt         # 运行时依赖，每行注明用途
 
 | 库 | 用途 |
 |---|---|
-| `anthropic` | Claude API（代码默认；交付改用 openai，见 ADR-005 修订） |
+| `anthropic` | Claude API（可选，需显式设置；没有真实 key 验证过，见 ADR-005 修订） |
 | `openai` | OpenAI API；也用来调 Gemini 的 OpenAI 兼容接口（只用于开发） |
 | `httpx` | 调用 Mercari 内部 API；测试时用自带的 `MockTransport` |
 | `cryptography` | 生成 DPoP 用的 P-256 密钥和 ES256 签名 |
@@ -151,9 +151,9 @@ requirements.txt         # 运行时依赖，每行注明用途
 
 | 字段 | 环境变量 | 默认值 | 来源 |
 |---|---|---|---|
-| `llm_provider` | `LLM_PROVIDER` | `anthropic` | FR-14 |
-| `llm_model` | `LLM_MODEL` | anthropic → `claude-sonnet-5-5`；openai、gemini → 必填（不猜模型 ID） | FR-14 |
-| `llm_fast_model` | `LLM_FAST_MODEL` | 和 `llm_model` 相同 | SPEC §5 |
+| `llm_provider` | `LLM_PROVIDER` | `openai`（交付配置，唯一实际验证过的；修订前是 `anthropic`） | FR-14 |
+| `llm_model` | `LLM_MODEL` | openai → `gpt-6.1-terra`；anthropic → `claude-sonnet-5-5`；gemini → 必填（不猜模型 ID） | FR-14 |
+| `llm_fast_model` | `LLM_FAST_MODEL` | 用默认模型时取该 provider 的默认快速模型（openai → `gpt-6-luna`）；显式设了 `LLM_MODEL` 时和它相同 | SPEC §5 |
 | `api_key` | `ANTHROPIC_API_KEY` / `OPENAI_API_KEY` / `GEMINI_API_KEY`（按 provider 取一个） | 必填；`repr=False`，不会出现在日志或轨迹里 | NFR-02 |
 | `use_cache` | — | `True`；CLI 的 `--no-cache` 用 `dataclasses.replace` 关掉 | NFR-08 |
 | `source` / `ranker` / `judge` | — | `mercari` / `weighted` / `rule` | AC-08-2 |
@@ -171,7 +171,7 @@ requirements.txt         # 运行时依赖，每行注明用途
 | `risk_words` | — | ジャンク、部品取り、動作未確認、訳あり | FR-08 |
 | `runs_dir` | — | `runs/` | NFR-04 |
 
-如果对应 provider 的 key 缺失，或者 openai、gemini 没有配 `LLM_MODEL`，在启动时就报一条可读的错误（`ConfigError`）。`from_env(env)` 只读传入的 mapping（默认 `os.environ`），把 `.env` 加载进环境变量是 CLI 的事。
+如果对应 provider 的 key 缺失，或者 gemini 没有配 `LLM_MODEL`，在启动时就报一条可读的错误（`ConfigError`）。`from_env(env)` 只读传入的 mapping（默认 `os.environ`），把 `.env` 加载进环境变量是 CLI 的事。
 
 ---
 

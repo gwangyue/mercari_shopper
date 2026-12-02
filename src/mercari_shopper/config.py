@@ -14,7 +14,14 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 PROVIDERS = ("anthropic", "openai", "gemini")
-DEFAULT_ANTHROPIC_MODEL = "claude-sonnet-5-5"
+# Default = the delivery setup, verified end to end with the eval suite (ADR-005
+# revision). Anthropic is supported and unit-tested but was never run with a real key.
+DEFAULT_PROVIDER = "openai"
+# (main model, fast model) used when LLM_MODEL is empty; gemini has no default.
+DEFAULT_MODELS = {
+    "openai": ("gpt-6.1-terra", "gpt-6-luna"),
+    "anthropic": ("claude-sonnet-5-5", "claude-sonnet-5-5"),
+}
 API_KEY_VARS = {
     "anthropic": "ANTHROPIC_API_KEY",
     "openai": "OPENAI_API_KEY",
@@ -98,21 +105,23 @@ class Settings:
         """Build settings from environment variables; raise ConfigError on problems."""
         env = os.environ if env is None else env
 
-        provider = (env.get("LLM_PROVIDER") or "anthropic").strip().lower()
+        provider = (env.get("LLM_PROVIDER") or DEFAULT_PROVIDER).strip().lower()
         if provider not in PROVIDERS:
             raise ConfigError(
                 f"LLM_PROVIDER={provider!r} is not supported; use one of: {', '.join(PROVIDERS)}."
             )
 
         model = (env.get("LLM_MODEL") or "").strip()
+        default_fast = model
         if not model:
-            if provider != "anthropic":
+            if provider not in DEFAULT_MODELS:
                 raise ConfigError(
                     f"LLM_MODEL is required when LLM_PROVIDER={provider} "
                     "(no default model ID is guessed for this provider)."
                 )
-            model = DEFAULT_ANTHROPIC_MODEL
-        fast_model = (env.get("LLM_FAST_MODEL") or "").strip() or model
+            model, default_fast = DEFAULT_MODELS[provider]
+        # An explicit LLM_MODEL without LLM_FAST_MODEL uses the same model for both.
+        fast_model = (env.get("LLM_FAST_MODEL") or "").strip() or default_fast
 
         key_var = API_KEY_VARS[provider]
         api_key = (env.get(key_var) or "").strip()

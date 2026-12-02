@@ -242,7 +242,7 @@
 ## 5. 设计限制（不修，README 里要说明）
 
 1. **replay 会有 cassette 未命中**：LLM 每次选的关键词不同，录制不可能覆盖所有组合；replay 只用于冒烟和演示，公平对比要看 live 录制那次的结果（ADR-007）。
-2. **代码默认 provider 是 anthropic**（未设置 `LLM_PROVIDER` 时），交付配置是 openai；Anthropic adapter 有单元测试，但没有用真实 key 跑过。
+2. **Anthropic 没有验证过**：Anthropic adapter 有单元测试，但没有用真实 key 跑过。（审查时代码默认 provider 还是 anthropic；之后已改成默认 openai，见 ADR-005 修订。）
 3. **防注入是缓解措施，不是保证**（ADR-003）：`title_gloss` 需要解释原标题，模型仍可能部分复述注入文字；最坏结果是推荐变差，不会越权。
 4. **描述截断到 300 字符**，后半段的瑕疵说明可能丢失。
 5. **`RuleJudge` 只看数量和价格**，配件也算合格；"是不是用户要的商品"交给 LLM 读标题判断（ADR-006）。

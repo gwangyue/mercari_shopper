@@ -15,7 +15,7 @@ from mercari_shopper.agent.gate import CLASSIFY_TOOL
 from mercari_shopper.llm.base import LLMError
 from mercari_shopper.ui.cli import build_parser, build_settings, main
 
-ENV = {"ANTHROPIC_API_KEY": "sk-test-cli-key"}
+ENV = {"OPENAI_API_KEY": "sk-test-cli-key"}
 QUERY = "想买二手的 Switch Pro 手柄，2 万日元以内，成色好一点"
 ITEMS = [
     make_item(f"m{i}", price=3000 + 100 * i, thumbnail_url=f"https://static.mercdn.net/m{i}.jpg")
@@ -122,7 +122,7 @@ def test_build_settings_applies_flags():
 def test_missing_key_exits_2_with_readable_message():
     out = io.StringIO()
     code = main(["q"], env={}, console=Console(file=out, color_system=None))
-    assert code == 2 and "ANTHROPIC_API_KEY" in out.getvalue()
+    assert code == 2 and "OPENAI_API_KEY" in out.getvalue()
     assert not Path("runs").exists()
 
 

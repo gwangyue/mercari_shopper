@@ -186,3 +186,61 @@ def test_detail_requalifies_item():
     )
     _, data = run(ctx, "get_item_details", item_id="m1")
     assert data["qualified"] is False and data["risk_flags"] == ["ジャンク"]
+
+
+class SlowSource(FakeSource):
+    """get_detail blocks until released, so two calls overlap."""
+
+    def __init__(self, *args, **kwargs):
+        import threading
+
+        super().__init__(*args, **kwargs)
+        self.started = threading.Event()
+        self.release = threading.Event()
+
+    def get_detail(self, item_id):
+        self.started.set()
+        assert self.release.wait(5), "test timed out"
+        return super().get_detail(item_id)
+
+
+def _parallel_details(ctx, source, item_id="m1"):
+    import threading
+
+    results = {}
+
+    def call(name):
+        results[name] = run(ctx, "get_item_details", item_id=item_id)
+
+    first = threading.Thread(target=call, args=("first",))
+    first.start()
+    assert source.started.wait(5)
+    second = threading.Thread(target=call, args=("second",))
+    second.start()
+    second.join(0.2)  # the second call must wait for the first, not fetch again
+    source.release.set()
+    first.join(5)
+    second.join(5)
+    return results
+
+
+def test_parallel_details_of_one_item_fetch_once_and_use_one_budget_unit():
+    # P8 L2: two get_item_details for the same id in one turn used to reserve the
+    # budget twice and request twice.
+    source = SlowSource(details={"m1": detailed("m1")})
+    ctx, _ = seeded([make_item("m1")], details={"m1": detailed("m1")})
+    ctx.source = source
+    results = _parallel_details(ctx, source)
+    assert all(not r[0].is_error for r in results.values())
+    assert results["second"][1]["seller_rating"] == 0.98
+    assert source.detail_calls == ["m1"] and ctx.state.details_used == 1
+
+
+def test_waiting_detail_call_reports_the_first_calls_failure():
+    source = SlowSource(details={"m1": SourceError("HTTP 500")})
+    ctx, _ = seeded([make_item("m1")])
+    ctx.source = source
+    results = _parallel_details(ctx, source)
+    assert results["first"][0].is_error and results["second"][0].is_error
+    assert "m1" in results["second"][0].content
+    assert source.detail_calls == ["m1"] and ctx.state.details_used == 1

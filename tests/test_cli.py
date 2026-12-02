@@ -268,3 +268,16 @@ def test_repl_survives_an_error_and_ends_on_eof():
         console=Console(file=out, color_system=None),
     )
     assert code == 0 and "boom" in out.getvalue()
+
+
+def test_repl_follow_up_context_does_not_nest():
+    # P8 L4: the context used to be the previous composed query, so the third message
+    # carried "Earlier request: Earlier request: ..." and grew every turn.
+    script = [SHOPPING, *agent_script()] * 3
+    code, _, llm, _ = run([], script, inputs=[QUERY, "便宜一点的", "要黑色的", "exit"])
+    assert code == 0
+    third = llm.calls[6].messages[0].text  # third gate call
+    assert third.count("Earlier request") == 1
+    assert "要黑色的" in third and "便宜一点的" in third  # last message is kept
+    assert "Switch Pro 手柄" in third and "20000" in third  # the merged request is kept
+    assert QUERY not in third  # older raw text is summarised, not repeated

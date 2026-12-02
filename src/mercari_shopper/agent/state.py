@@ -112,6 +112,9 @@ class RunState:
     queries_used: int = 0
     details_used: int = 0
     detailed: set[str] = field(default_factory=set)  # ids whose details were fetched
+    # ids whose detail request is in flight; a parallel call for the same id waits on
+    # the event instead of spending budget on a second request (P8 L2)
+    fetching: dict[str, threading.Event] = field(default_factory=dict)
     final: FinalAnswer | None = None
     # LLM usage of the agent loop (NFR-06)
     llm_calls: int = 0

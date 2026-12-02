@@ -11,11 +11,11 @@
 |---|---|---|---|
 | 必须修复 | 1 | 1 | 0 |
 | 建议修复 | 8 | 8 | 0 |
-| 低 | 7 | 3 | 4 |
+| 低 | 7 | 5 | 2 |
 | 设计限制（不修，写进 README） | 9 | — | — |
 
 - 硬约束 H1–H7 全部满足（H1 已在 Python 3.10.20 上跑完整测试，见 L5）；H8（README、ZIP）属于 P9，尚未完成。
-- 测试：496 → **515 个，全部通过**（3 个 `live` 未运行），Python 3.13 和 3.10.20 都通过；`ruff check` 和 `ruff format` 干净。
+- 测试：496 → **518 个，全部通过**（3 个 `live` 未运行），Python 3.13 和 3.10.20 都通过；`ruff check` 和 `ruff format` 干净。
 - 新增 eval 用例 E9（首轮必然不足），录制一次通过，补上 AC-04-2 的 eval 证据（L6）。
 - 修复后 CLI 启动 import 从约 0.95 秒降到约 0.17 秒（NFR-05）。
 - 改了代码但**没有改 prompt**：prompt 指纹仍是 `53d875a32710`，与 `evals/runs/openai-20261201-212718.json` 一致，P7 的 eval 结论对现在的 prompt 依然有效。改动的代码只在工具结果的并发处理、终端输出、OpenAI 空回合和录制脱敏上，不影响模型看到的正常内容。
@@ -89,19 +89,21 @@
 - §16.4：replay 平均耗时写"约 16 秒"，结果文件里是 18.2 秒 → 改成 18.2。
 - §7.1、§8、§9.4.1、§14、ADR-007、`docs/03_recon.md`：补上 S1、S2、S3、S4、S5、S6 的变化。
 
-#### L2 同一轮对同一件商品并行调两次 `get_item_details` 会扣两次预算（未修复）
+#### L2 同一轮对同一件商品并行调两次 `get_item_details` 会扣两次预算（已修复）
 - 位置：`src/mercari_shopper/tools/detail.py:54`。
 - 场景：两次调用都在锁内检查"未拉过"后预留预算，然后各自请求；6 件的详情预算白白少 1 件。S3 修复后不再报错，只是浪费。
 - 建议：在 `RunState` 里记"正在拉取"的 id，第二个调用等第一个完成后免费返回。少见，改动涉及等待逻辑，留给以后。
+- 修复（按你的要求）：`RunState.fetching` 记录正在拉取的 id 和一个 `threading.Event`。检查、预留预算、登记"正在拉取"在**同一次加锁**里完成；第二个调用等第一个结束，成功就免费返回同一份结果，失败就返回可读的 is_error，不再发请求、不再扣预算。测试：`test_tools_rank_detail.py` 的 `test_parallel_details_of_one_item_fetch_once_and_use_one_budget_unit`、`test_waiting_detail_call_reports_the_first_calls_failure`。
 
 #### L3 详情 URL 里的 item_id 没有 URL 编码（未修复）
 - 位置：`src/mercari_shopper/sources/mercari.py:95`。
 - 现状：id 一定来自候选池（`detail.py` 先校验），而候选池的 id 来自 Mercari 的搜索结果，且必须以 `m` 开头，所以 LLM 无法注入任意参数。改成 `params=` 会改变 cache key，导致已有录制全部失效，收益不值得。
 
-#### L4 REPL 追问的上下文会逐轮嵌套变长（未修复）
+#### L4 REPL 追问的上下文会逐轮嵌套变长（已修复）
 - 位置：`src/mercari_shopper/ui/cli.py:222`。
 - 场景：第 3 条消息起，`previous` 是上一轮已经拼好的"Earlier request … New message …"，于是出现嵌套的"Earlier request: Earlier request: …"，每轮多几十个 token。功能正确（Gate 需要完整上下文来合并"再便宜点""要黑色"这类细化），只是长会话下 Gate 的输入会持续变长。
 - 建议：以后可以只保留最近 N 轮，或把 Gate 解析出的结构化需求作为上下文。
+- 修复（按你的要求）：`ui/cli.py: follow_up_context()` 用 Gate **解析出的结构化需求**（商品、预算、成色、其他约束，已经合并了之前的细化）加上用户的**上一条原话**作为上下文；不是购物请求或运行失败时只用上一条原话。长度不再随轮数增长。`gate.md` 没改，prompt 指纹不变。测试：`test_cli.py::test_repl_follow_up_context_does_not_nest`。
 
 #### L5 没有在真实的 Python 3.10 解释器上跑过（已解决）
 - 现状：本机没有 3.10（只有 3.12–3.15）。静态证据：ruff `target-version = "py310"`（含 `UP` 规则）通过；所有 `.py` 用 `ast.parse(feature_version=(3, 10))` 解析通过；没有用 `tomllib`、`ExceptionGroup`、`Self`、`TaskGroup` 等（`zip(strict=True)` 是 3.10 就有的）。
@@ -215,7 +217,7 @@
 | NFR-06 成本 | ✅ | 描述 ≤ 300、每 query ≤ 20 件（`test_tools_search.py::test_results_capped_per_query`）；轨迹和报告里有 token |
 | NFR-07 配置 | ✅ | `test_config.py`；`Settings` 是 frozen dataclass，参数传入 |
 | NFR-08 缓存 | ✅ | `test_cache.py`、`test_mercari_source.py` |
-| NFR-09 可测试性 | ✅ | `pytest -q` 离线 515 个通过；现在由 `tests/conftest.py` 强制（S8） |
+| NFR-09 可测试性 | ✅ | `pytest -q` 离线 518 个通过；现在由 `tests/conftest.py` 强制（S8） |
 | NFR-10 交付验证 | ✅（按修订） | M1 |
 
 ### 4.3 硬约束 H1–H8

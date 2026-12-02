@@ -506,7 +506,7 @@ class ToolContext:                         # 每次运行一个，工具通过�
   - `overlap_ratio` 保留两位小数。
 - `rank_candidates`：`top_n` 默认 10，再受 `settings.rank_top_n` 限制；返回里带 `rank`、`seller_rating`、`score`、`breakdown` 和补全后的 `priorities`；没有合格商品时返回空列表和 `note`（提示重搜或用 `include_unqualified`）；候选池为空时 is_error。
 - `get_item_details`：
-  - 同一件商品**第二次查询免费**，直接返回已有结果（`RunState.detailed` 记录已拉过详情的 id）；
+  - 同一件商品**第二次查询免费**，直接返回已有结果（`RunState.detailed` 记录已拉过详情的 id）；同一轮里并行查同一件时，第二个调用等第一个完成后复用结果，不重复请求、不重复扣预算（`RunState.fetching`，P8 L2）；
   - Shops 商品在**发请求前**就拒绝，不占预算；
   - 预算在请求前预留，`SourceError` 也算一次；`DetailUnavailable` 转成可读的 is_error；
   - 返回在商品视图基础上加 `status`、`description`（净化并截断到 `desc_max_chars`）、`seller_rating`、`seller_review_count`、`details_left`。
@@ -666,7 +666,7 @@ class EventSink(Protocol):
 - **退出码**：0 成功；1 运行时失败（如 `LLMError`）；2 配置或参数错误（缺 key、cassette 名不合法、`--record` 和 `--replay` 同时给出）。启动检查在创建任何组件之前进行，失败时不会生成轨迹文件。
 - **组装**：`build_settings(args, env)` = `Settings.from_env` + CLI 覆盖（`--no-cache`、`--record`、`--replay`）。LLM、数据源和 `ToolExecutor` 每个进程创建一次；每次运行新建 `RunState`、`TraceWriter`（`runs/<时间>-<id>.jsonl`，传入 key 做脱敏）和 `ProgressPrinter`，用 `MultiSink` 合在一起。Gate 用 `llm_fast_model`，Agent 用 `llm_model`。
 - **交互**：默认可以澄清；澄清问题由 CLI 打印到控制台，再读一行回答；读到 EOF 视为没有回答。`--no-interactive` 时从不读输入。
-- **REPL 追问**：从第二个问题起，发给 Gate 的是"Earlier request (may be unrelated): 上一次的需求 / New message: 这次的话"，由 Gate 判断是不是对上一次的细化（如"便宜一点的"）。输入 `exit`、`quit`、`:q` 或 EOF 退出；单次运行出错不会结束 REPL。
+- **REPL 追问**：从第二个问题起，发给 Gate 的是"Earlier request (may be unrelated): 上一次的需求 / New message: 这次的话"。"上一次的需求"是 Gate 解析出的结构化需求（JSON）加上用户上一条原话（`follow_up_context()`），长度不随轮数增长（P8 L4），由 Gate 判断是不是对上一次的细化（如"便宜一点的"）。输入 `exit`、`quit`、`:q` 或 EOF 退出；单次运行出错不会结束 REPL。
 - `--html` 把报告写到 `runs/<同名>.html` 并打印路径；`--verbose` 结束时打印轨迹文件路径。
 - 测试注入点：`main(argv, *, env, llm, source, input_fn, console)`，离线端到端测试用 `ScriptedLLM` + `FakeSource` 走完整的组装路径。
 - T10 把一次运行的主流程抽成 `execute(query, *, settings, llm, source, executor, sink, interactive, ask, lang) -> Outcome(gate, final, state, duration_ms)`（发出 `RunStarted` … `FinalReady`），CLI 和 eval 都调用它，保证 eval 测的就是用户实际跑的流程。

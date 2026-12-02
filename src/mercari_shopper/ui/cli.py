@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import dataclasses
+import json
 import os
 import sys
 import time
@@ -160,8 +161,8 @@ class App:
         except (EOFError, StopIteration):
             return ""
 
-    def run_once(self, query: str) -> tuple[int, str]:
-        """One full run; returns (exit code, the query as the gate understood it)."""
+    def run_once(self, query: str) -> tuple[int, GateResult | None]:
+        """One full run; returns (exit code, the gate result, None if the run failed)."""
         settings, args = self.settings, self.args
         trace = TraceWriter.for_run(settings.runs_dir, secrets=[settings.api_key])
         printer = ProgressPrinter(
@@ -183,7 +184,7 @@ class App:
             gate = outcome.gate
             if outcome.final is None or outcome.state is None:
                 self.console.print(terminal_safe(gate.reply or ""), markup=False, highlight=False)
-                return EXIT_OK, gate.query
+                return EXIT_OK, gate
             final, state = outcome.final, outcome.state
             print_answer(self.console, final, state.pool.items, state.pool.quals, gate.output_lang)
             if args.html:
@@ -198,10 +199,10 @@ class App:
                 self.console.print(f"HTML: {path}", markup=False, highlight=False)
             if args.verbose:
                 self.console.print(f"trace: {trace.path}", markup=False, highlight=False)
-            return EXIT_OK, gate.query
+            return EXIT_OK, gate
         except LLMError as exc:
             sink.emit(RunError(str(exc)))
-            return EXIT_ERROR, query
+            return EXIT_ERROR, None
         finally:
             trace.close()
 
@@ -220,7 +221,29 @@ class App:
             if previous:
                 # Follow-ups such as "cheaper" refine the last request; the gate decides.
                 query = f"Earlier request (may be unrelated): {previous}\nNew message: {line}"
-            _, previous = self.run_once(query)
+            _, gate = self.run_once(query)
+            previous = follow_up_context(gate, line)
+
+
+def follow_up_context(gate: GateResult | None, line: str) -> str:
+    """What the next REPL message is compared with: the request the gate parsed (which
+    already merges earlier refinements) plus the user's last message.
+
+    Bounded size: using the previous composed query instead nested "Earlier request"
+    blocks and grew with every turn (P8 L4).
+    """
+    req = gate.request if gate is not None else None
+    if req is None or req.intent != "shopping" or not (req.product or "").strip():
+        return line
+    fields = {
+        "product": req.product,
+        "budget_min_jpy": req.budget_min,
+        "budget_max_jpy": req.budget_max,
+        "condition_ids": req.condition_ids,
+        "other_constraints": req.other_constraints,
+    }
+    parsed = json.dumps({k: v for k, v in fields.items() if v}, ensure_ascii=False)
+    return f"{parsed} (last message: {line})"
 
 
 def main(

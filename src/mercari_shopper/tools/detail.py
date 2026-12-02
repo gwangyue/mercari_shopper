@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import threading
 from typing import Any
 
 from pydantic import BaseModel, Field  # argument model
@@ -37,22 +38,50 @@ class GetItemDetailsTool:
         }
 
     def run(self, args: DetailArgs, ctx: ToolContext) -> dict[str, Any]:
-        state, limit = ctx.state, ctx.settings.max_details
+        state = ctx.state
         item_id = args.item_id.strip()
-        with state.lock:
-            if item_id not in state.pool:
-                raise ToolError(f"unknown item_id '{item_id}'; use ids returned by search_items")
-            if item_id in state.detailed:
-                return self._view(item_id, ctx)  # already fetched: free
-            if state.pool.get(item_id).is_shop:
-                raise ToolError(
-                    f"details unavailable for Mercari Shops item '{item_id}'; "
-                    "judge it from the search data"
-                )
-            if state.details_used >= limit:
-                raise ToolError(f"detail budget used up ({state.details_used}/{limit})")
-            state.details_used += 1  # reserved before the request; errors still count
+        with state.lock:  # one locked step: check, wait-or-reserve
+            pending = state.fetching.get(item_id)
+            if pending is None:
+                view = self._check_or_reserve(item_id, ctx)
+                if view is not None:
+                    return view
+                done = state.fetching[item_id] = threading.Event()
 
+        if pending is not None:  # a parallel call is fetching this item: wait, then reuse
+            pending.wait()
+            with state.lock:
+                if item_id in state.detailed:
+                    return self._view(item_id, ctx)  # free, like a repeat
+            raise ToolError(f"details for '{item_id}' could not be fetched (see the other call)")
+
+        try:
+            return self._fetch(item_id, ctx)
+        finally:
+            with state.lock:
+                state.fetching.pop(item_id, None)
+            done.set()
+
+    def _check_or_reserve(self, item_id: str, ctx: ToolContext) -> dict[str, Any] | None:
+        """Called under the lock: the view if already fetched (free), a ToolError, or
+        None after reserving one unit of the detail budget."""
+        state, limit = ctx.state, ctx.settings.max_details
+        if item_id not in state.pool:
+            raise ToolError(f"unknown item_id '{item_id}'; use ids returned by search_items")
+        if item_id in state.detailed:
+            return self._view(item_id, ctx)
+        if state.pool.get(item_id).is_shop:
+            raise ToolError(
+                f"details unavailable for Mercari Shops item '{item_id}'; "
+                "judge it from the search data"
+            )
+        if state.details_used >= limit:
+            raise ToolError(f"detail budget used up ({state.details_used}/{limit})")
+        state.details_used += 1  # reserved before the request; errors still count
+        return None
+
+    def _fetch(self, item_id: str, ctx: ToolContext) -> dict[str, Any]:
+        state = ctx.state
         try:
             detailed = ctx.source.get_detail(item_id)
         except DetailUnavailable as exc:

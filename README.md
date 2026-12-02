@@ -14,7 +14,7 @@ python -m mercari_shopper "子供用の自転車 16インチ 5000円以下"
   similar libraries.
 - Runs on OpenAI by default (the verified configuration). Anthropic Claude is selectable with
   one environment variable but has not been verified.
-- 519 offline tests (fixtures plus a scripted LLM). An eval suite of 9 scenarios has its results
+- 521 offline tests (fixtures plus a scripted LLM). An eval suite of 9 scenarios has its results
   committed.
 
 Contents: [Overview](#1-overview) · [Setup](#2-setup-instructions) ·
@@ -530,7 +530,7 @@ src/mercari_shopper/
   llm/                 base.py (internal types), openai_llm.py, anthropic_llm.py
   events.py            typed events and the JSONL trace writer
   ui/progress.py, ui/render.py
-tests/                 519 offline tests; fakes.py has ScriptedLLM and FakeSource
+tests/                 521 offline tests; fakes.py has ScriptedLLM and FakeSource
 evals/                 cases.json, run_evals.py, compare.py, runs/ (committed results)
 cassettes/             scrubbed Mercari recordings: demo, eval_v1
 docs/testing.md        how to test, record, replay and compare (English)

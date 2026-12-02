@@ -27,3 +27,6 @@ coach/
 
 # Assignment PDF: the company's document, kept locally for reference only
 docs/00_assignment.pdf
+
+# Local scratch (e.g. an unpacked delivery ZIP for inspection)
+/tmp/

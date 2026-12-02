@@ -170,3 +170,23 @@ def test_results_capped_per_query(n):
     source = FakeSource({"k": [make_item(f"m{i}") for i in range(n)]})
     _, data = search(make_ctx(source, max_results_per_query=20), "k")
     assert data["per_query"][0]["returned"] == 20 and len(data["items"]) == 20
+
+
+def test_judge_and_item_views_run_under_the_state_lock():
+    # P8: two search_items calls in one turn run in parallel; the judge iterates the
+    # pool, so it must not run while the other thread adds items.
+    seen = []
+
+    class LockCheckingJudge:
+        def __init__(self, inner, lock):
+            self.inner, self.lock = inner, lock
+
+        def judge(self, pool, last, request):
+            seen.append(self.lock.locked())
+            return self.inner.judge(pool, last, request)
+
+    ctx = make_ctx(FakeSource({"a": items("m1", "m2")}))
+    ctx.judge = LockCheckingJudge(ctx.judge, ctx.state.lock)
+    result, _ = search(ctx, "a")
+    assert not result.is_error
+    assert seen == [True]

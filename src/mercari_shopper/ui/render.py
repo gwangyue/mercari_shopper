@@ -1,13 +1,14 @@
 """Recommendation cards for the terminal and a standalone HTML report (design §14, FR-11/12).
 
 Listing titles are untrusted: in the terminal they are appended as plain rich
-Text (never parsed as markup); in HTML everything is escaped and only https://
-URLs are used in href/src.
+Text (never parsed as markup) with control characters removed (`terminal_safe`);
+in HTML everything is escaped and only https:// URLs are used in href/src.
 """
 
 from __future__ import annotations
 
 import html
+import unicodedata
 from collections.abc import Mapping
 from pathlib import Path
 
@@ -76,6 +77,16 @@ LABELS = {
 }
 
 
+def terminal_safe(text: str) -> str:
+    """Drop control and format characters (Unicode category C*) except newlines.
+
+    rich removes BEL, BS and CR but passes ESC through, so seller or LLM text could
+    otherwise send escape sequences (window title, OSC 52 clipboard writes, fake
+    hyperlinks, screen clears) to the user's terminal.
+    """
+    return "".join(ch for ch in text if ch == "\n" or not unicodedata.category(ch).startswith("C"))
+
+
 def _labels(lang: str) -> dict[str, str]:
     return LABELS.get(lang, LABELS["en"])
 
@@ -112,22 +123,23 @@ def _card(
     labels = _labels(lang)
     body = Text()
     if item is None:  # should not happen: submit validates ids against the pool
-        body.append(rec.item_id, style="bold")
+        body.append(terminal_safe(rec.item_id), style="bold")
         return Panel(body, title=Text(f"#{n}"), title_align="left")
 
-    body.append(item.name, style="bold")
+    safe = terminal_safe
+    body.append(safe(item.name), style="bold")
     body.append("\n")
-    body.append(rec.title_gloss, style="italic")
+    body.append(safe(rec.title_gloss), style="italic")
     body.append(f"\n{labels['price']}  ")
     body.append(f"¥{item.price:,}", style="bold")
-    body.append(f"    {labels['condition']}  {item.condition or '?'}")
+    body.append(f"    {labels['condition']}  {safe(item.condition or '?')}")
     rating = _rating(item, lang)
     if rating:
         body.append(f"    {labels['seller']}  {rating}")
     if item.is_shop:
         body.append(f"    ({labels['shop']})")
-    body.append(f"\n{labels['tags']}  " + " ".join(f"#{t}" for t in rec.tags))
-    body.append(f"\n{labels['reason']}  {rec.reason}")
+    body.append(f"\n{labels['tags']}  " + " ".join(f"#{safe(t)}" for t in rec.tags))
+    body.append(f"\n{labels['reason']}  {safe(rec.reason)}")
     warnings = _warnings(q, lang)
     for w in warnings:
         body.append(f"\n{w}", style="yellow")
@@ -154,13 +166,16 @@ def print_answer(
     if final.assumptions:
         console.print(Text(f"{labels['assumptions']}:", style="bold"))
         for a in final.assumptions:
-            console.print(Text(f"  · {a}"))
+            console.print(Text(f"  · {terminal_safe(a)}"))
     if not final.recommendations:
         console.print(Text(labels["none"], style="bold"))
     for n, rec in enumerate(final.recommendations, start=1):
         console.print(_card(n, rec, items.get(rec.item_id), quals.get(rec.item_id), lang))
     if final.shortfall_note:
-        console.print(Text(f"{labels['shortfall']}: ", style="bold") + Text(final.shortfall_note))
+        console.print(
+            Text(f"{labels['shortfall']}: ", style="bold")
+            + Text(terminal_safe(final.shortfall_note))
+        )
 
 
 # --- HTML (AC-11-2) -----------------------------------------------------------------------

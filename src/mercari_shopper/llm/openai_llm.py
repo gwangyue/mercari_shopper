@@ -15,6 +15,7 @@ import openai  # official OpenAI SDK (only llm/ may import provider SDKs)
 from mercari_shopper.llm.base import LLMError, LLMResponse, Message, ToolCall, ToolSpec
 
 ERROR_PREFIX = "ERROR: "
+EMPTY_TURN = "(no content)"  # same placeholder as the Anthropic adapter
 API_KEY_VARS = {"openai": "OPENAI_API_KEY", "gemini": "GEMINI_API_KEY"}
 
 
@@ -23,6 +24,10 @@ def to_provider_messages(system: str, messages: list[Message]) -> list[dict[str,
     for m in messages:
         if m.role == "assistant":
             msg: dict[str, Any] = {"role": "assistant", "content": m.text or None}
+            if not m.text and not m.tool_calls:
+                # content=null is only valid next to tool_calls; an empty turn (answered
+                # by a nudge) would otherwise be rejected with HTTP 400.
+                msg["content"] = EMPTY_TURN
             if m.tool_calls:
                 msg["tool_calls"] = [
                     {

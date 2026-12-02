@@ -1,0 +1,133 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "ファミコンカラー ミクロ",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 0,
+    "priceMax": 3000,
+    "itemConditionId": [
+     1
+    ],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796173977
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "",
+   "previousPageToken": "",
+   "numFound": "2",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "m51668400871",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "Nintendo Switch 収納ケース 24枚収納 コントローラー風",
+    "price": "1380",
+    "created": "1794383417",
+    "updated": "1794383417",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m51668400871_1.jpg?1794383417"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7008",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m51668400871_1.jpg?1794383417"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m54584592199",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ファミコン型のバッジ レトロゲーム 古着のワンポイントにも！グッズ",
+    "price": "430",
+    "created": "1688829142",
+    "updated": "1795139446",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m54584592199_1.jpg?1755435483"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "5",
+    "categoryId": "975",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m54584592199_1.jpg?1755435483"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

@@ -22,8 +22,9 @@ CASES = {
 }
 
 
-def test_cases_cover_e1_to_e8():
-    assert sorted(CASES) == [f"E{i}" for i in range(1, 9)]
+def test_cases_cover_e1_to_e9():
+    assert sorted(CASES, key=lambda c: int(c[1:])) == [f"E{i}" for i in range(1, 10)]
+    assert CASES["E9"]["expect"]["research"] is True  # AC-04-2 must be exercised
     assert CASES["E5"]["expect"] == {"no_search": True}
     assert CASES["E7"]["inject"] is True and CASES["E8"]["lang"] == "zh"
 
@@ -69,6 +70,32 @@ def test_research_after_insufficient():
         ev.research_after_insufficient([_search_finished("insufficient"), _search_finished("ok")])
         is True
     )
+
+
+def _outcome(n_recs=0):
+    from types import SimpleNamespace
+
+    from mercari_shopper.models import FinalAnswer
+
+    return SimpleNamespace(
+        gate=SimpleNamespace(action="agent", output_lang="en"),
+        final=FinalAnswer(recommendations=[], shortfall_note="none fit"),
+        state=None,
+    )
+
+
+def test_research_expected_case_fails_when_never_insufficient():
+    # E9 (P8): a case built to start insufficient; "not applicable" is a failure there.
+    case = {"expect": {"min_recs": 0, "research": True}}
+    ok_first = [_search_finished("ok")]
+    assert ev.evaluate(case, _outcome(), ok_first)["research_after_insufficient"] is False
+    retried = [_search_finished("insufficient"), _search_finished("ok")]
+    assert ev.evaluate(case, _outcome(), retried)["research_after_insufficient"] is True
+    gave_up = [_search_finished("insufficient")]
+    assert ev.evaluate(case, _outcome(), gave_up)["research_after_insufficient"] is False
+    # other cases keep None for "not applicable"
+    plain = {"expect": {"min_recs": 0}}
+    assert ev.evaluate(plain, _outcome(), ok_first)["research_after_insufficient"] is None
 
 
 def test_cassette_misses_counted():

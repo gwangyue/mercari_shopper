@@ -121,14 +121,17 @@ class SearchItemsTool:
             raise ToolError(f"all searches failed ({details})")
 
         pool = state.pool
-        verdict = ctx.judge.judge(pool, stats, ctx.request)
-        return {
-            "per_query": [_stats_view(s) for s in stats],
-            "pool_size": len(pool),
-            "queries_left": limit - state.queries_used,
-            "judge": verdict.model_dump(),
-            "items": [item_view(pool.get(i), pool.quals[i]) for i in new_ids],
-        }
+        # Under the lock: a parallel search_items call may be adding to the pool, and the
+        # judge iterates it ("dictionary changed size during iteration").
+        with state.lock:
+            verdict = ctx.judge.judge(pool, stats, ctx.request)
+            return {
+                "per_query": [_stats_view(s) for s in stats],
+                "pool_size": len(pool),
+                "queries_left": limit - state.queries_used,
+                "judge": verdict.model_dump(),
+                "items": [item_view(pool.get(i), pool.quals[i]) for i in new_ids],
+            }
 
     def summary(self, result: dict[str, Any]) -> str:
         new = sum(q["new_unique_count"] for q in result["per_query"])

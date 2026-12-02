@@ -574,3 +574,26 @@ def test_scripted_llm_snapshots_messages():
     llm.chat(model="m", system="s", messages=msgs, tools=[])
     msgs.append(Message("user", text="later"))
     assert len(llm.calls[0].messages) == 1
+
+
+def test_openai_empty_assistant_turn_still_has_content():
+    # P8: a turn with neither text nor tool calls (e.g. an empty reply before the
+    # "use the tools" nudge) must not be sent back as content=null without tool_calls,
+    # which Chat Completions rejects.
+    msgs = O.to_provider_messages("S", [Message("assistant"), Message("user", text="nudge")])
+    assert isinstance(msgs[1]["content"], str) and msgs[1]["content"]
+    assert "tool_calls" not in msgs[1]
+
+
+def test_importing_the_cli_does_not_load_provider_sdks():
+    # P8 / NFR-05: the anthropic SDK alone takes ~0.5 s to import; only the configured
+    # provider's SDK is loaded, inside make_llm.
+    import subprocess
+    import sys
+
+    code = (
+        "import sys, mercari_shopper.ui.cli, mercari_shopper.agent.loop; "
+        "print(sorted(m for m in ('anthropic', 'openai') if m in sys.modules))"
+    )
+    out = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, check=True)
+    assert out.stdout.strip() == "[]"

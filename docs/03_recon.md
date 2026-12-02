@@ -162,7 +162,7 @@ GET https://api.mercari.jp/items/get?id=<item_id>
 | 内部接口没有公开，**可能违反 ToS** | README 里明确说明：仅用于作业演示；限速；不做批量抓取；不登录、不存个人数据 |
 | 接口或 DPoP 规则变化 | `SearchSource` 插件隔离；live 测试报警；错误信息可读 |
 | 限流（阈值不明） | 请求间隔 ≥1 秒、本地缓存（NFR-03、NFR-08）；spike 期间共发出约 5 个请求，没有遇到限流 |
-| 数据里有个人信息 | fixture 已删除评论、卖家昵称和头像（`scrub_detail`） |
+| 数据里有个人信息 | fixture 已删除评论、卖家昵称和头像（`scrub_detail`）；P8 起还删卖家账号 id、账号时间戳和搜索结果里的 `sellerId`/`buyerId`（`scrub_response`） |
 | 商品文本里有 prompt injection | NFR-02；fixture 是真实数据，注入样本要另外构造（P6） |
 
 ---

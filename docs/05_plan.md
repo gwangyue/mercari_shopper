@@ -222,7 +222,7 @@
 - **文件**：`tests/fixtures/search_injection.json`、`tests/test_injection.py`、`evals/cases.json`、`evals/run_evals.py`
 - **验证**：
   - `test_injection`：带注入的商品文本进入工具结果后已被净化；"被注入"的模型提交时仍然受 id 校验约束；
-  - `run_evals.py` 对 E1–E8 每个用例，记录轨迹、耗时、token 数，并自动检查：
+  - `run_evals.py` 对 E1–E9 每个用例，记录轨迹、耗时、token 数，并自动检查：
     - 推荐件数；
     - 理由的语言、长度，以及是否含有数字或成色词（AC-09-2/3、AC-12-1）；
     - E5 没有调用搜索（AC-01-1）；

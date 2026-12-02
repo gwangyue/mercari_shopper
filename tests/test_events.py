@@ -238,3 +238,16 @@ def test_run_error_line():
     p, buf = printer()
     p.emit(RunError("Gemini API timed out"))
     assert "❌" in buf.getvalue() and "timed out" in buf.getvalue()
+
+
+def test_escape_sequences_in_untrusted_text_are_dropped():
+    # P8: keywords, rationale and model text reach the terminal; ESC must not.
+    buf = io.StringIO()
+    console = Console(file=buf, width=120, color_system=None, force_terminal=False)
+    p = ProgressPrinter(console, lang="en")
+    p.emit(
+        ToolStarted("s", "search_items", {"keywords": ["a\x1b]0;x\x07b"], "rationale": "\x1b[2Jr"})
+    )
+    out = buf.getvalue()
+    assert "\x1b" not in out and "\x07" not in out
+    assert "a]0;xb" in out and "[2Jr" in out

@@ -21,6 +21,7 @@ from mercari_shopper.sources.recording import (
     NetworkDisabled,
     NoNetworkTransport,
     scrub_detail,
+    scrub_response,
 )
 
 FIXTURES = Path(__file__).parent / "fixtures"
@@ -38,6 +39,13 @@ def detail_with_personal_data() -> dict:
     return d
 
 
+def search_with_user_ids() -> dict:
+    d = copy.deepcopy(SEARCH_JSON)
+    for item in d["items"]:
+        item.update(sellerId="123456789", buyerId="")
+    return d
+
+
 class Server:
     def __init__(self) -> None:
         self.requests: list[httpx.Request] = []
@@ -45,7 +53,7 @@ class Server:
     def __call__(self, request: httpx.Request) -> httpx.Response:
         self.requests.append(request)
         if request.url.path.endswith("entities:search"):
-            return httpx.Response(200, json=SEARCH_JSON)
+            return httpx.Response(200, json=search_with_user_ids())
         return httpx.Response(200, json=detail_with_personal_data())
 
 
@@ -139,6 +147,9 @@ def test_recorded_detail_is_scrubbed(settings):
     assert "comments" not in data
     for key in ("name", "photo_url", "photo_thumbnail_url"):
         assert key not in data["seller"]
+    # P8: the account id and account timestamps are not needed either
+    for key in ("id", "register_sms_confirmation_at", "created"):
+        assert key not in data["seller"]
     assert "seller-nickname" not in text and "someone" not in text
     assert data["seller"]["ratings"]  # what we need is kept
     assert entry["meta"]["url"].endswith(f"items/get?id={ITEM_ID}")
@@ -154,6 +165,26 @@ def test_scrub_does_not_mutate_input_and_ignores_other_shapes():
     assert "comments" not in out["data"]
     assert scrub_detail(SEARCH_JSON) == SEARCH_JSON
     assert scrub_detail({"data": None}) == {"data": None}
+
+
+def test_recorded_search_drops_seller_and_buyer_ids(settings):
+    # P8: search items carry sellerId/buyerId, which parsing never uses.
+    rec = make_source(mode(settings, "record"), transport=httpx.MockTransport(Server()))
+    items = rec.search(QUERY).items
+    files = list((settings.cassette_dir / "demo").glob("*.json"))
+    data = json.loads(files[0].read_text("utf-8"))["data"]
+    assert data["items"] and all("sellerId" not in i and "buyerId" not in i for i in data["items"])
+    replay = make_source(mode(settings, "replay"))
+    assert replay.search(QUERY).items == items
+
+
+def test_scrub_response_handles_both_shapes_without_mutating():
+    raw = search_with_user_ids()
+    out = scrub_response(raw)
+    assert raw == search_with_user_ids()
+    assert all("sellerId" not in i for i in out["items"])
+    assert "id" not in scrub_response(detail_with_personal_data())["data"]["seller"]
+    assert scrub_response([1]) == [1]
 
 
 # --- AC-15-4: record always hits the network; key ignores session id -------------

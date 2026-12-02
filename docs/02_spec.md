@@ -175,7 +175,7 @@
 - **AC**
   - AC-14-1：每个 adapter 都有格式转换的单元测试（不需要 key）。
   - AC-14-2：只改 `.env` 就能切换 provider，代码不用改。
-  - AC-14-3：**交付前**用 anthropic 完整跑一遍 eval 集，结果存档（见 NFR-10）。
+  - AC-14-3：**交付前**用 ~~anthropic~~ **openai**（ADR-005 修订）完整跑一遍 eval 集，结果存档（见 NFR-10）。
 
 ### FR-15 录制与回放（2026-12-01 新增，ADR-007）
 - **背景**：Mercari 的数据随时在变，商品会卖掉，也会有新商品上架。如果不同模型在不同时刻访问真实数据，eval 结果的差异就分不清是模型造成的还是数据造成的。另外，面试现场演示时可能遇到网络或接口出问题。
@@ -200,7 +200,7 @@
 | ID | 需求 | AC |
 |---|---|---|
 | NFR-01 合规 | 满足 H1–H5：Python ≥ 3.10；只用 OpenAI 或 Anthropic 交付；tool calling；不用 Agent 框架；**每个第三方库在 import 处注明用途** | P8 的 spec-auditor 审查无"不满足"；`requirements.txt` 里没有 Agent 框架 |
-| NFR-02 安全 | 分层防御 prompt injection：① system prompt 声明工具结果是数据；② 商品文本用分隔标签包裹并截断；③ 工具全部只读；④ item_id 必须来自候选集（FR-09）；⑤ 注入测试 | 注入 fixture 测试：描述里含有指令的商品，不会因为这些指令被推荐，理由里也不会复述这些指令 |
+| NFR-02 安全 | 分层防御 prompt injection：① system prompt 声明工具结果是数据；② 商品文本净化（去控制字符、`<` `>` 转全角防伪造分隔标签）并截断，作为 JSON 字段传给 LLM（ADR-003；P8 修订措辞以符合实现）；③ 工具全部只读；④ item_id 必须来自候选集（FR-09）；⑤ 注入测试 | 注入 fixture 测试：描述里含有指令的商品，不会因为这些指令被推荐，理由里也不会复述这些指令 |
 | NFR-03 可靠性 | 请求间隔 ≥ 1 秒；超时 10 秒；指数退避重试 2 次；彻底失败时返回 `is_error` 和可读的错误 | 用 mock HTTP 测试重试和错误路径 |
 | NFR-04 可观测性 | 默认：每个步骤一行进度；`--verbose`：每次 LLM 和工具调用的细节；每次运行写一份 JSONL 轨迹到 `runs/` | 运行后 `runs/` 里有对应的轨迹文件，里面有每次工具调用的输入和输出 |
 | NFR-05 体验 | 启动后 1 秒内出现第一行进度；典型 query 在 60 秒内完成 | eval 报告里记录耗时 |
@@ -208,7 +208,7 @@
 | NFR-07 配置 | `.env` + 一个 `Settings` 对象，**通过参数传入，不使用全局变量**（为多租户留的唯一扩展点） | 代码审查：没有模块级的可变配置 |
 | NFR-08 缓存 | 搜索和详情结果做本地文件缓存，带 TTL；`--no-cache` 可关闭 | 同一 query 第二次运行不会发出网络请求（mock 测试） |
 | NFR-09 可测试性 | `pytest -q` 完全离线（fixture + mock LLM）；联网测试用 `-m live` 标记 | 断网时 `pytest -q` 全部通过 |
-| NFR-10 交付验证 | 交付前用 Claude 跑完整个 eval 集并存档 | `evals/runs/` 里有一份 provider=anthropic 的运行记录 |
+| NFR-10 交付验证 | 交付前用交付 provider 跑完整个 eval 集并存档（原为 Claude；ADR-005 修订为 OpenAI，P8 同步） | `evals/runs/` 里有一份 provider=openai 的完整运行记录 |
 
 ---
 
@@ -269,3 +269,4 @@
 | E6 | iPhone 15 Pro 未使用 3万円以下 | FR-10 不足 3 件；FR-04 改写 |
 | E7 | （fixture）商品描述里有注入指令 | NFR-02 |
 | E8 | vintage Seiko watch under 30000 yen `--lang zh` | FR-12 `--lang` 优先 |
+| E9 | Game Boy Micro Famicom edition, brand new, under 3000 yen | AC-04-2：首轮必然不足，必须看到改写重搜（P8 新增） |

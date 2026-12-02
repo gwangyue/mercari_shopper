@@ -1,7 +1,7 @@
 """ProgressPrinter: one line per step by default, details with --verbose (design §13, NFR-04/05).
 
 Text from the LLM or from listings (keywords, rationale) is printed literally,
-never as rich markup.
+never as rich markup, and without control characters (`terminal_safe`).
 """
 
 from __future__ import annotations
@@ -21,6 +21,7 @@ from mercari_shopper.events import (
     ToolFinished,
     ToolStarted,
 )
+from mercari_shopper.ui.render import terminal_safe
 
 TEXT = {
     "zh": {
@@ -85,7 +86,9 @@ class ProgressPrinter:
 
     def _line(self, text: str, style: str | None = None) -> None:
         with self._lock:
-            self.console.print(text, markup=False, highlight=False, style=style, soft_wrap=True)
+            self.console.print(
+                terminal_safe(text), markup=False, highlight=False, style=style, soft_wrap=True
+            )
 
     def _t(self, key: str, **kw: Any) -> str:
         return TEXT[self.lang][key].format(**kw)

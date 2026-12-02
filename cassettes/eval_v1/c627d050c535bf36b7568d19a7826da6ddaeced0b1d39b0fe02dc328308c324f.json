@@ -1,0 +1,652 @@
+{
+ "meta": {
+  "method": "POST",
+  "url": "https://api.mercari.jp/v2/entities:search",
+  "body": {
+   "userId": "",
+   "pageSize": 20,
+   "pageToken": "",
+   "indexRouting": "INDEX_ROUTING_UNSPECIFIED",
+   "thumbnailTypes": [],
+   "searchCondition": {
+    "keyword": "ゲームボーイミクロ",
+    "excludeKeyword": "",
+    "sort": "SORT_SCORE",
+    "order": "ORDER_DESC",
+    "status": [
+     "STATUS_ON_SALE"
+    ],
+    "sizeId": [],
+    "categoryId": [],
+    "brandId": [],
+    "sellerId": [],
+    "priceMin": 0,
+    "priceMax": 3000,
+    "itemConditionId": [
+     1
+    ],
+    "shippingPayerId": [],
+    "shippingFromArea": [],
+    "shippingMethod": [],
+    "colorId": [],
+    "hasCoupon": false,
+    "attributes": [],
+    "itemTypes": [],
+    "skuIds": []
+   },
+   "defaultDatasets": [],
+   "serviceFrom": "suruga",
+   "withItemBrand": true,
+   "withItemSize": false,
+   "withItemPromotions": false,
+   "withItemSizes": false,
+   "withShopname": true
+  },
+  "recorded_at": 1796173976
+ },
+ "data": {
+  "meta": {
+   "nextPageToken": "v1:1",
+   "previousPageToken": "",
+   "numFound": "141",
+   "properties": []
+  },
+  "items": [
+   {
+    "id": "ThAgF3BeUQgNkV9jqWgYiX",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ゲームボーイ ミクロ GBM用 AC充電器 ACアダプター 互換品",
+    "price": "820",
+    "created": "1670125635",
+    "updated": "1794913825",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/WWWtxEMJGUcbnKF4kcquYj.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "バッテリーショップ",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "706",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/WWWtxEMJGUcbnKF4kcquYj.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "c2E7DZHBTGAoiiFNL3QaCD"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m55976975747",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "GBM(ゲームボーイミクロ) USB充電ケーブル",
+    "price": "680",
+    "created": "1795986890",
+    "updated": "1795986890",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m55976975747_1.jpg?1795986890"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "5",
+    "categoryId": "7178",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m55976975747_1.jpg?1795986890"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m42882459206",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ゲームボーイミクロ対応 ハードケース 収納ポーチ GBA レトロゲーム",
+    "price": "780",
+    "created": "1795617444",
+    "updated": "1795617444",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m42882459206_1.jpg?1795617444"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7173",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m42882459206_1.jpg?1795617444"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m88579667969",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【新品】ニンテンドー ゲームボーイミクロ(GBM)専用ACアダプター 充電器",
+    "price": "859",
+    "created": "1793715059",
+    "updated": "1793715059",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m88579667969_1.jpg?1793715059"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3905",
+     "name": "GAMEBOY ADVANCE",
+     "subName": "GAMEBOY ADVANCE"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7178",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m88579667969_1.jpg?1793715059"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "nx7SVs5iEgqQsjrb32oh9F",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ゲームボーイミクロ GBM USB充電ケーブル 充電器",
+    "price": "428",
+    "created": "1741936267",
+    "updated": "1795831200",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/KbTjLokDPgsMxoSpUa5JBi.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "akanie's shop",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7182",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/KbTjLokDPgsMxoSpUa5JBi.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "eeqJAQERKTam4SXArLWteD"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m44889947706",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ゲームボーイミクロ　スクリーンガード　ミクロ",
+    "price": "1650",
+    "created": "1795347483",
+    "updated": "1796141215",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m44889947706_1.jpg?1795347483"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "15487",
+     "name": "任天堂",
+     "subName": "Nintendo"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "14",
+    "categoryId": "706",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m44889947706_1.jpg?1795347483"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m44568304265",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "クリアケース　ゲーム機用　ゲームボーイミクロ Mother3　（O2)",
+    "price": "1200",
+    "created": "1768682572",
+    "updated": "1791232535",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m44568304265_1.jpg?1768682572"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "5",
+    "categoryId": "706",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m44568304265_1.jpg?1768682572"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JJpJNUx7Kq2otWpsrZ2up",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【2枚セット】 ゲームボーイミクロ対応 GBM対応 保護フィルム ブルーライトカット 指紋防止 気泡防止 抗菌",
+    "price": "350",
+    "created": "1766649712",
+    "updated": "1785399219",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JJpJNTJXXfPbRGKWLEWLC.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "みらいねスポット【福岡から全国へ！】",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "706",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JJpJNTJXXfPbRGKWLEWLC.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "TGcymSozpFJzL3JgAkDCsg"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m96802386553",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ゲームボーイミクロ用 電源スイッチ",
+    "price": "700",
+    "created": "1795830523",
+    "updated": "1795830523",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m96802386553_1.jpg?1795830523"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7173",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m96802386553_1.jpg?1795830523"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m81037844659",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ゲームボーイミクロ フェイスプレート クリア",
+    "price": "920",
+    "created": "1794763198",
+    "updated": "1795898215",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m81037844659_1.jpg?1794860377"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "7173",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m81037844659_1.jpg?1794860377"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m41517146652",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "任天堂 ゲームボーイミクロ GBM 液晶保護フィルム 光沢仕様 G506",
+    "price": "630",
+    "created": "1794813021",
+    "updated": "1794813021",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m41517146652_1.jpg?1794813021"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "9",
+    "categoryId": "7182",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m41517146652_1.jpg?1794813021"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "Dqn28XiQVqmnS2RyWcF3cg",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "GBA ゲームボーイミクロ対応　スクリーン　保護フィルム＆アルコールシート　セット　g-film-04-gba レトロゲーム　お得　当時物　コレクション　新品",
+    "price": "500",
+    "created": "1723732973",
+    "updated": "1794492130",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/XvYHK4L9QAQk6jfTHjhqD3.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "レトロ本舗アジト(移転中発送遅)",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7173",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/XvYHK4L9QAQk6jfTHjhqD3.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "aeictzFJvSm5ERVBiWZDPL"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "iKyiFQCvjbo2hHFgAjwVCC",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ゲームボーイミクロ GBM USB充電ケーブル 充電器",
+    "price": "500",
+    "created": "1737562052",
+    "updated": "1795798313",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/tkzvDSY5s64LR29ijd8kpS.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "Yuki's shop",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "7182",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/tkzvDSY5s64LR29ijd8kpS.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "VDHh44pBVEfkEnMYagMhw8"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "2JVjYJpv75z4YXDYq45Zdm",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ゲームボーイミクロ対応 GBM対応 保護フィルム ブルーライトカット 指紋防止 気泡防止 抗菌",
+    "price": "390",
+    "created": "1787413606",
+    "updated": "1792564392",
+    "thumbnails": [
+     "https://assets.mercari-shops-static.com/-/small/plain/2JVjYJn4Ez5d8aDhKet4J4.jpg@webp"
+    ],
+    "itemType": "ITEM_TYPE_BEYOND",
+    "itemConditionId": "1",
+    "shippingPayerId": "0",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "らふねっと 【みんなが楽しいお店】",
+    "itemSize": null,
+    "shippingMethodId": "0",
+    "categoryId": "706",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://assets.mercari-shops-static.com/-/large/plain/2JVjYJn4Ez5d8aDhKet4J4.jpg@webp"
+     }
+    ],
+    "auction": null,
+    "shop": {
+     "id": "uhDhJ4aXx898FcNkkytstR"
+    },
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m13315569670",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "新品未使用 ／ ゲームボーイミクロ 光沢 液晶保護フィルム付 即日発送",
+    "price": "300",
+    "created": "1796162410",
+    "updated": "1796162436",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m13315569670_1.jpg?1796162410"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": {
+     "id": "3256",
+     "name": "GAMEBOY",
+     "subName": "GAMEBOY"
+    },
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "9",
+    "categoryId": "7182",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m13315569670_1.jpg?1796162410"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m18819828051",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "【未使用】ゲームボーイミクロ対応 キャリングハードケース (グレー)",
+    "price": "700",
+    "created": "1793400568",
+    "updated": "1793400568",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m18819828051_1.jpg?1793400568"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "17",
+    "categoryId": "706",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m18819828051_1.jpg?1793400568"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   },
+   {
+    "id": "m55069008791",
+    "status": "ITEM_STATUS_ON_SALE",
+    "name": "ゲームボーイミクロ クリアフェイスプレート",
+    "price": "980",
+    "created": "1795361152",
+    "updated": "1795362941",
+    "thumbnails": [
+     "https://static.mercdn.net/thumb/item/webp/m55069008791_1.jpg?1795361152"
+    ],
+    "itemType": "ITEM_TYPE_MERCARI",
+    "itemConditionId": "1",
+    "shippingPayerId": "2",
+    "itemSizes": [],
+    "itemBrand": null,
+    "itemPromotions": [],
+    "shopName": "",
+    "itemSize": null,
+    "shippingMethodId": "5",
+    "categoryId": "7173",
+    "isNoPrice": false,
+    "title": "",
+    "isLiked": false,
+    "photos": [
+     {
+      "uri": "https://static.mercdn.net/item/detail/webp/photos/m55069008791_1.jpg?1795361152"
+     }
+    ],
+    "auction": null,
+    "shop": null,
+    "attributes": [],
+    "preOrderState": "PRE_ORDER_STATE_UNSPECIFIED"
+   }
+  ],
+  "components": [
+   {
+    "rowNumber": "0",
+    "engagementArea": {
+     "empty": {}
+    }
+   }
+  ],
+  "searchCondition": null,
+  "searchConditionId": ""
+ }
+}

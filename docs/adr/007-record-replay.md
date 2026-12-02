@@ -28,7 +28,7 @@
 
 **双重保险**：在 replay 模式下，`make_source` 给 MercariSource 注入一个"一旦被调用就报错"的 httpx transport。即使代码出了 bug，也不会偷偷访问网络（AC-15-1）。
 
-**脱敏**：把 P3 spike 里的 `scrub_detail` 搬进 `sources/recording.py`，在写入前删掉评论、卖家昵称和头像。所以录制文件可以提交进仓库（AC-15-3）。
+**脱敏**：把 P3 spike 里的 `scrub_detail` 搬进 `sources/recording.py`，在写入前删掉评论、卖家昵称和头像（P8 起还删掉卖家账号 id、账号时间戳，以及搜索结果里的 `sellerId`/`buyerId`，见 design §7.1）。所以录制文件可以提交进仓库（AC-15-3）。
 
 **只录 Mercari 的数据，不录 LLM 的响应**：
 - eval 的目的就是让不同模型基于同一份数据重新推理；

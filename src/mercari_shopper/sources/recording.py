@@ -2,7 +2,7 @@
 
 `CassetteStore` plugs into the same `_fetch()` store hook as the TTL cache:
 - record: get() always misses, so every request goes to the network; set()
-  scrubs personal data and writes cassettes/<name>/<key>.json;
+  scrubs other users' data (scrub_response) and writes cassettes/<name>/<key>.json;
 - replay: get() returns the recording or raises CassetteMiss; set() is never
   reached. `NoNetworkTransport` backs this up: any real request raises.
 
@@ -15,6 +15,7 @@ import copy
 import json
 import os
 import time
+import uuid
 from pathlib import Path
 from typing import Any
 
@@ -23,7 +24,17 @@ import httpx  # BaseTransport for the replay-mode network guard
 from mercari_shopper.sources.base import SourceError
 
 CASSETTE_MODES = ("record", "replay")
-SELLER_PERSONAL_FIELDS = ("name", "photo_url", "photo_thumbnail_url")
+# Other users' data the agent never needs: nickname and avatar (AC-15-3), plus the
+# account id and account timestamps (P8). Ratings and counts are kept.
+SELLER_PERSONAL_FIELDS = (
+    "name",
+    "photo_url",
+    "photo_thumbnail_url",
+    "id",
+    "register_sms_confirmation_at",
+    "created",
+)
+SEARCH_ITEM_USER_FIELDS = ("sellerId", "buyerId")
 
 
 class CassetteMiss(SourceError):
@@ -37,8 +48,8 @@ class NetworkDisabled(SourceError):
 def scrub_detail(response: Any) -> Any:
     """Return a copy of an items/get response without other users' personal data.
 
-    Drops `data.comments` and the seller's nickname and avatar. Other shapes
-    (e.g. search responses) are returned unchanged.
+    Drops `data.comments` and the seller's nickname, avatar, account id and account
+    timestamps. Other shapes (e.g. search responses) are returned unchanged.
     """
     if not isinstance(response, dict) or not isinstance(response.get("data"), dict):
         return response
@@ -50,6 +61,23 @@ def scrub_detail(response: Any) -> Any:
         for key in SELLER_PERSONAL_FIELDS:
             seller.pop(key, None)
     return out
+
+
+def scrub_search(response: Any) -> Any:
+    """Return a copy of an entities:search response without seller / buyer ids."""
+    if not isinstance(response, dict) or not isinstance(response.get("items"), list):
+        return response
+    out = copy.deepcopy(response)
+    for item in out["items"]:
+        if isinstance(item, dict):
+            for key in SEARCH_ITEM_USER_FIELDS:
+                item.pop(key, None)
+    return out
+
+
+def scrub_response(response: Any) -> Any:
+    """Scrub a search or detail response before it is written to a cassette."""
+    return scrub_search(scrub_detail(response))
 
 
 def _describe(meta: dict[str, Any] | None) -> str:
@@ -101,10 +129,11 @@ class CassetteStore:
         self.directory.mkdir(parents=True, exist_ok=True)
         entry = {
             "meta": {**(meta or {}), "recorded_at": int(time.time())},
-            "data": scrub_detail(data),
+            "data": scrub_response(data),
         }
         path = self._path(key)
-        tmp = path.with_suffix(".tmp")
+        # A unique temp name: parallel tool calls may write the same key at once.
+        tmp = path.with_name(f"{path.stem}.{uuid.uuid4().hex}.tmp")
         tmp.write_text(json.dumps(entry, ensure_ascii=False, indent=1), "utf-8")
         os.replace(tmp, path)
 

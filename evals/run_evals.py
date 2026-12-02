@@ -191,7 +191,11 @@ def evaluate(
     checks["reason_length"] = all(reason_length_ok(r.reason, lang) for r in recs) if recs else None
     checks["reason_concrete"] = all(reason_concrete(r.reason) for r in recs) if recs else None
     checks["shortfall_when_short"] = bool(final.shortfall_note) if len(recs) < 3 else None
-    checks["research_after_insufficient"] = research_after_insufficient(events)
+    research = research_after_insufficient(events)
+    if expect.get("research"):
+        # A case built to start insufficient (E9): "not applicable" means it missed its point.
+        research = research is True
+    checks["research_after_insufficient"] = research
     misses = count_cassette_misses(events)
     pool_size = len(outcome.state.pool) if outcome.state else 0
     # A replay whose searches all missed the cassette cannot judge the model: an empty

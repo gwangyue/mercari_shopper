@@ -6,6 +6,7 @@ import hashlib
 import json
 import os
 import time
+import uuid
 from collections.abc import Callable
 from pathlib import Path
 from typing import Any
@@ -47,7 +48,8 @@ class FileCache:
     def set(self, key: str, data: Any, meta: dict[str, Any] | None = None) -> None:
         self.directory.mkdir(parents=True, exist_ok=True)
         path = self._path(key)
-        tmp = path.with_suffix(".tmp")
+        # A unique temp name: parallel tool calls may write the same key at once.
+        tmp = path.with_name(f"{path.stem}.{uuid.uuid4().hex}.tmp")
         entry = {"saved_at": self._clock(), "data": data}
         tmp.write_text(json.dumps(entry, ensure_ascii=False), "utf-8")
         os.replace(tmp, path)  # atomic: readers never see a half-written file

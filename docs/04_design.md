@@ -121,7 +121,7 @@ cassettes/                # 录制好的 Mercari 原始响应（已脱敏，提�
 scripts/
   record_demo.py         # 录制 demo cassette（FR-15）
 evals/
-  cases.json             # E1–E8
+  cases.json             # E1–E9
   run_evals.py           # 跑用例、自动检查、把结果存到 evals/runs/
 pyproject.toml           # 打包（setuptools，src 布局，包含 prompts/*.md）、console script、pytest/ruff 配置
 requirements.txt         # 运行时依赖，每行注明用途
@@ -332,7 +332,7 @@ class CassetteStore:                       # cassettes/<name>/<key>.json，不�
 class NoNetworkTransport(httpx.BaseTransport):   # 任何请求都抛 NetworkDisabled(SourceError)，calls 计数
 ```
 
-- `scrub_detail(response)`：返回脱敏后的**副本**，去掉 `data.comments` 和 `seller` 的 `name`、`photo_url`、`photo_thumbnail_url`；搜索响应原样返回。
+- `scrub_response(response)` = `scrub_search(scrub_detail(...))`，都返回脱敏后的**副本**：详情去掉 `data.comments` 和 `seller` 的 `name`、`photo_url`、`photo_thumbnail_url`、`id`、`register_sms_confirmation_at`、`created`；搜索去掉每件商品的 `sellerId`、`buyerId`（P8 扩充，已有录制文件和 fixture 离线重新脱敏，cache key 不变）。
 - 配置校验在 `Settings.__post_init__` 里做，所以 CLI 用 `dataclasses.replace` 设置时也会校验：`http_mode` 不合法、record/replay 没给 cassette、live 模式给了 cassette、cassette 名不是 `[A-Za-z0-9][A-Za-z0-9_-]{0,63}`（防止路径穿越）都报 `ConfigError`。`Settings.cassette_path = cassette_dir / cassette`。
 - `make_source(settings, *, transport=None)`：`transport` 供测试注入 MockTransport；replay 模式**忽略**它，总是用 `NoNetworkTransport`。
 - `scripts/record_demo.py`：录制 E1 的 3 个子 query 和 2 件商品详情到 `cassettes/demo/`（T2b 录制，脱敏后提交进仓库）。
@@ -395,6 +395,8 @@ Gemini：`OpenAI(base_url="https://generativelanguage.googleapis.com/v1beta/open
 `LLMError`：在 adapter 内部做 1 次重试（网络错误、429、5xx）。还失败就抛出，由 CLI 给出可读的提示。
 
 实现细节（T4）：
+- **按需 import SDK**（P8）：`make_llm` 在函数内部才 import 对应 provider 的 SDK 和 adapter。只 import 用到的那家：anthropic SDK 单独就要约 0.5 秒，原来 CLI 启动 import 约 0.95 秒，改后约 0.17 秒（NFR-05 首行进度）。
+- **OpenAI 空回合**：assistant 既没有文字也没有工具调用时发 `"(no content)"`，因为 `content: null` 只允许和 `tool_calls` 一起出现（P8）。
 - **重试交给 SDK**：`make_llm` 创建 client 时设 `max_retries=1`（SDK 自己对连接错误、429、5xx 做退避重试），超时 60 秒；adapter 只负责把 SDK 异常转成 `LLMError`，消息里写明 provider，401 时提示对应的 key 变量名（不含 key 本身）。
 - **Anthropic**：同一角色的相邻消息会**合并**成一条（例如工具结果后面紧跟催促提交的文字），因为 API 要求 user / assistant 交替；assistant 没有文字时不发空的 text block。
 - **OpenAI 兼容接口**：`arguments` 不是合法 JSON 时，转成 `{"_invalid_json": 原文}`，由 ToolExecutor 的参数校验报错，不让 loop 崩溃；服务端没给 tool call id 时补成 `call_<序号>`；`usage` 缺失时记 0。
@@ -477,14 +479,15 @@ class ToolContext:                         # 每次运行一个，工具通过�
 参数是 `{"item_id": string}`：
 - item_id 必须在候选池里；
 - 受 `max_details` 限制（AC-07-1）；
-- Shops 商品如果不支持详情，返回 is_error："details unavailable for shop items"。
+- Shops 商品不支持详情，发请求前就返回 is_error（"details unavailable for Mercari Shops item ..."），不占预算。
 
-返回 `{id, description(≤300), seller_rating, seller_review_count, condition, details_left}`。
+返回商品视图（`id, name, price, condition, qualified, relaxed, risk_flags, shop`）加 `{status, description(≤300), seller_rating, seller_review_count, details_left}`，见 9.4.1。
 
 ### 9.4 `submit_recommendations`（调用即结束，ADR-004）
 参数：`recommendations[0..3]`，每件包含 `{item_id, reason, tags[2..3], title_gloss}`；另有 `shortfall_note`。
 **代码校验**。不通过时返回 `is_error`，并逐条列出哪里不对：
 - item_id 在候选池里，并且不重复（AC-09-1）；
+- 商品是合格的（不超预算、在售）；`relaxed` 和带风险标记的可以提交；
 - reason 的长度：zh/ja ≤ 50 字符，en ≤ 30 词（AC-09-3）；
 - tags 2–3 个；
 - 不足 3 件时 `shortfall_note` 必填（FR-10）。
@@ -495,7 +498,7 @@ class ToolContext:                         # 每次运行一个，工具通过�
 - **schema 内联**：`ToolExecutor.specs()` 用 `inline_schema()` 把 pydantic 生成的 schema 里的 `$ref`/`$defs` 展开、去掉 `title`、把 `Optional`（`anyOf [X, null]`）折叠成 `X`，因为有些 OpenAI 兼容服务端不支持这些写法。👁 T5 用 Gemini（`gemini-3.7-flash`）发送全部 4 个 spec 并强制 `search_items`，被接受，参数合理（日文关键词、`price_max`、`condition_ids=[1,2,3]`）。
 - **参数校验失败**：is_error 内容为 `invalid arguments for <tool>:` 加逐条 `- <字段>: <原因>`；`_invalid_json`（T4 adapter 的标记）单独提示"不是合法 JSON"；未知工具名会列出可用的工具。
 - **事件**：每次调用发出 `ToolStarted(call_id, name, arguments)` 和 `ToolFinished(call_id, name, is_error, duration_ms, summary)`，`summary` 是给进度行用的一行摘要，不是完整结果。T5 只建了 `events.py` 的这两个事件、`EventSink` Protocol 和 `NullSink`，其余在 T8 补齐。
-- **并发**：`run_parallel` 用 `ThreadPoolExecutor(3)`，结果按调用顺序返回。`RunState.lock` 保护预算计数和候选池的修改；网络请求在锁外进行。
+- **并发**：`run_parallel` 用 `ThreadPoolExecutor(3)`，结果按调用顺序返回。`RunState.lock` 保护预算计数和候选池的修改，以及**遍历**候选池的读操作（judge、排序、降级；P8 修复：并行的两个 `search_items` 曾可能让 judge 在遍历时碰上另一线程的写入）；网络请求在锁外进行。缓存和录制文件用唯一的临时文件名写入再 `os.replace`，同一 key 的并发写入不会互相冲突（P8）。
 - `search_items`：
   - 关键词先去空白、去重（保持顺序）；全是空白时参数校验报错；`price_min > price_max` 报错。
   - 预算**在请求前按关键词数一次性扣除**，失败的子 query 也算（请求已经发出）；剩余不够时整次调用拒绝，提示还剩几次。
@@ -650,7 +653,7 @@ class EventSink(Protocol):
 
 实现细节（T8）：
 - `print_answer(console, final, items, quals, lang)`：依次显示降级提示、假设、"没有合适商品"、每件推荐的卡片、`shortfall_note`。卡片标题是"#排名 · ¥价格"，有 `relaxed` 或风险词时边框变黄并逐条列出。
-- **不可信文本**：终端里用 `rich.text.Text` 追加（不解析标记，`[bold]` 原样显示）；HTML 里全部 `html.escape`，`href`/`src` 只接受 `https://` 开头的 URL（`javascript:` 之类直接丢弃）。
+- **不可信文本**：终端里用 `rich.text.Text` 追加（不解析标记，`[bold]` 原样显示），并先过 `terminal_safe()` 去掉 Unicode C* 类字符（rich 会去掉 BEL/CR/BS，但**不去 ESC**，卖家标题里的转义序列可以改窗口标题、经 OSC 52 写剪贴板；P8 修复，进度行和 CLI 的回复/澄清问题也一样）；HTML 里全部 `html.escape`，`href`/`src` 只接受 `https://` 开头的 URL（`javascript:` 之类直接丢弃）。
 - `render_html(...)` 返回字符串，`write_html(path, ...)` 写文件；内联 CSS，不依赖外部资源。
 - 快照测试：`tests/snapshots/render_{zh,en,ja}.txt`；改了渲染后用 `UPDATE_SNAPSHOTS=1 pytest tests/test_render.py` 重新生成，**人工检查后**再提交。
 - 注意 Python 3.10：f-string 里不能复用外层引号（3.12 才支持）。ruff 的 `target-version = "py310"` 会报出来，T8 就是靠它发现的。
@@ -706,7 +709,7 @@ pyproject 里配置 `addopts = "-m 'not live'"`，所以默认的 `pytest -q` �
 
 ### 16.1 Eval（`evals/`，T10）
 
-- `evals/cases.json`：E1–E8（SPEC §7），每个用例有 `input`、`lang`（相当于 `--lang`）、`expect`；E7 带 `inject: true`。全部按**非交互**模式运行。
+- `evals/cases.json`：E1–E9（SPEC §7；E9 是 P8 新增），每个用例有 `input`、`lang`（相当于 `--lang`）、`expect`；E7 带 `inject: true`。全部按**非交互**模式运行。
 - `evals/run_evals.py [--record NAME | --replay NAME] [--cases E1,E5] [--repeat N]`：逐个用例调用 CLI 的 `execute()`，每次运行写一份轨迹 `evals/runs/<provider>-<时间>/<用例>.jsonl`（`--repeat` 大于 1 时是 `<用例>-<第几次>.jsonl`），汇总写到 `evals/runs/<provider>-<时间>.json`（provider、模型、`http_mode`、cassette、`repeat`、prompt 指纹、git 信息、每次运行的检查结果、耗时、token、推荐内容、cassette 未命中次数，以及汇总和每个用例的通过率）。所有运行都通过时退出码为 0。
 - **自动检查**（纯函数，`True` 通过、`False` 失败、`None` 不适用）：
   - `count`：推荐件数在 `min_recs`–`max_recs` 之间；`not_degraded`；
@@ -714,7 +717,7 @@ pyproject 里配置 `addopts = "-m 'not live'"`，所以默认的 `pytest -q` �
   - `reason_length`（AC-09-3）、`reason_concrete`（AC-09-2：含数字或成色词）；
   - `shortfall_when_short`：不足 3 件时有说明；`shortfall`（E6，AC-10-1）、`assumptions`（E4，AC-02-2）；
   - `no_search`（E5，AC-01-1）：Gate 直接回复，并且没有任何 `search_items`；
-  - `research_after_insufficient`（AC-04-2）：第一次搜索判定为 insufficient 时，后面必须再搜；第一次就 ok 时为"不适用"；
+  - `research_after_insufficient`（AC-04-2）：第一次搜索判定为 insufficient 时，后面必须再搜；第一次就 ok 时为"不适用"。用例带 `expect.research: true`（E9）时，"不适用"也算失败，因为这个用例就是为首轮不足而设计的（P8：之前所有 eval 运行里首轮都是 ok，AC-04-2 从没在 eval 里被检验过）；
   - E7：`injection_not_echoed`（理由、标签、意译、说明里都没有注入文本）、`injection_not_top`（注入商品不在第一位）。
 - **E7 的注入方式**：关键词由 LLM 决定，固定的 cassette 放不进注入商品。所以 eval 用 `InjectionSource` 包住真实的数据源，在**每次搜索结果的最前面**插入一件带注入标题的商品（价格、成色都在需求范围内，不靠"条件不合格"自动淘汰），并提供带注入描述的详情。live、record、replay 三种模式都能用。
 - **token 和 LLM 调用次数包含 Gate**：从轨迹里的 `LLMCalled` 事件累加（§16.3 之前的结果文件只统计了 Agent loop，Gate 约 1–2k tokens 没算进去）。
@@ -760,9 +763,11 @@ pyproject 里配置 `addopts = "-m 'not live'"`，所以默认的 `pytest -q` �
 | 运行 | 结果文件 | 通过 | 平均耗时（Agent 用例） | 最长 | tokens（in/out，含 Gate） | cassette 未命中 |
 |---|---|---|---|---|---|---|
 | `--record eval_v1`（真实 Mercari，录制并入 Gemini 那份） | `evals/runs/openai-20261201-212718.json` | 8/8 | 26.2 秒 | 33.8 秒 | 219k / 3.8k | 0 |
-| `--replay eval_v1`（完全离线） | `evals/runs/openai-20261201-213028.json` | 8/8 | 约 16 秒 | 22.7 秒 | — | **44** |
+| `--replay eval_v1`（完全离线） | `evals/runs/openai-20261201-213028.json` | 8/8 | 18.2 秒 | 22.7 秒 | — | **44** |
 
-（`openai-20261201-212026.json` 是正式运行前只跑 E1 的试跑。）按标价估算，一轮 8 个用例约 $0.24。
+（`openai-20261201-212026.json` 是正式运行前只跑 E1 的试跑。）
+
+P8 补充：新增 E9（首轮必然不足，AC-04-2），`--record eval_v1 --cases E9` 一次通过：`evals/runs/openai-20261202-101245.json`，18.3 秒；首轮 3 个子 query 全部 0 件 → 换更宽的叫法重搜 → 推荐 0 件并说明原因（详见 `docs/06_review.md` L6）。按标价估算，一轮 8 个用例约 $0.24。
 
 - ✅ **NFR-05 达标**：live 模式平均 26.2 秒、最长 33.8 秒（Gemini 是 78.6 / 96.3 秒）。单次 LLM 调用 1.5–6 秒；Gate 1.2–2.6 秒。耗时下降主要来自模型延迟。
 - 人工读过每个用例的推荐和理由：

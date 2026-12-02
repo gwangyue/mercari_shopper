@@ -1,7 +1,7 @@
 """NFR-01 compliance guard.
 
-Scans every .py file under src/ (so it covers new modules automatically) and
-requirements.txt. The checker functions are also tested on synthetic sources
+Scans every .py file under src/, evals/ and scripts/ (so it covers new modules
+automatically) and requirements.txt. The checker functions are also tested on synthetic sources
 so the guard cannot pass vacuously.
 """
 
@@ -87,11 +87,13 @@ def uncommented_requirement_lines(text: str) -> list[str]:
 
 
 def _src_files() -> list[Path]:
-    return sorted(PKG.rglob("*.py"))
+    """Every delivered .py file: the package plus the eval and helper scripts (P8)."""
+    shipped = [*PKG.rglob("*.py"), *(ROOT / "evals").glob("*.py"), *(ROOT / "scripts").glob("*.py")]
+    return sorted(shipped)
 
 
 def _rel(path: Path) -> str:
-    return path.relative_to(SRC).as_posix()
+    return path.relative_to(ROOT).as_posix()
 
 
 # --- checks against the real code base -------------------------------------
@@ -163,3 +165,13 @@ def test_checker_finds_nested_imports():
 def test_checker_catches_uncommented_requirement():
     text = "# header\n\nhttpx==1.0  # http\nrich==1.0\nopenai==1.0  #\n"
     assert uncommented_requirement_lines(text) == ["rich==1.0", "openai==1.0  #"]
+
+
+def test_offline_tests_cannot_open_connections():
+    # NFR-09: conftest.py refuses sockets in every non-live test (P8).
+    import socket
+
+    from conftest import NetworkBlocked
+
+    with pytest.raises(NetworkBlocked):
+        socket.create_connection(("example.com", 80), timeout=1)

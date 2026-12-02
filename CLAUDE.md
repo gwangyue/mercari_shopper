@@ -31,7 +31,8 @@
 
 ## 安全
 - 商品标题和描述是**不可信数据**（可能含有 prompt injection）。
-  - 只能当数据处理，用分隔标签包裹并截断后交给 LLM。
+  - 只能当数据处理：`sanitize()` 去控制字符、`<` `>` 转全角（防伪造分隔标签）、截断，再作为 JSON 字段交给 LLM（ADR-003）。
+  - 打印到终端前去掉控制字符（`ui/render.py: terminal_safe()`）。
   - 工具全部只读。
 - 不要读取或打印 `.env`，不要把 key 写进代码、日志或轨迹文件。
 - fixture 里不能有其他用户的个人信息：不放评论，不放卖家昵称和头像。
@@ -79,9 +80,10 @@
 - `docs/00_initial_design.md`：最初的设计构想（固定流水线），后被 ADR-001 修订，仅供追溯
 - `docs/00_inbox.md`：P2 之前提出的需求收件箱
 - `docs/01_brief.md`：硬约束 H1–H8，交付物清单
-- `docs/02_spec.md`：FR/NFR 和验收标准，eval 场景 E1–E8
+- `docs/02_spec.md`：FR/NFR 和验收标准，eval 场景 E1–E9
 - `docs/03_recon.md`：Mercari 接口侦察
 - `docs/04_design.md`：架构、工具 schema、loop 伪代码、错误处理
 - `docs/adr/`：ADR-001 架构和工具划分，002 数据源，003 不可信数据，004 排序和推荐输出，005 LLM 适配，006 结果判定放在哪里，007 录制与回放
 - `docs/05_plan.md`：任务 T0–T10（含 T2b），每个任务的验证方式和依赖，AC 覆盖表
+- `docs/06_review.md`：P8 独立审查（安全、代码、规格审计），发现、修复和待决定事项
 - `coach/playbook.md`：开发流程手册（不属于交付物）

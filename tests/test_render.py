@@ -159,3 +159,23 @@ def test_html_has_images_links_and_escapes_untrusted_text(tmp_path):
 def test_write_html_creates_file(tmp_path):
     path = write_html(tmp_path / "out" / "report.html", final("en"), ITEMS, QUALS, "en", query="q")
     assert path.exists() and path.read_text("utf-8").startswith("<!doctype html>")
+
+
+def test_terminal_escape_sequences_in_untrusted_text_are_dropped():
+    # P8: rich strips BEL/CR/BS but not ESC, so a seller title could carry OSC/CSI
+    # sequences (window title, clipboard via OSC 52, fake hyperlinks) to the terminal.
+    evil = "Pro\x1b]52;c;ZXZpbA==\x1b\\コン\x1b[2J\x9b31m"
+    items = {"m111": ITEMS["m111"].model_copy(update={"name": evil})}
+    answer = FinalAnswer(
+        recommendations=[
+            Recommendation(item_id="m111", reason=f"r{evil}", tags=["a", evil], title_gloss=evil)
+        ],
+        shortfall_note=evil,
+        assumptions=[evil],
+    )
+    buf = io.StringIO()
+    console = Console(file=buf, width=100, color_system=None, force_terminal=False)
+    print_answer(console, answer, items, QUALS, "en")
+    out = buf.getvalue()
+    assert "\x1b" not in out and "\x9b" not in out  # leftover printable text is harmless
+    assert "Pro]52;c;ZXZpbA==\\コン" in out

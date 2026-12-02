@@ -44,3 +44,28 @@ def test_cache_key_is_stable_and_distinguishes_inputs():
     assert k1 != cache_key("POST", "https://x/search", {"a": 1, "b": 3})
     assert k1 != cache_key("GET", "https://x/search", {"a": 1, "b": 2})
     assert len(k1) == 64
+
+
+def test_concurrent_writes_of_one_key_do_not_collide(tmp_path):
+    # P8: parallel tool calls can fetch the same URL at once; a shared "<key>.tmp"
+    # made one os.replace() fail with FileNotFoundError.
+    import threading
+
+    cache = FileCache(tmp_path, ttl_s=60)
+    errors = []
+
+    def writer():
+        try:
+            for n in range(100):
+                cache.set("k", {"n": n})
+        except OSError as exc:  # pragma: no cover - only on failure
+            errors.append(exc)
+
+    threads = [threading.Thread(target=writer) for _ in range(8)]
+    for t in threads:
+        t.start()
+    for t in threads:
+        t.join()
+    assert errors == []
+    assert cache.get("k") is not None
+    assert not list(tmp_path.glob("*.tmp"))

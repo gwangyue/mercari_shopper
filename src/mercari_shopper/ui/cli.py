@@ -40,7 +40,7 @@ from mercari_shopper.sources.base import SearchSource
 from mercari_shopper.tools import ToolExecutor
 from mercari_shopper.tools.base import ToolContext
 from mercari_shopper.ui.progress import ProgressPrinter
-from mercari_shopper.ui.render import print_answer, write_html
+from mercari_shopper.ui.render import print_answer, terminal_safe, write_html
 
 EXIT_OK, EXIT_ERROR, EXIT_CONFIG = 0, 1, 2
 REPL_EXIT = {"exit", "quit", ":q"}
@@ -154,7 +154,7 @@ class App:
 
     def ask(self, question: str) -> str:
         """Clarifying question; EOF (or a closed input) counts as no answer."""
-        self.console.print(f"❓ {question}", markup=False, highlight=False)
+        self.console.print(f"❓ {terminal_safe(question)}", markup=False, highlight=False)
         try:
             return self.input_fn(REPL_PROMPT)
         except (EOFError, StopIteration):
@@ -182,7 +182,7 @@ class App:
             )
             gate = outcome.gate
             if outcome.final is None or outcome.state is None:
-                self.console.print(gate.reply or "", markup=False, highlight=False)
+                self.console.print(terminal_safe(gate.reply or ""), markup=False, highlight=False)
                 return EXIT_OK, gate.query
             final, state = outcome.final, outcome.state
             print_answer(self.console, final, state.pool.items, state.pool.quals, gate.output_lang)

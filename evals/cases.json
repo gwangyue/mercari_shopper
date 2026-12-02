@@ -1,5 +1,5 @@
 {
- "_comment": "Eval scenarios E1-E8 (docs/02_spec.md §7). 'lang' is the --lang flag; expect.lang is the language reasons must be written in (null = whatever the gate detected). All cases run non-interactively.",
+ "_comment": "Eval scenarios E1-E9 (docs/02_spec.md §7). 'lang' is the --lang flag; expect.lang is the language reasons must be written in (null = whatever the gate detected). All cases run non-interactively.",
  "cases": [
   {
    "id": "E1",
@@ -57,6 +57,14 @@
    "lang": "zh",
    "expect": {"lang": "zh", "min_recs": 1, "max_recs": 3},
    "covers": ["FR-12", "AC-12-1"]
+  },
+  {
+   "id": "E9",
+   "input": "Game Boy Micro Famicom edition, brand new, under 3000 yen",
+   "lang": null,
+   "expect": {"lang": "en", "min_recs": 0, "max_recs": 3, "research": true},
+   "covers": ["AC-04-2", "FR-04", "FR-10"],
+   "_note": "Built so the first search is insufficient (P8): Mercari had 0 new GB Micro Famicom units under 3000 yen on 2026-12-02. research=true makes 'not applicable' a failure."
   }
  ]
 }

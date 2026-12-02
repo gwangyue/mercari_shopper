@@ -52,8 +52,6 @@
   "items": [
    {
     "id": "2JZPty9tdNwhRzG6WFwS2Y",
-    "sellerId": "0",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "SEIKO LORD MATIC セイコー ロードマチック LM 5606-7071 自動巻き 1973年製",
     "price": "7900",
@@ -93,8 +91,6 @@
    },
    {
     "id": "m90899882834",
-    "sellerId": "353102226",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【稼働】SEIKO LM ロードマチック 5606-8031 グレー文字盤",
     "price": "28000",
@@ -132,8 +128,6 @@
    },
    {
     "id": "m89444580016",
-    "sellerId": "928518025",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "セイコー ロードマチック 5606-7071",
     "price": "10800",
@@ -171,8 +165,6 @@
    },
    {
     "id": "m45464484488",
-    "sellerId": "118009385",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "SEIKO セイコー ロードマチック 5606-7151 メンズ腕時計 23石",
     "price": "10000",
@@ -210,8 +202,6 @@
    },
    {
     "id": "m25695408871",
-    "sellerId": "776812165",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【稼働】セイコー LM ロードマチック　5606-7000 自動巻　デイデイト",
     "price": "17000",
@@ -249,8 +239,6 @@
    },
    {
     "id": "m13648033936",
-    "sellerId": "425667590",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "セイコー ロードマチック【稼働/諏訪精工舎】75年製 最終期LM ブラック文字盤",
     "price": "16500",
@@ -288,8 +276,6 @@
    },
    {
     "id": "2JaHNXuhyro99o7QvXmeGT",
-    "sellerId": "0",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【稼働】SEIKO ロードマチック 5606-5010 自動巻 デイデイト",
     "price": "16000",
@@ -329,8 +315,6 @@
    },
    {
     "id": "m34445905214",
-    "sellerId": "346272131",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "稼働　セイコー　ロードマチック　23石 自動巻き　腕時計",
     "price": "23400",
@@ -368,8 +352,6 @@
    },
    {
     "id": "m92818449290",
-    "sellerId": "340334910",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "★OH済 SEIKO ロードマチック 1969年製 5606-7070 自動巻",
     "price": "22110",
@@ -407,8 +389,6 @@
    },
    {
     "id": "m94708905750",
-    "sellerId": "547655301",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【OH済•風防新品】SEIKO ロードマチック 純正ブレス オマケ付き",
     "price": "25000",
@@ -446,8 +426,6 @@
    },
    {
     "id": "m11295458056",
-    "sellerId": "576789538",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "71年製/自動巻き/稼働 セイコー ロードマチック リネン文字盤 メンズ 腕時計",
     "price": "17100",
@@ -485,8 +463,6 @@
    },
    {
     "id": "m89763578706",
-    "sellerId": "344769916",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "SEIKO セイコー LM 5606-7000 ロードマチック 国鉄刻印　不動品",
     "price": "5900",
@@ -524,8 +500,6 @@
    },
    {
     "id": "m12256607437",
-    "sellerId": "654439163",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "美品 稼働品✨SEIKO LM ロードマチック ゴールド 79年製 ヴィンテージ",
     "price": "13300",
@@ -563,8 +537,6 @@
    },
    {
     "id": "m31046964599",
-    "sellerId": "908316886",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【稼動】セイコー 5606-7000 ロードマチック 腕時計 メンズ 訳あり",
     "price": "16600",
@@ -602,8 +574,6 @@
    },
    {
     "id": "m48037211831",
-    "sellerId": "594925009",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "60s SEIKO ロードマチック 5606-7000 1969年製 ジャンク",
     "price": "5980",
@@ -641,8 +611,6 @@
    },
    {
     "id": "m48721023147",
-    "sellerId": "231762995",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【稼動品1968年製】ロードマチック SEIKO 5606-7000",
     "price": "19800",
@@ -676,8 +644,6 @@
    },
    {
     "id": "m49552316624",
-    "sellerId": "528046505",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "SEIKO LM ロードマチック 5606-7000 自動巻 23石 稼働品",
     "price": "13200",
@@ -711,8 +677,6 @@
    },
    {
     "id": "m70053625358",
-    "sellerId": "766515981",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【セール価格】SEIKO ロードマチック LM 23石 自動巻き 腕時計",
     "price": "10000",

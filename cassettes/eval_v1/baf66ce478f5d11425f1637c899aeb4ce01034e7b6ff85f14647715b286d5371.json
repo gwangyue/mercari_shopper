@@ -54,8 +54,6 @@
   "items": [
    {
     "id": "m30213563590",
-    "sellerId": "548515224",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "♡ChristianDior♡ ポーチ& 香水サンプル2種つき ギフトセット",
     "price": "4300",
@@ -93,8 +91,6 @@
    },
    {
     "id": "m98635452554",
-    "sellerId": "497453329",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Diorギフトボックス2個セット",
     "price": "1100",
@@ -132,8 +128,6 @@
    },
    {
     "id": "m61914989812",
-    "sellerId": "363549119",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "❰Miss Dior❱ トラベルセット",
     "price": "3980",
@@ -171,8 +165,6 @@
    },
    {
     "id": "m55904969866",
-    "sellerId": "383266655",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Dior ディオール 2026ホリデー限定　ギフトボックス ショッパーセット",
     "price": "1500",
@@ -210,8 +202,6 @@
    },
    {
     "id": "m66821002742",
-    "sellerId": "585222117",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Dior 香水 サンプル リップ セット",
     "price": "2211",
@@ -245,8 +235,6 @@
    },
    {
     "id": "m18737300072",
-    "sellerId": "930349334",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Diorショッパー＋ギフトBOX2点セット",
     "price": "650",
@@ -284,8 +272,6 @@
    },
    {
     "id": "m23303255399",
-    "sellerId": "474822399",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【新品】Dior ディオール コスメ ギフトセット 箱・ショッパー付 プレゼント",
     "price": "11000",
@@ -323,8 +309,6 @@
    },
    {
     "id": "m33427403902",
-    "sellerId": "850906576",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Dior ディオール ホリデー限定 ギフトボックス （大）ショッパー （大）2点",
     "price": "1180",
@@ -362,8 +346,6 @@
    },
    {
     "id": "m50839126979",
-    "sellerId": "783528610",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Dior ディオール ミニ香水5本セット ギフトBOX・ショッパー付き",
     "price": "8980",
@@ -401,8 +383,6 @@
    },
    {
     "id": "m18217368336",
-    "sellerId": "659392126",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "DIOR ショップ袋 2点セット リボン付き(リップ用)",
     "price": "440",
@@ -440,8 +420,6 @@
    },
    {
     "id": "m14780788625",
-    "sellerId": "957034313",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Dior ショッパー 巾着 セット",
     "price": "400",
@@ -479,8 +457,6 @@
    },
    {
     "id": "m57302943297",
-    "sellerId": "203393025",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【新品】メゾン クリスチャン ディオール ミニチュア 香水7.5ml 4本セット",
     "price": "7500",
@@ -518,8 +494,6 @@
    },
    {
     "id": "m45638715315",
-    "sellerId": "767127144",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Diorモンテーニュコフレ（数量限定品）2023ミニチュア",
     "price": "6800",
@@ -557,8 +531,6 @@
    },
    {
     "id": "m35337716694",
-    "sellerId": "339159017",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【完売人気品】DIOR ショップ袋 ギフトボックス セット❤❤❤",
     "price": "1500",
@@ -596,8 +568,6 @@
    },
    {
     "id": "m13014240190",
-    "sellerId": "857763329",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Dior 2026 ホリデー限定 ショッパー＆ギフトBOX",
     "price": "999",
@@ -635,8 +605,6 @@
    },
    {
     "id": "m13294236103",
-    "sellerId": "730947939",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "DIOR ジュエリーボックス プラチナ会員2026ウェルカムギフト",
     "price": "4200",
@@ -674,8 +642,6 @@
    },
    {
     "id": "m91508638840",
-    "sellerId": "979954135",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Christian Dior ギフトボックス 巾着袋セット",
     "price": "700",
@@ -713,8 +679,6 @@
    },
    {
     "id": "m92120695218",
-    "sellerId": "275301900",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "ディオール ジュエリーボックス 香水 ギフトボックスホリデー 未使用　2026",
     "price": "5000",
@@ -752,8 +716,6 @@
    },
    {
     "id": "m58766879079",
-    "sellerId": "575951039",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Dior ミスディオール トラベルセット クリスタル会員　バースデーギフト",
     "price": "5500",

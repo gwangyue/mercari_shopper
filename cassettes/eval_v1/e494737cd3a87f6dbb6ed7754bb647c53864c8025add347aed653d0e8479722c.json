@@ -54,8 +54,6 @@
   "items": [
    {
     "id": "2JXCirsURfAtdqygjSdRhk",
-    "sellerId": "0",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "🎀COACH コーチ ソフト タビー ショルダー バッグ 20・クリスタル シグネチャー ジャカード　CFQ99 B4/MS",
     "price": "108640",
@@ -95,8 +93,6 @@
    },
    {
     "id": "m49416342987",
-    "sellerId": "485934500",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "新品 コーチ ショルダーバッグ",
     "price": "118800",
@@ -134,8 +130,6 @@
    },
    {
     "id": "m41538735210",
-    "sellerId": "267720335",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【即日発送・未使用品】iPhone15pro 128GB ホワイト",
     "price": "119800",
@@ -173,8 +167,6 @@
    },
    {
     "id": "m46917296283",
-    "sellerId": "817518157",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "最終値下げApple iPhone15 Pro 128GB ナチュラルチタニウム",
     "price": "120500",
@@ -212,8 +204,6 @@
    },
    {
     "id": "m22482940743",
-    "sellerId": "485829557",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "iPhone 15 PRO MAX 本体 新品",
     "price": "125000",
@@ -251,8 +241,6 @@
    },
    {
     "id": "m55156606134",
-    "sellerId": "842012795",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "[美葉品]Apple iPhone 15promax256GB black",
     "price": "130000",
@@ -286,8 +274,6 @@
    },
    {
     "id": "2JZ2Woa4HSvcQ5hZQ3Q9cK",
-    "sellerId": "0",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "🎀CHCOA コーチ　タビー ショルダー バッグ 26・リジェネラティブ コットン デニム・ラブド クリスタル シグネチャー　CFQ92 LHBLK",
     "price": "135606",
@@ -327,8 +313,6 @@
    },
    {
     "id": "m24768750121",
-    "sellerId": "263127970",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "未使用　Apple iPhone 15 Pro",
     "price": "139999",
@@ -366,8 +350,6 @@
    },
    {
     "id": "m22648124480",
-    "sellerId": "685673969",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "iPhone15Pro本体のみ256GB SIMフリー ブラックチタニウム",
     "price": "140000",
@@ -405,8 +387,6 @@
    },
    {
     "id": "m34761267868",
-    "sellerId": "311842194",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【新品未使用】iPhone 15 Pro 256GB ブルーチタニウム",
     "price": "145800",
@@ -444,8 +424,6 @@
    },
    {
     "id": "m53485188940",
-    "sellerId": "118852104",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【未使用】iPhone 15 ProMax 512GB ブルーチタニウム+おまけ",
     "price": "155000",
@@ -479,8 +457,6 @@
    },
    {
     "id": "m45282325213",
-    "sellerId": "928750581",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Apple iPhone 15 Pro 本体　1TB ホワイトチタニウム",
     "price": "156000",
@@ -518,8 +494,6 @@
    },
    {
     "id": "2JXp6kUumRcHBh3fxDNUrA",
-    "sellerId": "0",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "iPhone 15Pro Max 256GB SIMフリー新品未開封",
     "price": "158800",
@@ -559,8 +533,6 @@
    },
    {
     "id": "m33664457654",
-    "sellerId": "589089098",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "整備未使用 iPhone 15 Pro 256GB SIMフリー ホワイト 本体",
     "price": "159380",
@@ -594,8 +566,6 @@
    },
    {
     "id": "m35127679575",
-    "sellerId": "589089098",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "整備未使用 iPhone15 Pro 256GB SIMフリー 本体",
     "price": "159580",
@@ -633,8 +603,6 @@
    },
    {
     "id": "m12629673368",
-    "sellerId": "921737537",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Apple iPhone 15 Pro Max 256GB 未開封",
     "price": "159800",
@@ -672,8 +640,6 @@
    },
    {
     "id": "2JYtpVQwZ7yyRsyYuTEk7C",
-    "sellerId": "921737537",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "新品・未開封 iPhone 15ProMax 256GB ナチュラル SIMフリー送料無料",
     "price": "159800",
@@ -713,8 +679,6 @@
    },
    {
     "id": "m83290045922",
-    "sellerId": "125944432",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Apple iPhone air 516g本体",
     "price": "160000",
@@ -752,8 +716,6 @@
    },
    {
     "id": "2JRdPH3x3cbae6FvhELnTX",
-    "sellerId": "921737537",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "新品、未開封 iPhone 15ProMax 256GB ナチュラル 国内版 SIMフリー送料無料",
     "price": "166800",
@@ -789,8 +751,6 @@
    },
    {
     "id": "m55641511981",
-    "sellerId": "163380215",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "iPhone 15ProMax 256GB ブラックチタニウム",
     "price": "167400",

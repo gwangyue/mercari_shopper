@@ -52,8 +52,6 @@
   "items": [
    {
     "id": "m18577185784",
-    "sellerId": "577526076",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "稼働 SEIKO 自動巻き 腕時計 60's ヴィンテージ オートマチック",
     "price": "9800",
@@ -91,8 +89,6 @@
    },
    {
     "id": "m29553799470",
-    "sellerId": "667660316",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "SEIKO クォーツ デイト 諏訪工場製造ビンテージ レディース腕時計本体のみ",
     "price": "1800",
@@ -130,8 +126,6 @@
    },
    {
     "id": "m23707383860",
-    "sellerId": "440965799",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "SEIKO ビンテージ　クォーツ腕時計　コンビカラー　チタン　企業刻印",
     "price": "13000",
@@ -169,8 +163,6 @@
    },
    {
     "id": "m21863102340",
-    "sellerId": "282149868",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【稼動/電池ベルト新品】ヴィンテージ SEIKO 腕時計 諏訪 ゴールド文字盤",
     "price": "6137",
@@ -208,8 +200,6 @@
    },
    {
     "id": "m81225920783",
-    "sellerId": "250631151",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "[極美品]SEIKO V041-5000 ヴィンテージ",
     "price": "7500",
@@ -247,8 +237,6 @@
    },
    {
     "id": "m71380759292",
-    "sellerId": "657354617",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "70s 【Vintage】 SEIKO セイコー 腕時計 新品電池　ゴールド",
     "price": "5300",
@@ -286,8 +274,6 @@
    },
    {
     "id": "m97678891425",
-    "sellerId": "473511607",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "不動希少　セイコー タイプⅡ スクエア ヴィンテージ 腕時計　デイト",
     "price": "8643",
@@ -325,8 +311,6 @@
    },
    {
     "id": "m88362136361",
-    "sellerId": "532223017",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "稼働品 SEIKO セイコー 自動巻き 2706-0380 ヴィンテージモデル",
     "price": "2680",
@@ -364,8 +348,6 @@
    },
    {
     "id": "m39852162489",
-    "sellerId": "393449310",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "SEIKO セイコー クォーツ メンズ腕時計 5Y23-8A60",
     "price": "13780",
@@ -403,8 +385,6 @@
    },
    {
     "id": "m88942211045",
-    "sellerId": "282149868",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【電池新品/稼働品】SEIKO 腕時計 クォーツ ゴールド ヴィンテージ 亀戸",
     "price": "4318",
@@ -442,8 +422,6 @@
    },
    {
     "id": "m28322968469",
-    "sellerId": "955214042",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【稼動品】SEIKO SPIRIT メンズ腕時計 スクエア ヴィンテージ",
     "price": "10700",
@@ -481,8 +459,6 @@
    },
    {
     "id": "m39124519312",
-    "sellerId": "415219583",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "マイルドセブン　オリジナル　SEIKO 時計",
     "price": "8500",
@@ -520,8 +496,6 @@
    },
    {
     "id": "m36279945737",
-    "sellerId": "224682113",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "稼働品　SEIKO ヴィンテージ腕時計　手巻き　21石　3針　ゴールド",
     "price": "4600",
@@ -559,8 +533,6 @@
    },
    {
     "id": "m60774248288",
-    "sellerId": "706718077",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "1970年頃 セイコー 21石 自動巻きSEIKO",
     "price": "1000",
@@ -598,8 +570,6 @@
    },
    {
     "id": "m30602260171",
-    "sellerId": "659348999",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "デッドストック　希少　稼働　SEIKO セイコー ブルー　オールド　ヴィンテージ",
     "price": "5354",
@@ -637,8 +607,6 @@
    },
    {
     "id": "m35797193194",
-    "sellerId": "103695924",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "希少 SEIKO グリーン文字盤 ヴィンテージ レディースクォーツ腕時計 稼働中",
     "price": "1800",
@@ -676,8 +644,6 @@
    },
    {
     "id": "2JaGhR6h6JuYuHrwRgfDj7",
-    "sellerId": "0",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "SEIKO 　セイコー　ヴィンテージウォッチ　9021-5280　メンズ　腕時計",
     "price": "2500",
@@ -713,8 +679,6 @@
    },
    {
     "id": "m29789692668",
-    "sellerId": "691837635",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "虎目石文字盤SEIKO2418-7001 自動巻き 1974年製 ヴィンテージ",
     "price": "12800",
@@ -752,8 +716,6 @@
    },
    {
     "id": "m54653436031",
-    "sellerId": "532280546",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "SEIKO UNIQUE 15JEWELS メンズ 腕時計　運輸大臣1958年",
     "price": "5000",
@@ -791,8 +753,6 @@
    },
    {
     "id": "m40657696615",
-    "sellerId": "636294460",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【当時物】セイコー 自動巻き 2205-0140 21石 ヴィンテージ",
     "price": "7550",

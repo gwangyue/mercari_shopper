@@ -55,8 +55,6 @@
   "items": [
    {
     "id": "m75362895877",
-    "sellerId": "230138415",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch 2 ドンキーコング バナンザ",
     "price": "5400",
@@ -90,8 +88,6 @@
    },
    {
     "id": "m90134058001",
-    "sellerId": "414216124",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch Proコントローラー 純正 箱・USBケーブル付",
     "price": "3499",
@@ -125,8 +121,6 @@
    },
    {
     "id": "m66320660642",
-    "sellerId": "173855849",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch Proコントローラー",
     "price": "2500",
@@ -160,8 +154,6 @@
    },
    {
     "id": "m46054099878",
-    "sellerId": "593088636",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "HORI ピカチュウ Switch コントローラー",
     "price": "1800",
@@ -199,8 +191,6 @@
    },
    {
     "id": "m38187827919",
-    "sellerId": "390812246",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Switch スーパーマリオRPG 動作確認済み",
     "price": "1499",
@@ -234,8 +224,6 @@
    },
    {
     "id": "m33522035077",
-    "sellerId": "819183520",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "任天堂 USB ACアダプター",
     "price": "1800",
@@ -273,8 +261,6 @@
    },
    {
     "id": "m63482892917",
-    "sellerId": "651087345",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "カービィのエアライダー Nintendo Switch 2 ソフト",
     "price": "3700",
@@ -312,8 +298,6 @@
    },
    {
     "id": "m13659904455",
-    "sellerId": "528633625",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch 純正 USB充電ケーブル HAC-010プロコン",
     "price": "780",
@@ -347,8 +331,6 @@
    },
    {
     "id": "m71786225507",
-    "sellerId": "269602428",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch ドンキーコング トロピカルフリーズ",
     "price": "2750",
@@ -382,8 +364,6 @@
    },
    {
     "id": "m71063055970",
-    "sellerId": "245333856",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【美品】Nintendo Switch 純正 USB充電ケーブル HAC-010",
     "price": "740",
@@ -417,8 +397,6 @@
    },
    {
     "id": "m12671486668",
-    "sellerId": "257703593",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch Proコントローラー3点セット",
     "price": "3400",
@@ -456,8 +434,6 @@
    },
    {
     "id": "m75932981797",
-    "sellerId": "946478147",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch Proコントローラー状態確認済み",
     "price": "2000",
@@ -491,8 +467,6 @@
    },
    {
     "id": "m98754402610",
-    "sellerId": "109101799",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch Proコントローラー 本体",
     "price": "2000",
@@ -526,8 +500,6 @@
    },
    {
     "id": "m36513232665",
-    "sellerId": "961779210",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch Proコントローラー",
     "price": "1999",
@@ -565,8 +537,6 @@
    },
    {
     "id": "m68569577418",
-    "sellerId": "991395837",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "カービィのエアライダー Nintendo Switch 2 ソフト",
     "price": "3900",
@@ -600,8 +570,6 @@
    },
    {
     "id": "m45671529181",
-    "sellerId": "666688874",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Switch クレヨンしんちゃん 炭の町のシロ",
     "price": "3499",
@@ -639,8 +607,6 @@
    },
    {
     "id": "m21985282891",
-    "sellerId": "894459403",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch Proコントローラー",
     "price": "3099",
@@ -678,8 +644,6 @@
    },
    {
     "id": "m13721308212",
-    "sellerId": "557525594",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch Proコントローラー 本体",
     "price": "3700",

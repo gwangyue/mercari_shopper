@@ -10,11 +10,8 @@
   "data": {
    "id": "m30073531391",
    "seller": {
-    "id": 293841147,
     "register_sms_confirmation": "yes",
-    "register_sms_confirmation_at": "2017-04-20 23:19:46",
     "region_code": "",
-    "created": 1492697986,
     "num_sell_items": 370,
     "ratings": {
      "good": 367,

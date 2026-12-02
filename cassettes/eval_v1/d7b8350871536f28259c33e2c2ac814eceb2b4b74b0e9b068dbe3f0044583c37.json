@@ -52,8 +52,6 @@
   "items": [
    {
     "id": "m93967219949",
-    "sellerId": "296156570",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "ティファニー　チェーン　ネックレス　ペンダント　Tiffany シルバー　925",
     "price": "8500",
@@ -91,8 +89,6 @@
    },
    {
     "id": "m18351153459",
-    "sellerId": "278507990",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【Tiffany & Co. 】ティファニー インフィニティ ネックレス",
     "price": "18000",
@@ -130,8 +126,6 @@
    },
    {
     "id": "m62126592916",
-    "sellerId": "549756483",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Tiffany & Co. ペンダントトップ",
     "price": "5600",
@@ -169,8 +163,6 @@
    },
    {
     "id": "m92836544892",
-    "sellerId": "917988338",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "ティファニー ロープチェーン 925/750 K18YG ブレスレット 5mm",
     "price": "69800",
@@ -208,8 +200,6 @@
    },
    {
     "id": "m92475234257",
-    "sellerId": "482246443",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Tiffany & Co. ダイヤモンドネックレス",
     "price": "29300",
@@ -247,8 +237,6 @@
    },
    {
     "id": "m29254108681",
-    "sellerId": "975805204",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "TIFFANY&Co. ティファニー リターン トゥ ハート ネックレス",
     "price": "8000",
@@ -286,8 +274,6 @@
    },
    {
     "id": "m11684117646",
-    "sellerId": "823235994",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "✨人気✨ティファニー ペンダントトップ オープンハート ネックレス シルバー",
     "price": "9980",
@@ -325,8 +311,6 @@
    },
    {
     "id": "m91892301357",
-    "sellerId": "875612404",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "ティファニー　ベネチアンネックレス　45cm",
     "price": "58000",
@@ -364,8 +348,6 @@
    },
    {
     "id": "m68706084615",
-    "sellerId": "782472630",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Tiffany & Co. オープンハート ペンダントトップ",
     "price": "6666",
@@ -403,8 +385,6 @@
    },
    {
     "id": "m80574547897",
-    "sellerId": "498237586",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Tiffany & Co. ラビングハート ネックレス",
     "price": "11500",
@@ -442,8 +422,6 @@
    },
    {
     "id": "m64089675127",
-    "sellerId": "486896964",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "ティファニー　カデナ　パドロック　トップのみ シルバー",
     "price": "11000",
@@ -481,8 +459,6 @@
    },
    {
     "id": "m37510151596",
-    "sellerId": "136806266",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Tiffany&Co ティファニー オープンハートトップ Lサイズ シルバー",
     "price": "8800",
@@ -520,8 +496,6 @@
    },
    {
     "id": "m56509260550",
-    "sellerId": "572347852",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Tiffany キー ペンダントトップ 925",
     "price": "13200",
@@ -559,8 +533,6 @@
    },
    {
     "id": "m36282735453",
-    "sellerId": "632888175",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Tiffany & Co. オープンハート ネックレス",
     "price": "1900",
@@ -594,8 +566,6 @@
    },
    {
     "id": "m79033447576",
-    "sellerId": "989955694",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Tiffany & Co. パロマ・ピカソ キス ネックレス",
     "price": "9000",
@@ -629,8 +599,6 @@
    },
    {
     "id": "m90247538557",
-    "sellerId": "707209823",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "美品‼️Tiffany & Co. ボールチェーン ネックレス 86cm",
     "price": "10200",
@@ -664,8 +632,6 @@
    },
    {
     "id": "m26863412904",
-    "sellerId": "557255978",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Tiffany & Co. シルバー ネックレス",
     "price": "15000",
@@ -699,8 +665,6 @@
    },
    {
     "id": "m35359730677",
-    "sellerId": "155825794",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Tiffany & Co. サークル ネックレス　ホワイトゴールド",
     "price": "4700",
@@ -734,8 +698,6 @@
    },
    {
     "id": "m33035326087",
-    "sellerId": "467184003",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "シルバーネックレス",
     "price": "4200",
@@ -769,8 +731,6 @@
    },
    {
     "id": "m20791044510",
-    "sellerId": "132037967",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "ティファニー　ネックレス",
     "price": "18000",

@@ -56,8 +56,6 @@
   "items": [
    {
     "id": "m93711755211",
-    "sellerId": "996862125",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "ニンテンドースイッチ 純正 switch プロコン スプラトゥーン3エディション",
     "price": "8999",
@@ -95,8 +93,6 @@
    },
    {
     "id": "m66796407972",
-    "sellerId": "501952058",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Switchプロコン",
     "price": "3000",
@@ -130,8 +126,6 @@
    },
    {
     "id": "m19002348575",
-    "sellerId": "173932822",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch　純正プロコン　スプラトゥーン3ver",
     "price": "3880",
@@ -169,8 +163,6 @@
    },
    {
     "id": "m61861214751",
-    "sellerId": "694031041",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch プロコントローラー スプラトゥーン3エディション",
     "price": "3200",
@@ -208,8 +200,6 @@
    },
    {
     "id": "m78417753909",
-    "sellerId": "497767716",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch プロコン　スプラトゥーン3 純正",
     "price": "4500",

@@ -55,8 +55,6 @@
   "items": [
    {
     "id": "m39067381495",
-    "sellerId": "308028353",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch Proコントローラー スプラトゥーン2",
     "price": "2000",
@@ -94,8 +92,6 @@
    },
    {
     "id": "m61328600388",
-    "sellerId": "440906988",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch Proコントローラー スプラトゥーン3",
     "price": "2600",
@@ -133,8 +129,6 @@
    },
    {
     "id": "m79446359979",
-    "sellerId": "692933116",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch Proコントローラー スプラトゥーン2ver.",
     "price": "2000",
@@ -172,8 +166,6 @@
    },
    {
     "id": "m63326272747",
-    "sellerId": "441664646",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch Proコントローラー スプラトゥーン2",
     "price": "4000",
@@ -207,8 +199,6 @@
    },
    {
     "id": "m63376055055",
-    "sellerId": "849297768",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch Proコントローラー スプラトゥーン2",
     "price": "2222",
@@ -246,8 +236,6 @@
    },
    {
     "id": "m66796407972",
-    "sellerId": "501952058",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Switchプロコン",
     "price": "3000",

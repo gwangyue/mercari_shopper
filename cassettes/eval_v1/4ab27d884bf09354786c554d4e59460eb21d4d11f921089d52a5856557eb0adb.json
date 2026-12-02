@@ -10,11 +10,8 @@
   "data": {
    "id": "m78899073411",
    "seller": {
-    "id": 660013634,
     "register_sms_confirmation": "yes",
-    "register_sms_confirmation_at": "2019-11-10 03:52:26",
     "region_code": "",
-    "created": 1428581450,
     "num_sell_items": 2504,
     "ratings": {
      "good": 2373,

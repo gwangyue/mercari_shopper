@@ -10,11 +10,8 @@
   "data": {
    "id": "m19002348575",
    "seller": {
-    "id": 173932822,
     "register_sms_confirmation": "yes",
-    "register_sms_confirmation_at": "2020-09-09 00:21:32",
     "region_code": "",
-    "created": 1599578492,
     "num_sell_items": 8409,
     "ratings": {
      "good": 17471,

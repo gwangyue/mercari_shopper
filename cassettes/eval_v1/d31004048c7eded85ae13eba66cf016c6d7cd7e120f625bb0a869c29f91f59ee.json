@@ -10,11 +10,8 @@
   "data": {
    "id": "m55355637617",
    "seller": {
-    "id": 261355157,
     "register_sms_confirmation": "yes",
-    "register_sms_confirmation_at": "2023-03-06 16:00:49",
     "region_code": "",
-    "created": 1678086049,
     "num_sell_items": 1033,
     "ratings": {
      "good": 752,

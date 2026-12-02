@@ -52,8 +52,6 @@
   "items": [
    {
     "id": "m88907948001",
-    "sellerId": "659348999",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "デッドストック　希少　SEIKO セイコー グリーン　オールド　オンブレ",
     "price": "5247",
@@ -91,8 +89,6 @@
    },
    {
     "id": "m57469619057",
-    "sellerId": "744718878",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【美品】SEIKO クォーツ2623-0170 腕時計",
     "price": "3400",
@@ -130,8 +126,6 @@
    },
    {
     "id": "m70276648755",
-    "sellerId": "579813943",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【SEIKO】腕時計　1140-0220 未使用品23石　定価22000円商品",
     "price": "4500",
@@ -169,8 +163,6 @@
    },
    {
     "id": "m84921938983",
-    "sellerId": "366137837",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "SEIKO QUARTZ セイコー 腕時計 シルバー　5933-7000",
     "price": "5700",
@@ -208,8 +200,6 @@
    },
    {
     "id": "m68056286369",
-    "sellerId": "559812093",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "稼働 SEIKO オールドクォーツ シャリオ ドレスウォッチ 希少",
     "price": "10500",
@@ -247,8 +237,6 @@
    },
    {
     "id": "m23689240139",
-    "sellerId": "645665006",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【稼働品】SEIKO セイコー 4122-8000 電池新品　シルバー文字盤",
     "price": "5980",
@@ -286,8 +274,6 @@
    },
    {
     "id": "m62259920884",
-    "sellerId": "729029958",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【SEIKO】セイコー★腕時計 レディース スクエア 動作未確認 クオーツ 金",
     "price": "6680",
@@ -325,8 +311,6 @@
    },
    {
     "id": "m68748354965",
-    "sellerId": "547559190",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "1359【新品電池】セイコー 70〜80年代 オールドクォーツ メンズ時計　レア",
     "price": "6480",
@@ -364,8 +348,6 @@
    },
    {
     "id": "m12708803213",
-    "sellerId": "659348999",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "デッドストック　希少　SEIKO セイコー シルバー文字盤　オールド",
     "price": "5354",
@@ -403,8 +385,6 @@
    },
    {
     "id": "m57175063722",
-    "sellerId": "409973896",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "新品電池 新品ベルト SEIKO 1985年 12月 腕時計",
     "price": "4300",
@@ -442,8 +422,6 @@
    },
    {
     "id": "m75191704545",
-    "sellerId": "363748820",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "SEIKO セイコー 1104-0090 21石 手巻き 腕時計 ヴィンテージ",
     "price": "2400",
@@ -481,8 +459,6 @@
    },
    {
     "id": "m79537623203",
-    "sellerId": "155390134",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "稼働品 SEIKO セイコー 手巻き ボーイズ 1968年",
     "price": "5800",
@@ -520,8 +496,6 @@
    },
    {
     "id": "m60774248288",
-    "sellerId": "706718077",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "1970年頃 セイコー 21石 自動巻きSEIKO",
     "price": "1000",
@@ -559,8 +533,6 @@
    },
    {
     "id": "m70935387168",
-    "sellerId": "514862848",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "SEIKO SilverWave クォーツ 腕時計 本体",
     "price": "5500",
@@ -598,8 +570,6 @@
    },
    {
     "id": "m30602260171",
-    "sellerId": "659348999",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "デッドストック　希少　稼働　SEIKO セイコー ブルー　オールド　ヴィンテージ",
     "price": "5354",
@@ -637,8 +607,6 @@
    },
    {
     "id": "m34702734289",
-    "sellerId": "873222019",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "SEIKO 自動巻き レディース 腕時計 2206-0630",
     "price": "1000",
@@ -676,8 +644,6 @@
    },
    {
     "id": "m78000782814",
-    "sellerId": "812623744",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【稼働品】SEIKO レディース腕時計2206-0550 Vintage",
     "price": "3898",
@@ -715,8 +681,6 @@
    },
    {
     "id": "m62786136472",
-    "sellerId": "398949964",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "稼働品 SEIKO セイコー 2706-3020 自動巻き 21石 腕時計",
     "price": "4980",
@@ -750,8 +714,6 @@
    },
    {
     "id": "m86028150150",
-    "sellerId": "477828302",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "SEIKO SilverWave クォーツ腕時計 ★ビンテージウォッチ",
     "price": "2850",

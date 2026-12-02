@@ -55,8 +55,6 @@
   "items": [
    {
     "id": "m66320660642",
-    "sellerId": "173855849",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch Proコントローラー",
     "price": "2500",
@@ -90,8 +88,6 @@
    },
    {
     "id": "m90134058001",
-    "sellerId": "414216124",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch Proコントローラー 純正 箱・USBケーブル付",
     "price": "3499",
@@ -125,8 +121,6 @@
    },
    {
     "id": "m21985282891",
-    "sellerId": "894459403",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch Proコントローラー",
     "price": "3099",
@@ -164,8 +158,6 @@
    },
    {
     "id": "m46054099878",
-    "sellerId": "593088636",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "HORI ピカチュウ Switch コントローラー",
     "price": "1800",
@@ -203,8 +195,6 @@
    },
    {
     "id": "m72922248088",
-    "sellerId": "964341723",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch Proコントローラー 本体",
     "price": "2000",
@@ -238,8 +228,6 @@
    },
    {
     "id": "m34061986817",
-    "sellerId": "192985769",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Switch Proコントローラー 純正 Nintendo プロコン ブラック",
     "price": "3100",
@@ -277,8 +265,6 @@
    },
    {
     "id": "m16048071260",
-    "sellerId": "876274016",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch Proコントローラー ゼルダの伝説 エディション",
     "price": "3000",
@@ -316,8 +302,6 @@
    },
    {
     "id": "m29236366980",
-    "sellerId": "506534475",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Nintendo Switch Proコントローラー 2個セット",
     "price": "3200",

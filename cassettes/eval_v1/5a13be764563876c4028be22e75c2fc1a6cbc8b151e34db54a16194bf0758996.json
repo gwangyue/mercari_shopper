@@ -10,11 +10,8 @@
   "data": {
    "id": "m83291663093",
    "seller": {
-    "id": 680810372,
     "register_sms_confirmation": "yes",
-    "register_sms_confirmation_at": "2014-09-19 23:33:07",
     "region_code": "",
-    "created": 1411137187,
     "num_sell_items": 195,
     "ratings": {
      "good": 466,

@@ -10,11 +10,8 @@
   "data": {
    "id": "m45548035130",
    "seller": {
-    "id": 105060133,
     "register_sms_confirmation": "yes",
-    "register_sms_confirmation_at": "2022-09-05 15:29:08",
     "region_code": "",
-    "created": 1662359348,
     "num_sell_items": 22,
     "ratings": {
      "good": 17,

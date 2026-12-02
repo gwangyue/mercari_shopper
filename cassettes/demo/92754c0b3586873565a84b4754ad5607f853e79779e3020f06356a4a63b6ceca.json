@@ -10,11 +10,8 @@
   "data": {
    "id": "m23432003719",
    "seller": {
-    "id": 952203319,
     "register_sms_confirmation": "yes",
-    "register_sms_confirmation_at": "2023-03-28 17:20:15",
     "region_code": "",
-    "created": 1679991615,
     "num_sell_items": 8,
     "ratings": {
      "good": 11,

@@ -54,8 +54,6 @@
   "items": [
    {
     "id": "m52229224579",
-    "sellerId": "315391426",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "iPhone 15 Pro 128GB ナチュラルチタニウム 箱",
     "price": "2500",
@@ -89,8 +87,6 @@
    },
    {
     "id": "m18189215532",
-    "sellerId": "499235729",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "iPhone15pro 箱のみ",
     "price": "800",
@@ -128,8 +124,6 @@
    },
    {
     "id": "m99303005867",
-    "sellerId": "567408700",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "iPhone15ProMax 512GBブルーチタニウム 外箱・付属品 新品同様",
     "price": "2500",
@@ -167,8 +161,6 @@
    },
    {
     "id": "m42685746333",
-    "sellerId": "710965930",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Apple iPhone13 iPhone15Pro AirPods 空箱",
     "price": "1500",
@@ -206,8 +198,6 @@
    },
    {
     "id": "m36292713110",
-    "sellerId": "729499246",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "iPhone13ケーブル付 iPhone15Pro 256GB 128GB 2箱",
     "price": "1980",
@@ -241,8 +231,6 @@
    },
    {
     "id": "m84719503758",
-    "sellerId": "283749339",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "iPhone15Pro 256GBブラックチタニウム箱だけ",
     "price": "5000",
@@ -280,8 +268,6 @@
    },
    {
     "id": "m93080570386",
-    "sellerId": "561073533",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "512GB Patianco【MFi認証品】iPhone用 USBメモリ MB1",
     "price": "2980",
@@ -315,8 +301,6 @@
    },
    {
     "id": "m48847109956",
-    "sellerId": "742316657",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "128GB Patianco【MFi認証品】iPhone用 USBメモリ MB1",
     "price": "1750",
@@ -350,8 +334,6 @@
    },
    {
     "id": "m29481438188",
-    "sellerId": "197788827",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "128GB Patianco【MFi認証品】iPhone用 USBメモリ MB1",
     "price": "1750",
@@ -385,8 +367,6 @@
    },
    {
     "id": "m51031769790",
-    "sellerId": "513739329",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "128GB Patianco【MFi認証品】iPhone用 USBメモリ MB1",
     "price": "1750",
@@ -420,8 +400,6 @@
    },
    {
     "id": "m66762693813",
-    "sellerId": "341328217",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "128GB Patianco【MFi認証品】iPhone用 USBメモリ MB1",
     "price": "1750",
@@ -455,8 +433,6 @@
    },
    {
     "id": "m98394174984",
-    "sellerId": "537289747",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "128GB Patianco【MFi認証品】iPhone用 USBメモリ MB1",
     "price": "1750",
@@ -490,8 +466,6 @@
    },
    {
     "id": "m18736484930",
-    "sellerId": "457166109",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "「快適」iPhone 15 Pro Max マグセーフ、リングスタンド付クリア",
     "price": "900",
@@ -529,8 +503,6 @@
    },
    {
     "id": "LxB7oHtTjj5b7TDwoJqA5Q",
-    "sellerId": "0",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "2in1 SDカードリーダー iPhone 16 Pro Max  Plus iPhone 16 iPhone 16e iphone15シリーズ対応Type-c USB データ転送 容量不足 カード両対応  Android パソコン タブレット対応",
     "price": "880",
@@ -566,8 +538,6 @@
    },
    {
     "id": "m62526336099",
-    "sellerId": "298770231",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "USBメモリ 128gb 指紋認証iPhone用",
     "price": "2880",
@@ -601,8 +571,6 @@
    },
    {
     "id": "m13234374090",
-    "sellerId": "561073533",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "128GB Patianco【MFi認証品】iPhone用 USBメモリ MB1",
     "price": "1750",
@@ -636,8 +604,6 @@
    },
    {
     "id": "2JZcMyQyWHp64mfuow5Nzn",
-    "sellerId": "966358058",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【新品】 Monster Storage PicoGo 超小型外付けSSD 256GB USB3.2 Gen1 Type-C 直挿し 最大読出450 MB/s・書込400 MB/s わずか2.8 g",
     "price": "12193",
@@ -673,8 +639,6 @@
    },
    {
     "id": "m67518194405",
-    "sellerId": "168401932",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "Xiaxee USBメモリ　アプリ不要　256GB iPhone対応",
     "price": "4333",
@@ -708,8 +672,6 @@
    },
    {
     "id": "2JMgNSbHYoqFqpuv5wgtKn",
-    "sellerId": "0",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "【人気商品】ネックレスマウント POVマウント GoPro用アクセサリー 釣り用首掛け 電話ホルダー 超軽量 便利 食品級シリコン製で 柔軟性 形状自由変化 多角度調整可能 ロック式 落下防止 耐久性 Hero 13-5 Black/Osmo Nano Act",
     "price": "2943",
@@ -745,8 +707,6 @@
    },
    {
     "id": "m87695693084",
-    "sellerId": "197788827",
-    "buyerId": "",
     "status": "ITEM_STATUS_ON_SALE",
     "name": "256GB Patianco【MFi認証品】iPhone用 USBメモリ MB1",
     "price": "2150",

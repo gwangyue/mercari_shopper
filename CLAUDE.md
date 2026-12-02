@@ -38,6 +38,7 @@
 - fixture 里不能有其他用户的个人信息：不放评论，不放卖家昵称和头像。
 
 ## 命令
+- 快捷方式：`make help` 列出所有目标及其代价（离线 / Mercari / LLM）；流程说明见 `docs/testing.md`。
 - 安装（src 布局）：`.venv/bin/pip install -r requirements.txt && .venv/bin/pip install -e .`
 - 测试（离线，用 fixture + mock LLM）：`.venv/bin/pytest -q`
 - 联网测试（调真实 API，少跑）：`.venv/bin/pytest -m live`
@@ -86,4 +87,5 @@
 - `docs/adr/`：ADR-001 架构和工具划分，002 数据源，003 不可信数据，004 排序和推荐输出，005 LLM 适配，006 结果判定放在哪里，007 录制与回放
 - `docs/05_plan.md`：任务 T0–T10（含 T2b），每个任务的验证方式和依赖，AC 覆盖表
 - `docs/06_review.md`：P8 独立审查（安全、代码、规格审计），发现、修复和待决定事项
+- `docs/testing.md`（英文）：四种运行方式、录制与回放、端到端测试的层次、改 prompt 的对比流程
 - `coach/playbook.md`：开发流程手册（不属于交付物）

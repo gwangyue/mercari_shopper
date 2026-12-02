@@ -14,7 +14,7 @@ python -m mercari_shopper "子供用の自転車 16インチ 5000円以下"
   similar libraries.
 - Runs on OpenAI (delivery configuration) or Anthropic Claude, chosen by one environment
   variable.
-- 518 offline tests (fixtures plus a scripted LLM). An eval suite of 9 scenarios has its results
+- 519 offline tests (fixtures plus a scripted LLM). An eval suite of 9 scenarios has its results
   committed.
 
 Contents: [Overview](#1-overview) · [Setup](#2-setup-instructions) ·
@@ -144,6 +144,16 @@ Optional developer tools:
 `pytest -q` runs fully offline. A `conftest.py` guard fails any test that tries to open a
 network connection. `pytest -m live` runs the few tests that hit the real APIs.
 
+**Shortcuts and the testing guide.** `make help` lists every common task (install, test, lint,
+smoke, demo, eval, record, compare, zip), each tagged with what it costs: offline and free,
+real Mercari, or LLM tokens. [`docs/testing.md`](docs/testing.md) explains:
+- which mode to use when (offline tests, replay, record, live);
+- how to record and replay Mercari data;
+- what the end-to-end tests cover;
+- how to check whether a prompt change is an improvement.
+
+Without `make`, for example on Windows, use the raw commands given in that guide.
+
 ---
 
 ## 3. Usage Instructions
@@ -246,6 +256,8 @@ recording. They show up as a warning on that sub-query, and items whose details 
 recorded have no seller rating. Replay is a demo and smoke test, not a frozen benchmark.
 
 ### Evals
+
+Full workflow (recording, cassette misses, comparing prompt versions): [`docs/testing.md`](docs/testing.md).
 
 ```bash
 .venv/bin/python evals/run_evals.py --replay eval_v1          # 9 scenarios, Mercari offline
@@ -517,9 +529,11 @@ src/mercari_shopper/
   llm/                 base.py (internal types), openai_llm.py, anthropic_llm.py
   events.py            typed events and the JSONL trace writer
   ui/progress.py, ui/render.py
-tests/                 518 offline tests; fakes.py has ScriptedLLM and FakeSource
+tests/                 519 offline tests; fakes.py has ScriptedLLM and FakeSource
 evals/                 cases.json, run_evals.py, compare.py, runs/ (committed results)
 cassettes/             scrubbed Mercari recordings: demo, eval_v1
+docs/testing.md        how to test, record, replay and compare (English)
 docs/                  brief, spec, recon, design, plan, review, adr/ (Chinese)
+Makefile               shortcuts; `make help` lists targets and their cost
 spikes/try_api.py      the original DPoP/API proof of concept (not imported by the app)
 ```

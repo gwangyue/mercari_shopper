@@ -239,3 +239,18 @@ def test_replay_store_never_writes(tmp_path):
     store = CassetteStore(tmp_path / "x", mode="replay")
     with pytest.raises(RuntimeError):
         store.set("k", {"a": 1}, {"method": "GET", "url": "u", "body": None})
+
+
+CASSETTES = Path(__file__).parent.parent / "cassettes"
+
+
+def test_committed_cassettes_are_scrubbed():
+    """Every cassette on disk is already scrubbed (guards hand-edits and old recordings)."""
+    files = sorted(CASSETTES.glob("*/*.json"))
+    assert files, "expected committed cassettes under cassettes/"
+    dirty = [
+        str(path.relative_to(CASSETTES))
+        for path in files
+        if (data := json.loads(path.read_text("utf-8"))["data"]) != scrub_response(data)
+    ]
+    assert not dirty, f"cassettes with other users' data (re-scrub them): {dirty[:5]}"

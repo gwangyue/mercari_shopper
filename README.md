@@ -14,7 +14,7 @@ python -m mercari_shopper "子供用の自転車 16インチ 5000円以下"
   similar libraries.
 - Runs on OpenAI by default (the verified configuration). Anthropic Claude is selectable with
   one environment variable but has not been verified.
-- 521 offline tests (fixtures plus a scripted LLM). An eval suite of 9 scenarios has its results
+- 541 offline tests (fixtures plus a scripted LLM). An eval suite of 9 scenarios has its results
   committed.
 
 Contents: [Overview](#1-overview) · [Setup](#2-setup-instructions) ·
@@ -341,10 +341,14 @@ there are only two kinds of work, and more knobs make evals harder to compare.
 
 **Hand-written provider adapters (ADR-005).** The agent depends only on internal types
 (`Message`, `ToolSpec`, `ToolCall`, `LLMResponse`) and an `LLMClient` protocol. Only
-`src/mercari_shopper/llm/` imports a provider SDK. A test enforces this. Each adapter is a set
-of pure conversion functions, unit-tested in both directions. The OpenAI adapter always sends
-`reasoning_effort="none"`: the newer OpenAI models reject function tools while reasoning is on,
-and a probe found which models accept `"none"`.
+`src/mercari_shopper/llm/` imports a provider SDK. A test enforces this. Message conversion is
+done by pure functions, unit-tested in both directions: the Chat Completions ones (OpenAI and
+Gemini) live in the shared `chat_completions.py`, the Anthropic ones in its own adapter. The
+OpenAI adapter always sends `reasoning_effort="none"`: the newer OpenAI models reject function
+tools while reasoning is on, and a probe found which models accept `"none"`. Gemini (development only) has its own adapter
+(ADR-008): it shares only the Chat Completions format functions (`chat_completions.py`) with
+OpenAI, so the delivered OpenAI adapter contains no Gemini workarounds. A test guards that
+boundary.
 
 **Prompts as files.** `agent/prompts/system.md`, `shopping_workflow.md` and `gate.md` hold the
 role, the security rules and a suggested workflow. The workflow is guidance; the hard rules are
@@ -420,7 +424,7 @@ Every third-party import has a comment that states its purpose; a test enforces 
 
 | Library | Purpose |
 |---|---|
-| `openai` | OpenAI Chat Completions client (default provider); also Gemini's OpenAI-compatible endpoint in development |
+| `openai` | OpenAI Chat Completions client (default provider); the Gemini adapter (development only) uses it as the client for Google's OpenAI-compatible endpoint |
 | `anthropic` | Anthropic Claude Messages client (optional provider, `LLM_PROVIDER=anthropic`; not verified end to end) |
 | `httpx` | HTTP client for Mercari's API; `MockTransport` in tests and a no-network transport in replay |
 | `cryptography` | P-256 key pair and ES256 signatures for DPoP proofs |
@@ -527,10 +531,11 @@ src/mercari_shopper/
   tools/               search.py, rank.py, detail.py, submit.py (+ executor, sanitize)
   ranking/             qualify.py, weighted.py (Ranker), rule_judge.py (ResultJudge)
   sources/             mercari.py, dpop.py, cache.py, recording.py
-  llm/                 base.py (internal types), openai_llm.py, anthropic_llm.py
+  llm/                 base.py (internal types), chat_completions.py (shared format),
+                       openai_llm.py, anthropic_llm.py, gemini_llm.py (dev only)
   events.py            typed events and the JSONL trace writer
   ui/progress.py, ui/render.py
-tests/                 521 offline tests; fakes.py has ScriptedLLM and FakeSource
+tests/                 541 offline tests; fakes.py has ScriptedLLM and FakeSource
 evals/                 cases.json, run_evals.py, compare.py, runs/ (committed results)
 cassettes/             scrubbed Mercari recordings: demo, eval_v1
 docs/testing.md        how to test, record, replay and compare (English)

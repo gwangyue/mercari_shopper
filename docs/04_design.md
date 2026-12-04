@@ -403,7 +403,7 @@ class LLMClient(Protocol):
 | token 用量 | `usage.input_tokens/output_tokens` | `usage.prompt_tokens/completion_tokens` |
 | 推理开关 | 不发送 | OpenAI 固定 `reasoning_effort="none"`（Chat Completions 不允许推理和函数工具同时用，ADR-005 修订）；Gemini 不发送 |
 
-Gemini：`GeminiLLM` 内部用 `OpenAI(base_url="https://generativelanguage.googleapis.com/v1beta/openai/", api_key=GEMINI_API_KEY)`。
+Gemini：`make_llm` 创建 `openai.OpenAI(base_url=GEMINI_BASE_URL, api_key=<GEMINI_API_KEY 的值>)`，再传给 `GeminiLLM`；`GEMINI_BASE_URL`（`https://generativelanguage.googleapis.com/v1beta/openai/`）定义在 `gemini_llm.py`。OpenAI 同理：`make_llm` 创建 client 后传给 `OpenAILLM`。
 `LLMError`：在 adapter 内部做 1 次重试（网络错误、429、5xx）。还失败就抛出，由 CLI 给出可读的提示。
 
 实现细节（T4）：

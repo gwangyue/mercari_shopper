@@ -120,6 +120,59 @@ def test_provider_sdks_only_in_llm_package(path):
     assert provider_sdk_imports(path.read_text(encoding="utf-8")) == []
 
 
+def first_party_imports(source: str) -> set[str]:
+    """Dotted first-party module paths a source imports (absolute or package-relative),
+    including `from pkg import module` names."""
+    found: set[str] = set()
+    for node in ast.walk(ast.parse(source)):
+        if isinstance(node, ast.Import):
+            found.update(a.name for a in node.names)
+        elif isinstance(node, ast.ImportFrom):
+            base = "." * node.level + (node.module or "")
+            found.add(base)
+            found.update(f"{base}.{a.name}".replace("..", ".") for a in node.names)
+    return found
+
+
+def imports_module(source: str, module: str) -> bool:
+    """True if the source imports `module` (last dotted part) from mercari_shopper.llm."""
+    return any(
+        name.split(".")[-1] == module and (name.startswith(".") or "mercari_shopper.llm" in name)
+        for name in first_party_imports(source)
+    )
+
+
+LLM = PKG / "llm"
+
+
+def test_openai_adapter_has_no_gemini_code():
+    # ADR-008: the delivered adapter holds OpenAI's own logic only.
+    assert "gemini" not in (LLM / "openai_llm.py").read_text(encoding="utf-8").lower()
+
+
+def test_chat_completions_format_imports_no_provider_sdk():
+    assert provider_sdk_imports((LLM / "chat_completions.py").read_text(encoding="utf-8")) == []
+
+
+def test_openai_and_gemini_adapters_do_not_import_each_other():
+    openai_src = (LLM / "openai_llm.py").read_text(encoding="utf-8")
+    gemini_src = (LLM / "gemini_llm.py").read_text(encoding="utf-8")
+    assert not imports_module(openai_src, "gemini_llm")
+    assert not imports_module(gemini_src, "openai_llm")
+    assert imports_module(openai_src, "chat_completions")
+    assert imports_module(gemini_src, "chat_completions")
+
+
+def test_checker_catches_cross_adapter_imports():
+    assert imports_module("from mercari_shopper.llm.openai_llm import X\n", "openai_llm")
+    assert imports_module("from mercari_shopper.llm import openai_llm as O\n", "openai_llm")
+    assert imports_module("from .openai_llm import X\n", "openai_llm")
+    assert imports_module("from . import openai_llm\n", "openai_llm")
+    assert imports_module("import mercari_shopper.llm.openai_llm\n", "openai_llm")
+    assert not imports_module("from mercari_shopper.llm.chat_completions import X\n", "openai_llm")
+    assert not imports_module("import openai  # sdk\n", "openai_llm")
+
+
 def test_requirements_lines_are_commented():
     assert uncommented_requirement_lines(REQUIREMENTS.read_text(encoding="utf-8")) == []
 

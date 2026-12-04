@@ -1,6 +1,6 @@
 # ADR-008：Gemini 使用独立的 adapter
 
-- 状态：已采纳（2026-12-04），待实现（T11）
+- 状态：已采纳（2026-12-04），已实现（T11，2026-12-04）
 - 对应：R-002；FR-14；H2；部分取代 ADR-005 的"Gemini 复用 `OpenAILLM`"
 
 ## 背景
@@ -45,3 +45,19 @@ ADR-005 让 Gemini 复用 `OpenAILLM`，只换 `base_url`。当时是开发初�
 - ⚠️ 两个 adapter 的错误映射（超时、连接失败、HTTP 状态）会有几行相似的代码。这是有意的：独立的代价就是这几行重复，换来两边可以分别修改。
 - ⚠️ 这是交付（P9，2026-12-02）之后的改动：完成后要重新跑完整的离线测试、两个 provider 的冒烟，并重新打 ZIP。
 - 📝 如果以后要用 Gemini 原生接口的能力，比如原生的思考配置，再按选项 C 只替换 `gemini_llm.py`，其他代码不用改。
+
+## T11 实现记录（2026-12-04）
+- 代码位置变化（ADR-005 正文保留当时的写法，以这里为准）：
+  - `reasoning_effort="none"` 从 `llm/__init__.py` 的 `OPENAI_REASONING_EFFORT` 移到 `OpenAILLM.reasoning_effort`（类属性）；
+  - `error_detail()` 拆成两份：`openai_llm` 只解析字典错误体，`gemini_llm` 还解析列表错误体；
+  - `GEMINI_BASE_URL` 从 `llm/__init__.py` 移到 `gemini_llm.py`（放在 `llm/__init__` 会让 import 包时就加载 openai SDK，破坏按需 import）。
+- 两个 adapter 的 `provider`、`max_tokens_param`、`reasoning_effort` 都是类属性，构造时只传 client。
+- 外部可见的小变化：OpenAI 的错误信息从 "Openai ..." 改为 "OpenAI ..."；OpenAI 只在 HTTP 401 时提示 key 被拒绝（"400 + api key" 的判断只属于 Gemini）。
+- 验证：离线测试 541 通过（基线 521，新增 20 个），ruff 干净；原有断言只改了一处（工厂测试里 Gemini 从 `OpenAILLM` 变成 `GeminiLLM`，是本次要改的行为）；变异抽查：在 `openai_llm.py` 里写入 gemini、或让它 import `gemini_llm`，合规测试都会失败；只 import `mercari_shopper.llm` 不会加载任何 SDK。
+- 独立审查（2026-12-04，新会话）发现并已修复：
+  - 拆分后 `OpenAILLM.chat()` 的正常路径失去了离线测试（原来那条端到端测试用 `provider="gemini"` 构造，同时覆盖了两家）。变异验证：不传 `tools`、或丢掉返回的 text，测试全部照样通过。新增 OpenAI 端到端测试，原测试改名为 Gemini 的；
+  - 新增测试：OpenAI 收到"400 + API key"时报普通 HTTP 400，防止 Gemini 的判断换个写法搬回 `openai_llm.py`；
+  - `build_request` 的 `max_tokens_param` 改为必填，共用模块不再带 OpenAI 的默认值；
+  - design §8、README 的两处措辞。
+  - 复核：上面三种变异现在各有一条测试失败。
+  - 👁 教训："原有测试不改断言"挡不住覆盖悄悄变少：测试一条没少，但其中一条的对象从"两家"变成了"一家"。

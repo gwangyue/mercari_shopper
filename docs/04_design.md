@@ -94,7 +94,9 @@ src/mercari_shopper/
     __init__.py          # make_llm(settings)
     base.py              # 内部消息类型 + LLMClient Protocol
     anthropic_llm.py     # Anthropic adapter
-    openai_llm.py        # OpenAI adapter（gemini 也用它，只换 base_url）
+    chat_completions.py  # Chat Completions 格式的纯函数（openai 和 gemini 共用，不 import SDK，ADR-008）
+    openai_llm.py        # OpenAI adapter（只有 OpenAI 自己的逻辑）
+    gemini_llm.py        # Gemini adapter（Google 的 OpenAI 兼容接口，只用于开发，ADR-008）
   sources/
     __init__.py          # make_source(settings)
     base.py              # SearchSource Protocol、SearchQuery、SourceError、DetailUnavailable
@@ -352,7 +354,7 @@ class NoNetworkTransport(httpx.BaseTransport):   # 任何请求都抛 NetworkDis
 
 ---
 
-## 8. LLM 层（`llm/`，ADR-005，FR-14）
+## 8. LLM 层（`llm/`，ADR-005、ADR-008，FR-14）
 
 Agent 只依赖下面这些内部类型，**只有 `llm/` 可以 import provider 的 SDK**。
 
@@ -380,9 +382,19 @@ class LLMClient(Protocol):
              max_tokens: int = 2048) -> LLMResponse: ...
 ```
 
-两个 adapter 在格式转换上的差异：
+三个 adapter（ADR-008）：
 
-| 内部类型 | Anthropic | OpenAI / Gemini 兼容接口 |
+| adapter | 文件 | 消息格式 | 自己负责的部分 |
+|---|---|---|---|
+| `AnthropicLLM` | `anthropic_llm.py` | Messages API | 全部 |
+| `OpenAILLM` | `openai_llm.py` | Chat Completions（`chat_completions.py`） | `max_completion_tokens`；固定 `reasoning_effort="none"`；OpenAI 的错误映射 |
+| `GeminiLLM` | `gemini_llm.py` | Chat Completions（`chat_completions.py`） | `GEMINI_BASE_URL`；`max_tokens`；不发 `reasoning_effort`；列表错误体；400 无效 key |
+
+`openai_llm.py` 和 `gemini_llm.py` 只依赖 `chat_completions.py`，**互不 import**；`openai_llm.py` 里不出现任何 Gemini 相关的代码。
+
+两种消息格式的差异：
+
+| 内部类型 | Anthropic | Chat Completions（OpenAI、Gemini） |
 |---|---|---|
 | system | 顶层的 `system` 参数 | `{"role": "system"}` 消息 |
 | assistant 的工具调用 | content 里的 `tool_use` block | `tool_calls[]`，`arguments` 是 **JSON 字符串** |
@@ -391,7 +403,7 @@ class LLMClient(Protocol):
 | token 用量 | `usage.input_tokens/output_tokens` | `usage.prompt_tokens/completion_tokens` |
 | 推理开关 | 不发送 | OpenAI 固定 `reasoning_effort="none"`（Chat Completions 不允许推理和函数工具同时用，ADR-005 修订）；Gemini 不发送 |
 
-Gemini：`OpenAI(base_url="https://generativelanguage.googleapis.com/v1beta/openai/", api_key=GEMINI_API_KEY)`。
+Gemini：`GeminiLLM` 内部用 `OpenAI(base_url="https://generativelanguage.googleapis.com/v1beta/openai/", api_key=GEMINI_API_KEY)`。
 `LLMError`：在 adapter 内部做 1 次重试（网络错误、429、5xx）。还失败就抛出，由 CLI 给出可读的提示。
 
 实现细节（T4）：
@@ -400,9 +412,9 @@ Gemini：`OpenAI(base_url="https://generativelanguage.googleapis.com/v1beta/open
 - **重试交给 SDK**：`make_llm` 创建 client 时设 `max_retries=1`（SDK 自己对连接错误、429、5xx 做退避重试），超时 60 秒；adapter 只负责把 SDK 异常转成 `LLMError`，消息里写明 provider，401 时提示对应的 key 变量名（不含 key 本身）。
 - **Anthropic**：同一角色的相邻消息会**合并**成一条（例如工具结果后面紧跟催促提交的文字），因为 API 要求 user / assistant 交替；assistant 没有文字时不发空的 text block。
 - **OpenAI 兼容接口**：`arguments` 不是合法 JSON 时，转成 `{"_invalid_json": 原文}`，由 ToolExecutor 的参数校验报错，不让 loop 崩溃；服务端没给 tool call id 时补成 `call_<序号>`；`usage` 缺失时记 0。
-- **max_tokens 参数名**：OpenAI 用 `max_completion_tokens`；Gemini 兼容接口用 `max_tokens`（`OpenAILLM(max_tokens_param=...)`）。
-- **`ToolCall.provider_data`**：provider 要求原样回传的不透明字段（👁 Gemini 3 的 `extra_content.google.thought_signature`，缺了下一轮会 400）。OpenAI adapter 把 tool call 上的非标准字段存进去、发送时合并回去；不参与相等比较，Agent 不读，轨迹不记录（ADR-005）。
-- 转换函数都是模块级纯函数：`to_provider_messages`、`tools_to_provider`、`tool_choice_to_provider`、`build_request`、`from_provider_response`；`tools` 为空时不发 `tools` 参数，`tool_choice=None` 时不发 `tool_choice`（由模型决定）。
+- **max_tokens 参数名**：OpenAI 用 `max_completion_tokens`；Gemini 兼容接口用 `max_tokens`。各自的 adapter 把参数名传给 `build_request`。
+- **`ToolCall.provider_data`**：provider 要求原样回传的不透明字段（👁 Gemini 3 的 `extra_content.google.thought_signature`，缺了下一轮会 400）。`chat_completions.py` 的转换函数把 tool call 上的非标准字段存进去、发送时合并回去；不参与相等比较，Agent 不读，轨迹不记录（ADR-005）。
+- Chat Completions 的转换函数都是 `chat_completions.py` 里的模块级纯函数：`to_provider_messages`、`tools_to_provider`、`tool_choice_to_provider`、`build_request`、`from_provider_response`；`tools` 为空时不发 `tools` 参数，`tool_choice=None` 时不发 `tool_choice`（由模型决定）。
 - 测试替身 `tests/fakes.py` 的 `ScriptedLLM`：按脚本逐次返回 `LLMResponse`（也可以是"根据收到的请求生成回复"的函数，或要抛出的异常），并深拷贝记录每次请求，供 loop 测试检查 `tool_choice` 和消息内容。
 - 冒烟：`python -m mercari_shopper.llm --smoke`（读取 `.env`，不打印 key）。
 

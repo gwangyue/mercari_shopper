@@ -61,7 +61,8 @@
 - Prompt 用 markdown 存放在 `agent/prompts/`：`system.md`、`shopping_workflow.md`、`gate.md`。流程说明只是给 LLM 的建议，硬性约束由代码兜底。
 - LLM：
   - `llm/base.py` 是内部类型；
-  - `anthropic_llm.py`、`openai_llm.py` 是 adapter，gemini 复用 openai 的 adapter；
+  - adapter 有三个：`anthropic_llm.py`、`openai_llm.py`、`gemini_llm.py`（ADR-008）；
+  - `chat_completions.py` 是 openai 和 gemini 共用的格式纯函数，不 import SDK；openai 和 gemini 的 adapter 互不 import，`openai_llm.py` 里不放任何 Gemini 的处理；
   - **只有 `llm/` 可以 import provider 的 SDK。**
 - 其他：`events.py` 负责事件和 `runs/*.jsonl` 轨迹；`ui/progress.py` 负责进度；`ui/render.py` 负责 rich 卡片和 HTML。
 - 测试替身在 `tests/fakes.py`：`ScriptedLLM`、`FakeSource`。
@@ -84,8 +85,8 @@
 - `docs/02_spec.md`：FR/NFR 和验收标准，eval 场景 E1–E9
 - `docs/03_recon.md`：Mercari 接口侦察
 - `docs/04_design.md`：架构、工具 schema、loop 伪代码、错误处理
-- `docs/adr/`：ADR-001 架构和工具划分，002 数据源，003 不可信数据，004 排序和推荐输出，005 LLM 适配，006 结果判定放在哪里，007 录制与回放
-- `docs/05_plan.md`：任务 T0–T10（含 T2b），每个任务的验证方式和依赖，AC 覆盖表
+- `docs/adr/`：ADR-001 架构和工具划分，002 数据源，003 不可信数据，004 排序和推荐输出，005 LLM 适配，006 结果判定放在哪里，007 录制与回放，008 Gemini 独立 adapter
+- `docs/05_plan.md`：任务 T0–T11（含 T2b），每个任务的验证方式和依赖，AC 覆盖表
 - `docs/06_review.md`：P8 独立审查（安全、代码、规格审计），发现、修复和待决定事项
 - `docs/testing.md`（英文）：四种运行方式、录制与回放、端到端测试的层次、改 prompt 的对比流程
 - `coach/playbook.md`：开发流程手册（不属于交付物）

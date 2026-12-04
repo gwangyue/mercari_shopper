@@ -1,10 +1,11 @@
-# P5 实施计划：T0–T10
+# P5 实施计划：T0–T11
 
 > 依据：`docs/04_design.md`（下文写作"design §N"）、`docs/02_spec.md`（AC 编号）
 > 规则：**一个任务 = 一次 `/clear` + 先写测试 + 实现 + `pytest -q` 全部通过 + ruff 干净 + 读过 diff + 一个 commit。**
 > 测试命令都是 `.venv/bin/pytest -q`，默认离线；需要联网的测试标记为 `live`。
 > 修订（2026-12-01）：改成 `src/` 布局；工具增加到 4 个；新增候选池和 ResultJudge（见 ADR-001、ADR-004、ADR-006）。
 > 修订（2026-12-01，P6 期间）：新增 T2b 录制与回放（FR-15，ADR-007）。
+> 修订（2026-12-04，交付之后）：新增 T11 Gemini 独立 adapter（R-002，ADR-008）。
 
 ## 依赖图
 
@@ -22,6 +23,7 @@
 | T8 事件和渲染 | T1 | T2–T7 |
 | T9 CLI | T2b、T6、T7、T8 | |
 | T10 eval | T9 | |
+| T11 Gemini 独立 adapter | T4 | |
 
 - T4（LLM 层）只依赖 T0，可以和 T1–T3 **并行**，适合放进一个 worktree 会话里做。
 - T2b（录制与回放）只依赖 T2，可以和 T3–T8 并行；T9 的 CLI 参数和 T10 的 eval 回放会用到它。
@@ -234,6 +236,28 @@
   - 在 Gemini 上跑通一遍。**P7 再用 Claude 跑完整套并存档**（AC-14-3、NFR-10）。
 - **依赖**：T9
 
+### T11 Gemini 独立 adapter（R-002，ADR-008，交付之后）
+- **目标**：Gemini 有自己的 adapter，`OpenAILLM` 里只剩 OpenAI 自己的逻辑（design §8）。**外部行为不变**：环境变量、`.env` 写法、CLI 都不变。
+- **文件**：
+  - 代码：`llm/chat_completions.py`（新增）、`llm/openai_llm.py`、`llm/gemini_llm.py`（新增）、`llm/__init__.py`；
+  - 测试：`tests/test_llm_adapters.py`、`tests/test_compliance.py`；
+  - 描述现状的用户文档，跟代码一起改：`README.md`（Design Choices 里的 adapter 说明、依赖表里 `openai` 那一行、目录树）、`.env.example`（如有需要）。
+- **做法**：分两步走，每步都跑全部测试。
+  1. **纯搬家**：把 Chat Completions 的转换函数从 `openai_llm.py` 移到 `chat_completions.py`，行为完全不变；
+  2. **拆 Gemini**：新增 `GeminiLLM`，把 Gemini 的特殊处理从 `OpenAILLM` 里搬过去，`make_llm` 分成两个分支。
+- **验证**：
+  - 先写的测试：
+    - `make_llm` 对 gemini 返回 `GeminiLLM`，`base_url` 正确；对 openai 返回 `OpenAILLM`（AC-14-2）；
+    - `GeminiLLM` 的请求带 `max_tokens`、不带 `reasoning_effort`；`OpenAILLM` 的请求带 `max_completion_tokens` 和 `reasoning_effort="none"`；
+    - Gemini 400 + 列表错误体 → 可读的错误信息，提示 `GEMINI_API_KEY`；OpenAI 401 → 提示 `OPENAI_API_KEY`，信息里不出现 Gemini；
+    - thought_signature 经过 `GeminiLLM` 能原样往返；
+    - 合规测试守住边界：`openai_llm.py` 里不出现 "gemini"（不区分大小写）；`chat_completions.py` 不 import 任何 provider SDK；`openai_llm.py` 和 `gemini_llm.py` 互不 import。
+  - **原有的格式转换测试只改 import，不改、不删断言**。这是重构，期望值变了就说明行为变了。
+  - `.venv/bin/pytest -q`、`ruff check .`、`ruff format --check .` 全部通过。
+  - **手动冒烟**（用户自己跑，需要 key）：`LLM_PROVIDER=gemini` 和 `openai` 各跑一次 `.venv/bin/python -m mercari_shopper.llm --smoke`；再用交付配置跑一次 `--replay demo` 端到端（不访问 Mercari）。
+  - 按 P9 的做法重新打 ZIP。
+- **依赖**：T4（已完成）
+
 ---
 
 ## AC 覆盖表
@@ -259,7 +283,7 @@
 | AC-11-1/2 | T8 |
 | AC-12-1 | T7（选择语言）+ T10（eval） |
 | AC-13-1 | T9 |
-| AC-14-1/2 | T4 |
+| AC-14-1/2 | T4、T11 |
 | AC-14-3 | P7 |
 | AC-15-1/2/3/4 | T2b |
 | AC-15-5 | T10 |

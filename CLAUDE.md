@@ -88,5 +88,6 @@
 - `docs/adr/`：ADR-001 架构和工具划分，002 数据源，003 不可信数据，004 排序和推荐输出，005 LLM 适配，006 结果判定放在哪里，007 录制与回放，008 Gemini 独立 adapter
 - `docs/05_plan.md`：任务 T0–T11（含 T2b），每个任务的验证方式和依赖，AC 覆盖表
 - `docs/06_review.md`：P8 独立审查（安全、代码、规格审计），发现、修复和待决定事项
+- `docs/tutorial/eval_tutorial.md`：eval 教程（黄金集、控制变量、改进或退化怎么判断、已知局限、面试追问；本地保留，不纳入 git）
 - `docs/testing.md`（英文）：四种运行方式、录制与回放、端到端测试的层次、改 prompt 的对比流程
 - `coach/playbook.md`：开发流程手册（不属于交付物）

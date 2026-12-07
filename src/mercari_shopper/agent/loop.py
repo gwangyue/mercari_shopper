@@ -70,12 +70,15 @@ def run_agent(
 
     LLMError propagates (the CLI reports it); tool failures go back to the LLM.
     """
+    # 1. build the system prompt and tools
     settings, state = ctx.settings, ctx.state
     system = build_system_prompt(ctx.output_lang)
     tools = executor.specs()
     messages = [Message("user", text=render_task(request, raw_input, settings, ctx.output_lang))]
 
+    # 2. iterate over the turns
     for turn in range(settings.max_turns):
+        # 2.1. determine the forced tool
         forced = SUBMIT_TOOL if turn >= settings.max_turns - FORCED_TURNS else None
         started = time.monotonic()
         resp = llm.chat(
@@ -89,6 +92,9 @@ def run_agent(
         state.llm_calls += 1
         state.input_tokens += resp.input_tokens
         state.output_tokens += resp.output_tokens
+        messages.append(Message("assistant", text=resp.text, tool_calls=list(resp.tool_calls)))
+        
+        # 2.2 emit the LLM called event: the LLM's response
         ctx.sink.emit(
             LLMCalled(
                 turn=turn,
@@ -102,17 +108,19 @@ def run_agent(
                 text=resp.text,
             )
         )
-        messages.append(Message("assistant", text=resp.text, tool_calls=list(resp.tool_calls)))
-
+        # 2.3. if the LLM didn't call any tools, add a nudge to submit
         if not resp.tool_calls:
             messages.append(Message("user", text=NUDGE_SUBMIT))
             continue
 
+        # 2.4. run the tools in parallel
         results = executor.run_parallel(resp.tool_calls, ctx)
         messages.append(Message("tool", tool_results=results))
+
         if state.final is not None:
             return state.final.model_copy(update={"assumptions": list(assumptions)})
 
+    # 3. if the turn limit is reached, degrade the results
     return degrade(ctx).model_copy(update={"assumptions": list(assumptions)})
 
 

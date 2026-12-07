@@ -108,12 +108,16 @@ def execute(
 ) -> Outcome:
     """Gate then agent, emitting RunStarted ... FinalReady. Shared by the CLI and the
     eval runner so both exercise exactly the same pipeline. LLMError propagates."""
+
+    # 1. run gate: clarify the user's intent and request
     started = time.monotonic()
-    sink.emit(RunStarted.from_settings(settings, query))
+    sink.emit(RunStarted.from_settings(settings, query)) 
     gate = run_gate(query, llm, settings, interactive=interactive, ask=ask, lang=lang, sink=sink)
+    # reply to the user if the intent is non_shopping
     if gate.action == "reply":
         return Outcome(gate=gate, duration_ms=int((time.monotonic() - started) * 1000))
 
+    # 2. run agent: search for items and rank them
     ctx = ToolContext(
         settings=settings,
         source=source,
@@ -127,6 +131,7 @@ def execute(
     final = run_agent(gate.request, gate.query, ctx, llm, executor, gate.assumptions)
     state = ctx.state
     duration_ms = int((time.monotonic() - started) * 1000)
+    # emit the final ready event: the agent's answer
     sink.emit(
         FinalReady(
             final=final,
@@ -138,6 +143,8 @@ def execute(
             details_used=state.details_used,
         )
     )
+
+    # 3. return the outcome: the gate result and the agent's answer
     return Outcome(gate=gate, final=final, state=state, duration_ms=duration_ms)
 
 
@@ -168,8 +175,9 @@ class App:
         printer = ProgressPrinter(
             self.console, lang=args.lang or guess_language(query), verbose=args.verbose
         )
-        sink = MultiSink(printer, trace)
+        sink = MultiSink(printer, trace) # create a multi-sink object that prints progress and writes to the trace file
         try:
+            # 1. run the gate and agent
             outcome = execute(
                 query,
                 settings=settings,
@@ -181,10 +189,14 @@ class App:
                 ask=self.ask,
                 lang=args.lang,
             )
+
+            # 2. print replay if no final answer
             gate = outcome.gate
             if outcome.final is None or outcome.state is None:
                 self.console.print(terminal_safe(gate.reply or ""), markup=False, highlight=False)
                 return EXIT_OK, gate
+
+            # 3. print the final answer
             final, state = outcome.final, outcome.state
             print_answer(self.console, final, state.pool.items, state.pool.quals, gate.output_lang)
             if args.html:
@@ -210,14 +222,14 @@ class App:
         previous: str | None = None
         while True:
             try:
-                line = self.input_fn(REPL_PROMPT).strip()
+                line = self.input_fn(REPL_PROMPT).strip() # read a line from the console
             except (EOFError, StopIteration, KeyboardInterrupt):
                 return EXIT_OK
             if not line:
-                continue
-            if line.lower() in REPL_EXIT:
+                continue # skip empty lines
+            if line.lower() in REPL_EXIT: # exit the REPL if the user enters "exit", "quit" or ":q"
                 return EXIT_OK
-            query = line
+            query = line # set the query to the line the user entered
             if previous:
                 # Follow-ups such as "cheaper" refine the last request; the gate decides.
                 query = f"Earlier request (may be unrelated): {previous}\nNew message: {line}"
@@ -258,7 +270,7 @@ def main(
     """CLI entry point. Keyword arguments let tests inject the environment,
     LLM, data source, user input and console."""
     args = build_parser().parse_args(argv)
-    console = console or Console()
+    console = console or Console() # create a console object if not provided
     if env is None:
         load_dotenv(find_dotenv(usecwd=True))
         env = dict(os.environ)

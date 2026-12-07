@@ -152,6 +152,8 @@ def run_gate(
     """
     sink = sink or NullSink()
     started = time.monotonic()
+
+    # 1. Classify the user's input
     query = raw_input.strip()
     req = classify(query, llm, settings, sink)
     rounds = 0
@@ -174,6 +176,7 @@ def run_gate(
     output_lang = lang or req.input_language
     text = _TEXT[output_lang]
     if req.intent == "non_shopping":
+        # 2. Reply to the user if the intent is non_shopping
         result = GateResult(
             action="reply",
             request=req,
@@ -183,6 +186,7 @@ def run_gate(
             clarify_rounds=rounds,
         )
     else:
+        # 3. Route to the agent if the intent is shopping
         assumptions = [a for a in req.assumptions if a.strip()]
         if _needs_clarification(req):
             assumptions.append(text["no_product"])
@@ -194,6 +198,8 @@ def run_gate(
             assumptions=assumptions,
             clarify_rounds=rounds,
         )
+
+    # 4. Emit the gate done event
     sink.emit(
         GateDone(
             intent=req.intent,

@@ -81,6 +81,7 @@ class SearchItemsTool:
     Args = SearchArgs
 
     def run(self, args: SearchArgs, ctx: ToolContext) -> dict[str, Any]:
+        # 1. Get the current search state and the maximum number of queries allowed
         state, limit = ctx.state, ctx.settings.max_queries
         with state.lock:
             left = limit - state.queries_used
@@ -96,6 +97,7 @@ class SearchItemsTool:
                 )
             state.queries_used += len(args.keywords)  # failed requests still use budget
 
+        # 2. Iterate through each keyword and perform a search
         stats: list[QueryStats] = []
         new_ids: list[str] = []
         for keyword in args.keywords:  # sequential: the source rate-limits anyway

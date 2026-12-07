@@ -34,7 +34,7 @@ SELLER_PERSONAL_FIELDS = (
     "register_sms_confirmation_at",
     "created",
 )
-SEARCH_ITEM_USER_FIELDS = ("sellerId", "buyerId")
+SEARCH_ITEM_USER_FIELDS = ("sellerId", "buyerId") # other users' data the agent never needs
 
 
 class CassetteMiss(SourceError):
@@ -55,7 +55,7 @@ def scrub_detail(response: Any) -> Any:
         return response
     out = copy.deepcopy(response)
     data = out["data"]
-    data.pop("comments", None)
+    data.pop("comments", None) # other users' data the agent never needs
     seller = data.get("seller")
     if isinstance(seller, dict):
         for key in SELLER_PERSONAL_FIELDS:

@@ -60,7 +60,7 @@ class RuleJudge:
             )
         if budget and len(pool):
             over = sum(1 for i in pool.items.values() if i.price > budget)
-            if over * 2 > len(pool):
+            if over * 2 > len(pool): # more than half of the items exceed the budget
                 issues.append(f"{over} of {len(pool)} items exceed the budget ({budget} JPY)")
 
         return Verdict(

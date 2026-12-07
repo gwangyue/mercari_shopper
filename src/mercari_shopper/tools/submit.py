@@ -66,6 +66,7 @@ class SubmitRecommendationsTool:
         pool = ctx.state.pool
         problems: list[str] = []
         seen: set[str] = set()
+        # 1. iterate over the recommendations and check for problems
         for n, rec in enumerate(args.recommendations, start=1):
             item_id = rec.item_id.strip()
             where = f"recommendation {n} ({item_id})"
@@ -80,15 +81,18 @@ class SubmitRecommendationsTool:
                 problems.append(f"{where}: item is not qualified (over budget or not on sale)")
             reason_problem = _reason_problem(rec.reason, ctx.output_lang)
             if reason_problem:
-                problems.append(f"{where}: {reason_problem}")
+                problems.append(f"{where}: {reason_problem}")         
         if len(args.recommendations) < TARGET and not (args.shortfall_note or "").strip():
             problems.append(
                 f"shortfall_note is required with fewer than {TARGET} recommendations: "
                 "say why and suggest a concrete relaxation"
             )
+
+        # 2. raise an error if there are problems
         if problems:
             raise ToolError("submission rejected:\n" + "\n".join(f"- {p}" for p in problems))
 
+        # 3. create the final answer
         final = FinalAnswer(
             recommendations=[
                 Recommendation(

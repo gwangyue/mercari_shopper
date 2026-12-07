@@ -214,7 +214,10 @@ class Qualification(BaseModel):        # qualify() 的输出（FR-08）
     risk_flags: list[str]              # 命中的风险词
 
 class ScoredItem(BaseModel):           # Ranker 的输出
-    item: Item; q: Qualification; score: float; breakdown: dict[str, float]
+    item: Item                         # 被打分的那件候选商品
+    q: Qualification                   # 这件商品的 qualify() 结果（预算、在售、成色放宽、风险词）
+    score: float                       # 加权总分（已含罚分），越高越靠前
+    breakdown: dict[str, float]        # 各分项的加权得分，以及 penalty（0 或负值）
 
 class Recommendation(BaseModel):
     item_id: str; reason: str; tags: list[str]; title_gloss: str

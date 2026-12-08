@@ -142,3 +142,59 @@ def test_main_reads_two_files(tmp_path, capsys):
     pb.write_text(json.dumps(B), "utf-8")
     assert cmp.main([str(pa), str(pb)]) == 0
     assert "E1" in capsys.readouterr().out
+
+
+# --- T12: only runs with complete data count (AC-16-1) -------------------------------------
+
+
+def with_misses(results, misses, *, field=True):
+    """Mark runs as having cassette misses; field=False mimics an old result file."""
+    out = []
+    for r, m in zip(results, misses, strict=True):
+        r = {**r, "cassette_misses": m}
+        if field:
+            r["data_complete"] = m == 0
+        out.append(r)
+    return out
+
+
+def test_luck_uses_only_runs_with_complete_data():
+    a = report(runs("E1", [True] * 5))
+    # B fails 4 runs, but each of them missed the cassette: no evidence against B
+    b = report(with_misses(runs("E1", [True, False, False, False, False]), [0, 3, 3, 3, 3]))
+    out = text(a, b)
+    assert row_for(out, "E1", "passed") == ["5/5", "1/1", "="]  # not "▼ 4.8%"
+    assert row_for(out, "E1", "count") is None
+    assert row_for(out, "E1", "data_complete") == ["5/5", "1/5"]
+
+
+def test_a_side_without_complete_runs_shows_a_dash():
+    a = report(runs("E1", [True] * 3))
+    b = report(with_misses(runs("E1", [False] * 3), [2, 2, 2]))
+    out = text(a, b)
+    assert row_for(out, "E1", "passed") == ["3/3", "-", "≠"]
+    assert row_for(out, "E1", "data_complete") == ["3/3", "0/3"]
+    assert "%" not in " ".join(row_for(out, "E1", "passed"))
+
+
+def test_old_result_files_infer_completeness_from_misses():
+    old = report(with_misses(runs("E4", [True, False, False]), [11, 0, 6], field=False))
+    new = report(runs("E4", [True, True, True]))
+    out = text(old, new)
+    assert row_for(out, "E4", "data_complete") == ["1/3", "3/3"]
+    assert row_for(out, "E4", "passed") == ["0/1", "3/3", "▲?", "25%"]
+
+
+def test_overall_line_counts_complete_runs():
+    b = report(with_misses(runs("E1", [True, False, True]), [0, 5, 0]))
+    out = text(A, b)
+    assert "overall passed: 2/3 → 2/2 · data complete 3/3 → 2/3" in out
+    assert "left out of pass rates" in out  # the misses warning says what was done
+
+
+def test_no_complete_run_on_a_side_hides_its_check_rows():
+    a = report(with_misses(runs("E1", [True] * 3), [1, 1, 1]))
+    b = report(runs("E1", [True] * 3))
+    out = text(a, b)
+    assert row_for(out, "E1", "count") is None  # no rate on A to compare with
+    assert row_for(text(a, a), "E1", "passed") == ["-", "-"]  # not "=": nothing to compare

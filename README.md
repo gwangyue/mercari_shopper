@@ -14,7 +14,7 @@ python -m mercari_shopper "子供用の自転車 16インチ 5000円以下"
   similar libraries.
 - Runs on OpenAI by default (the verified configuration). Anthropic Claude is selectable with
   one environment variable but has not been verified.
-- 544 offline tests (fixtures plus a scripted LLM). An eval suite of 9 scenarios has its results
+- 555 offline tests (fixtures plus a scripted LLM). An eval suite of 9 scenarios has its results
   committed.
 
 Contents: [Overview](#1-overview) · [Setup](#2-setup-instructions) ·
@@ -459,7 +459,9 @@ Dev only (`requirements-dev.txt`): `pytest`, `ruff`, `setuptools`.
   picking on a *frozen* candidate pool regardless of keywords, and (c) end to end separately.
   Today only (c) exists. Replay cannot cover every keyword the model might choose (the same
   model missed 44 recorded requests on a second run), so before/after comparisons are noisy.
-- Mark a case as *invalid*, rather than passed or failed, when replay missed data it needed.
+- Done after delivery: a run that missed replay data is marked `data_complete: false` and left
+  out of pass rates and `compare.py`'s luck column, which now show complete runs / all runs;
+  each case also reports pass^k (all of its k complete runs passed).
 - Use `--repeat N` routinely and report pass rates rather than single runs.
 
 **Robustness and operations**
@@ -535,7 +537,7 @@ src/mercari_shopper/
                        openai_llm.py, anthropic_llm.py, gemini_llm.py (dev only)
   events.py            typed events and the JSONL trace writer
   ui/progress.py, ui/render.py
-tests/                 544 offline tests; fakes.py has ScriptedLLM and FakeSource
+tests/                 555 offline tests; fakes.py has ScriptedLLM and FakeSource
 evals/                 cases.json, run_evals.py, compare.py, runs/ (committed results)
 cassettes/             scrubbed Mercari recordings: demo, eval_v1
 docs/testing.md        how to test, record, replay and compare (English)

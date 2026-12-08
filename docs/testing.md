@@ -25,7 +25,7 @@ question.
 
 ## 2. Offline tests: what "end to end" means here
 
-`make test` runs about 520 tests in about 3 seconds. A `tests/conftest.py` guard makes any test
+`make test` runs about 550 tests in about 3 seconds. A `tests/conftest.py` guard makes any test
 that opens a network connection fail. There are three levels:
 
 | Level | Test doubles | What it proves | Examples |
@@ -95,9 +95,13 @@ while recording. When replay asks for something that was not recorded:
 - the agent carries on with what it has;
 - the progress line shows a warning, and items whose details were missed have no seller rating.
 
-The eval report counts misses for each case. A case with misses saw less data than it would have
-live, so treat its result with care. If the missed data left the case with an empty candidate
-pool, the case fails (`not_starved_by_cassette`) instead of passing by accident. For this
+The eval report counts misses for each run and marks a run with any miss as `data_complete:
+false`. Such a run saw less data than it would have live, so its verdict says more about the
+recording than about the model: pass counts, per-check rates and pass^k in the report, and the
+pass rates in `compare.py`, count only runs with complete data, and show how many runs that was
+("complete / all"). Older result files lack the field; it is inferred from their miss count.
+The older check `not_starved_by_cassette` (a miss left the candidate pool empty) is kept so those
+files still read the same. For this
 reason replay is a smoke test and a demo tool, not a frozen benchmark. See the README, Potential
 Improvements, for the planned fix (layered evals with a frozen candidate pool).
 
@@ -141,10 +145,13 @@ a 21.5 mm watch suits the request is a judgment only a person makes.
      model, or cassette misses;
    - per case, the checks whose pass rates changed, with a **luck** column: the chance of a gap
      at least this big if A and B were equally good. ▲ / ▼ only when that chance is under 5%;
-     otherwise ▲? / ▼? (could be luck). ≠ means applicable on one side only;
+     otherwise ▲? / ▼? (could be luck). ≠ means applicable on one side only. Rates and luck
+     count only runs with complete data (no cassette miss); a `data_complete` row under each
+     case shows complete runs / all runs per side, and a side with no complete run shows `-`
+     (its check rows are then left out). The overall line gives both counts;
    - per case, the cost (duration, LLM calls, tokens): the mean, and each side's lowest–highest
-     value over its runs. ↑ / ↓ only when the two ranges do not overlap; ~ when they overlap
-     (within the wobble); ? when a side has a single run.
+     value over its runs (all runs, complete or not). ↑ / ↓ only when the two ranges do not
+     overlap; ~ when they overlap (within the wobble); ? when a side has a single run.
 6. For tool-description changes, also compare the traces: how many argument errors, how many
    keywords and in which language, and whether `get_item_details` was used.
 

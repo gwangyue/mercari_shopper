@@ -107,9 +107,11 @@ CONDITION_WORDS = (
 )  # fmt: skip
 
 
-HIRAGANA = (0x3040, 0x309F) # 平仮名
-KATAKANA = (0x30A0, 0x30FF) # カタカナ
-HAN = (0x4E00, 0x9FFF)      # 漢字
+# fmt: off
+HIRAGANA = (0x3040, 0x309F)  # 平仮名
+KATAKANA = (0x30A0, 0x30FF)  # カタカナ
+HAN = (0x4E00, 0x9FFF)       # 漢字
+# fmt: on
 
 
 def _count(text: str, block: tuple[int, int]) -> int:
@@ -162,6 +164,14 @@ def count_cassette_misses(events: Sequence[dict[str, Any]]) -> int:
         for e in events
         if e.get("event") == "ToolFinished"
     )
+
+
+def data_complete(result: dict[str, Any]) -> bool:
+    """AC-16-1: a run saw all the data it asked for (no cassette miss). Result files from
+    before T12 lack the field, so it is inferred from their miss count."""
+    if "data_complete" in result:
+        return bool(result["data_complete"])
+    return result.get("cassette_misses", 0) == 0
 
 
 def evaluate(
@@ -276,6 +286,7 @@ def run_case(
     final = outcome.final if outcome else None
     pool = state.pool if state else None
     llm_events = [e for e in collector.events if e.get("event") == "LLMCalled"]  # gate + agent
+    misses = count_cassette_misses(collector.events)
     return {
         "id": case["id"],
         "run": run or 1,
@@ -292,7 +303,8 @@ def run_case(
         "output_tokens": sum(e.get("output_tokens", 0) for e in llm_events),
         "queries_used": state.queries_used if state else 0,
         "details_used": state.details_used if state else 0,
-        "cassette_misses": count_cassette_misses(collector.events),
+        "cassette_misses": misses,
+        "data_complete": misses == 0,
         "pool_size": len(pool) if pool else 0,
         "reply": outcome.gate.reply if outcome else None,
         "assumptions": final.assumptions if final else [],
@@ -328,20 +340,30 @@ def _mean(values: list[float], digits: int = 1) -> float | None:
 
 
 def case_stats(results: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
-    """Per case over its runs: pass counts per check (None = not applicable) and mean cost."""
+    """Per case: pass counts per check (None = not applicable) over the runs whose data was
+    complete (AC-16-1), pass^k (AC-16-7) and mean cost over all runs.
+
+    A run that missed the cassette saw other data than its siblings, so its verdict says
+    more about the recording than about the model; it counts in "runs" but not in
+    "complete", "passed" or "checks". pass^k: did all k complete runs pass (None if k=0)?
+    """
     grouped: dict[str, list[dict[str, Any]]] = {}
     for r in results:
         grouped.setdefault(r["id"], []).append(r)
     stats = {}
     for case_id, runs in grouped.items():
         names = list(dict.fromkeys(k for r in runs for k in r["checks"]))
+        complete = [r for r in runs if data_complete(r)]
+        passed = sum(bool(r["passed"]) for r in complete)
         stats[case_id] = {
             "runs": len(runs),
-            "passed": sum(bool(r["passed"]) for r in runs),
+            "complete": len(complete),
+            "passed": passed,
+            "pass_k": passed == len(complete) if complete else None,
             "checks": {
                 n: {
-                    "pass": sum(r["checks"].get(n) is True for r in runs),
-                    "applicable": sum(r["checks"].get(n) is not None for r in runs),
+                    "pass": sum(r["checks"].get(n) is True for r in complete),
+                    "applicable": sum(r["checks"].get(n) is not None for r in complete),
                 }
                 for n in names
             },
@@ -356,21 +378,26 @@ def case_stats(results: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
 
 def summarize(results: list[dict[str, Any]]) -> dict[str, Any]:
     durations = [r["duration_s"] for r in results if r["gate_action"] == "agent"]
+    complete = [r for r in results if data_complete(r)]
     failed: dict[str, list[str]] = {}
-    for r in results:
+    for r in complete:
         if not r["passed"]:
             names = failed.setdefault(r["id"], [])
             names += [k for k, v in r["checks"].items() if v is False and k not in names]
+    cases = case_stats(results)
+    pass_k = [c["pass_k"] for c in cases.values() if c["pass_k"] is not None]
     return {
-        "passed": sum(r["passed"] for r in results),
+        "passed": sum(bool(r["passed"]) for r in complete),  # complete runs only (AC-16-1)
+        "complete": len(complete),
         "total": len(results),
+        "pass_k": {"pass": sum(pass_k), "applicable": len(pass_k)},  # cases (AC-16-7)
         "failed_checks": failed,
         "input_tokens": sum(r["input_tokens"] for r in results),
         "output_tokens": sum(r["output_tokens"] for r in results),
         "mean_duration_s": round(sum(durations) / len(durations), 1) if durations else None,
         "max_duration_s": max(durations) if durations else None,
         "cassette_misses": sum(r["cassette_misses"] for r in results),
-        "cases": case_stats(results),
+        "cases": cases,
     }
 
 
@@ -487,8 +514,12 @@ def main(argv: list[str] | None = None) -> int:
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(report, ensure_ascii=False, indent=1) + "\n", "utf-8")
     s = report["summary"]
-    print(f"\n{s['passed']}/{s['total']} passed · results: {_display_path(out)}")
-    return 0 if s["passed"] == s["total"] else 1
+    pk = s["pass_k"]
+    print(
+        f"\n{s['passed']}/{s['complete']} passed · data complete {s['complete']}/{s['total']}"
+        f" · pass^k {pk['pass']}/{pk['applicable']} cases · results: {_display_path(out)}"
+    )
+    return 0 if s["passed"] == s["total"] else 1  # a run with missing data is not a pass
 
 
 if __name__ == "__main__":

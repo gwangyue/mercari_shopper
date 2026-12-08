@@ -202,8 +202,8 @@ def test_summarize():
          "cassette_misses": 3},
     ]  # fmt: skip
     s = ev.summarize(results)
-    assert (s["passed"], s["total"]) == (1, 2)
-    assert s["failed_checks"] == {"E2": ["count"]}
+    assert (s["passed"], s["complete"], s["total"]) == (1, 1, 2)
+    assert s["failed_checks"] == {}  # E2 missed the cassette: its failure is no verdict (T12)
     assert s["mean_duration_s"] == 45.0 and s["cassette_misses"] == 3
 
 
@@ -291,3 +291,94 @@ def test_report_records_versions():
     assert report["repeat"] == 5 and report["git"]["commit"] == "abc"
     assert report["fingerprint"]["sha"] and "tools" in report["fingerprint"]["parts"]
     assert report["model"] == "g" and report["summary"]["total"] == 0
+
+
+# --- T12: data completeness and pass^k (AC-16-1, AC-16-7) ---------------------------------
+
+
+def _run(case_id, passed, checks=None, misses=0, run=1, **extra):
+    r = _result(case_id, passed, checks if checks is not None else {"count": passed}, run=run)
+    return {**r, "cassette_misses": misses, "data_complete": misses == 0, **extra}
+
+
+def test_run_case_records_whether_the_data_was_complete(tmp_path):
+    from mercari_shopper.sources.recording import CassetteMiss
+
+    llm = ScriptedLLM([classify(intent="non_shopping", reply="不是购物")])
+    complete = ev.run_case(CASES["E5"], make_settings(), llm, FakeSource(), tmp_path)
+    assert complete["data_complete"] is True
+
+    # one sub-query missed, the other found items: a partial miss is still incomplete
+    miss = CassetteMiss("cassette 'eval_v1' has no recording for POST ... keyword='y'")
+    items = [make_item(f"m{i}", price=3000 + i, condition_id=2) for i in range(3)]
+    llm = ScriptedLLM(
+        [
+            classify(intent="shopping", product="Switch Pro 手柄", budget_max=20000),
+            reply(tool_call("search_items", keywords=["x", "y"], rationale="r")),
+            reply(
+                tool_call(
+                    "submit_recommendations",
+                    recommendations=[rec("m0"), rec("m1"), rec("m2")],
+                )
+            ),
+        ]
+    )
+    partial = ev.run_case(
+        CASES["E1"], make_settings(), llm, FakeSource({"x": items, "y": miss}), tmp_path
+    )
+    assert partial["cassette_misses"] > 0 and partial["pool_size"] > 0
+    assert partial["data_complete"] is False
+
+
+def test_completeness_of_old_results_is_inferred_from_misses():
+    assert ev.data_complete({"cassette_misses": 0}) is True
+    assert ev.data_complete({"cassette_misses": 3}) is False
+    assert ev.data_complete({}) is True  # predates miss counting: live or record runs
+    assert ev.data_complete({"data_complete": False, "cassette_misses": 0}) is False
+
+
+def test_case_stats_count_only_runs_with_complete_data():
+    results = [
+        _run("E1", True, misses=0),
+        _run("E1", False, misses=0, run=2),
+        _run("E1", True, misses=4, run=3),  # would lift E1 to 2/3 if it counted
+        _run("E1", False, misses=2, run=4),
+    ]
+    stats = ev.case_stats(results)["E1"]
+    assert (stats["runs"], stats["complete"]) == (4, 2)
+    assert stats["passed"] == 1
+    assert stats["checks"]["count"] == {"pass": 1, "applicable": 2}
+    assert stats["cassette_misses"] == 6
+
+
+def test_case_stats_of_old_results_without_the_field():
+    old = [{k: v for k, v in r.items() if k != "data_complete"} for r in (
+        _run("E4", True, misses=11), _run("E4", False, misses=0, run=2),
+    )]  # fmt: skip
+    stats = ev.case_stats(old)["E4"]
+    assert (stats["runs"], stats["complete"], stats["passed"]) == (2, 1, 0)
+
+
+def test_pass_k_needs_every_complete_run_to_pass():
+    def pass_k(*runs):
+        return ev.case_stats(list(runs))["E1"]["pass_k"]
+
+    assert pass_k(_run("E1", True), _run("E1", True, run=2)) is True
+    assert pass_k(_run("E1", True), _run("E1", False, run=2)) is False
+    # a failure in an incomplete run says nothing about the model
+    assert pass_k(_run("E1", True), _run("E1", False, misses=3, run=2)) is True
+    assert pass_k(_run("E1", False, misses=3)) is None  # no complete run: unknown
+
+
+def test_summary_counts_complete_runs_and_pass_k():
+    results = [
+        _run("E1", True),
+        _run("E1", True, run=2),
+        _run("E2", True),
+        _run("E2", False, {"count": False}, run=2),
+        _run("E4", False, {"not_starved_by_cassette": False}, misses=6),
+    ]
+    s = ev.summarize(results)
+    assert (s["passed"], s["complete"], s["total"]) == (3, 4, 5)
+    assert s["pass_k"] == {"pass": 1, "applicable": 2}  # E1 yes, E2 no, E4 unknown
+    assert s["failed_checks"] == {"E2": ["count"]}  # E4's starved run is not a verdict

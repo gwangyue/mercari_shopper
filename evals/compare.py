@@ -7,6 +7,11 @@ Prints (1) what differs between the two runs (model, cassette, prompt parts, git
 commit) with warnings when the comparison is not fair, (2) per case the pass rates
 that changed, and (3) the mean duration, LLM calls and tokens per case.
 
+Pass rates and luck count only runs whose data was complete (no cassette miss,
+AC-16-1): a run that missed the recording saw other listings, so its verdict is about
+the recording, not the model. Each case shows a "data_complete" row (complete runs /
+all runs per side); a side with no complete run shows "-" instead of a rate.
+
 Models give different answers to the same input, so a change can be luck. For pass
 rates, the "luck" column is the chance of a gap at least this big if A and B were
 equally good (Fisher's exact test); the change is marked ▲/▼ only when that chance is
@@ -25,7 +30,7 @@ from math import comb
 from pathlib import Path
 from typing import Any
 
-from run_evals import case_stats  # sibling script: same grouping as the eval report
+from run_evals import case_stats, data_complete  # sibling script: same stats as the report
 
 from mercari_shopper.agent.fingerprint import changed_parts
 
@@ -68,7 +73,11 @@ def _warnings(a: dict[str, Any], b: dict[str, Any]) -> list[str]:
             out.append(f"note: {label} is an older result file; its tokens exclude the gate call")
     misses = sum(c.get("cassette_misses", 0) for c in a["cases"] + b["cases"])
     if misses:
-        out.append(f"warning: {misses} cassette misses; affected cases saw incomplete data")
+        runs = sum(not data_complete(c) for c in a["cases"] + b["cases"])
+        out.append(
+            f"warning: {misses} cassette misses in {runs} runs; those runs saw incomplete"
+            " data and are left out of pass rates"
+        )
     return out
 
 
@@ -126,7 +135,9 @@ def _mark(x: dict[str, int] | None, y: dict[str, int] | None) -> tuple[str, str]
     (_, ra), (_, rb) = _rate(x), _rate(y)
     if (ra is None) != (rb is None):
         return "≠", ""  # applicable on one side only (e.g. no recommendations to check)
-    if ra is None or ra == rb:
+    if ra is None:
+        return "", ""  # neither side has a rate (e.g. no run with complete data)
+    if ra == rb:
         return "=", ""
     p = luck_chance(x["pass"], x["applicable"], y["pass"], y["applicable"])
     arrow = "▲" if rb > ra else "▼"
@@ -165,37 +176,48 @@ def compare(a: dict[str, Any], b: dict[str, Any]) -> list[str]:
         "▲/▼ clear change · ▲?/▼? could be luck · luck: chance of a gap this big"
         " if A and B were equally good"
     )
+    lines.append(
+        "rates count runs with complete data only · data_complete: complete runs / all runs"
+        " · - no complete run"
+    )
     lines.append(f"{'case':<5} {'check':<28} {'A':>7} {'B':>7}       luck")
     for case_id in sorted(set(sa) | set(sb)):
         ca, cb = sa.get(case_id), sb.get(case_id)
-        pa = {"pass": ca["passed"], "applicable": ca["runs"]} if ca else None
-        pb = {"pass": cb["passed"], "applicable": cb["runs"]} if cb else None
+        pa = {"pass": ca["passed"], "applicable": ca["complete"]} if ca else None
+        pb = {"pass": cb["passed"], "applicable": cb["complete"]} if cb else None
+        da = f"{ca['complete']}/{ca['runs']}" if ca else "-"
+        db = f"{cb['complete']}/{cb['runs']}" if cb else "-"
         rows = [("passed", pa, pb)]
         names = dict.fromkeys([*(ca or {}).get("checks", {}), *(cb or {}).get("checks", {})])
         for n in names:
             rows.append(
                 (n, (ca or {}).get("checks", {}).get(n), (cb or {}).get("checks", {}).get(n))
             )
+        both_complete = bool(ca and ca["complete"] and cb and cb["complete"])
         for n, x, y in rows:
             (ta, _), (tb, _) = _rate(x), _rate(y)
             mark, luck = _mark(x, y)
-            if n != "passed" and mark == "=":
-                continue  # only changed checks are listed; "passed" always is
+            if n != "passed" and (mark in ("=", "") or not both_complete):
+                continue  # only changed checks of runs on both sides; "passed" always shows
             lines.append(f"{case_id:<5} {n:<28} {ta:>7} {tb:>7} {mark:<3} {luck:>6}".rstrip())
+            if n == "passed":  # how many runs the rates above stand on
+                lines.append(f"{case_id:<5} {'data_complete':<28} {da:>7} {db:>7}")
 
-    total = (
-        sum(c["passed"] for c in sa.values()),
-        sum(c["runs"] for c in sa.values()),
-        sum(c["passed"] for c in sb.values()),
-        sum(c["runs"] for c in sb.values()),
+    def total(stats: dict[str, dict[str, Any]], key: str) -> int:
+        return sum(c[key] for c in stats.values())
+
+    lines.append(
+        f"overall passed: {total(sa, 'passed')}/{total(sa, 'complete')}"
+        f" → {total(sb, 'passed')}/{total(sb, 'complete')}"
+        f" · data complete {total(sa, 'complete')}/{total(sa, 'runs')}"
+        f" → {total(sb, 'complete')}/{total(sb, 'runs')}"
     )
-    lines.append(f"overall passed: {total[0]}/{total[1]} → {total[2]}/{total[3]}")
 
     range_a, range_b = _ranges(a["cases"]), _ranges(b["cases"])
     lines += [
         "",
-        "range: lowest–highest over the runs · ↑/↓ ranges do not overlap · ~ they overlap"
-        " (within the wobble) · ? a side has a single run",
+        "costs count all runs · range: lowest–highest over the runs · ↑/↓ ranges do not"
+        " overlap · ~ they overlap (within the wobble) · ? a side has a single run",
         f"{'case':<5} {'cost (mean per run)':<20} {'A':>9} {'B':>9} {'Δ':>9}"
         f" {'A range':>15} {'B range':>15}",
     ]

@@ -139,14 +139,19 @@ a 21.5 mm watch suits the request is a judgment only a person makes.
    - which prompt parts changed (from the fingerprint) and whether the code may also differ;
    - warnings when the comparison is unfair: not a replay, a different cassette, a different
      model, or cassette misses;
-   - per case, the checks whose pass rates changed (▲ better, ▼ worse, ≠ applicable on one side
-     only);
-   - per case, the cost: duration, LLM calls and tokens.
+   - per case, the checks whose pass rates changed, with a **luck** column: the chance of a gap
+     at least this big if A and B were equally good. ▲ / ▼ only when that chance is under 5%;
+     otherwise ▲? / ▼? (could be luck). ≠ means applicable on one side only;
+   - per case, the cost (duration, LLM calls, tokens): the mean, and each side's lowest–highest
+     value over its runs. ↑ / ↓ only when the two ranges do not overlap; ~ when they overlap
+     (within the wobble); ? when a side has a single run.
 6. For tool-description changes, also compare the traces: how many argument errors, how many
    keywords and in which language, and whether `get_item_details` was used.
 
 Rates from `REPEAT=1` are 0/1 or 1/1, which is luck. Use at least 5 runs before concluding
-anything.
+anything, and more on the case you are changing: with 5 runs a side only 5/5 → 1/5 (or worse)
+is clear; with 10, 10/10 → 5/10; with 20, 20/20 → 15/20. More runs do not fix cassette misses
+or a wrong check: those repeat the same error every run, so rule them out first.
 
 ## 6. Reading a trace
 

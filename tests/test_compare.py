@@ -66,9 +66,10 @@ def test_names_the_changed_prompt_parts():
 
 def test_reports_pass_rate_changes_per_case_and_check():
     out = text(A, B)
-    assert row_for(out, "E1", "passed") == ["1/2", "2/2", "▲"]
-    assert row_for(out, "E1", "count") == ["1/2", "2/2", "▲"]
-    assert row_for(out, "E2", "passed") == ["1/1", "0/1", "▼"]
+    # with 1-2 runs any change could be luck: the direction is shown with a "?"
+    assert row_for(out, "E1", "passed") == ["1/2", "2/2", "▲?", "100%"]
+    assert row_for(out, "E1", "count") == ["1/2", "2/2", "▲?", "100%"]
+    assert row_for(out, "E2", "passed") == ["1/1", "0/1", "▼?", "100%"]
     assert row_for(out, "E1", "reason_lang") is None  # unchanged checks are not listed
     assert "overall" in out and "2/3 → 2/3" in out
 
@@ -77,6 +78,49 @@ def test_reports_cost_changes():
     out = text(A, B)
     assert "E1" in out and "+4.0" in out  # mean duration 10.0 -> 14.0
     assert "+2000" in out  # E2 input tokens 1000 -> 3000
+
+
+def runs(case_id, passes, tins=None):
+    """One result per run; passes[i] says whether run i passed, tins[i] its input tokens."""
+    tins = tins or [1000] * len(passes)
+    return [
+        case(case_id, p, {"count": p}, run=i + 1, tin=t)
+        for i, (p, t) in enumerate(zip(passes, tins, strict=True))
+    ]
+
+
+def test_luck_chance_is_the_chance_of_such_a_gap_between_equally_good_sides():
+    assert abs(cmp.luck_chance(5, 5, 2, 5) - 42 / 252) < 1e-9  # 5/5 vs 2/5: about 1 in 6
+    assert abs(cmp.luck_chance(5, 5, 1, 5) - 12 / 252) < 1e-9  # 5/5 vs 1/5: under 1 in 20
+    assert abs(cmp.luck_chance(5, 5, 0, 5) - 2 / 252) < 1e-9
+    assert cmp.luck_chance(1, 2, 2, 2) == 1.0
+    assert cmp.luck_chance(3, 3, 3, 3) == 1.0
+
+
+def test_a_pass_rate_change_is_marked_clear_only_when_luck_is_unlikely():
+    a = report(runs("E1", [True] * 5))
+    clear = text(a, report(runs("E1", [True, False, False, False, False])))
+    assert row_for(clear, "E1", "passed") == ["5/5", "1/5", "▼", "4.8%"]
+    unsure = text(a, report(runs("E1", [True, True, False, False, False])))
+    assert row_for(unsure, "E1", "passed") == ["5/5", "2/5", "▼?", "17%"]
+    assert row_for(text(a, a), "E1", "passed") == ["5/5", "5/5", "="]
+
+
+def cost_row(out, case_id, label):
+    for line in out.splitlines():
+        if line.startswith(f"{case_id:<5} {label}"):
+            return line.split()[len(label.split()) + 1 :]
+    return None
+
+
+def test_cost_shows_each_side_range_and_whether_they_overlap():
+    a = report(runs("E1", [True] * 3, [100, 110, 120]))
+    higher = text(a, report(runs("E1", [True] * 3, [200, 210, 220])))
+    assert cost_row(higher, "E1", "input tok") == ["110", "210", "+100", "100–120", "200–220", "↑"]
+    overlap = text(a, report(runs("E1", [True] * 3, [105, 115, 125])))
+    assert cost_row(overlap, "E1", "input tok")[-1] == "~"
+    single = text(a, report(runs("E1", [True], [500])))
+    assert cost_row(single, "E1", "input tok")[-1] == "?"
 
 
 def test_warns_when_the_comparison_is_not_fair():

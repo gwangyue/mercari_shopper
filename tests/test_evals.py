@@ -382,3 +382,217 @@ def test_summary_counts_complete_runs_and_pass_k():
     assert (s["passed"], s["complete"], s["total"]) == (3, 4, 5)
     assert s["pass_k"] == {"pass": 1, "applicable": 2}  # E1 yes, E2 no, E4 unknown
     assert s["failed_checks"] == {"E2": ["count"]}  # E4's starved run is not a verdict
+
+
+# --- T13: reasons match the item, first-search keywords (AC-16-5, AC-16-6) -----------------
+
+
+@pytest.mark.parametrize(
+    ("reason", "price", "ok"),
+    [
+        ("¥4,999，接近未使用", 4999, True),
+        ("4999円。ブレーキ交換済み", 4999, True),
+        ("4999日元，无明显伤污", 4999, True),
+        ("4,999 yen, runs well", 4999, True),
+        ("JPY 4999, runs well", 4999, True),
+        ("4999 JPY, runs well", 4999, True),
+        ("￥４，９９９、美品", 4999, True),  # full-width marker and digits
+        ("2万日元，未使用", 20000, True),
+        ("1.5万円の美品", 15000, True),
+        ("¥4,999 (listed as ¥4,999円)", 4999, True),  # the same price twice
+        ("¥5,999，接近未使用", 4999, False),
+        ("4,000円。ブレーキ交換済み", 4999, False),
+        ("4999 yen, but 5000 yen with shipping", 4999, False),  # every price must match
+        ("卖家好评率98.9%，无明显伤污", 4999, True),  # no price mentioned
+        ("2024年款，型号 HAC-013", 4999, True),  # year and model number are not prices
+        ("Estimated 1969 production, 21.5 mm case", 7980, True),
+    ],
+)
+def test_reason_price(reason, price, ok):
+    assert ev.reason_price_ok(reason, price) is ok
+
+
+NEW, LIKE_NEW, NO_MARKS = (ev.CONDITION_NAMES[i] for i in (1, 2, 3))
+
+
+@pytest.mark.parametrize(
+    ("reason", "condition", "ok"),
+    [
+        ("全新未拆封，¥18,000", NEW, True),
+        ("新品、未使用です", NEW, True),
+        ("brand new, sealed", NEW, True),
+        ("全新，¥3,000", NO_MARKS, False),
+        ("brand new and boxed", LIKE_NEW, False),
+        ("新品です", NO_MARKS, False),
+        ("接近未使用，¥4,999", LIKE_NEW, True),
+        ("未使用に近い美品", LIKE_NEW, True),
+        ("like new, ¥4,999", LIKE_NEW, True),
+        ("接近未使用", NEW, False),
+        ("like-new condition", NO_MARKS, False),
+        ("新品同様の美品", LIKE_NEW, True),  # 新品同様 means like new, not new
+        ("几乎全新", LIKE_NEW, True),  # contains 全新 but claims like new
+        ("几乎全新", NO_MARKS, False),
+        # other condition words are not checked
+        ("无明显划痕或污渍", NO_MARKS, True),
+        ("目立った傷や汚れなし", LIKE_NEW, True),
+        ("no visible wear", NEW, True),
+        # "new" describing a part or a price, not the item
+        ("换有全新电池，无明显伤污", NO_MARKS, True),
+        ("已更换全新电池与表带，经典诹访精工金色盘面", NO_MARKS, True),  # gemini 12-01, E2
+        ("with a brand-new battery", NO_MARKS, True),
+        ("新品の電池に交換済み", NO_MARKS, True),
+        ("仅为新品价的一半", NO_MARKS, True),
+        ("a new battery, runs well", NO_MARKS, True),
+    ],
+)
+def test_reason_condition(reason, condition, ok):
+    assert ev.reason_condition_ok(reason, condition) is ok
+
+
+def test_reason_condition_unknown_item_condition_is_not_checked():
+    assert ev.reason_condition_ok("全新", None) is True
+
+
+@pytest.mark.parametrize(
+    ("query", "expected", "ok"),
+    [
+        ("スイッチ プロコン 任天堂", [], True),
+        ("Nintendo Switch Proコントローラー 純正", [], True),  # kana anywhere is enough
+        ("子供用自転車 16インチ", [], True),
+        ("HAC-A-FSSKA", [], True),  # model number
+        ("OXY-001", [], True),
+        ("vintage Seiko watch", [], False),
+        ("Seiko", [], False),  # one English word is not a model number
+        ("shoubing", [], False),  # pinyin
+        ("Switch Pro controller", ["プロコン"], False),
+        # brand names the case lists as expected words count as market words
+        # (delivery run E6: Mercari JP titles say "iPhone 15 Pro 128GB")
+        ("iPhone 15 Pro 128GB", ["iPhone 15 Pro"], True),
+        ("iPhone 15 Pro", ["iPhone 15 Pro"], True),
+        ("iPhone15Pro", ["iPhone 15 Pro"], True),
+        ("iPhone 15 Pro cheap unused", ["iPhone 15 Pro"], False),
+        ("SEIKO vintage watch", ["SEIKO"], False),
+    ],
+)
+def test_query_is_japanese_or_model(query, expected, ok):
+    assert ev.query_japanese_ok(query, expected) is ok
+
+
+def test_keywords_cover_expected_words():
+    assert ev.keywords_cover(["ナイキ スニーカー", "スイッチ プロコン"], ["プロコン"])
+    assert not ev.keywords_cover(["ナイキ スニーカー"], ["プロコン", "HAC-A-FSSKA"])
+    assert ev.keywords_cover(["iphone15pro 本体"], ["iPhone 15 Pro"])  # case and spaces
+    assert not ev.keywords_cover([], ["プロコン"])
+
+
+def _search_started(*keywords):
+    return {"event": "ToolStarted", "name": "search_items", "arguments": {"keywords": keywords}}
+
+
+def test_first_search_keywords():
+    events = [
+        {"event": "ToolStarted", "name": "rank_candidates", "arguments": {}},
+        _search_started("プロコン", "HAC-A-FSSKA"),
+        _search_started("controller"),
+    ]
+    assert ev.first_search_keywords(events) == ["プロコン", "HAC-A-FSSKA"]
+    assert ev.first_search_keywords([]) is None
+
+
+def test_keyword_checks_look_at_the_first_search_only():
+    case = {"expect_keywords": ["プロコン"]}
+    good_then_bad = [_search_started("スイッチ プロコン"), _search_started("pro controller")]
+    assert ev.keyword_checks(case, good_then_bad) == {
+        "keywords_japanese": True,
+        "keywords_expected": True,
+    }
+    bad_then_good = list(reversed(good_then_bad))
+    assert ev.keyword_checks(case, bad_then_good) == {
+        "keywords_japanese": False,
+        "keywords_expected": False,
+    }
+    # every sub-query must be Japanese; one covering the expected words is enough
+    mixed = [_search_started("スイッチ プロコン", "Switch controller")]
+    assert ev.keyword_checks(case, mixed) == {
+        "keywords_japanese": False,
+        "keywords_expected": True,
+    }
+
+
+def test_keyword_checks_when_there_was_no_search():
+    assert ev.keyword_checks({"expect_keywords": ["プロコン"]}, []) == {
+        "keywords_japanese": False,
+        "keywords_expected": False,
+    }
+    assert ev.keyword_checks({}, [_search_started("x")]) == {}  # case sets no keywords
+
+
+def test_fact_checks_compare_reasons_with_the_items():
+    recs = [
+        {"item_id": "m1", "price": 4999, "condition": LIKE_NEW, "reason": "4999日元，接近未使用"},
+        {"item_id": "m2", "price": 3580, "condition": NO_MARKS, "reason": "3580日元，无明显损伤"},
+    ]
+    assert ev.fact_checks(recs) == {"reason_price": True, "reason_condition": True}
+    wrong_price = [*recs, {**recs[1], "reason": "3500日元，无明显损伤"}]
+    assert ev.fact_checks(wrong_price) == {"reason_price": False, "reason_condition": True}
+    wrong_condition = [{**recs[1], "reason": "3580日元，全新"}]
+    assert ev.fact_checks(wrong_condition) == {"reason_price": True, "reason_condition": False}
+    assert ev.fact_checks([]) == {"reason_price": None, "reason_condition": None}
+
+
+def test_every_shopping_case_names_expected_keywords():
+    for case_id, case in CASES.items():
+        if case["expect"].get("no_search"):
+            assert "expect_keywords" not in case
+        else:
+            assert case["expect_keywords"], case_id
+
+
+def test_run_case_flags_a_wrong_price_and_an_english_first_search(tmp_path):
+    items = [make_item(f"m{i}", price=3000 + i, condition_id=3) for i in range(3)]
+    llm = ScriptedLLM(
+        [
+            classify(intent="shopping", product="Switch Pro 手柄", budget_max=20000),
+            reply(tool_call("search_items", keywords=["switch pro controller"], rationale="r")),
+            reply(
+                tool_call(
+                    "submit_recommendations",
+                    recommendations=[
+                        rec("m0", "3000日元，无明显伤污"),
+                        rec("m1", "2500日元，无明显伤污"),  # the item costs ¥3,001
+                        rec("m2", "3002日元，全新"),  # the item has marks
+                    ],
+                )
+            ),
+        ]
+    )
+    source = FakeSource({"switch pro controller": items})
+    result = ev.run_case(CASES["E1"], make_settings(), llm, source, tmp_path)
+    checks = result["checks"]
+    assert checks["reason_price"] is False and checks["reason_condition"] is False
+    assert checks["keywords_japanese"] is False and checks["keywords_expected"] is False
+    assert not result["passed"]
+
+
+def test_run_case_passes_the_new_checks_when_reasons_and_keywords_are_right(tmp_path):
+    items = [make_item(f"m{i}", price=3000 + i, condition_id=2) for i in range(3)]
+    llm = ScriptedLLM(
+        [
+            classify(intent="shopping", product="Switch Pro 手柄", budget_max=20000),
+            reply(
+                tool_call(
+                    "search_items", keywords=["スイッチ プロコン", "HAC-A-FSSKA"], rationale="r"
+                )
+            ),
+            reply(
+                tool_call(
+                    "submit_recommendations",
+                    recommendations=[rec(f"m{i}", f"¥{3000 + i:,}，接近未使用") for i in range(3)],
+                )
+            ),
+        ]
+    )
+    source = FakeSource({"スイッチ プロコン": items, "HAC-A-FSSKA": []})
+    checks = ev.run_case(CASES["E1"], make_settings(), llm, source, tmp_path)["checks"]
+    assert checks["reason_price"] and checks["reason_condition"]
+    assert checks["keywords_japanese"] and checks["keywords_expected"]

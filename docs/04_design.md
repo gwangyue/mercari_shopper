@@ -795,7 +795,7 @@ P8 补充：新增 E9（首轮必然不足，AC-04-2），`--record eval_v1 --ca
   - ⚠️ E8：推荐了一块表壳约 21.5 毫米的表（可能是女表）。用户没说尺寸，不算错；"追问性别、尺寸等偏好"写进 Improvements。
 - ⚠️ **回放未命中更多**：同一个模型紧接着回放，44 次未命中（E4 一个用例 11 次）。见 ADR-007 的 P7 观察。
 
-### 16.5 分层 eval（R-003，FR-16，ADR-009；T12 已实现，T13–T16 计划中）
+### 16.5 分层 eval（R-003，FR-16，ADR-009；T12、T13 已实现，T14–T16 计划中）
 
 交付那次每题 3 次的运行暴露了回放的边界：27 场里 17 场部分缺页，同一道题的候选池能差一倍；晃动主要来自第二层的关键词改写（gate 的输出 27 场里 26 场相同）。所以把 eval 拆成两层，端到端保留：
 
@@ -807,4 +807,8 @@ P8 补充：新增 E9（首轮必然不足，AC-04-2），`--record eval_v1 --ca
 
 - `FixedPoolSource` 放在 `evals/`，和 E7 的 `InjectionSource` 一样通过 `execute(source=...)` 传入，`src/` 不改。它忽略关键词和过滤参数，总是返回整份候选，所以同一道题每场看到的候选完全相同；不合格的商品由 `CandidatePool` 按用户原始需求标出。
 - 报告记录每份候选集的指纹（商品数据和标注一起算），`compare.py` 在两边不同时警告。
+- 已实现的两条规则（T13，`run_evals.py`，回放和固定候选两种模式都算）：
+  - `reason_price` / `reason_condition`（AC-16-5）：读结果文件里每条推荐的 `price`、`condition` 和 `reason`（`fact_checks()`），所以旧结果文件也能离线重判；
+  - `keywords_japanese` / `keywords_expected`（AC-16-6）：读轨迹里第一次 `search_items` 的参数（`keyword_checks()`）；期望词写在 `cases.json` 的 `expect_keywords`。
+  - 离线重判：交付那次 27 场、加上另外 6 份结果文件，新规则全部通过；规则定稿前 E6 有 2 场误判（`iPhone 15 Pro 128GB`），已按 ADR-009 修订。
 - 已知局限：挑选层测不到"搜得好不好"；只用汉字的中文关键词规则抓不到；标注带着标注者的判断。详见 ADR-009。

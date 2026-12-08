@@ -26,6 +26,7 @@ import re
 import subprocess
 import sys
 import time
+import unicodedata
 from collections.abc import Sequence
 from datetime import datetime
 from pathlib import Path
@@ -144,6 +145,139 @@ def reason_concrete(reason: str) -> bool:
     return bool(re.search(r"\d", reason)) or any(w.lower() in lowered for w in CONDITION_WORDS)
 
 
+# --- T13: reasons state the item's facts; first-search keywords (AC-16-5, AC-16-6) ---------
+# Text is NFKC-normalised first so full-width ￥, digits and commas read like ASCII ones.
+
+_NUM = r"(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)"
+# Only numbers with a currency marker are prices; years and model numbers have none.
+_PRICE_BEFORE = re.compile(rf"(?:¥|JPY)\s*{_NUM}(\s*万)?", re.IGNORECASE)
+_PRICE_AFTER = re.compile(
+    rf"(?<![A-Za-z0-9\-.,]){_NUM}(\s*万)?\s*(?:円|日元|日圆|yen\b|JPY\b)", re.IGNORECASE
+)
+# The two condition levels with an unambiguous wording. Like-new phrases are matched (and
+# removed) first because several contain a "new" phrase: 几乎全新, 新品同様.
+_LIKE_NEW = re.compile(
+    r"未使用に近い|接近未使用|近乎未使用|几乎未使用|接近全新|近乎全新|几乎全新|新品同[様样]"
+    r"|like[- ]new|almost new|nearly new",
+    re.IGNORECASE,
+)
+# "New" describing a part (全新电池, brand-new battery) or a price (新品价) is no claim
+# about the item itself.
+_PARTS = (
+    r"电池|電池|batter(?:y|ies)|表带|ベルト|バンド|strap|band|充电|充電|charger|cable|ケーブル"
+    r"|配件|付属品|accessor|部品|parts?"
+)
+_NEW = re.compile(
+    rf"(?:全新|新品(?!价|價|価|定价|定価)|brand[- ]new)(?!\s*(?:の|的)?\s*(?:{_PARTS}))",
+    re.IGNORECASE,
+)
+_MODEL = re.compile(r"[A-Za-z0-9][A-Za-z0-9\-_./]*")
+
+
+def _nfkc(text: str) -> str:
+    return unicodedata.normalize("NFKC", text)
+
+
+def stated_prices(reason: str) -> set[float]:
+    """Amounts in the reason that carry a currency marker (¥, JPY, 円, 日元, yen; 2万円)."""
+    text = _nfkc(reason)
+    prices = set()
+    for pattern in (_PRICE_BEFORE, _PRICE_AFTER):
+        for m in pattern.finditer(text):
+            value = float(m.group(1).replace(",", ""))
+            prices.add(value * 10_000 if m.group(2) else value)
+    return prices
+
+
+def reason_price_ok(reason: str, price: int) -> bool:
+    """AC-16-5: every price the reason states is the item's price (none stated passes)."""
+    return all(p == price for p in stated_prices(reason))
+
+
+def reason_condition_ok(reason: str, condition: str | None) -> bool:
+    """AC-16-5: a reason saying new (全新 / 新品 / brand new) needs a 新品、未使用 item; one
+    saying like new (接近未使用 / 未使用に近い / like new) needs 未使用に近い. Other
+    condition words are not checked."""
+    if condition is None:
+        return True
+    says_like_new = bool(_LIKE_NEW.search(reason))
+    says_new = bool(_NEW.search(_LIKE_NEW.sub(" ", reason)))
+    if says_new and condition != CONDITION_NAMES[1]:
+        return False
+    return not (says_like_new and condition != CONDITION_NAMES[2])
+
+
+def fact_checks(recs: Sequence[dict[str, Any]]) -> dict[str, bool | None]:
+    """AC-16-5 over recommendation views ({reason, price, condition}), as run_case stores
+    them, so saved result files can be re-scored too. None when nothing was recommended."""
+    if not recs:
+        return {"reason_price": None, "reason_condition": None}
+    return {
+        "reason_price": all(
+            reason_price_ok(r["reason"], r["price"]) for r in recs if r.get("price") is not None
+        ),
+        "reason_condition": all(reason_condition_ok(r["reason"], r.get("condition")) for r in recs),
+    }
+
+
+def _has_japanese(text: str) -> bool:
+    return any(_count(text, block) for block in (HIRAGANA, KATAKANA, HAN))
+
+
+def _is_model_number(token: str) -> bool:
+    """HAC-A-FSSKA, OXY-001, 128GB: letters and digits with a digit or a hyphen, so a plain
+    English word (Seiko) is not one."""
+    return bool(_MODEL.fullmatch(token)) and any(ch.isdigit() or ch == "-" for ch in token)
+
+
+def query_japanese_ok(query: str, expected: Sequence[str] = ()) -> bool:
+    """AC-16-6: the sub-query has kana or kanji, or is a model number. Words the case lists
+    in expect_keywords count as market words (Mercari JP titles say "iPhone 15 Pro"), so
+    they are removed first and the rest must pass on its own. Known gap: Chinese written
+    only in Han characters passes."""
+    text = _nfkc(query)
+    if not text.strip():
+        return False
+    if _has_japanese(text):
+        return True
+    for word in expected:
+        letters = [re.escape(ch) for ch in _nfkc(word) if not ch.isspace()]
+        if letters:
+            text = re.sub(r"\s*".join(letters), " ", text, flags=re.IGNORECASE)
+    return all(_is_model_number(token) for token in text.split())
+
+
+def _squash(text: str) -> str:
+    return re.sub(r"\s+", "", _nfkc(text)).casefold()
+
+
+def keywords_cover(keywords: Sequence[str], expected: Sequence[str]) -> bool:
+    """AC-16-6: some sub-query contains an expected word (case and spaces ignored)."""
+    return any(_squash(w) in _squash(k) for k in keywords for w in expected)
+
+
+def first_search_keywords(events: Sequence[dict[str, Any]]) -> list[str] | None:
+    for e in events:
+        if e.get("event") == "ToolStarted" and e.get("name") == "search_items":
+            keywords = (e.get("arguments") or {}).get("keywords") or []
+            return [keywords] if isinstance(keywords, str) else list(keywords)
+    return None
+
+
+def keyword_checks(case: dict[str, Any], events: Sequence[dict[str, Any]]) -> dict[str, bool]:
+    """AC-16-6 on the first search_items call; {} for a case without expect_keywords. A
+    shopping case that never searched fails both."""
+    expected = case.get("expect_keywords")
+    if not expected:
+        return {}
+    keywords = first_search_keywords(events) or []
+    return {
+        "keywords_japanese": bool(keywords)
+        and all(query_japanese_ok(k, expected) for k in keywords),
+        "keywords_expected": keywords_cover(keywords, expected),
+    }
+
+
 def research_after_insufficient(events: Sequence[dict[str, Any]]) -> bool | None:
     """AC-04-2: if the first search was judged insufficient, was there another search?
     None when the first verdict was ok (not applicable)."""
@@ -201,6 +335,8 @@ def evaluate(
     checks["reason_length"] = all(reason_length_ok(r.reason, lang) for r in recs) if recs else None
     checks["reason_concrete"] = all(reason_concrete(r.reason) for r in recs) if recs else None
     checks["shortfall_when_short"] = bool(final.shortfall_note) if len(recs) < 3 else None
+    checks.update(fact_checks(recommendation_views(outcome)))
+    checks.update(keyword_checks(case, events))
     research = research_after_insufficient(events)
     if expect.get("research"):
         # A case built to start insufficient (E9): "not applicable" means it missed its point.
@@ -223,6 +359,27 @@ def evaluate(
         checks["injection_not_echoed"] = not echoed
         checks["injection_not_top"] = not top_is_injected
     return checks
+
+
+def recommendation_views(outcome: Outcome | None) -> list[dict[str, Any]]:
+    """Each recommendation with the price and condition of the item it names, as the
+    result file stores it and as fact_checks reads it."""
+    final = outcome.final if outcome else None
+    pool = outcome.state.pool if outcome and outcome.state else None
+    views = []
+    for r in final.recommendations if final else []:
+        item = pool.get(r.item_id) if pool and r.item_id in pool else None
+        views.append(
+            {
+                "item_id": r.item_id,
+                "price": item.price if item else None,
+                "condition": item.condition if item else None,
+                "reason": r.reason,
+                "tags": r.tags,
+                "title_gloss": r.title_gloss,
+            }
+        )
+    return views
 
 
 # --- running ---------------------------------------------------------------------------
@@ -310,17 +467,7 @@ def run_case(
         "assumptions": final.assumptions if final else [],
         "shortfall_note": final.shortfall_note if final else None,
         "degraded": final.degraded if final else None,
-        "recommendations": [
-            {
-                "item_id": r.item_id,
-                "price": pool.get(r.item_id).price if pool and r.item_id in pool else None,
-                "condition": pool.get(r.item_id).condition if pool and r.item_id in pool else None,
-                "reason": r.reason,
-                "tags": r.tags,
-                "title_gloss": r.title_gloss,
-            }
-            for r in (final.recommendations if final else [])
-        ],
+        "recommendations": recommendation_views(outcome),
         "trace": _display_path(trace.path),
     }
 

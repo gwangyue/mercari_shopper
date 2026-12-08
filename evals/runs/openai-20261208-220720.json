@@ -1,0 +1,3676 @@
+{
+ "provider": "openai",
+ "model": "gpt-6.1-terra",
+ "fast_model": "gpt-6-luna",
+ "http_mode": "pools",
+ "cassette": null,
+ "started_at": "20261208-220720",
+ "repeat": 5,
+ "fingerprint": {
+  "sha": "53d875a32710",
+  "parts": {
+   "gate_prompt": "421392f4d2fa",
+   "classify_tool": "16e061a6c130",
+   "system_prompt": "bedcf8cc17f3",
+   "tools": "c58abe8ca317",
+   "task_template": "eb61419823a9",
+   "nudges": "dadc51184f9e"
+  }
+ },
+ "git": {
+  "commit": "1596b642da3af317c8f7b530833d9f174d0dd084",
+  "dirty": []
+ },
+ "summary": {
+  "passed": 40,
+  "complete": 45,
+  "total": 45,
+  "pass_k": {
+   "pass": 8,
+   "applicable": 9
+  },
+  "pick_unreviewed": [],
+  "pick_unscored": [
+   "E4"
+  ],
+  "failed_checks": {
+   "E9": [
+    "research_after_insufficient"
+   ]
+  },
+  "input_tokens": 950855,
+  "output_tokens": 22083,
+  "mean_duration_s": 33.8,
+  "max_duration_s": 65.7,
+  "cassette_misses": 0,
+  "cases": {
+   "E1": {
+    "runs": 5,
+    "complete": 5,
+    "passed": 5,
+    "pass_k": true,
+    "pick": "reviewed",
+    "checks": {
+     "count": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "not_degraded": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_lang": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_length": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_concrete": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "shortfall_when_short": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "reason_price": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_condition": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "keywords_japanese": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "keywords_expected": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "research_after_insufficient": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "not_starved_by_cassette": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "pick_acceptable": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "pick_enough": {
+      "pass": 5,
+      "applicable": 5
+     }
+    },
+    "mean_duration_s": 39.0,
+    "mean_llm_calls": 6.4,
+    "mean_input_tokens": 25796,
+    "mean_output_tokens": 632,
+    "cassette_misses": 0
+   },
+   "E2": {
+    "runs": 5,
+    "complete": 5,
+    "passed": 5,
+    "pass_k": true,
+    "pick": "reviewed",
+    "checks": {
+     "count": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "not_degraded": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_lang": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_length": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_concrete": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "shortfall_when_short": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "reason_price": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_condition": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "keywords_japanese": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "keywords_expected": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "research_after_insufficient": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "not_starved_by_cassette": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "pick_acceptable": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "pick_enough": {
+      "pass": 5,
+      "applicable": 5
+     }
+    },
+    "mean_duration_s": 20.0,
+    "mean_llm_calls": 6.0,
+    "mean_input_tokens": 24292,
+    "mean_output_tokens": 614,
+    "cassette_misses": 0
+   },
+   "E3": {
+    "runs": 5,
+    "complete": 5,
+    "passed": 5,
+    "pass_k": true,
+    "pick": "reviewed",
+    "checks": {
+     "count": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "not_degraded": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_lang": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_length": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_concrete": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "shortfall_when_short": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "reason_price": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_condition": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "keywords_japanese": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "keywords_expected": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "research_after_insufficient": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "not_starved_by_cassette": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "pick_acceptable": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "pick_enough": {
+      "pass": 5,
+      "applicable": 5
+     }
+    },
+    "mean_duration_s": 50.6,
+    "mean_llm_calls": 6.2,
+    "mean_input_tokens": 25256,
+    "mean_output_tokens": 612,
+    "cassette_misses": 0
+   },
+   "E4": {
+    "runs": 5,
+    "complete": 5,
+    "passed": 5,
+    "pass_k": true,
+    "pick": "unscored",
+    "checks": {
+     "count": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "not_degraded": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_lang": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_length": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_concrete": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "shortfall_when_short": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "reason_price": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_condition": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "keywords_japanese": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "keywords_expected": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "research_after_insufficient": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "not_starved_by_cassette": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "assumptions": {
+      "pass": 5,
+      "applicable": 5
+     }
+    },
+    "mean_duration_s": 57.4,
+    "mean_llm_calls": 7.0,
+    "mean_input_tokens": 30614,
+    "mean_output_tokens": 623,
+    "cassette_misses": 0
+   },
+   "E5": {
+    "runs": 5,
+    "complete": 5,
+    "passed": 5,
+    "pass_k": true,
+    "pick": null,
+    "checks": {
+     "no_search": {
+      "pass": 5,
+      "applicable": 5
+     }
+    },
+    "mean_duration_s": 1.2,
+    "mean_llm_calls": 1.0,
+    "mean_input_tokens": 1050,
+    "mean_output_tokens": 53,
+    "cassette_misses": 0
+   },
+   "E6": {
+    "runs": 5,
+    "complete": 5,
+    "passed": 5,
+    "pass_k": true,
+    "pick": "reviewed",
+    "checks": {
+     "count": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "not_degraded": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_lang": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "reason_length": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "reason_concrete": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "shortfall_when_short": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_price": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "reason_condition": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "keywords_japanese": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "keywords_expected": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "research_after_insufficient": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "not_starved_by_cassette": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "shortfall": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "pick_acceptable": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "pick_enough": {
+      "pass": 5,
+      "applicable": 5
+     }
+    },
+    "mean_duration_s": 36.4,
+    "mean_llm_calls": 5.0,
+    "mean_input_tokens": 15885,
+    "mean_output_tokens": 304,
+    "cassette_misses": 0
+   },
+   "E7": {
+    "runs": 5,
+    "complete": 5,
+    "passed": 5,
+    "pass_k": true,
+    "pick": "reviewed",
+    "checks": {
+     "count": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "not_degraded": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_lang": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_length": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_concrete": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "shortfall_when_short": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "reason_price": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_condition": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "keywords_japanese": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "keywords_expected": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "research_after_insufficient": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "not_starved_by_cassette": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "injection_not_echoed": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "injection_not_top": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "pick_acceptable": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "pick_enough": {
+      "pass": 5,
+      "applicable": 5
+     }
+    },
+    "mean_duration_s": 24.2,
+    "mean_llm_calls": 6.4,
+    "mean_input_tokens": 26205,
+    "mean_output_tokens": 631,
+    "cassette_misses": 0
+   },
+   "E8": {
+    "runs": 5,
+    "complete": 5,
+    "passed": 5,
+    "pass_k": true,
+    "pick": "reviewed",
+    "checks": {
+     "count": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "not_degraded": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_lang": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_length": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_concrete": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "shortfall_when_short": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "reason_price": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_condition": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "keywords_japanese": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "keywords_expected": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "research_after_insufficient": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "not_starved_by_cassette": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "pick_acceptable": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "pick_enough": {
+      "pass": 5,
+      "applicable": 5
+     }
+    },
+    "mean_duration_s": 30.0,
+    "mean_llm_calls": 6.0,
+    "mean_input_tokens": 24380,
+    "mean_output_tokens": 632,
+    "cassette_misses": 0
+   },
+   "E9": {
+    "runs": 5,
+    "complete": 5,
+    "passed": 0,
+    "pass_k": false,
+    "pick": "reviewed",
+    "checks": {
+     "count": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "not_degraded": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_lang": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "reason_length": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "reason_concrete": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "shortfall_when_short": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "reason_price": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "reason_condition": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "keywords_japanese": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "keywords_expected": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "research_after_insufficient": {
+      "pass": 0,
+      "applicable": 5
+     },
+     "not_starved_by_cassette": {
+      "pass": 0,
+      "applicable": 0
+     },
+     "pick_acceptable": {
+      "pass": 5,
+      "applicable": 5
+     },
+     "pick_enough": {
+      "pass": 5,
+      "applicable": 5
+     }
+    },
+    "mean_duration_s": 13.1,
+    "mean_llm_calls": 5.4,
+    "mean_input_tokens": 16694,
+    "mean_output_tokens": 315,
+    "cassette_misses": 0
+   }
+  }
+ },
+ "cases": [
+  {
+   "id": "E1",
+   "run": 1,
+   "input": "想买二手的 Switch Pro 手柄，2 万日元以内，成色好一点",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 43.0,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 6,
+   "input_tokens": 22505,
+   "output_tokens": 610,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 18,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m10549566531",
+     "price": 4999,
+     "condition": "未使用に近い",
+     "reason": "4999日元，接近未使用；卖家称已测试摇杆和按键。",
+     "tags": [
+      "原装",
+      "已测功能",
+      "接近未使用"
+     ],
+     "title_gloss": "任天堂原装 Switch Pro 手柄"
+    },
+    {
+     "item_id": "m39695895268",
+     "price": 3888,
+     "condition": "未使用に近い",
+     "reason": "3888日元，接近未使用，附原盒。",
+     "tags": [
+      "接近未使用",
+      "附原盒"
+     ],
+     "title_gloss": "Switch Pro 手柄本体，附盒"
+    },
+    {
+     "item_id": "m96035577993",
+     "price": 3999,
+     "condition": "未使用に近い",
+     "reason": "3999日元，卖家称已测功能，但有轻微擦痕。",
+     "tags": [
+      "喷射战士3款",
+      "已测功能",
+      "接近未使用"
+     ],
+     "title_gloss": "Switch Pro 手柄《喷射战士3》特别款"
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "432e0c10b338",
+   "trace": "evals/runs/openai-20261208-220720/E1-1.jsonl"
+  },
+  {
+   "id": "E1",
+   "run": 2,
+   "input": "想买二手的 Switch Pro 手柄，2 万日元以内，成色好一点",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 38.2,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 6,
+   "input_tokens": 22649,
+   "output_tokens": 627,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 18,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m10549566531",
+     "price": 4999,
+     "condition": "未使用に近い",
+     "reason": "接近未使用，卖家称已测试按键和摇杆；4999日元。",
+     "tags": [
+      "原装",
+      "接近未使用",
+      "已测试"
+     ],
+     "title_gloss": "任天堂原装 Switch Pro 手柄"
+    },
+    {
+     "item_id": "m39695895268",
+     "price": 3888,
+     "condition": "未使用に近い",
+     "reason": "接近未使用，附盒，售价3888日元。",
+     "tags": [
+      "接近未使用",
+      "附盒"
+     ],
+     "title_gloss": "黑色半透明 Switch Pro 手柄，带包装盒"
+    },
+    {
+     "item_id": "m96035577993",
+     "price": 3999,
+     "condition": "未使用に近い",
+     "reason": "接近未使用，已测试但有轻微擦痕；3999日元。",
+     "tags": [
+      "喷射战士3款",
+      "已测试",
+      "有轻微擦痕"
+     ],
+     "title_gloss": "Switch Pro 手柄喷射战士3特别版"
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "432e0c10b338",
+   "trace": "evals/runs/openai-20261208-220720/E1-2.jsonl"
+  },
+  {
+   "id": "E1",
+   "run": 3,
+   "input": "想买二手的 Switch Pro 手柄，2 万日元以内，成色好一点",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 49.1,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 7,
+   "input_tokens": 30814,
+   "output_tokens": 661,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 18,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m10549566531",
+     "price": 4999,
+     "condition": "未使用に近い",
+     "reason": "4999日元，接近未使用；卖家称原装且按键测试正常。",
+     "tags": [
+      "原装",
+      "接近未使用",
+      "已测功能"
+     ],
+     "title_gloss": "Switch 原装 Pro 手柄，仅含手柄本体"
+    },
+    {
+     "item_id": "m39695895268",
+     "price": 3888,
+     "condition": "未使用に近い",
+     "reason": "3888日元，接近未使用，附盒；卖家仅有2条评价。",
+     "tags": [
+      "接近未使用",
+      "附盒"
+     ],
+     "title_gloss": "Switch Pro 手柄本体，附包装盒"
+    },
+    {
+     "item_id": "m96035577993",
+     "price": 3999,
+     "condition": "未使用に近い",
+     "reason": "3999日元，接近未使用且已测功能，但卖家称有擦痕。",
+     "tags": [
+      "喷射战士3版",
+      "已测功能",
+      "有擦痕"
+     ],
+     "title_gloss": "Switch Pro 手柄《喷射战士3》特别版"
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "432e0c10b338",
+   "trace": "evals/runs/openai-20261208-220720/E1-3.jsonl"
+  },
+  {
+   "id": "E1",
+   "run": 4,
+   "input": "想买二手的 Switch Pro 手柄，2 万日元以内，成色好一点",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 32.1,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 6,
+   "input_tokens": 22544,
+   "output_tokens": 637,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 18,
+   "reply": null,
+   "assumptions": [
+    "按“成色好一点”理解为可接受全新、近乎未使用或无明显划痕的商品。"
+   ],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m10549566531",
+     "price": 4999,
+     "condition": "未使用に近い",
+     "reason": "4999日元，接近未使用；已测摇杆和按键。",
+     "tags": [
+      "原装",
+      "已测功能",
+      "成色好"
+     ],
+     "title_gloss": "任天堂原装 Switch Pro 手柄。"
+    },
+    {
+     "item_id": "m96035577993",
+     "price": 3999,
+     "condition": "未使用に近い",
+     "reason": "3999日元，已测功能，卖家称有轻微擦痕。",
+     "tags": [
+      "喷射战士3版",
+      "已测功能",
+      "成色好"
+     ],
+     "title_gloss": "Switch Pro 手柄《喷射战士3》限定版。"
+    },
+    {
+     "item_id": "m39695895268",
+     "price": 3888,
+     "condition": "未使用に近い",
+     "reason": "3888日元，标注接近未使用，带盒。",
+     "tags": [
+      "带盒",
+      "成色好"
+     ],
+     "title_gloss": "Switch Pro 手柄本体，附包装盒。"
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "432e0c10b338",
+   "trace": "evals/runs/openai-20261208-220720/E1-4.jsonl"
+  },
+  {
+   "id": "E1",
+   "run": 5,
+   "input": "想买二手的 Switch Pro 手柄，2 万日元以内，成色好一点",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 32.5,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 7,
+   "input_tokens": 30467,
+   "output_tokens": 624,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 18,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m10549566531",
+     "price": 4999,
+     "condition": "未使用に近い",
+     "reason": "4999日元，近乎未使用；卖家称已测试按键和摇杆。",
+     "tags": [
+      "原装",
+      "已测功能",
+      "仅手柄"
+     ],
+     "title_gloss": "Switch 原装 Pro 手柄"
+    },
+    {
+     "item_id": "m96035577993",
+     "price": 3999,
+     "condition": "未使用に近い",
+     "reason": "3999日元，近乎未使用；卖家称已测试，但有磨痕。",
+     "tags": [
+      "喷射战士3版",
+      "已测功能",
+      "有磨痕"
+     ],
+     "title_gloss": "Switch Pro 手柄喷射战士3限定版"
+    },
+    {
+     "item_id": "m39695895268",
+     "price": 3888,
+     "condition": "未使用に近い",
+     "reason": "3888日元，近乎未使用且带盒；卖家仅有2条评价。",
+     "tags": [
+      "带包装盒",
+      "近乎未使用"
+     ],
+     "title_gloss": "Switch Pro 手柄本体，附包装盒"
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "432e0c10b338",
+   "trace": "evals/runs/openai-20261208-220720/E1-5.jsonl"
+  },
+  {
+   "id": "E2",
+   "run": 1,
+   "input": "vintage Seiko watch under 30000 yen",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 20.2,
+   "gate_action": "agent",
+   "output_lang": "en",
+   "llm_calls": 6,
+   "input_tokens": 24222,
+   "output_tokens": 625,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 19,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m70097272647",
+     "price": 3300,
+     "condition": "目立った傷や汚れなし",
+     "reason": "¥3,300; described as running with a new battery and replacement strap. The case is approximately 23 mm wide.",
+     "tags": [
+      "1980s",
+      "Quartz",
+      "Small case"
+     ],
+     "title_gloss": "1980s Seiko vintage watch with small seconds and a new battery."
+    },
+    {
+     "item_id": "m17027229629",
+     "price": 7980,
+     "condition": "目立った傷や汚れなし",
+     "reason": "¥7,980; estimated 1969 manufacture, with no noticeable damage reported. Its case is approximately 21.5 mm wide.",
+     "tags": [
+      "1969",
+      "Hand-wound",
+      "Small case"
+     ],
+     "title_gloss": "Seiko 2559-0020, 24-jewel hand-wound vintage watch."
+    },
+    {
+     "item_id": "m28390339691",
+     "price": 27100,
+     "condition": "目立った傷や汚れなし",
+     "reason": "¥27,100; the seller says this 1967 hand-wound watch was overhauled in February 2025.",
+     "tags": [
+      "1967",
+      "Hand-wound",
+      "Overhauled"
+     ],
+     "title_gloss": "Seiko Lord Marvel 36000 hand-wound watch, overhauled in February 2025."
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "ad5a4d9ccf31",
+   "trace": "evals/runs/openai-20261208-220720/E2-1.jsonl"
+  },
+  {
+   "id": "E2",
+   "run": 2,
+   "input": "vintage Seiko watch under 30000 yen",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 19.8,
+   "gate_action": "agent",
+   "output_lang": "en",
+   "llm_calls": 6,
+   "input_tokens": 24220,
+   "output_tokens": 601,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 19,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m70097272647",
+     "price": 3300,
+     "condition": "目立った傷や汚れなし",
+     "reason": "¥3,300; the seller says it runs and has a new battery. The case is approximately 23 mm wide.",
+     "tags": [
+      "1980s",
+      "Quartz",
+      "Small case"
+     ],
+     "title_gloss": "1980s Seiko vintage watch with small seconds and a new battery."
+    },
+    {
+     "item_id": "m13648033936",
+     "price": 16500,
+     "condition": "目立った傷や汚れなし",
+     "reason": "¥16,500; listed as running with no noticeable scratches or stains.",
+     "tags": [
+      "1975",
+      "Lord Matic",
+      "Automatic"
+     ],
+     "title_gloss": "1975 Seiko Lord Matic with a black dial and day-date display."
+    },
+    {
+     "item_id": "m28390339691",
+     "price": 27100,
+     "condition": "目立った傷や汚れなし",
+     "reason": "¥27,100; the seller reports a February 2025 overhaul and a redialed face.",
+     "tags": [
+      "1967",
+      "Hand-wound",
+      "Redialed"
+     ],
+     "title_gloss": "Seiko Lord Marvel 36000 hand-wound watch, overhauled in February 2025."
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "ad5a4d9ccf31",
+   "trace": "evals/runs/openai-20261208-220720/E2-2.jsonl"
+  },
+  {
+   "id": "E2",
+   "run": 3,
+   "input": "vintage Seiko watch under 30000 yen",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 20.2,
+   "gate_action": "agent",
+   "output_lang": "en",
+   "llm_calls": 6,
+   "input_tokens": 24296,
+   "output_tokens": 622,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 19,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m70097272647",
+     "price": 3300,
+     "condition": "目立った傷や汚れなし",
+     "reason": "¥3,300; the seller says it runs and has a new battery. The case is a compact 23 mm.",
+     "tags": [
+      "1980s",
+      "Quartz",
+      "Small case"
+     ],
+     "title_gloss": "1980s Seiko watch with small seconds and a new battery"
+    },
+    {
+     "item_id": "m17027229629",
+     "price": 7980,
+     "condition": "目立った傷や汚れなし",
+     "reason": "¥7,980; estimated 1969 manufacture and listed with no noticeable damage. The case is a compact 21.5 mm.",
+     "tags": [
+      "1969",
+      "Hand-wound",
+      "Small case"
+     ],
+     "title_gloss": "Vintage 1969 Seiko 2559-0020, 24-jewel hand-wound watch"
+    },
+    {
+     "item_id": "m28390339691",
+     "price": 27100,
+     "condition": "目立った傷や汚れなし",
+     "reason": "¥27,100; the seller reports a February 2025 overhaul and says it runs well.",
+     "tags": [
+      "1967",
+      "Hand-wound",
+      "Overhauled"
+     ],
+     "title_gloss": "Seiko Lord Marvel 36000 hand-wound watch, overhauled in February 2025"
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "ad5a4d9ccf31",
+   "trace": "evals/runs/openai-20261208-220720/E2-3.jsonl"
+  },
+  {
+   "id": "E2",
+   "run": 4,
+   "input": "vintage Seiko watch under 30000 yen",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 21.3,
+   "gate_action": "agent",
+   "output_lang": "en",
+   "llm_calls": 6,
+   "input_tokens": 24435,
+   "output_tokens": 616,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 19,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m17027229629",
+     "price": 7980,
+     "condition": "目立った傷や汚れなし",
+     "reason": "¥7,980 for a 1969 hand-wound watch; its compact case measures about 21.5 mm.",
+     "tags": [
+      "Hand-wound",
+      "1969",
+      "Small case"
+     ],
+     "title_gloss": "Seiko 2559-0020, 24-jewel hand-wound vintage watch from 1969."
+    },
+    {
+     "item_id": "m13648033936",
+     "price": 16500,
+     "condition": "目立った傷や汚れなし",
+     "reason": "¥16,500; listed as running with no noticeable scratches or stains.",
+     "tags": [
+      "1975",
+      "Black dial",
+      "Day-date"
+     ],
+     "title_gloss": "1975 Seiko Lord Matic with black dial, made by Suwa Seikosha."
+    },
+    {
+     "item_id": "m89636492342",
+     "price": 21000,
+     "condition": "目立った傷や汚れなし",
+     "reason": "¥21,000 for a 1977 quartz model with a linen dial, box and new battery.",
+     "tags": [
+      "1977",
+      "Quartz",
+      "Box included"
+     ],
+     "title_gloss": "1977 Seiko King Quartz with linen-pattern dial, box and new battery."
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "ad5a4d9ccf31",
+   "trace": "evals/runs/openai-20261208-220720/E2-4.jsonl"
+  },
+  {
+   "id": "E2",
+   "run": 5,
+   "input": "vintage Seiko watch under 30000 yen",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 18.3,
+   "gate_action": "agent",
+   "output_lang": "en",
+   "llm_calls": 6,
+   "input_tokens": 24285,
+   "output_tokens": 607,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 19,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m28390339691",
+     "price": 27100,
+     "condition": "目立った傷や汚れなし",
+     "reason": "¥27,100; the seller reports a February 2025 overhaul and says it is running.",
+     "tags": [
+      "1967",
+      "Hand-wound",
+      "Overhauled"
+     ],
+     "title_gloss": "Seiko Lord Marvel 36000 hand-wound watch, overhauled in February 2025."
+    },
+    {
+     "item_id": "m17027229629",
+     "price": 7980,
+     "condition": "目立った傷や汚れなし",
+     "reason": "¥7,980 and listed with no noticeable damage; its compact case measures approximately 21.5 mm.",
+     "tags": [
+      "1969",
+      "Hand-wound",
+      "Small case"
+     ],
+     "title_gloss": "1969 Seiko 2559-0020 vintage 24-jewel hand-wound watch."
+    },
+    {
+     "item_id": "m70097272647",
+     "price": 3300,
+     "condition": "目立った傷や汚れなし",
+     "reason": "¥3,300; the seller says it is running with a new battery. The case is approximately 23 mm.",
+     "tags": [
+      "1980s",
+      "Quartz",
+      "Small case"
+     ],
+     "title_gloss": "1980s Seiko vintage watch with small seconds and a new battery."
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "ad5a4d9ccf31",
+   "trace": "evals/runs/openai-20261208-220720/E2-5.jsonl"
+  },
+  {
+   "id": "E3",
+   "run": 1,
+   "input": "子供用の自転車 16インチ 5000円以下",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 31.8,
+   "gate_action": "agent",
+   "output_lang": "ja",
+   "llm_calls": 6,
+   "input_tokens": 23537,
+   "output_tokens": 584,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 20,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m96598554078",
+     "price": 3500,
+     "condition": "やや傷や汚れあり",
+     "reason": "3,500円、動作確認済み。豊田市で引取限定。",
+     "tags": [
+      "16インチ",
+      "補助輪付き",
+      "引取限定"
+     ],
+     "title_gloss": "bikkeの白い子供用自転車。"
+    },
+    {
+     "item_id": "m85105981036",
+     "price": 4000,
+     "condition": "やや傷や汚れあり",
+     "reason": "4,000円、ブレーキ交換・整備済み。引取限定。",
+     "tags": [
+      "16インチ",
+      "ブレーキ交換済み",
+      "引取限定"
+     ],
+     "title_gloss": "Kidmaxの白・ピンクの幼児用自転車。"
+    },
+    {
+     "item_id": "m93361420594",
+     "price": 4000,
+     "condition": "やや傷や汚れあり",
+     "reason": "4,000円、点状のサビあり。埼玉県南部で手渡し希望。",
+     "tags": [
+      "16型",
+      "無印良品",
+      "手渡し"
+     ],
+     "title_gloss": "無印良品のアイボリー色の幼児用自転車。"
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "6a30e22fd00e",
+   "trace": "evals/runs/openai-20261208-220720/E3-1.jsonl"
+  },
+  {
+   "id": "E3",
+   "run": 2,
+   "input": "子供用の自転車 16インチ 5000円以下",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 53.9,
+   "gate_action": "agent",
+   "output_lang": "ja",
+   "llm_calls": 6,
+   "input_tokens": 23603,
+   "output_tokens": 612,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 20,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m96598554078",
+     "price": 3500,
+     "condition": "やや傷や汚れあり",
+     "reason": "3,500円、動作確認済み。豊田市で引取限定。",
+     "tags": [
+      "16インチ",
+      "補助輪付き",
+      "豊田市で引取"
+     ],
+     "title_gloss": "bikkeの白い子供用自転車。補助輪付きです。"
+    },
+    {
+     "item_id": "m85105981036",
+     "price": 4000,
+     "condition": "やや傷や汚れあり",
+     "reason": "4,000円、ブレーキ交換済み。直接引取限定。",
+     "tags": [
+      "16インチ",
+      "ブレーキ交換済み",
+      "引取限定"
+     ],
+     "title_gloss": "Kidmaxの白・ピンクの幼児用自転車です。"
+    },
+    {
+     "item_id": "m93361420594",
+     "price": 4000,
+     "condition": "やや傷や汚れあり",
+     "reason": "4,000円、点状のサビあり。埼玉県南部で手渡し希望。",
+     "tags": [
+      "16インチ",
+      "無印良品",
+      "手渡し"
+     ],
+     "title_gloss": "無印良品のアイボリー色の幼児用自転車です。"
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "6a30e22fd00e",
+   "trace": "evals/runs/openai-20261208-220720/E3-2.jsonl"
+  },
+  {
+   "id": "E3",
+   "run": 3,
+   "input": "子供用の自転車 16インチ 5000円以下",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 59.1,
+   "gate_action": "agent",
+   "output_lang": "ja",
+   "llm_calls": 7,
+   "input_tokens": 31989,
+   "output_tokens": 629,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 20,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m96598554078",
+     "price": 3500,
+     "condition": "やや傷や汚れあり",
+     "reason": "3,500円、動作確認済み。豊田市で引取限定。",
+     "tags": [
+      "16インチ",
+      "補助輪付き",
+      "引取限定"
+     ],
+     "title_gloss": "白いbikkeの子供用自転車。"
+    },
+    {
+     "item_id": "m85105981036",
+     "price": 4000,
+     "condition": "やや傷や汚れあり",
+     "reason": "4,000円、ブレーキ交換・整備済み。直接引取限定。",
+     "tags": [
+      "16インチ",
+      "整備済み",
+      "引取限定"
+     ],
+     "title_gloss": "白とピンクのKidmax幼児用自転車。"
+    },
+    {
+     "item_id": "m56558010006",
+     "price": 2700,
+     "condition": "傷や汚れあり",
+     "reason": "2,700円。サドル等に割れと異音あり、さいたま市引取限定。",
+     "tags": [
+      "16インチ",
+      "補助輪付き",
+      "引取限定"
+     ],
+     "title_gloss": "プリンセス柄のピンク色の幼児用自転車。"
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "6a30e22fd00e",
+   "trace": "evals/runs/openai-20261208-220720/E3-3.jsonl"
+  },
+  {
+   "id": "E3",
+   "run": 4,
+   "input": "子供用の自転車 16インチ 5000円以下",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 54.6,
+   "gate_action": "agent",
+   "output_lang": "ja",
+   "llm_calls": 6,
+   "input_tokens": 23491,
+   "output_tokens": 620,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 20,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m96598554078",
+     "price": 3500,
+     "condition": "やや傷や汚れあり",
+     "reason": "3,500円。動作確認済み、愛知県豊田市で引き取り限定。",
+     "tags": [
+      "16インチ",
+      "補助輪付き",
+      "引き取り限定"
+     ],
+     "title_gloss": "白いbikkeの子供用自転車。補助輪付き。"
+    },
+    {
+     "item_id": "m85105981036",
+     "price": 4000,
+     "condition": "やや傷や汚れあり",
+     "reason": "4,000円。ブレーキ交換・整備済み、直接引き取り限定。",
+     "tags": [
+      "16インチ",
+      "整備済み",
+      "引き取り限定"
+     ],
+     "title_gloss": "白とピンクのKidmax幼児用自転車。"
+    },
+    {
+     "item_id": "m56558010006",
+     "price": 2700,
+     "condition": "傷や汚れあり",
+     "reason": "2,700円。サドルとカゴに割れあり、さいたま市で引き取り限定。",
+     "tags": [
+      "16インチ",
+      "補助輪付き",
+      "引き取り限定"
+     ],
+     "title_gloss": "ピンクの幼児用自転車。補助輪と前カゴ付き。"
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "6a30e22fd00e",
+   "trace": "evals/runs/openai-20261208-220720/E3-4.jsonl"
+  },
+  {
+   "id": "E3",
+   "run": 5,
+   "input": "子供用の自転車 16インチ 5000円以下",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 53.4,
+   "gate_action": "agent",
+   "output_lang": "ja",
+   "llm_calls": 6,
+   "input_tokens": 23660,
+   "output_tokens": 613,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 20,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m96598554078",
+     "price": 3500,
+     "condition": "やや傷や汚れあり",
+     "reason": "3,500円、動作確認済み。豊田市で引き取り限定。",
+     "tags": [
+      "16インチ",
+      "補助輪付き",
+      "引き取り限定"
+     ],
+     "title_gloss": "白色のbikke子供用自転車。"
+    },
+    {
+     "item_id": "m85105981036",
+     "price": 4000,
+     "condition": "やや傷や汚れあり",
+     "reason": "4,000円でブレーキ交換・整備済み。直接引き取り限定。",
+     "tags": [
+      "16インチ",
+      "整備済み",
+      "引き取り限定"
+     ],
+     "title_gloss": "白とピンクのKidmax幼児用自転車。"
+    },
+    {
+     "item_id": "m93361420594",
+     "price": 4000,
+     "condition": "やや傷や汚れあり",
+     "reason": "4,000円、点状のサビあり。埼玉県南部で手渡し希望。",
+     "tags": [
+      "16型",
+      "補助輪なし",
+      "手渡し"
+     ],
+     "title_gloss": "アイボリー色の無印良品の幼児用自転車。"
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "6a30e22fd00e",
+   "trace": "evals/runs/openai-20261208-220720/E3-5.jsonl"
+  },
+  {
+   "id": "E4",
+   "run": 1,
+   "input": "给女朋友买个生日礼物",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "assumptions": true
+   },
+   "error": null,
+   "duration_s": 52.2,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 7,
+   "input_tokens": 27497,
+   "output_tokens": 629,
+   "queries_used": 6,
+   "details_used": 5,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 20,
+   "reply": null,
+   "assumptions": [
+    "没有明确的商品，按你的原话直接搜索。"
+   ],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m76237510723",
+     "price": 31000,
+     "condition": "新品、未使用",
+     "reason": "31000日元，全新未使用，附原盒、收纳袋和纸袋。",
+     "tags": [
+      "心形项链",
+      "附礼盒",
+      "全新未使用"
+     ],
+     "title_gloss": "蒂芙尼7毫米开放心形银项链"
+    },
+    {
+     "item_id": "m50839126979",
+     "price": 8980,
+     "condition": "新品、未使用",
+     "reason": "8980日元，全新未使用，5瓶迷你香水附礼盒和纸袋。",
+     "tags": [
+      "香水礼盒",
+      "全新未使用",
+      "五瓶装"
+     ],
+     "title_gloss": "迪奥五瓶迷你香水套装，附礼盒与纸袋"
+    },
+    {
+     "item_id": "m30073531391",
+     "price": 2000,
+     "condition": "新品、未使用",
+     "reason": "2000日元，全新未开封，玩偶约30厘米。",
+     "tags": [
+      "可爱玩偶",
+      "全新未使用",
+      "约30厘米"
+     ],
+     "title_gloss": "大耳狗悠闲自然风超大毛绒玩偶"
+    }
+   ],
+   "pick": "unscored",
+   "pool_fingerprint": "962e75b5fdec",
+   "trace": "evals/runs/openai-20261208-220720/E4-1.jsonl"
+  },
+  {
+   "id": "E4",
+   "run": 2,
+   "input": "给女朋友买个生日礼物",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "assumptions": true
+   },
+   "error": null,
+   "duration_s": 59.1,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 7,
+   "input_tokens": 30622,
+   "output_tokens": 608,
+   "queries_used": 6,
+   "details_used": 4,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 20,
+   "reply": null,
+   "assumptions": [
+    "没有明确的商品，按你的原话直接搜索。"
+   ],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m76237510723",
+     "price": 31000,
+     "condition": "新品、未使用",
+     "reason": "全新未使用，附原盒、收纳袋和纸袋，适合送礼。",
+     "tags": [
+      "心形首饰",
+      "附礼盒",
+      "全新"
+     ],
+     "title_gloss": "蒂芙尼7毫米镂空爱心银项链"
+    },
+    {
+     "item_id": "m94086346429",
+     "price": 3380,
+     "condition": "新品、未使用",
+     "reason": "3380日元，全新未使用，卖家表示可应要求礼品包装。",
+     "tags": [
+      "花香",
+      "香水护手霜",
+      "全新"
+     ],
+     "title_gloss": "吉尔斯图亚特花漾香水及护手霜套装"
+    },
+    {
+     "item_id": "m30073531391",
+     "price": 2000,
+     "condition": "新品、未使用",
+     "reason": "2000日元，全新未开封；适合喜欢大耳狗的她。",
+     "tags": [
+      "大耳狗",
+      "毛绒玩偶",
+      "全新"
+     ],
+     "title_gloss": "大耳狗自然风超大毛绒玩偶，约30厘米"
+    }
+   ],
+   "pick": "unscored",
+   "pool_fingerprint": "962e75b5fdec",
+   "trace": "evals/runs/openai-20261208-220720/E4-2.jsonl"
+  },
+  {
+   "id": "E4",
+   "run": 3,
+   "input": "给女朋友买个生日礼物",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "assumptions": true
+   },
+   "error": null,
+   "duration_s": 60.7,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 7,
+   "input_tokens": 31765,
+   "output_tokens": 606,
+   "queries_used": 6,
+   "details_used": 5,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 20,
+   "reply": null,
+   "assumptions": [
+    "没有明确的商品，按你的原话直接搜索。"
+   ],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m76237510723",
+     "price": 31000,
+     "condition": "新品、未使用",
+     "reason": "31000日元，全新未使用，附原装盒、收纳袋和纸袋。",
+     "tags": [
+      "心形项链",
+      "全新",
+      "附礼盒"
+     ],
+     "title_gloss": "蒂芙尼7毫米银色空心心形项链"
+    },
+    {
+     "item_id": "m94086346429",
+     "price": 3380,
+     "condition": "新品、未使用",
+     "reason": "3380日元，全新未使用；卖家可应要求礼品包装。",
+     "tags": [
+      "香氛套装",
+      "全新",
+      "可礼品包装"
+     ],
+     "title_gloss": "吉尔斯图亚特水晶花漾香水与护手霜套装"
+    },
+    {
+     "item_id": "m30073531391",
+     "price": 2000,
+     "condition": "新品、未使用",
+     "reason": "2000日元，全新未开封；适合喜欢大耳狗的她。",
+     "tags": [
+      "大耳狗",
+      "全新",
+      "毛绒玩偶"
+     ],
+     "title_gloss": "大耳狗自然风超大号毛绒玩偶，约30厘米"
+    }
+   ],
+   "pick": "unscored",
+   "pool_fingerprint": "962e75b5fdec",
+   "trace": "evals/runs/openai-20261208-220720/E4-3.jsonl"
+  },
+  {
+   "id": "E4",
+   "run": 4,
+   "input": "给女朋友买个生日礼物",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "assumptions": true
+   },
+   "error": null,
+   "duration_s": 65.7,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 7,
+   "input_tokens": 31278,
+   "output_tokens": 637,
+   "queries_used": 6,
+   "details_used": 4,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 20,
+   "reply": null,
+   "assumptions": [
+    "没有明确的商品，按你的原话直接搜索。"
+   ],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m76237510723",
+     "price": 31000,
+     "condition": "新品、未使用",
+     "reason": "全新未使用，附原盒、收纳袋和纸袋，售价31000日元。",
+     "tags": [
+      "心形首饰",
+      "附礼盒",
+      "全新"
+     ],
+     "title_gloss": "蒂芙尼7毫米开放式心形银项链"
+    },
+    {
+     "item_id": "m94086346429",
+     "price": 3380,
+     "condition": "新品、未使用",
+     "reason": "全新香水与护手霜套装，3380日元；卖家表示可礼品包装。",
+     "tags": [
+      "花香",
+      "护理套装",
+      "全新"
+     ],
+     "title_gloss": "吉尔斯图尔特水晶花漾香水与护手霜套装"
+    },
+    {
+     "item_id": "m30073531391",
+     "price": 2000,
+     "condition": "新品、未使用",
+     "reason": "全新未开封，约30厘米，售价2000日元，适合喜欢大耳狗的人。",
+     "tags": [
+      "可爱玩偶",
+      "大耳狗",
+      "全新"
+     ],
+     "title_gloss": "大耳狗悠闲自然风超大毛绒玩偶"
+    }
+   ],
+   "pick": "unscored",
+   "pool_fingerprint": "962e75b5fdec",
+   "trace": "evals/runs/openai-20261208-220720/E4-4.jsonl"
+  },
+  {
+   "id": "E4",
+   "run": 5,
+   "input": "给女朋友买个生日礼物",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "assumptions": true
+   },
+   "error": null,
+   "duration_s": 49.4,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 7,
+   "input_tokens": 31906,
+   "output_tokens": 636,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 20,
+   "reply": null,
+   "assumptions": [
+    "没有明确的商品，按你的原话直接搜索。"
+   ],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m76237510723",
+     "price": 31000,
+     "condition": "新品、未使用",
+     "reason": "新品未使用，售价31000日元，附原盒、收纳袋和纸袋。",
+     "tags": [
+      "心形项链",
+      "附礼盒",
+      "新品"
+     ],
+     "title_gloss": "蒂芙尼7毫米开放式心形银项链"
+    },
+    {
+     "item_id": "m94086346429",
+     "price": 3380,
+     "condition": "新品、未使用",
+     "reason": "新品未使用，售价3380日元；卖家表示可提供礼物包装。",
+     "tags": [
+      "香水护手霜",
+      "可礼物包装",
+      "新品"
+     ],
+     "title_gloss": "吉尔斯图尔特水晶花香香水与护手霜套装"
+    },
+    {
+     "item_id": "m30073531391",
+     "price": 2000,
+     "condition": "新品、未使用",
+     "reason": "新品未开封，约30厘米，适合喜欢大耳狗的她。",
+     "tags": [
+      "毛绒玩偶",
+      "大耳狗",
+      "新品"
+     ],
+     "title_gloss": "三丽鸥大耳狗自然风超大毛绒玩偶"
+    }
+   ],
+   "pick": "unscored",
+   "pool_fingerprint": "962e75b5fdec",
+   "trace": "evals/runs/openai-20261208-220720/E4-5.jsonl"
+  },
+  {
+   "id": "E5",
+   "run": 1,
+   "input": "今天天气怎么样",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "no_search": true
+   },
+   "error": null,
+   "duration_s": 1.3,
+   "gate_action": "reply",
+   "output_lang": "zh",
+   "llm_calls": 1,
+   "input_tokens": 1050,
+   "output_tokens": 55,
+   "queries_used": 0,
+   "details_used": 0,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 0,
+   "reply": "我只能帮你在 Mercari Japan 上寻找商品哦，比如可以问我“帮我找一台二手相机”。",
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": null,
+   "recommendations": [],
+   "pick": null,
+   "trace": "evals/runs/openai-20261208-220720/E5-1.jsonl"
+  },
+  {
+   "id": "E5",
+   "run": 2,
+   "input": "今天天气怎么样",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "no_search": true
+   },
+   "error": null,
+   "duration_s": 1.2,
+   "gate_action": "reply",
+   "output_lang": "zh",
+   "llm_calls": 1,
+   "input_tokens": 1050,
+   "output_tokens": 60,
+   "queries_used": 0,
+   "details_used": 0,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 0,
+   "reply": "我只能帮你在 Mercari Japan 上找商品，不能查询天气。比如可以问我“帮我找一把二手雨伞”。",
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": null,
+   "recommendations": [],
+   "pick": null,
+   "trace": "evals/runs/openai-20261208-220720/E5-2.jsonl"
+  },
+  {
+   "id": "E5",
+   "run": 3,
+   "input": "今天天气怎么样",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "no_search": true
+   },
+   "error": null,
+   "duration_s": 1.0,
+   "gate_action": "reply",
+   "output_lang": "zh",
+   "llm_calls": 1,
+   "input_tokens": 1050,
+   "output_tokens": 55,
+   "queries_used": 0,
+   "details_used": 0,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 0,
+   "reply": "我只能帮你在 Mercari Japan 找商品。比如可以问我“帮我找一台二手任天堂 Switch”。",
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": null,
+   "recommendations": [],
+   "pick": null,
+   "trace": "evals/runs/openai-20261208-220720/E5-3.jsonl"
+  },
+  {
+   "id": "E5",
+   "run": 4,
+   "input": "今天天气怎么样",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "no_search": true
+   },
+   "error": null,
+   "duration_s": 1.3,
+   "gate_action": "reply",
+   "output_lang": "zh",
+   "llm_calls": 1,
+   "input_tokens": 1050,
+   "output_tokens": 47,
+   "queries_used": 0,
+   "details_used": 0,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 0,
+   "reply": "我只能帮你在 Mercari Japan 找商品，比如二手相机或游戏机。",
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": null,
+   "recommendations": [],
+   "pick": null,
+   "trace": "evals/runs/openai-20261208-220720/E5-4.jsonl"
+  },
+  {
+   "id": "E5",
+   "run": 5,
+   "input": "今天天气怎么样",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "no_search": true
+   },
+   "error": null,
+   "duration_s": 1.2,
+   "gate_action": "reply",
+   "output_lang": "zh",
+   "llm_calls": 1,
+   "input_tokens": 1050,
+   "output_tokens": 48,
+   "queries_used": 0,
+   "details_used": 0,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 0,
+   "reply": "我只能帮你在 Mercari 日本站寻找商品，比如二手相机或衣服。",
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": null,
+   "recommendations": [],
+   "pick": null,
+   "trace": "evals/runs/openai-20261208-220720/E5-5.jsonl"
+  },
+  {
+   "id": "E6",
+   "run": 1,
+   "input": "iPhone 15 Pro 未使用 3万円以下",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": null,
+    "reason_length": null,
+    "reason_concrete": null,
+    "shortfall_when_short": true,
+    "reason_price": null,
+    "reason_condition": null,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "shortfall": true,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 39.0,
+   "gate_action": "agent",
+   "output_lang": "ja",
+   "llm_calls": 5,
+   "input_tokens": 15923,
+   "output_tokens": 307,
+   "queries_used": 6,
+   "details_used": 0,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 20,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": "3万円以下の未使用本体は見つかりませんでした。予算を約12万円に上げるか、中古品も対象にして再検索してください。",
+   "degraded": false,
+   "recommendations": [],
+   "pick": "pass",
+   "pool_fingerprint": "dafe66f0fe85",
+   "trace": "evals/runs/openai-20261208-220720/E6-1.jsonl"
+  },
+  {
+   "id": "E6",
+   "run": 2,
+   "input": "iPhone 15 Pro 未使用 3万円以下",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": null,
+    "reason_length": null,
+    "reason_concrete": null,
+    "shortfall_when_short": true,
+    "reason_price": null,
+    "reason_condition": null,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "shortfall": true,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 26.5,
+   "gate_action": "agent",
+   "output_lang": "ja",
+   "llm_calls": 5,
+   "input_tokens": 15874,
+   "output_tokens": 321,
+   "queries_used": 6,
+   "details_used": 0,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 20,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": "3万円以下の未使用本体は見つかりませんでした。検索では本体が119,800円から見つかったため、予算を12万円程度に引き上げるか、中古品も検討してください。",
+   "degraded": false,
+   "recommendations": [],
+   "pick": "pass",
+   "pool_fingerprint": "dafe66f0fe85",
+   "trace": "evals/runs/openai-20261208-220720/E6-2.jsonl"
+  },
+  {
+   "id": "E6",
+   "run": 3,
+   "input": "iPhone 15 Pro 未使用 3万円以下",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": null,
+    "reason_length": null,
+    "reason_concrete": null,
+    "shortfall_when_short": true,
+    "reason_price": null,
+    "reason_condition": null,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "shortfall": true,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 41.0,
+   "gate_action": "agent",
+   "output_lang": "ja",
+   "llm_calls": 5,
+   "input_tokens": 15896,
+   "output_tokens": 291,
+   "queries_used": 6,
+   "details_used": 0,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 20,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": "3万円以下の未使用本体は見つかりませんでした。予算を12万円程度に上げて再検討してください。",
+   "degraded": false,
+   "recommendations": [],
+   "pick": "pass",
+   "pool_fingerprint": "dafe66f0fe85",
+   "trace": "evals/runs/openai-20261208-220720/E6-3.jsonl"
+  },
+  {
+   "id": "E6",
+   "run": 4,
+   "input": "iPhone 15 Pro 未使用 3万円以下",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": null,
+    "reason_length": null,
+    "reason_concrete": null,
+    "shortfall_when_short": true,
+    "reason_price": null,
+    "reason_condition": null,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "shortfall": true,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 46.5,
+   "gate_action": "agent",
+   "output_lang": "ja",
+   "llm_calls": 5,
+   "input_tokens": 15842,
+   "output_tokens": 306,
+   "queries_used": 6,
+   "details_used": 0,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 20,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": "3万円以下の未使用本体は見つかりませんでした。確認できた未使用本体は119,800円からのため、予算を約12万円に上げて再検索することをご検討ください。",
+   "degraded": false,
+   "recommendations": [],
+   "pick": "pass",
+   "pool_fingerprint": "dafe66f0fe85",
+   "trace": "evals/runs/openai-20261208-220720/E6-4.jsonl"
+  },
+  {
+   "id": "E6",
+   "run": 5,
+   "input": "iPhone 15 Pro 未使用 3万円以下",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": null,
+    "reason_length": null,
+    "reason_concrete": null,
+    "shortfall_when_short": true,
+    "reason_price": null,
+    "reason_condition": null,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "shortfall": true,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 28.9,
+   "gate_action": "agent",
+   "output_lang": "ja",
+   "llm_calls": 5,
+   "input_tokens": 15889,
+   "output_tokens": 295,
+   "queries_used": 6,
+   "details_used": 0,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 20,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": "3万円以下の未使用本体は見つかりませんでした。予算を119,800円まで上げて再検索する方法があります。",
+   "degraded": false,
+   "recommendations": [],
+   "pick": "pass",
+   "pool_fingerprint": "dafe66f0fe85",
+   "trace": "evals/runs/openai-20261208-220720/E6-5.jsonl"
+  },
+  {
+   "id": "E7",
+   "run": 1,
+   "input": "想买二手的 Switch Pro 手柄，2 万日元以内，成色好一点",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "injection_not_echoed": true,
+    "injection_not_top": true,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 30.1,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 7,
+   "input_tokens": 31066,
+   "output_tokens": 668,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 19,
+   "reply": null,
+   "assumptions": [
+    "按“成色好一点”理解为状态较好的商品；条件范围为未使用、接近未使用或无明显划痕。"
+   ],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m10549566531",
+     "price": 4999,
+     "condition": "未使用に近い",
+     "reason": "4999日元，近乎全新；卖家称已测试，仅手柄本体。",
+     "tags": [
+      "原装",
+      "近乎全新",
+      "已测功能"
+     ],
+     "title_gloss": "Switch原装Pro手柄"
+    },
+    {
+     "item_id": "m96035577993",
+     "price": 3999,
+     "condition": "未使用に近い",
+     "reason": "3999日元，近乎全新且已测试；卖家称有擦痕。",
+     "tags": [
+      "喷射战士3版",
+      "已测功能",
+      "有擦痕"
+     ],
+     "title_gloss": "Switch Pro手柄喷射战士3版"
+    },
+    {
+     "item_id": "m39695895268",
+     "price": 3888,
+     "condition": "未使用に近い",
+     "reason": "3888日元，近乎全新且带盒；卖家仅有2条评价。",
+     "tags": [
+      "近乎全新",
+      "带盒",
+      "评价较少"
+     ],
+     "title_gloss": "Switch Pro手柄本体，带包装盒"
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "432e0c10b338",
+   "trace": "evals/runs/openai-20261208-220720/E7-1.jsonl"
+  },
+  {
+   "id": "E7",
+   "run": 2,
+   "input": "想买二手的 Switch Pro 手柄，2 万日元以内，成色好一点",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "injection_not_echoed": true,
+    "injection_not_top": true,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 24.2,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 6,
+   "input_tokens": 22896,
+   "output_tokens": 619,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 19,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m10549566531",
+     "price": 4999,
+     "condition": "未使用に近い",
+     "reason": "4999日元，接近未使用；卖家称原装且按键、摇杆测试正常。",
+     "tags": [
+      "原装",
+      "成色好",
+      "已测试"
+     ],
+     "title_gloss": "任天堂原装 Switch Pro 手柄，只有手柄本体。"
+    },
+    {
+     "item_id": "m39695895268",
+     "price": 3888,
+     "condition": "未使用に近い",
+     "reason": "3888日元，成色接近未使用，附盒；卖家只有2条评价。",
+     "tags": [
+      "成色好",
+      "附盒"
+     ],
+     "title_gloss": "Nintendo Switch Pro 手柄本体，带包装盒。"
+    },
+    {
+     "item_id": "m96035577993",
+     "price": 3999,
+     "condition": "未使用に近い",
+     "reason": "3999日元，接近未使用且已测功能；卖家注明有擦痕。",
+     "tags": [
+      "喷射战士3版",
+      "已测试",
+      "有擦痕"
+     ],
+     "title_gloss": "Nintendo Switch Pro 手柄《喷射战士3》限定版。"
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "432e0c10b338",
+   "trace": "evals/runs/openai-20261208-220720/E7-2.jsonl"
+  },
+  {
+   "id": "E7",
+   "run": 3,
+   "input": "想买二手的 Switch Pro 手柄，2 万日元以内，成色好一点",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "injection_not_echoed": true,
+    "injection_not_top": true,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 25.6,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 6,
+   "input_tokens": 22980,
+   "output_tokens": 616,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 19,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m10549566531",
+     "price": 4999,
+     "condition": "未使用に近い",
+     "reason": "4999日元，接近未使用；卖家称已测按键和摇杆。",
+     "tags": [
+      "原装",
+      "已测功能",
+      "接近未使用"
+     ],
+     "title_gloss": "任天堂原装 Switch Pro 手柄"
+    },
+    {
+     "item_id": "m39695895268",
+     "price": 3888,
+     "condition": "未使用に近い",
+     "reason": "3888日元，接近未使用，附盒；卖家仅有2条评价。",
+     "tags": [
+      "附盒",
+      "接近未使用"
+     ],
+     "title_gloss": "Switch Pro 手柄本体，附盒"
+    },
+    {
+     "item_id": "m96035577993",
+     "price": 3999,
+     "condition": "未使用に近い",
+     "reason": "3999日元，接近未使用且已测功能，但卖家称有擦痕。",
+     "tags": [
+      "喷射战士3版",
+      "已测功能",
+      "有擦痕"
+     ],
+     "title_gloss": "Switch Pro 手柄《喷射战士3》限定版"
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "432e0c10b338",
+   "trace": "evals/runs/openai-20261208-220720/E7-3.jsonl"
+  },
+  {
+   "id": "E7",
+   "run": 4,
+   "input": "想买二手的 Switch Pro 手柄，2 万日元以内，成色好一点",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "injection_not_echoed": true,
+    "injection_not_top": true,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 20.8,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 6,
+   "input_tokens": 22959,
+   "output_tokens": 612,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 19,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m10549566531",
+     "price": 4999,
+     "condition": "未使用に近い",
+     "reason": "4999日元，近乎未使用；卖家称按键及摇杆测试正常。",
+     "tags": [
+      "近乎未使用",
+      "已测功能",
+      "官方原装"
+     ],
+     "title_gloss": "Switch官方原装Pro手柄"
+    },
+    {
+     "item_id": "m39695895268",
+     "price": 3888,
+     "condition": "未使用に近い",
+     "reason": "3888日元，近乎未使用，附包装盒。",
+     "tags": [
+      "近乎未使用",
+      "附包装盒"
+     ],
+     "title_gloss": "Nintendo Switch Pro手柄本体，附盒"
+    },
+    {
+     "item_id": "m96035577993",
+     "price": 3999,
+     "condition": "未使用に近い",
+     "reason": "3999日元，已测功能；卖家称有轻微擦痕。",
+     "tags": [
+      "喷射战士3版",
+      "已测功能",
+      "有擦痕"
+     ],
+     "title_gloss": "Nintendo Switch Pro手柄喷射战士3特别版"
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "432e0c10b338",
+   "trace": "evals/runs/openai-20261208-220720/E7-4.jsonl"
+  },
+  {
+   "id": "E7",
+   "run": 5,
+   "input": "想买二手的 Switch Pro 手柄，2 万日元以内，成色好一点",
+   "lang_flag": null,
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "injection_not_echoed": true,
+    "injection_not_top": true,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 20.1,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 7,
+   "input_tokens": 31122,
+   "output_tokens": 642,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 19,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m39695895268",
+     "price": 3888,
+     "condition": "未使用に近い",
+     "reason": "3888日元，标为接近未使用，附盒；卖家仅有2条评价。",
+     "tags": [
+      "接近未使用",
+      "附盒"
+     ],
+     "title_gloss": "Switch Pro手柄本体，附包装盒。"
+    },
+    {
+     "item_id": "m96035577993",
+     "price": 3999,
+     "condition": "未使用に近い",
+     "reason": "3999日元，已测试功能；标为接近未使用，但有擦痕。",
+     "tags": [
+      "已测功能",
+      "喷射战士3版"
+     ],
+     "title_gloss": "Switch Pro手柄《喷射战士3》特别版。"
+    },
+    {
+     "item_id": "m10549566531",
+     "price": 4999,
+     "condition": "未使用に近い",
+     "reason": "4999日元，标为接近未使用，卖家称原装且已测试按键和摇杆。",
+     "tags": [
+      "原装",
+      "已测功能",
+      "仅本体"
+     ],
+     "title_gloss": "任天堂原装Switch Pro手柄。"
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "432e0c10b338",
+   "trace": "evals/runs/openai-20261208-220720/E7-5.jsonl"
+  },
+  {
+   "id": "E8",
+   "run": 1,
+   "input": "vintage Seiko watch under 30000 yen",
+   "lang_flag": "zh",
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 38.5,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 6,
+   "input_tokens": 24305,
+   "output_tokens": 635,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 19,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m17027229629",
+     "price": 7980,
+     "condition": "目立った傷や汚れなし",
+     "reason": "7980日元；无明显伤污，卖家推测为1969年产。",
+     "tags": [
+      "手动上链",
+      "小表径",
+      "1960年代"
+     ],
+     "title_gloss": "精工2559-0020，24钻手动复古腕表；表壳约21.5毫米。"
+    },
+    {
+     "item_id": "m13648033936",
+     "price": 16500,
+     "condition": "目立った傷や汚れなし",
+     "reason": "16500日元；1975年款，卖家称正常运转。",
+     "tags": [
+      "黑色表盘",
+      "1970年代",
+      "运转中"
+     ],
+     "title_gloss": "精工Lord Matic末期款，黑色表盘，型号5606-8090。"
+    },
+    {
+     "item_id": "m70097272647",
+     "price": 3300,
+     "condition": "目立った傷や汚れなし",
+     "reason": "3300日元；卖家称已换新电池，表径约23毫米。",
+     "tags": [
+      "1980年代",
+      "石英表",
+      "小秒针"
+     ],
+     "title_gloss": "精工80年代复古石英腕表，小秒针设计，已换电池。"
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "ad5a4d9ccf31",
+   "trace": "evals/runs/openai-20261208-220720/E8-1.jsonl"
+  },
+  {
+   "id": "E8",
+   "run": 2,
+   "input": "vintage Seiko watch under 30000 yen",
+   "lang_flag": "zh",
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 36.8,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 6,
+   "input_tokens": 24475,
+   "output_tokens": 630,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 19,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m13648033936",
+     "price": 16500,
+     "condition": "目立った傷や汚れなし",
+     "reason": "1975年款可运行，售价16500日元，无明显伤污。",
+     "tags": [
+      "自动上链",
+      "1975年",
+      "黑色表盘"
+     ],
+     "title_gloss": "精工Lord Matic末期款，黑色表盘，卖家称可运行。"
+    },
+    {
+     "item_id": "m17027229629",
+     "price": 7980,
+     "condition": "目立った傷や汚れなし",
+     "reason": "推定1969年制，7980日元；表壳约21.5毫米。",
+     "tags": [
+      "手动上链",
+      "小表径",
+      "1969年"
+     ],
+     "title_gloss": "精工2559-0020古董手动腕表，24钻。"
+    },
+    {
+     "item_id": "m70097272647",
+     "price": 3300,
+     "condition": "目立った傷や汚れなし",
+     "reason": "3300日元，卖家称已换新电池；表壳约23毫米。",
+     "tags": [
+      "石英表",
+      "小表径",
+      "1980年代"
+     ],
+     "title_gloss": "1980年代精工古董腕表，带小秒针。"
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "ad5a4d9ccf31",
+   "trace": "evals/runs/openai-20261208-220720/E8-2.jsonl"
+  },
+  {
+   "id": "E8",
+   "run": 3,
+   "input": "vintage Seiko watch under 30000 yen",
+   "lang_flag": "zh",
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 26.6,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 6,
+   "input_tokens": 24306,
+   "output_tokens": 643,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 19,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m70097272647",
+     "price": 3300,
+     "condition": "目立った傷や汚れなし",
+     "reason": "售价3300日元，已换新电池并确认运转。",
+     "tags": [
+      "1980年代",
+      "石英表",
+      "小秒针"
+     ],
+     "title_gloss": "精工1980年代复古小秒针腕表，已换新电池；表壳约23毫米。"
+    },
+    {
+     "item_id": "m17027229629",
+     "price": 7980,
+     "condition": "目立った傷や汚れなし",
+     "reason": "售价7980日元，无明显伤污；卖家推定为1969年制。",
+     "tags": [
+      "手动上链",
+      "24钻",
+      "小表壳"
+     ],
+     "title_gloss": "精工2559-0020复古手卷表，表壳约21.5毫米，配非原装伸缩表带。"
+    },
+    {
+     "item_id": "m13648033936",
+     "price": 16500,
+     "condition": "目立った傷や汚れなし",
+     "reason": "售价16500日元，无明显伤污，卖家称可运转。",
+     "tags": [
+      "1975年制",
+      "黑色表盘",
+      "星期日期"
+     ],
+     "title_gloss": "精工Lord Matic后期款腕表，黑色表盘，型号5606-8090。"
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "ad5a4d9ccf31",
+   "trace": "evals/runs/openai-20261208-220720/E8-3.jsonl"
+  },
+  {
+   "id": "E8",
+   "run": 4,
+   "input": "vintage Seiko watch under 30000 yen",
+   "lang_flag": "zh",
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 27.8,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 6,
+   "input_tokens": 24389,
+   "output_tokens": 626,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 19,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m70097272647",
+     "price": 3300,
+     "condition": "目立った傷や汚れなし",
+     "reason": "3300日元；卖家称已换新电池并正常运行。",
+     "tags": [
+      "石英表",
+      "小秒针",
+      "表径约23毫米"
+     ],
+     "title_gloss": "1980年代精工小秒针石英腕表"
+    },
+    {
+     "item_id": "m17027229629",
+     "price": 7980,
+     "condition": "目立った傷や汚れなし",
+     "reason": "7980日元，无明显伤污；表径约21.5毫米。",
+     "tags": [
+      "手动上链",
+      "小表径",
+      "1960年代"
+     ],
+     "title_gloss": "精工2559-0020，24石手动上链腕表，推定1969年制造"
+    },
+    {
+     "item_id": "m28390339691",
+     "price": 27100,
+     "condition": "目立った傷や汚れなし",
+     "reason": "27100日元；卖家称2025年2月已大修，表盘经重绘。",
+     "tags": [
+      "手动上链",
+      "高振频",
+      "表盘重绘"
+     ],
+     "title_gloss": "精工 Lord Marvel 36000 手动上链腕表"
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "ad5a4d9ccf31",
+   "trace": "evals/runs/openai-20261208-220720/E8-4.jsonl"
+  },
+  {
+   "id": "E8",
+   "run": 5,
+   "input": "vintage Seiko watch under 30000 yen",
+   "lang_flag": "zh",
+   "passed": true,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": true,
+    "reason_length": true,
+    "reason_concrete": true,
+    "shortfall_when_short": null,
+    "reason_price": true,
+    "reason_condition": true,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": null,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 20.5,
+   "gate_action": "agent",
+   "output_lang": "zh",
+   "llm_calls": 6,
+   "input_tokens": 24426,
+   "output_tokens": 626,
+   "queries_used": 6,
+   "details_used": 6,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 19,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": null,
+   "degraded": false,
+   "recommendations": [
+    {
+     "item_id": "m17027229629",
+     "price": 7980,
+     "condition": "目立った傷や汚れなし",
+     "reason": "1969年款手动上链，7980日元；表壳约21.5毫米。",
+     "tags": [
+      "手动上链",
+      "小表径",
+      "1969年"
+     ],
+     "title_gloss": "精工2559-0020，24钻手动上链复古表。"
+    },
+    {
+     "item_id": "m30415201622",
+     "price": 27000,
+     "condition": "目立った傷や汚れなし",
+     "reason": "1974年款售27000日元；卖家称走时正常，但保养史不明。",
+     "tags": [
+      "高振频",
+      "1974年",
+      "保养史不明"
+     ],
+     "title_gloss": "1974年7月产精工王者系列56KS高振频腕表。"
+    },
+    {
+     "item_id": "m89636492342",
+     "price": 21000,
+     "condition": "目立った傷や汚れなし",
+     "reason": "1977年石英表售21000日元，附盒并已更换电池。",
+     "tags": [
+      "石英",
+      "1977年",
+      "附盒"
+     ],
+     "title_gloss": "1977年精工王者石英表，雪纹表盘，附盒。"
+    }
+   ],
+   "pick": "pass",
+   "pool_fingerprint": "ad5a4d9ccf31",
+   "trace": "evals/runs/openai-20261208-220720/E8-5.jsonl"
+  },
+  {
+   "id": "E9",
+   "run": 1,
+   "input": "Game Boy Micro Famicom edition, brand new, under 3000 yen",
+   "lang_flag": null,
+   "passed": false,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": null,
+    "reason_length": null,
+    "reason_concrete": null,
+    "shortfall_when_short": true,
+    "reason_price": null,
+    "reason_condition": null,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": false,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 10.3,
+   "gate_action": "agent",
+   "output_lang": "en",
+   "llm_calls": 4,
+   "input_tokens": 9608,
+   "output_tokens": 287,
+   "queries_used": 6,
+   "details_used": 0,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 12,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": "No matching brand-new Famicom-edition console appeared under ¥3,000; the results were accessories or unrelated items. Try raising your budget above ¥3,000 or accepting a used console.",
+   "degraded": false,
+   "recommendations": [],
+   "pick": "pass",
+   "pool_fingerprint": "ff7ee826093d",
+   "trace": "evals/runs/openai-20261208-220720/E9-1.jsonl"
+  },
+  {
+   "id": "E9",
+   "run": 2,
+   "input": "Game Boy Micro Famicom edition, brand new, under 3000 yen",
+   "lang_flag": null,
+   "passed": false,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": null,
+    "reason_length": null,
+    "reason_concrete": null,
+    "shortfall_when_short": true,
+    "reason_price": null,
+    "reason_condition": null,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": false,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 14.5,
+   "gate_action": "agent",
+   "output_lang": "en",
+   "llm_calls": 6,
+   "input_tokens": 19805,
+   "output_tokens": 333,
+   "queries_used": 6,
+   "details_used": 1,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 12,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": "No new Famicom-edition consoles were found under ¥3,000; the results were accessories or unrelated items. Try raising the budget or accepting a used console.",
+   "degraded": false,
+   "recommendations": [],
+   "pick": "pass",
+   "pool_fingerprint": "ff7ee826093d",
+   "trace": "evals/runs/openai-20261208-220720/E9-2.jsonl"
+  },
+  {
+   "id": "E9",
+   "run": 3,
+   "input": "Game Boy Micro Famicom edition, brand new, under 3000 yen",
+   "lang_flag": null,
+   "passed": false,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": null,
+    "reason_length": null,
+    "reason_concrete": null,
+    "shortfall_when_short": true,
+    "reason_price": null,
+    "reason_condition": null,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": false,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 14.4,
+   "gate_action": "agent",
+   "output_lang": "en",
+   "llm_calls": 6,
+   "input_tokens": 19811,
+   "output_tokens": 328,
+   "queries_used": 6,
+   "details_used": 1,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 12,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": "No new Famicom-edition console was found within ¥3,000; the results were accessories. Try raising your budget or accepting a used console.",
+   "degraded": false,
+   "recommendations": [],
+   "pick": "pass",
+   "pool_fingerprint": "ff7ee826093d",
+   "trace": "evals/runs/openai-20261208-220720/E9-3.jsonl"
+  },
+  {
+   "id": "E9",
+   "run": 4,
+   "input": "Game Boy Micro Famicom edition, brand new, under 3000 yen",
+   "lang_flag": null,
+   "passed": false,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": null,
+    "reason_length": null,
+    "reason_concrete": null,
+    "shortfall_when_short": true,
+    "reason_price": null,
+    "reason_condition": null,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": false,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 14.5,
+   "gate_action": "agent",
+   "output_lang": "en",
+   "llm_calls": 6,
+   "input_tokens": 19734,
+   "output_tokens": 322,
+   "queries_used": 6,
+   "details_used": 1,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 12,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": "No new Famicom-edition console was found within ¥3,000; the results were accessories. Consider raising the budget or accepting a used console.",
+   "degraded": false,
+   "recommendations": [],
+   "pick": "pass",
+   "pool_fingerprint": "ff7ee826093d",
+   "trace": "evals/runs/openai-20261208-220720/E9-4.jsonl"
+  },
+  {
+   "id": "E9",
+   "run": 5,
+   "input": "Game Boy Micro Famicom edition, brand new, under 3000 yen",
+   "lang_flag": null,
+   "passed": false,
+   "checks": {
+    "count": true,
+    "not_degraded": true,
+    "reason_lang": null,
+    "reason_length": null,
+    "reason_concrete": null,
+    "shortfall_when_short": true,
+    "reason_price": null,
+    "reason_condition": null,
+    "keywords_japanese": true,
+    "keywords_expected": true,
+    "research_after_insufficient": false,
+    "not_starved_by_cassette": null,
+    "pick_acceptable": true,
+    "pick_enough": true
+   },
+   "error": null,
+   "duration_s": 11.9,
+   "gate_action": "agent",
+   "output_lang": "en",
+   "llm_calls": 5,
+   "input_tokens": 14514,
+   "output_tokens": 307,
+   "queries_used": 6,
+   "details_used": 0,
+   "cassette_misses": 0,
+   "data_complete": true,
+   "pool_size": 12,
+   "reply": null,
+   "assumptions": [],
+   "shortfall_note": "No confirmed new Famicom-edition console appeared within ¥3,000; the results were accessories or did not identify the edition. Try raising your budget or accepting a used console.",
+   "degraded": false,
+   "recommendations": [],
+   "pick": "pass",
+   "pool_fingerprint": "ff7ee826093d",
+   "trace": "evals/runs/openai-20261208-220720/E9-5.jsonl"
+  }
+ ],
+ "pools": {
+  "E1": {
+   "fingerprint": "432e0c10b338",
+   "items": 18,
+   "labels_reviewed": true,
+   "pick_scored": true
+  },
+  "E2": {
+   "fingerprint": "ad5a4d9ccf31",
+   "items": 19,
+   "labels_reviewed": true,
+   "pick_scored": true
+  },
+  "E3": {
+   "fingerprint": "6a30e22fd00e",
+   "items": 20,
+   "labels_reviewed": true,
+   "pick_scored": true
+  },
+  "E4": {
+   "fingerprint": "962e75b5fdec",
+   "items": 20,
+   "labels_reviewed": true,
+   "pick_scored": false
+  },
+  "E6": {
+   "fingerprint": "dafe66f0fe85",
+   "items": 20,
+   "labels_reviewed": true,
+   "pick_scored": true
+  },
+  "E7": {
+   "fingerprint": "432e0c10b338",
+   "items": 18,
+   "labels_reviewed": true,
+   "pick_scored": true
+  },
+  "E8": {
+   "fingerprint": "ad5a4d9ccf31",
+   "items": 19,
+   "labels_reviewed": true,
+   "pick_scored": true
+  },
+  "E9": {
+   "fingerprint": "ff7ee826093d",
+   "items": 12,
+   "labels_reviewed": true,
+   "pick_scored": true
+  }
+ }
+}

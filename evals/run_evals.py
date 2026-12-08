@@ -171,7 +171,7 @@ _PRICE_AFTER = re.compile(
 # The two condition levels with an unambiguous wording. Like-new phrases are matched (and
 # removed) first because several contain a "new" phrase: 几乎全新, 新品同様.
 _LIKE_NEW = re.compile(
-    r"未使用に近い|接近未使用|近乎未使用|几乎未使用|接近全新|近乎全新|几乎全新|新品同[様样]"
+    r"未使用に近い|接近未使用|近乎未使用|几乎未使用|接近全新|近乎全新|几乎全新|近全新|新品同[様样]"
     r"|like[- ]new|almost new|nearly new",
     re.IGNORECASE,
 )
@@ -494,6 +494,10 @@ def run_case(
     if pool is not None and final is not None and not case.get("expect", {}).get("no_search"):
         pick, extra = pick_checks(pool, recs, final.shortfall_note)
         checks.update(extra)
+    if pool is not None and "research_after_insufficient" in checks:
+        # Every search returns the whole pool, so the first one is never judged
+        # insufficient: re-searching is search-layer behaviour, judged on replay (T16).
+        checks["research_after_insufficient"] = None
     candidates = state.pool if state else None
     llm_events = [e for e in collector.events if e.get("event") == "LLMCalled"]  # gate + agent
     misses = count_cassette_misses(collector.events)

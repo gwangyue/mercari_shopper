@@ -12,7 +12,7 @@ question.
 | Mode | make | Raw command | LLM | Mercari | Cost | Use it for |
 |---|---|---|---|---|---|---|
 | Offline tests | `make test` | `.venv/bin/pytest -q` | scripted fake | fixtures / fake source | free, ~3 s | every code change |
-| Replay | `make demo`, `make eval` | `--replay NAME` | **real** | recorded, **no network** | a few cents | smoke test, demo, before/after comparison of a prompt change |
+| Replay | `make demo`, `make eval` | `--replay NAME` | **real** | recorded, **no network** | a few cents | smoke test, demo, end-to-end and search-behaviour comparison |
 | Record | `make eval-record CASSETTE=…` | `--record NAME` | **real** | **real**, saved to `cassettes/NAME` | a few cents | new eval cases, topping up a recording |
 | Live | `make run Q="…"`, `make live` | plain CLI, `pytest -m live` | real (`run`) / none (`live`) | **real** | a few cents / free | real use; detecting Mercari API changes |
 
@@ -23,11 +23,12 @@ question.
 - Replay never touches Mercari: the HTTP client is replaced by one that raises on any request.
   The LLM is still real, so replay costs tokens.
 - For evals there is one more mode, `--pools` (section 4): a real LLM against a fixed set of
-  listings per case, with no Mercari source at all.
+  listings per case, with no Mercari source at all. It is the mode for comparing **picks**
+  before and after a change (section 5).
 
 ## 2. Offline tests: what "end to end" means here
 
-`make test` runs about 670 tests in about 3 seconds. A `tests/conftest.py` guard makes any test
+`make test` runs about 700 tests in about 3 seconds. A `tests/conftest.py` guard makes any test
 that opens a network connection fail. There are three levels:
 
 | Level | Test doubles | What it proves | Examples |
@@ -171,10 +172,19 @@ freezes it at the source (ADR-009):
   the pool never is) and `pick_enough` (at least min(3, acceptable) picks, or a shortfall note;
   with nothing acceptable, no picks and a note). **Labels drafted but not reviewed by a person
   (`labels_reviewed: false`) are not scored**: the run line shows `pick 未审定`, and the checks
-  stay out of the pass rates. Until the labels are reviewed (plan T15), pools mode already gives
-  every other check on identical data.
+  stay out of the pass rates. All 8 committed pools are reviewed. E4 ("a birthday gift for my
+  girlfriend") is too vague to label, so its pool has `pick_scored: false`: the run line shows
+  `pick 不判分` and only its stated assumptions are checked.
+- Acceptable listings per pool: E1/E7 14 of 18, E2/E8 18 of 19, E3 12 of 20, E6 0 of 20, E9 0
+  of 12. So E2/E8 almost always pass the pick check, E1/E7 and E3 are the ones that tell good
+  picks from bad, and E6/E9 test "recommend nothing and say why".
 - What it cannot tell you: how good the search was, since the search is frozen. The keyword
-  rules and end-to-end replay cover that layer.
+  rules and end-to-end replay cover that layer. For the same reason,
+  `research_after_insufficient` is not applicable in pools mode. The first search already
+  returns the whole pool, and the rule judge counts the cheap "new" accessories as qualified,
+  so the first verdict is never "insufficient". E9's re-search behaviour belongs to replay,
+  but today no E9 replay run has complete data, so it is not checked anywhere yet (see the
+  README's Potential Improvements).
 
 **Read the recommendations, not only the checks.** The checks catch structural failures. Whether
 a 21.5 mm watch suits the request is a judgment only a person makes.
@@ -183,10 +193,18 @@ a 21.5 mm watch suits the request is a judgment only a person makes.
 
 1. Add a case to `evals/cases.json` that reproduces the problem, with a check that can detect it
    if possible.
-2. Run a baseline: `make eval REPEAT=5`, and note the result file (A).
-3. Change the prompt (`agent/prompts/*.md`, a tool description, or a schema field description).
-4. Run it again with the same arguments, giving result file B.
-5. `make compare A=evals/runs/A.json B=evals/runs/B.json`. It prints:
+2. Pick the layer the change is about. Most prompt changes touch both, so run both:
+   - **picks and reasons** (which listings are recommended, whether the reasons are true):
+     pools mode, `.venv/bin/python evals/run_evals.py --pools --repeat 5`. Every run of a case
+     sees the same listings, so a change in the pick checks comes from the model, not the data;
+   - **search** (keywords, re-searching) and the whole run end to end: replay,
+     `make eval REPEAT=5`. Only runs with complete data count, and on some cases that is few
+     runs, so treat replay as a check for large breakages.
+3. Run the baseline for each layer and note the result files (A).
+4. Change the prompt (`agent/prompts/*.md`, a tool description, or a schema field description).
+5. Run it again with the same arguments, giving result files B.
+6. Compare like with like (pools A with pools B, replay A with replay B):
+   `make compare A=evals/runs/A.json B=evals/runs/B.json`. It prints:
    - which prompt parts changed (from the fingerprint) and whether the code may also differ;
    - warnings when the comparison is unfair: not a replay (pools mode counts as fair), a
      different cassette, a different model, cassette misses, pools on one side only, or a
@@ -201,13 +219,27 @@ a 21.5 mm watch suits the request is a judgment only a person makes.
    - per case, the cost (duration, LLM calls, tokens): the mean, and each side's lowest–highest
      value over its runs (all runs, complete or not). ↑ / ↓ only when the two ranges do not
      overlap; ~ when they overlap (within the wobble); ? when a side has a single run.
-6. For tool-description changes, also compare the traces: how many argument errors, how many
+7. For tool-description changes, also compare the traces: how many argument errors, how many
    keywords and in which language, and whether `get_item_details` was used.
 
 Rates from `REPEAT=1` are 0/1 or 1/1, which is luck. Use at least 5 runs before concluding
 anything, and more on the case you are changing: with 5 runs a side only 5/5 → 1/5 (or worse)
 is clear; with 10, 10/10 → 5/10; with 20, 20/20 → 15/20. More runs do not fix cassette misses
 or a wrong check: those repeat the same error every run, so rule them out first.
+
+**Calibration: does it stay quiet when nothing changed?** The same configuration (delivery
+models, commit `1596b64`, `--pools --repeat 5`) was run twice
+(`evals/runs/openai-20261208-220717.json` and `openai-20261208-220720.json`). `compare.py`
+showed **no clear ▲ / ▼** on any row. Every scored pick check was 5/5 on both sides. Overall
+the runs passed 39/45 and 40/45. The two runs cost about $2.1 in total and took about
+23 minutes in parallel. The failures came from the eval itself, not from bad picks:
+- E9 failed `research_after_insufficient` in every pools run (see section 4). The check is
+  now not applicable in pools mode;
+- one E7 run failed `reason_condition`. Its reason said 近全新 ("nearly new") about a
+  like-new item, and the rule read only the 全新 ("new") inside it. 近全新 is now in the
+  like-new list.
+
+Re-scored offline with the fixed rules, both runs pass 45/45. Details are in ADR-009 (T16).
 
 ## 6. Reading a trace
 

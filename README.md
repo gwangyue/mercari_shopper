@@ -14,7 +14,7 @@ python -m mercari_shopper "子供用の自転車 16インチ 5000円以下"
   similar libraries.
 - Runs on OpenAI by default (the verified configuration). Anthropic Claude is selectable with
   one environment variable but has not been verified.
-- 672 offline tests (fixtures plus a scripted LLM). An eval suite of 9 scenarios has its results
+- 708 offline tests (fixtures plus a scripted LLM). An eval suite of 9 scenarios has its results
   committed.
 
 Contents: [Overview](#1-overview) · [Setup](#2-setup-instructions) ·
@@ -261,7 +261,8 @@ recorded have no seller rating. Replay is a demo and smoke test, not a frozen be
 Full workflow (recording, cassette misses, comparing prompt versions): [`docs/testing.md`](docs/testing.md).
 
 ```bash
-.venv/bin/python evals/run_evals.py --replay eval_v1          # 9 scenarios, Mercari offline
+.venv/bin/python evals/run_evals.py --pools --repeat 5        # picks: fixed candidates, no network
+.venv/bin/python evals/run_evals.py --replay eval_v1 --repeat 5   # end to end, Mercari replayed
 .venv/bin/python evals/run_evals.py --record eval_v1 --cases E1,E9
 .venv/bin/python evals/compare.py evals/runs/A.json evals/runs/B.json
 ```
@@ -284,6 +285,50 @@ Results for the delivery configuration (`gpt-6.1-terra` + `gpt-6-luna`, live Mer
 $0.24. Each result file records the model, the git commit and a **prompt fingerprint** (a hash
 of every piece of text the model reads), so two runs can be compared part by part with
 `compare.py`.
+
+#### Layered evals (after delivery, ADR-009)
+
+Replay alone could not compare two runs fairly. The model picks new keywords every run, and
+some of them were never recorded. In the delivery replay (`openai-20261207-195349.json`, 3 runs
+per case), only **6 of 27 runs had complete data** (E3 ×3, E5 ×3). The "23/27 passed" there
+mostly counted runs that saw part of the data. So the eval is now split by layer:
+
+| Layer | What is fixed | What is checked | Mode |
+|---|---|---|---|
+| Picks and reasons | one frozen pool of 12–20 real listings per case, each labelled acceptable or not | every pick is acceptable; enough picks or a shortfall note; prices and condition words in reasons match the item | `--pools` |
+| Search | nothing | the first search uses Japanese or model-number keywords and covers the case's expected words | replay or live |
+| End to end | the `eval_v1` recording | the original checks; **only runs with no cassette miss count** | `--replay eval_v1` |
+
+- **pass^k**: each case also reports whether all k of its complete runs passed.
+- **Labels reflect a person's judgment.** Claude drafted the labels and I reviewed every one
+  against criteria written at the top of each pool file, such as what counts as "in good
+  condition" or "vintage". Change a label and a score can change. Each pool's fingerprint
+  covers its labels, and `compare.py` warns when the fingerprints differ.
+- **E4 is not scored on picks.** "A birthday gift for my girlfriend" is too vague to label, so
+  only its stated assumptions are checked.
+- **Acceptable listings per pool:** E1/E7 14/18, E2/E8 18/19, E3 12/20, E6 0/20, E9 0/12.
+  - E1/E7 and E3 are the cases where a bad pick is possible and gets caught.
+  - E2/E8 are almost all acceptable, so they rarely fail.
+  - E6/E9 test "recommend nothing and say why".
+
+**A/A calibration: does it raise false alarms?** I ran the identical configuration twice with
+`--pools --repeat 5` (`evals/runs/openai-20261208-220717.json` and `…-220720.json`).
+- `compare.py` flags a change as clear (▲/▼) only when there is less than a 5% chance that
+  luck alone explains it. Here it **flagged nothing**.
+- Every scored pick check was 5/5 on both sides. Overall the runs passed 39/45 and 40/45, and
+  all 90 runs had complete data with zero Mercari requests.
+- The cost was about $2.1, and both runs took about 23 minutes in parallel.
+
+The failures came from the eval, not from bad picks. Both are now fixed, and re-scoring the
+saved results with the fixed rules gives 45/45 on each side:
+- **E9 failed `research_after_insufficient` in every pools run.** The first search already
+  returns the whole pool, so it is never judged insufficient. The check is now not applicable
+  in pools mode. That leaves E9's re-search behaviour unchecked for now: on replay every E9
+  run misses part of the recording and is not counted, and the check only reads the first
+  search's verdict (see Potential Improvements).
+- **One E7 reason was wrongly failed.** It said 近全新 ("nearly new") about a like-new item,
+  and the condition rule read only the 全新 ("new") inside it. The phrase is now in the
+  like-new list.
 
 ---
 
@@ -455,23 +500,22 @@ Dev only (`requirements-dev.txt`): `pytest`, `ruff`, `setuptools`.
   0.5 in ranking.
 
 **Evaluation**
-- **Layered evals.** Score (a) keyword rewriting against expected keywords, (b) ranking and
-  picking on a *frozen* candidate pool regardless of keywords, and (c) end to end separately.
-  (a) now exists as a rule (below); (b) exists as `run_evals.py --pools` (one frozen pool of
-  listings per case, no network). Every listing carries an acceptable / unacceptable label with
-  a one-line reason, drafted by Claude and reviewed by the author against criteria written at
-  the top of each pool file. **Pick scores therefore reflect the labeler's judgment** (what
-  "in good condition" or "vintage" means): change a label and the score can change, which is why
-  each pool's fingerprint covers its labels. E4 ("a birthday gift for my girlfriend") is too
-  vague to label, so its picks are not scored; only its stated assumptions are. Replay cannot cover every keyword the model might choose
-  (the same model missed 44 recorded requests on a second run), so before/after comparisons of
-  end-to-end runs are noisy.
-- Done after delivery: a run that missed replay data is marked `data_complete: false` and left
-  out of pass rates and `compare.py`'s luck column, which now show complete runs / all runs;
-  each case also reports pass^k (all of its k complete runs passed).
-- Done after delivery: two offline rules. Reasons must state the item's real price and
-  condition, and the first search must use Japanese or model-number keywords that cover each
-  case's expected words. All 27 delivery runs pass both.
+- Done after delivery: **layered evals** (ADR-009). See [Evals](#evals) for how it works and
+  the A/A calibration result.
+  - Search: rules on the first search's keywords.
+  - Picks and reasons: a frozen candidate pool per case (`--pools`) with reviewed labels.
+  - End to end: replay, counting only runs with complete data.
+- **Grade the search layer on quality, not only rules.** List the listings each case *should*
+  find, then measure how many of them the agent's keywords recall on live data. This needs
+  the network and new labels.
+- **More labelled cases that discriminate.** Only E1/E7 and E3 have a real mix of acceptable
+  and unacceptable listings. E2/E8 have 18 of 19 acceptable, so they almost always pass the
+  pick check. More cases with tricky look-alikes (accessories, junk, wrong size) would make the
+  pick layer more sensitive.
+- **Check re-searching again.** `research_after_insufficient` reads only the first search's
+  verdict, so a run whose first search failed or missed the recording is judged wrongly. It
+  should read the first search that returned results. E9 also needs a replay recording
+  that covers its re-searches, because today no E9 run on replay has complete data.
 - Use `--repeat N` routinely and report pass rates rather than single runs.
 
 **Robustness and operations**
@@ -547,7 +591,7 @@ src/mercari_shopper/
                        openai_llm.py, anthropic_llm.py, gemini_llm.py (dev only)
   events.py            typed events and the JSONL trace writer
   ui/progress.py, ui/render.py
-tests/                 672 offline tests; fakes.py has ScriptedLLM and FakeSource
+tests/                 708 offline tests; fakes.py has ScriptedLLM and FakeSource
 evals/                 cases.json, run_evals.py, compare.py, runs/ (committed results)
                        pools.py, build_pools.py, pools/ (frozen candidate pools, --pools)
 cassettes/             scrubbed Mercari recordings: demo, eval_v1 (+ eval_v1_details)

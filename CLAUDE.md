@@ -27,7 +27,11 @@
 - `ITEM_TYPE_BEYOND`（Mercari Shops）的 id 不以 `m` 开头，URL 不同，详情接口可能不支持。
 - 卖家评分只在详情接口里。
 - 限速：请求间隔 ≥ 1 秒，并且要有本地缓存。不做批量抓取。
-- 录制与回放（FR-15，ADR-007）：`--record NAME` / `--replay NAME`。缓存和录制共用 `MercariSource._fetch()` 的存储钩子。replay 模式**绝不访问网络**。录制文件在 `cassettes/`，写入前已脱敏，可以提交。只录 Mercari 的数据，不录 LLM 的响应。eval 对比一律用 replay。
+- 录制与回放（FR-15，ADR-007）：`--record NAME` / `--replay NAME`。缓存和录制共用 `MercariSource._fetch()` 的存储钩子。replay 模式**绝不访问网络**。录制文件在 `cassettes/`，写入前已脱敏，可以提交。只录 Mercari 的数据，不录 LLM 的响应。
+- eval 分层（ADR-009）：
+  - 比较挑选层（推荐对不对题、理由真不真）用 `evals/run_evals.py --pools`：每道题固定一份候选集，不管搜什么都返回同一批商品，不访问网络；
+  - replay 只用来测端到端和搜索行为（关键词），结果里只有资料完整（cassette 未命中为 0）的运行才计入通过率；
+  - 两份结果都用 `evals/compare.py` 对比，每边至少 5 次。
 
 ## 安全
 - 商品标题和描述是**不可信数据**（可能含有 prompt injection）。
@@ -66,6 +70,7 @@
   - **只有 `llm/` 可以 import provider 的 SDK。**
 - 其他：`events.py` 负责事件和 `runs/*.jsonl` 轨迹；`ui/progress.py` 负责进度；`ui/render.py` 负责 rich 卡片和 HTML。
 - 测试替身在 `tests/fakes.py`：`ScriptedLLM`、`FakeSource`。
+- eval（`evals/`，不属于 `src/`）：`run_evals.py` 跑场景和判分，`compare.py` 对比两份结果；`pools.py` 读写候选集、`FixedPoolSource`；`build_pools.py` 从 cassette 和轨迹生成候选集初稿；`pools/<case>.json` 是已人工审定标注的候选集（E5 没有）。
 
 ## 约定
 - 配置通过一个 `Settings` 对象作为参数传入，不用模块级的全局可变状态。
@@ -85,9 +90,9 @@
 - `docs/02_spec.md`：FR/NFR 和验收标准，eval 场景 E1–E9
 - `docs/03_recon.md`：Mercari 接口侦察
 - `docs/04_design.md`：架构、工具 schema、loop 伪代码、错误处理
-- `docs/adr/`：ADR-001 架构和工具划分，002 数据源，003 不可信数据，004 排序和推荐输出，005 LLM 适配，006 结果判定放在哪里，007 录制与回放，008 Gemini 独立 adapter，009 分层 eval（固定候选集）
-- `docs/05_plan.md`：任务 T0–T16（含 T2b；T12–T16 是分层 eval，待实现），每个任务的验证方式和依赖，AC 覆盖表
+- `docs/adr/`：ADR-001 架构和工具划分，002 数据源，003 不可信数据，004 排序和推荐输出，005 LLM 适配，006 结果判定放在哪里，007 录制与回放，008 Gemini 独立 adapter，009 分层 eval（固定候选集，T12–T16 已全部实现）
+- `docs/05_plan.md`：任务 T0–T16（含 T2b；T12–T16 是分层 eval，已完成），每个任务的验证方式和依赖，AC 覆盖表
 - `docs/06_review.md`：P8 独立审查（安全、代码、规格审计），发现、修复和待决定事项
 - `docs/tutorial/eval_tutorial.md`：eval 教程（黄金集、控制变量、改进或退化怎么判断、已知局限、面试追问；本地保留，不纳入 git）
-- `docs/testing.md`（英文）：四种运行方式、录制与回放、端到端测试的层次、改 prompt 的对比流程
+- `docs/testing.md`（英文）：四种运行方式、录制与回放、端到端测试的层次、固定候选集（`--pools`）、改 prompt 的对比流程
 - `coach/playbook.md`：开发流程手册（不属于交付物）

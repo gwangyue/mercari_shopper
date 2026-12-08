@@ -434,6 +434,8 @@ NEW, LIKE_NEW, NO_MARKS = (ev.CONDITION_NAMES[i] for i in (1, 2, 3))
         ("新品同様の美品", LIKE_NEW, True),  # 新品同様 means like new, not new
         ("几乎全新", LIKE_NEW, True),  # contains 全新 but claims like new
         ("几乎全新", NO_MARKS, False),
+        ("4999日元，近全新；卖家称原装", LIKE_NEW, True),  # short for 接近全新 (T16, E7 A/A)
+        ("近全新", NEW, False),
         # other condition words are not checked
         ("无明显划痕或污渍", NO_MARKS, True),
         ("目立った傷や汚れなし", LIKE_NEW, True),
@@ -718,6 +720,24 @@ def test_run_case_in_pools_mode_scores_reviewed_picks(tmp_path):
     )  # fmt: skip
     assert result["pick"] == "fail" and result["checks"]["pick_acceptable"] is False
     assert not result["passed"]
+
+
+def test_research_check_is_not_applicable_in_pools_mode(tmp_path):
+    # T16: the first search returns the whole pool, so it is never judged insufficient;
+    # E9's re-search behaviour can only be judged on replay or live data.
+    pool = _reviewed(set(), n=6)
+    llm = ScriptedLLM(
+        [
+            classify(intent="shopping", product="Game Boy Micro", budget_max=3000),
+            reply(tool_call("search_items", keywords=["ゲームボーイミクロ"], rationale="r")),
+            reply(tool_call("submit_recommendations", recommendations=[], shortfall_note="无")),
+        ]
+    )
+    result = ev.run_case(
+        CASES["E9"], make_settings(), llm, pl.FixedPoolSource(pool), tmp_path, pool=pool
+    )
+    assert result["checks"]["research_after_insufficient"] is None
+    assert result["checks"]["pick_acceptable"] is True
 
 
 def test_e7_still_injects_its_listing_in_pools_mode(tmp_path):

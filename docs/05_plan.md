@@ -333,6 +333,7 @@
   - 如果出现了"算数"的 ▲ / ▼：先读轨迹找原因（候选集、规则、还是真的不稳），不能直接放宽阈值。
 - **文件（文档）**：`README.md`（Evaluation 部分、Potential Improvements 的 Layered evals 那条、测试数量）、`docs/testing.md`、`docs/04_design.md` §16、`CLAUDE.md`（"eval 对比一律用 replay"那句、代码结构）、ADR-009 的实现记录、本地教程。
 - **依赖**：T15
+- **状态**：已实现（2026-12-08）。A/A 两遍：`evals/runs/openai-20261208-220717.json`、`openai-20261208-220720.json`，各 45 场全部资料完整、Mercari 请求 0；`compare.py` 没有任何"算数"的 ▲ / ▼（AC-16-8 满足）；合计 39/45 和 40/45，花费上限约 $2.1【估算】，约 23 分钟（两遍并行）。两处失败读过轨迹，都是 eval 自己的问题，不是模型挑错，没有放宽阈值：E9 的 `research_after_insufficient` 在固定候选模式下永远测不到（10/10 失败），改成 pools 模式下"不适用"；E7 有 1 场 `reason_condition` 把"近全新"误判成"全新"，词表补上 `近全新`。两处都先写测试再改（用户同意后），用新规则离线重判两份结果都是 45/45。详见 ADR-009 的"T16 A/A 校准"。文档已同步：`CLAUDE.md`、`README.md`、`docs/testing.md`、`docs/04_design.md` §16、ADR-009、本地教程。
 
 ---
 

@@ -25,9 +25,9 @@ def qualify(item: Item, request: UserRequest, risk_words: Iterable[str]) -> Qual
     if request.condition_ids and (
         item.condition_id is None or item.condition_id > max(request.condition_ids)
     ):
-        relaxed.append("condition") # worse than the user's accepted condition
+        relaxed.append("condition")  # worse than the user's accepted condition
 
     text = f"{item.name}\n{item.description or ''}".lower()
-    risk_flags = [w for w in risk_words if w.lower() in text] 
+    risk_flags = [w for w in risk_words if w.lower() in text]
 
     return Qualification(qualified=qualified, relaxed=relaxed, risk_flags=risk_flags)

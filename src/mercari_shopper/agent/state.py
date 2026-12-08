@@ -24,12 +24,12 @@ class AddStats:
 class QueryStats:
     """Per sub-query statistics shown to the LLM and the judge (AC-04-1)."""
 
-    keyword: str      # eg "Nintendo Switch"
-    found: int = 0    # number of matches on the site . total_count
-    returned: int = 0 # number of items returned by the search, page_count
+    keyword: str  # eg "Nintendo Switch"
+    found: int = 0  # number of matches on the site . total_count
+    returned: int = 0  # number of items returned by the search, page_count
     new_unique_count: int = 0  # number of new items added to the pool, deduped_count
-    overlap_ratio: float = 0.0 # deduped ration
-    error: str | None = None   # set when this sub-query failed
+    overlap_ratio: float = 0.0  # deduped ration
+    error: str | None = None  # set when this sub-query failed
 
     @classmethod
     def from_add(cls, keyword: str, found: int, add: AddStats) -> QueryStats:

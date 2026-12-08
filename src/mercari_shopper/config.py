@@ -47,7 +47,7 @@ class Settings:
     # Plugins (AC-08-2)
     source: str = "mercari"
     ranker: str = "weighted"
-    judge: str = "rule" # rule-based judge or weighted judge
+    judge: str = "rule"  # rule-based judge or weighted judge
 
     # Agent limits (SPEC §5, FR-04, FR-07, FR-08)
     max_turns: int = 10

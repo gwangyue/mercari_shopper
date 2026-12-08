@@ -93,7 +93,7 @@ def run_agent(
         state.input_tokens += resp.input_tokens
         state.output_tokens += resp.output_tokens
         messages.append(Message("assistant", text=resp.text, tool_calls=list(resp.tool_calls)))
-        
+
         # 2.2 emit the LLM called event: the LLM's response
         ctx.sink.emit(
             LLMCalled(

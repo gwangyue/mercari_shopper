@@ -81,7 +81,7 @@ class SubmitRecommendationsTool:
                 problems.append(f"{where}: item is not qualified (over budget or not on sale)")
             reason_problem = _reason_problem(rec.reason, ctx.output_lang)
             if reason_problem:
-                problems.append(f"{where}: {reason_problem}")         
+                problems.append(f"{where}: {reason_problem}")
         if len(args.recommendations) < TARGET and not (args.shortfall_note or "").strip():
             problems.append(
                 f"shortfall_note is required with fewer than {TARGET} recommendations: "

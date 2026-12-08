@@ -111,7 +111,7 @@ def execute(
 
     # 1. run gate: clarify the user's intent and request
     started = time.monotonic()
-    sink.emit(RunStarted.from_settings(settings, query)) 
+    sink.emit(RunStarted.from_settings(settings, query))
     gate = run_gate(query, llm, settings, interactive=interactive, ask=ask, lang=lang, sink=sink)
     # reply to the user if the intent is non_shopping
     if gate.action == "reply":
@@ -175,7 +175,8 @@ class App:
         printer = ProgressPrinter(
             self.console, lang=args.lang or guess_language(query), verbose=args.verbose
         )
-        sink = MultiSink(printer, trace) # create a multi-sink object that prints progress and writes to the trace file
+        # One sink that both prints progress and writes the trace file.
+        sink = MultiSink(printer, trace)
         try:
             # 1. run the gate and agent
             outcome = execute(
@@ -222,14 +223,14 @@ class App:
         previous: str | None = None
         while True:
             try:
-                line = self.input_fn(REPL_PROMPT).strip() # read a line from the console
+                line = self.input_fn(REPL_PROMPT).strip()  # read a line from the console
             except (EOFError, StopIteration, KeyboardInterrupt):
                 return EXIT_OK
             if not line:
-                continue # skip empty lines
-            if line.lower() in REPL_EXIT: # exit the REPL if the user enters "exit", "quit" or ":q"
+                continue  # skip empty lines
+            if line.lower() in REPL_EXIT:  # exit the REPL if the user enters "exit", "quit" or ":q"
                 return EXIT_OK
-            query = line # set the query to the line the user entered
+            query = line  # set the query to the line the user entered
             if previous:
                 # Follow-ups such as "cheaper" refine the last request; the gate decides.
                 query = f"Earlier request (may be unrelated): {previous}\nNew message: {line}"
@@ -270,7 +271,7 @@ def main(
     """CLI entry point. Keyword arguments let tests inject the environment,
     LLM, data source, user input and console."""
     args = build_parser().parse_args(argv)
-    console = console or Console() # create a console object if not provided
+    console = console or Console()  # create a console object if not provided
     if env is None:
         load_dotenv(find_dotenv(usecwd=True))
         env = dict(os.environ)

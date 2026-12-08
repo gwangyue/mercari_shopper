@@ -36,7 +36,7 @@ class ToolContext:
     judge: ResultJudge
     request: UserRequest
     state: RunState
-    sink: EventSink   # record the events for the trace
+    sink: EventSink  # record the events for the trace
     output_lang: str  # zh | en | ja: language of reasons (FR-12)
 
 

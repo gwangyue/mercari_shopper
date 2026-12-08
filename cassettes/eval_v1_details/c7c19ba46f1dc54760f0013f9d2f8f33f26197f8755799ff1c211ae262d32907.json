@@ -1,0 +1,174 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m38333277380",
+  "body": null,
+  "recorded_at": 1796730844
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m38333277380",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 1997,
+    "ratings": {
+     "good": 2046,
+     "normal": 0,
+     "bad": 1
+    },
+    "num_ratings": 2047,
+    "score": 2045,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "trading",
+   "name": "iPhone15 Pro Max クリアケース TPU透明 耐衝撃",
+   "price": 300,
+   "description": "【新品未使用・24時間以内発送・匿名配送】K1447\n✼••┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈••✼\nご覧いただきありがとうございます✨\nひとつひとつ丁寧に検品・梱包し、真心をこめてお届けいたします。\n安心してお取引いただけるよう、迅速かつ丁寧な対応を心がけております。\n✼••┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈••✼\n\niPhone 15 Pro Max（6.7インチ）対応のクリアTPUケースです。\n柔らかい素材で着脱しやすく、スマホ本体のデザインをそのまま楽しめます。\n\n◆おすすめポイント◆\n✅ 耐衝撃仕様で日常使いのキズから守る\n✅ 透明TPUで黄ばみにくく扱いやすい\n✨ 軽量でグリップ感も良く、普段使いに最適\n\n◆仕様◆\n● 状態：新品未使用\n● カラー：クリア\n● 素材：TPU（柔らかいソフトタイプ）\n● 対応機種：iPhone 15 Pro Max（6.7インチ）\n● 特徴：着脱簡単・耐衝撃・軽量\n\n※ケースのみの販売です。\n※装着したままボタン操作・端子接続が可能です。\n\n#キングサンドのスマホグッズはこちら",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m38333277380_1.jpg?1763207349",
+    "https://static.mercdn.net/item/detail/orig/photos/m38333277380_2.jpg?1763207329",
+    "https://static.mercdn.net/item/detail/orig/photos/m38333277380_3.jpg?1763207329",
+    "https://static.mercdn.net/item/detail/orig/photos/m38333277380_4.jpg?1763207329",
+    "https://static.mercdn.net/item/detail/orig/photos/m38333277380_5.jpg?1763207329",
+    "https://static.mercdn.net/item/detail/orig/photos/m38333277380_6.jpg?1763207329",
+    "https://static.mercdn.net/item/detail/orig/photos/m38333277380_7.jpg?1763207329"
+   ],
+   "photo_paths": [
+    "photos/m38333277380_1.jpg",
+    "photos/m38333277380_2.jpg",
+    "photos/m38333277380_3.jpg",
+    "photos/m38333277380_4.jpg",
+    "photos/m38333277380_5.jpg",
+    "photos/m38333277380_6.jpg",
+    "photos/m38333277380_7.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m38333277380_1.jpg?1763207349"
+   ],
+   "item_category": {
+    "id": 191,
+    "name": "iPhoneアクセサリー",
+    "display_order": 4,
+    "parent_category_id": 100,
+    "parent_category_name": "スマートフォン・携帯電話",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン"
+   },
+   "item_category_ntiers": {
+    "id": 3644,
+    "name": "ソフト・ハードケース",
+    "display_order": 1,
+    "parent_category_id": 1208,
+    "parent_category_name": "iPhone用ケース",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 7,
+     "name": "スマホ・タブレット・パソコン",
+     "display_order": 0
+    },
+    {
+     "id": 100,
+     "name": "スマートフォン・携帯電話",
+     "display_order": 0
+    },
+    {
+     "id": 191,
+     "name": "iPhoneアクセサリー",
+     "display_order": 0
+    },
+    {
+     "id": 1208,
+     "name": "iPhone用ケース",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 1,
+    "name": "北海道"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 32,
+    "name": "ゆうパケットポスト",
+    "description": "ゆうパケットポスト",
+    "fee": 215,
+    "carrier": "japan_post",
+    "carrier_display_name": "日本郵便",
+    "request_class_display_name": "ゆうパケットポスト",
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 215,
+    "total_fee": 215,
+    "is_pickup": false
+   },
+   "num_likes": 3,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796722736,
+   "created": 1763207329,
+   "pager_id": 5710087970,
+   "liked": false,
+   "checksum": "817e6b29d481c06756cd691ad01a7671",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "キングサンドのスマホグッズはこちら"
+   ],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "transaction_evidence": {
+    "id": 2412187289,
+    "status": "wait_review"
+   },
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": true,
+   "is_dismissed": false,
+   "meta_title": "iPhone15 Pro Max クリアケース TPU透明 耐衝撃",
+   "meta_subtitle": "新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

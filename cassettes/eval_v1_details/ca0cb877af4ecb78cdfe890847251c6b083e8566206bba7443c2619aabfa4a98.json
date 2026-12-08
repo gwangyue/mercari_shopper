@@ -1,0 +1,143 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m44568304265",
+  "body": null,
+  "recorded_at": 1796730859
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m44568304265",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 1737,
+    "ratings": {
+     "good": 4751,
+     "normal": 17,
+     "bad": 21
+    },
+    "num_ratings": 4789,
+    "score": 4730,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "クリアケース　ゲーム機用　ゲームボーイミクロ Mother3　（O2)",
+   "price": 1200,
+   "description": "【お願い：必要枚数をコメント下さい。別出品いたします。】\n\n紙箱に出来易い擦れ傷や凹み傷などから守ってくれます。\n透明度がとても高く、装着したまま展示しても違和感全く感じません。\n2枚目の写真のように、平い状態の発送になります。\n在庫複数あります。\nケース類をまとめ購入の場合、2枚目以降100円値引きいたします。\n\n任天堂\nGameboy micro （O3)\nGBM",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m44568304265_1.jpg?1768682572",
+    "https://static.mercdn.net/item/detail/orig/photos/m44568304265_2.jpg?1768682572"
+   ],
+   "photo_paths": [
+    "photos/m44568304265_1.jpg",
+    "photos/m44568304265_2.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m44568304265_1.jpg?1768682572"
+   ],
+   "item_category": {
+    "id": 706,
+    "name": "その他",
+    "display_order": 9999,
+    "parent_category_id": 76,
+    "parent_category_name": "テレビゲーム",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ",
+    "brand_group_id": 1
+   },
+   "item_category_ntiers": {
+    "id": 706,
+    "name": "その他",
+    "display_order": 9999,
+    "parent_category_id": 76,
+    "parent_category_name": "テレビゲーム",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1328,
+     "name": "ゲーム・おもちゃ・グッズ",
+     "display_order": 0
+    },
+    {
+     "id": 76,
+     "name": "テレビゲーム",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 5,
+    "name": "未定",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 23,
+    "name": "愛知県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 15,
+   "num_comments": 30,
+   "registered_prices_count": 0,
+   "updated": 1791232535,
+   "created": 1768682572,
+   "pager_id": 5726513699,
+   "liked": false,
+   "checksum": "5c9c8115d1ccb92a8591f65502e096a1",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": false,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "クリアケース　ゲーム機用　ゲームボーイミクロ Mother3　（O2)",
+   "meta_subtitle": "新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

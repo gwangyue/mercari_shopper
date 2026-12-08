@@ -795,7 +795,7 @@ P8 补充：新增 E9（首轮必然不足，AC-04-2），`--record eval_v1 --ca
   - ⚠️ E8：推荐了一块表壳约 21.5 毫米的表（可能是女表）。用户没说尺寸，不算错；"追问性别、尺寸等偏好"写进 Improvements。
 - ⚠️ **回放未命中更多**：同一个模型紧接着回放，44 次未命中（E4 一个用例 11 次）。见 ADR-007 的 P7 观察。
 
-### 16.5 分层 eval（R-003，FR-16，ADR-009；T12、T13 已实现，T14–T16 计划中）
+### 16.5 分层 eval（R-003，FR-16，ADR-009；T12–T14 已实现，T15–T16 计划中）
 
 交付那次每题 3 次的运行暴露了回放的边界：27 场里 17 场部分缺页，同一道题的候选池能差一倍；晃动主要来自第二层的关键词改写（gate 的输出 27 场里 26 场相同）。所以把 eval 拆成两层，端到端保留：
 
@@ -807,6 +807,12 @@ P8 补充：新增 E9（首轮必然不足，AC-04-2），`--record eval_v1 --ca
 
 - `FixedPoolSource` 放在 `evals/`，和 E7 的 `InjectionSource` 一样通过 `execute(source=...)` 传入，`src/` 不改。它忽略关键词和过滤参数，总是返回整份候选，所以同一道题每场看到的候选完全相同；不合格的商品由 `CandidatePool` 按用户原始需求标出。
 - 报告记录每份候选集的指纹（商品数据和标注一起算），`compare.py` 在两边不同时警告。
+- 已实现的固定候选集（T14）：
+  - `evals/pools.py`：候选集文件的读写和白名单校验（只允许 `Item` 的字段）、指纹、`FixedPoolSource`。`search()` 返回搜索视图（不带描述和卖家评分），`get_detail()` 返回存的完整商品，候选集外的 id 报 `DetailUnavailable`。
+  - `evals/build_pools.py`：从 `eval_v1` 的历次运行轨迹里找出 Agent 看到过的商品，从 cassette 取数据，按"推荐过 → 合格 → 不合格（最多 3 件）"选，最多 20 件。输入相同的题（E1 / E7、E2 / E8）共用候选。`--plan` 离线列出哪些题不够 15 件、补录要发多少请求；`--backfill` 才联网，补录的详情存进 `cassettes/eval_v1_details`，`eval_v1` 保持不动。
+  - `run_evals.py --pools`：和 `--record` / `--replay` 互斥；不创建 `MercariSource`；报告里 `http_mode` 为 `pools`，`cassette` 为空，`pools` 字段记每份候选集的指纹、件数和是否审定；每场结果记 `pick`（`pass` / `fail` / `unreviewed`）和 `pool_fingerprint`。标注审定后，`pick_acceptable` 和 `pick_enough` 两项检查才进 `checks`，计入通过率。
+  - `compare.py`：两边都是 pools 时不报"不是回放"，按题比较候选集指纹，不同就警告；只有一边是 pools 也警告；标注没审定的题给出"未审定"提示。
+  - 设计细节和偏离（商品数据取搜索时的快照、E9 只有 12 件、候选集外的 id 算不可以接受等）见 ADR-009 第 1 节的"T14 实现细节"。
 - 已实现的两条规则（T13，`run_evals.py`，回放和固定候选两种模式都算）：
   - `reason_price` / `reason_condition`（AC-16-5）：读结果文件里每条推荐的 `price`、`condition` 和 `reason`（`fact_checks()`），所以旧结果文件也能离线重判；
   - `keywords_japanese` / `keywords_expected`（AC-16-6）：读轨迹里第一次 `search_items` 的参数（`keyword_checks()`）；期望词写在 `cases.json` 的 `expect_keywords`。

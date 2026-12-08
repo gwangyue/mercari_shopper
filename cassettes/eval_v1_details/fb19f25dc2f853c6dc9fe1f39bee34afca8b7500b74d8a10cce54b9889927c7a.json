@@ -1,0 +1,172 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m42882459206",
+  "body": null,
+  "recorded_at": 1796730856
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m42882459206",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 1958,
+    "ratings": {
+     "good": 2753,
+     "normal": 1,
+     "bad": 1
+    },
+    "num_ratings": 2755,
+    "score": 2752,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "ゲームボーイミクロ対応 ハードケース 収納ポーチ GBA レトロゲーム",
+   "price": 780,
+   "description": "ゲームボーイミクロ対応の収納ポーチです。\n\n硬さのあるハードケースなので、保管や持ち運びにおすすめです。\n\n他にもレトロゲーム関連の周辺機器・周辺グッズ等を多数出品しております。是非ご覧下さい。\n\n【まとめ買いがお得！】\n追加一点毎に100円割り引きいたします。\n\n・2点おまとめの場合100円引き！\n・3点の場合200円引き！\n・4点の場合300円引き！\n・5点の場合400円引き！\n\n「まとめ買いをお願いする」のタブを押していただき、ご希望の商品を選択してご購入にお進み下さい。\n\n不明点がございましたら、コメント欄からご相談下さい。\n\n【発送方法に関して】\n全品『送料込み』、『匿名配送』、『追跡補償有り』のメルカリ便で発送いたします！\n\n⚠以下必ずお読みください⚠\n※簡易梱包となります。\n※ゲーム機本体やソフトは付属しません。\n※製造時に付いてしまうわずかな傷やほつれ、ゴミの付着等ある場合がございます。\n※写真のものは見本です。\n※純正品ではありません。サードパーティ品となります。\n\n以上予めご了承下さい。\n\n↓検索ワード↓\n\n#ゲームボーイアドバンス\n#ゲームボーイアドバンスSP\n#ゲームボーイミクロ\n#ニンテンドーDS\n#2DS\n#3DS\n#gameboyadvance\n#GBA\n#レトロゲーム\n#平成レトロ\n#ニンテンドー\n#nintendo",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m42882459206_1.jpg?1795617444",
+    "https://static.mercdn.net/item/detail/orig/photos/m42882459206_2.jpg?1795617444",
+    "https://static.mercdn.net/item/detail/orig/photos/m42882459206_3.jpg?1795617444",
+    "https://static.mercdn.net/item/detail/orig/photos/m42882459206_4.jpg?1795617444",
+    "https://static.mercdn.net/item/detail/orig/photos/m42882459206_5.jpg?1795617444"
+   ],
+   "photo_paths": [
+    "photos/m42882459206_1.jpg",
+    "photos/m42882459206_2.jpg",
+    "photos/m42882459206_3.jpg",
+    "photos/m42882459206_4.jpg",
+    "photos/m42882459206_5.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m42882459206_1.jpg?1795617444"
+   ],
+   "item_category": {
+    "id": 7135,
+    "name": "その他機種",
+    "display_order": 9998,
+    "parent_category_id": 76,
+    "parent_category_name": "テレビゲーム",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ"
+   },
+   "item_category_ntiers": {
+    "id": 7173,
+    "name": "周辺機器",
+    "display_order": 5,
+    "parent_category_id": 7171,
+    "parent_category_name": "ゲームボーイアドバンス",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1328,
+     "name": "ゲーム・おもちゃ・グッズ",
+     "display_order": 0
+    },
+    {
+     "id": 76,
+     "name": "テレビゲーム",
+     "display_order": 0
+    },
+    {
+     "id": 7135,
+     "name": "その他機種",
+     "display_order": 0
+    },
+    {
+     "id": 7171,
+     "name": "ゲームボーイアドバンス",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 28,
+    "name": "兵庫県"
+   },
+   "shipping_duration": {
+    "id": 2,
+    "name": "2~3日で発送",
+    "min_days": 2,
+    "max_days": 3
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 0,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1795617444,
+   "created": 1795617444,
+   "pager_id": 5807318315,
+   "liked": false,
+   "checksum": "b0b34857999d7b72fd375cdf1f03530e",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "ゲームボーイアドバンス",
+    "ゲームボーイアドバンスSP",
+    "ゲームボーイミクロ",
+    "ニンテンドーDS",
+    "2DS",
+    "3DS",
+    "gameboyadvance",
+    "GBA",
+    "レトロゲーム",
+    "平成レトロ",
+    "ニンテンドー",
+    "nintendo"
+   ],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "ゲームボーイミクロ対応 ハードケース 収納ポーチ GBA レトロゲーム",
+   "meta_subtitle": "新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m79033447576",
+  "body": null,
+  "recorded_at": 1796730829
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m79033447576",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 13,
+    "ratings": {
+     "good": 8,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 8,
+    "score": 8,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "Tiffany & Co. パロマ・ピカソ キス ネックレス",
+   "price": 8500,
+   "description": "X字型のモチーフが特徴的な、洗練されたデザインのネックレスです。\n\n- ブランド: Tiffany & Co.\n- モチーフ: X字型\n\n即購入OK・コメントなしOK\n素人保管のため神経質な方はご遠慮ください\nご覧いただきありがとうございます。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m79033447576_1.jpg?1796104696",
+    "https://static.mercdn.net/item/detail/orig/photos/m79033447576_2.jpg?1796104696",
+    "https://static.mercdn.net/item/detail/orig/photos/m79033447576_3.jpg?1796104696",
+    "https://static.mercdn.net/item/detail/orig/photos/m79033447576_4.jpg?1796104696"
+   ],
+   "photo_paths": [
+    "photos/m79033447576_1.jpg",
+    "photos/m79033447576_2.jpg",
+    "photos/m79033447576_3.jpg",
+    "photos/m79033447576_4.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m79033447576_1.jpg?1796104696"
+   ],
+   "item_category": {
+    "id": 21,
+    "name": "アクセサリー",
+    "display_order": 7,
+    "parent_category_id": 1,
+    "parent_category_name": "レディース",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 226,
+    "name": "ネックレス",
+    "display_order": 1,
+    "parent_category_id": 21,
+    "parent_category_name": "アクセサリー",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 1,
+     "name": "レディース",
+     "display_order": 0
+    },
+    {
+     "id": 21,
+     "name": "アクセサリー",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 46,
+    "name": "鹿児島県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 2,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796196773,
+   "created": 1796104696,
+   "pager_id": 5808780071,
+   "liked": false,
+   "checksum": "a1ab0f75af0dd117000a1ee813b00837",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "Tiffany & Co. パロマ・ピカソ キス ネックレス",
+   "meta_subtitle": "目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

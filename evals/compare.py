@@ -7,6 +7,11 @@ Prints (1) what differs between the two runs (model, cassette, prompt parts, git
 commit) with warnings when the comparison is not fair, (2) per case the pass rates
 that changed, and (3) the mean duration, LLM calls and tokens per case.
 
+Fixed candidate pools (run_evals.py --pools, ADR-009 §1) count as a fair data source
+like a replay; the two sides must have used the same pools (same fingerprints), or a
+warning says which cases differ. Pick labels that nobody has reviewed yet are noted as
+未审定: their pick checks were not scored.
+
 Pass rates and luck count only runs whose data was complete (no cassette miss,
 AC-16-1): a run that missed the recording saw other listings, so its verdict is about
 the recording, not the model. Each case shows a "data_complete" row (complete runs /
@@ -62,9 +67,17 @@ def _describe(name: str, r: dict[str, Any]) -> str:
 def _warnings(a: dict[str, Any], b: dict[str, Any]) -> list[str]:
     out = []
     for label, r in (("A", a), ("B", b)):
-        if r.get("http_mode") != "replay":
+        if r.get("http_mode") not in ("replay", "pools"):
             out.append(f"warning: {label} is not a replay; Mercari data may differ between runs")
-    if a.get("cassette") != b.get("cassette"):
+    pools_a, pools_b = a.get("http_mode") == "pools", b.get("http_mode") == "pools"
+    if pools_a != pools_b:
+        out.append(
+            "warning: fixed candidate pools on one side only; the runs did not see the same"
+            " listings"
+        )
+    elif pools_a:
+        out += _pool_warnings(a.get("pools") or {}, b.get("pools") or {})
+    elif a.get("cassette") != b.get("cassette"):
         out.append("warning: different cassette; the runs did not see the same Mercari data")
     if (a.get("model"), a.get("fast_model")) != (b.get("model"), b.get("fast_model")):
         out.append("warning: different model; changes are not only from prompts or code")
@@ -77,6 +90,35 @@ def _warnings(a: dict[str, Any], b: dict[str, Any]) -> list[str]:
         out.append(
             f"warning: {misses} cassette misses in {runs} runs; those runs saw incomplete"
             " data and are left out of pass rates"
+        )
+    return out
+
+
+def _pool_field(pools: dict[str, Any], case_id: str, key: str) -> Any:
+    return (pools.get(case_id) or {}).get(key)
+
+
+def _pool_warnings(pa: dict[str, Any], pb: dict[str, Any]) -> list[str]:
+    """Pools mode on both sides: which cases saw different candidates or labels, and
+    which have pick labels nobody reviewed."""
+    out = []
+    cases = sorted(set(pa) | set(pb))
+    changed = [
+        c for c in cases if _pool_field(pa, c, "fingerprint") != _pool_field(pb, c, "fingerprint")
+    ]
+    if changed:
+        out.append(
+            f"warning: different candidate pools for {', '.join(changed)} (items or labels"
+            " changed); their results are not comparable"
+        )
+    unreviewed = [
+        c for c in cases
+        if not (_pool_field(pa, c, "labels_reviewed") and _pool_field(pb, c, "labels_reviewed"))
+    ]  # fmt: skip
+    if unreviewed:
+        out.append(
+            f"note: pick labels 未审定 (not reviewed) for {', '.join(unreviewed)}; their"
+            " pick checks are not scored"
         )
     return out
 

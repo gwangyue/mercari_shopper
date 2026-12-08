@@ -1,0 +1,420 @@
+{
+ "case": "E3",
+ "input": "子供用の自転車 16インチ 5000円以下",
+ "labels_reviewed": false,
+ "criteria": "",
+ "built_from": {
+  "cassettes": [
+   "eval_v1",
+   "eval_v1_details"
+  ],
+  "cases": [
+   "E3"
+  ],
+  "runs": 7,
+  "candidates": 49,
+  "with_detail": 20
+ },
+ "items": [
+  {
+   "item": {
+    "id": "m85105981036",
+    "name": "Kidmax 幼児用自転車 16インチ ホワイト・ピンク",
+    "price": 4000,
+    "condition_id": 4,
+    "condition": "やや傷や汚れあり",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m85105981036",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m85105981036_1.jpg?1746350536",
+    "is_shop": false,
+    "brand": null,
+    "description": "象の形のハンドルカバーが特徴的な16インチ幼児用自転車。\n\n4,000円かけてブレーキ交換やメインテナンスしました！\n\n3年ほど前に購入。本人は自身の自転車よりお兄ちゃんのお古を主に使用していたので、実質さほどのっはいませんでした。\n\n- ブランド: Kidmax\n- 色: ホワイト・ピンク\n- 特徴: 象の形のハンドル(ベル)\n- サイズ: 16インチ\n- タイプ: 幼児用自転車\n\n※直接引き取り限定とさせて頂きます。",
+    "seller_rating": 1.0,
+    "seller_review_count": 28
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m23399647970",
+    "name": "子供用自転車　16インチ　自転車あさひ　あさひ",
+    "price": 4999,
+    "condition_id": 4,
+    "condition": "やや傷や汚れあり",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m23399647970",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m23399647970_1.jpg?1796123099",
+    "is_shop": false,
+    "brand": null,
+    "description": "子供用自転車\n16インチ\n\nサビあります\n現状にてお渡しとなります\nお写真にてご確認をお願いします",
+    "seller_rating": 0.9993446920052425,
+    "seller_review_count": 1526
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m93361420594",
+    "name": "無印良品１６型幼児用自転車・アイボリー　手渡し",
+    "price": 4000,
+    "condition_id": 4,
+    "condition": "やや傷や汚れあり",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m93361420594",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m93361420594_1.jpg?1614917558",
+    "is_shop": false,
+    "brand": null,
+    "description": "無印良品の１６型幼児用自転車・アイボリーです。押し棒や補助輪は捨ててしまいました(..)\n現在小学3年生の子供が４歳位に購入して半年ほど前まで乗ってました。\n毎日乗る機会がなかったので、屋根付きガレージの外置きでしたが比較的きれいです。\nただ点々のサビや経年の汚れはあるのでご理解下さい。\nライトがなかったので100均のライトがついてますが取り外しは可能です。\n直接お渡しできる方で埼玉県県南部が希望ですが、ご相談いただければ前向きに検討をさせて頂きます。",
+    "seller_rating": 1.0,
+    "seller_review_count": 2
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m24514476766",
+    "name": "REEDSPORT 子供用自転車 キッズサイクル　１６インチ",
+    "price": 4500,
+    "condition_id": 5,
+    "condition": "傷や汚れあり",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m24514476766",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m24514476766_1.jpg?1795707936",
+    "is_shop": false,
+    "brand": "REEDSPORT",
+    "description": "鮮やかなブルーのフレームにホワイトのフェンダーとバスケットを備えた、練習用に最適な子供用自転車です。\n最近まで乗ってました。\n\n- ブランド: REEDSPORT\n- カラー: ブルー\n- 付属品: フロントバスケット\n\nご覧いただきありがとうございます。\n\n引き取り歓迎\n兵庫県丹波篠山市になります。\n相談していただけたら近県待ち合わせ可能です。",
+    "seller_rating": 1.0,
+    "seller_review_count": 112
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m96598554078",
+    "name": "引き取り限定　bikke 子供用自転車 ホワイト16インチ補助輪付",
+    "price": 3500,
+    "condition_id": 4,
+    "condition": "やや傷や汚れあり",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m96598554078",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m96598554078_1.jpg?1796022839",
+    "is_shop": false,
+    "brand": null,
+    "description": "動作確認済み、良好です、豊田市大林町に取りに来られる方はお願い致します。",
+    "seller_rating": 0.992183908045977,
+    "seller_review_count": 2175
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m56558010006",
+    "name": "【16インチ】キッズ用自転車 ピンク 幼児用 補助輪付き",
+    "price": 2700,
+    "condition_id": 5,
+    "condition": "傷や汚れあり",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m56558010006",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m56558010006_1.jpg?1794180685",
+    "is_shop": false,
+    "brand": null,
+    "description": "ピンクを基調としたディズニープリンセスの幼児用自転車で、補助輪とフロントバスケットが付属しています。\n\nサドルとバスケットの割れがあります。\n少し漕ぐとき音がなりますが、走行に支障はありません。\n\n埼玉県さいたま市引取限定になります。\n引き取り場所例:三橋総合公園、大宮駅、西大宮駅、その他周辺施設\n\n- カラー: ピンク\n- 付属品: 補助輪、フロントバスケット\n- ハンドル装飾: ビーズ装飾付き\n- 対象: 幼児\n\nご覧いただきありがとうございます。",
+    "seller_rating": 0.9939393939393939,
+    "seller_review_count": 165
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m99207350234",
+    "name": "【引取限定／大阪】tokyobike 子供用自転車",
+    "price": 4450,
+    "condition_id": 4,
+    "condition": "やや傷や汚れあり",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m99207350234",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m99207350234_1.jpg?1795912266",
+    "is_shop": false,
+    "brand": "TOKYOBIKE",
+    "description": "ご覧いただきありがとうございます。\n人気のキッズ自転車「little tokyobike（リトルトーキョーバイク）」の16インチです。\n\nおしゃれなデザインと軽い漕ぎ心地で、初めての自転車練習にぴったりです。\n\n⭐︎別売りのフロントバスケット（前カゴ）付き　歪みなし\n⭐︎取り外した純正の補助輪・ナットキャップもセットでお付けしますので、お子様の成長に合わせてすぐにお使いいただけます。\n\n\n\n【商品詳細】\n・ブランド：tokyobike（トーキョーバイク）\n・サイズ：16インチ（適応身長目安：95cm〜115cm）\n・カラー：トマト（レッド）\n・付属品：フロントバスケット（前カゴ）、純正補助輪、ナットキャップ\n\n【状態について】\n多少の傷や汚れ、金属部分のサビなどがあります。\n（※写真にて状態をご確認ください）\nサドルやタイヤの溝はまだ残っており、走る・止まるなどの基本動作に問題はありません。\n自転車を立てる際のスタンドのナットが緩んでいますので、ご使用前に工具等で締め直しをお願いいたします。\n\n中古品・自宅保管品にご理解いただける方のみご購入をお願いいたします。\n\n【お渡し・発送方法について】\n\nダンボールがないので直接引き取りに来れる方よろしくお願いします！\n\n各線　新大阪駅\n\nご質問などありましたら、お気軽にコメントください！\nよろしくお願いいたします。\n\n#tokyobike #トーキョーバイク #littletokyobike #リトルトーキョーバイク #キッズ自転車 #子供用自転車 #16インチ",
+    "seller_rating": 0.9941520467836257,
+    "seller_review_count": 513
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m28428184319",
+    "name": "土日限定　幼児用自転車 ピンク 花柄 バスケット付き",
+    "price": 3333,
+    "condition_id": 5,
+    "condition": "傷や汚れあり",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m28428184319",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m28428184319_1.jpg?1772716523",
+    "is_shop": false,
+    "brand": null,
+    "description": "可愛さに惹かれてAmazonで購入し、半年ほど使用し駐輪場で保管していた子供用自転車(16インチ)です。\n購入金額15000円\n\nサビなどをとっていないのと、今パンクしているのでお安くお譲り致します！\n\nパンクは中のチューブが原因らしく\n新しいものを取り寄せ済みでしたが\nコマ無し自転車をもう一台購入したので\nこちらを直さず置いていた形です。\nチューブを取り替えができる方お願い致します！\n※直接手渡しのみのお取引になります。\n\nAmazon画像に写っている、人形を乗せる椅子はあるのでお渡しできます！(ピロピロは無くしてしまっているのでお付けできかねます)\n\n写真にて状態確認いただきご質問あればお気軽にどうぞ☺︎\n\n神経質でない方お願い致します！",
+    "seller_rating": 0.9986807387862797,
+    "seller_review_count": 1516
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m71306414998",
+    "name": "子供用自転車 キッズサイクル パープル　アサヒ　１６インチ",
+    "price": 5000,
+    "condition_id": 5,
+    "condition": "傷や汚れあり",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m71306414998",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m71306414998_1.jpg?1795708408",
+    "is_shop": false,
+    "brand": null,
+    "description": "パープルカラーのフレームにカモフラージュ柄のパッドをあしらった、フロントバスケット付きの子供用自転車です。\n\n- カラー: パープル\n- 付属品: フロントバスケット\n\nご覧いただきありがとうございます。\nアサヒ自転車で新品で買いました。\n防犯登録解除してのお渡しとなります。\n\n引き取り歓迎\n兵庫県丹波篠山市になります。\n相談していただけたら近県待ち合わせ可能です。",
+    "seller_rating": 1.0,
+    "seller_review_count": 113
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m33955741384",
+    "name": "サイクルベースあさひ 子供用 18インチ 愛知 三重 引き取り優先",
+    "price": 3500,
+    "condition_id": 4,
+    "condition": "やや傷や汚れあり",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m33955741384",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m33955741384_1.jpg?1795574729",
+    "is_shop": false,
+    "brand": "サイクルベースあさひ",
+    "description": "ご覧いただきありがとうございます。\n\n補助輪付きで練習用に最適な、子供用自転車です。\n\n- ブランド: サイクルベースあさひ\n- モデル名: INNOVATION FACTORY 16インチ\n- カラー: 黄色\n- 付属品: 補助輪 アシストバー\n- 装備: フロントバスケット\n\n中古品のため、使用に伴う小傷・スレ・汚れ・サビ等があります。状態は写真にてご確認ください。\nパンク等はなく問題なく使用できます。\n\n直接引き取りを希望します。(愛知西部、三重北部エリア)\n\n\nあくまでも中古品の為ご理解いただける方、よろしくお願いいたします。\n\n他サイトでも出品しています。\n急に取り下げる事がありますのでご理解下さい。",
+    "seller_rating": 0.985239852398524,
+    "seller_review_count": 271
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m85051700971",
+    "name": "子供自転車 16インチアルミフレーム手渡しのみ",
+    "price": 3300,
+    "condition_id": 4,
+    "condition": "やや傷や汚れあり",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m85051700971",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m85051700971_1.jpg?1789981072",
+    "is_shop": false,
+    "brand": null,
+    "description": "16インチのキッズ自転車です。\n説明書などはありません。\n\nサイクルベースあさひusedで購入\n本体自体はメンテナンスもしていただきましたが現在、タイヤはパンクしています。修理して使っていただける方にお譲りしたいと思っています。\n年長の子供が使っていました。\n屋内にて保管しておりました。\n\nメーカーなどは写真にてご確認ください。スタンド付きです。ボディはアルミ製です☆\n\n京都駅3km圏内目安にて、直接引き渡し可能な方限定でお願いします。\n基本的に土日でお願いしたいです。\n\nよろしくお願いします(*^^*)\n\n子供用自転車\n16インチ\nキッズ自転車\nサイクルベースあさひ",
+    "seller_rating": 1.0,
+    "seller_review_count": 121
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m90199588415",
+    "name": "XERES 子供用自転車 16インチ",
+    "price": 3000,
+    "condition_id": 3,
+    "condition": "目立った傷や汚れなし",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m90199588415",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m90199588415_1.jpg?1796105322",
+    "is_shop": false,
+    "brand": "XERES",
+    "description": "XERESの16インチ子供用自転車です。練習用や遊び用に適したサイズ感です。\nサビ多数、キズもかなり有ります。\nシート破れてます。\n\n- ブランド: XERES\n- サイズ: 16インチ\n\nご覧いただきありがとうございます。\n値段相談アリ\n送料着払い、又は直接引き取りでお願いします。\n画像判断でお願いします。",
+    "seller_rating": 1.0,
+    "seller_review_count": 32
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m52809819313",
+    "name": "引き取り限定　Mario Kart キッズ自転車 幼児用自転車　16インチ",
+    "price": 2000,
+    "condition_id": 6,
+    "condition": "全体的に状態が悪い",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m52809819313",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m52809819313_1.jpg?1795849077",
+    "is_shop": false,
+    "brand": "サイクルベースあさひ",
+    "description": "引き取り限定\n\nサイズは16インチ\n\n10年以上の古い自転車になります。\n傷、サビありますので、写真の確認お願いします。\n前タイヤはパンクしており、タイヤ、チューブの交換が必要になります。\n\n当方 瀬戸内市からの出品です\n手渡し引き取り限定です \n\n※発送はしないのでご注意下さい※\n\nよろしくお願いいたします",
+    "seller_rating": 0.9995291902071564,
+    "seller_review_count": 2124
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m31671696116",
+    "name": "トロピカル～ジュ！プリキュア 子供用自転車",
+    "price": 3980,
+    "condition_id": 5,
+    "condition": "傷や汚れあり",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m31671696116",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m31671696116_1.jpg?1796118158",
+    "is_shop": false,
+    "brand": null,
+    "description": "トロピカル～ジュ！プリキュアのキャラクターデザインが施された、ピンクとホワイトの可愛らしい子供用自転車です。\n\n- キャラクター: トロピカル～ジュ！プリキュア\n- タイヤサイズ: 16インチ\n- カラー: ピンク・ホワイト\n\n【引取り限定】錦糸町駅、亀戸駅から徒歩15分の自宅前\n\n使用感があり。傷や錆、その他の不備に対しては責任とれず、神経質な方はご遠慮ください。写真判断でお願いいたします。\n\n現地にて、動作や乗りやすさ等、確認していただき、ご評価・ご購入ください。\n\nご覧いただきありがとうございます。",
+    "seller_rating": 1.0,
+    "seller_review_count": 323
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m43587058270",
+    "name": "KENT 子供用自転車 16インチ グリーン",
+    "price": 3500,
+    "condition_id": 5,
+    "condition": "傷や汚れあり",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m43587058270",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m43587058270_1.jpg?1792224022",
+    "is_shop": false,
+    "brand": "Kent",
+    "description": "鮮やかなメタリックグリーンのフレームが特徴的な、KENT製キッズ用自転車です。\n\n- ブランド: KENT\n- モデル名: Incognito\n- カラー: メタリックグリーン\n- サイズ: 16インチ\n- 付属品: フロントバスケット、ハンドルバーパッド、ベル\n\n【自転車の状態】\nサビ、キズ、凹み、曲がり、汚れなどが多数あります.\n詳しくは写真をご確認くださ.\nご覧いただきありがとうございます.",
+    "seller_rating": 0.9912280701754386,
+    "seller_review_count": 114
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m81173511627",
+    "name": "（引き取り限定）幼児用自転車 16インチ　補助輪・補助棒付き",
+    "price": 1900,
+    "condition_id": 6,
+    "condition": "全体的に状態が悪い",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m81173511627",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m81173511627_1.jpg?1791687764",
+    "is_shop": false,
+    "brand": "HELLO KITTY",
+    "description": "ハローキティデザインの幼児用自転車です。補助輪と練習用の補助棒が付属しており、お子様の自転車練習に最適です。\n\n色あせ、サビ、汚れあります。お店で点検してもらい、サドル調節ができ、パンクがなく、ブレーキが効き、すぐに乗れる状態にしました。\n\n登録抹消済みです。ご希望があれば写真の登録シールは剥がし、譲渡証明書を作成いたします（お引き渡しの際に譲受人様のお名前やご住所などもご記入いただき、当方でも控えを1部保管させていただきます。）\n\n写真のものがすべてです。タイヤの飾りやベルのカスタマイズをしています。ご理解の上、購入お願いします。TXつくば駅周辺で平日の夕方か土日の引取りでお願いします。\n\n- ブランド: ハローキティ\n- カラー: ピンク/水色\n- 付属品: 補助輪、補助棒\n- 特徴: 前カゴ付き\n\nご覧いただきありがとうございます。",
+    "seller_rating": 0.9992553983618764,
+    "seller_review_count": 1343
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m43216007964",
+    "name": "キックバイク　バランスバイク　マリオカート",
+    "price": 4900,
+    "condition_id": 4,
+    "condition": "やや傷や汚れあり",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m43216007964",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m43216007964_1.jpg?1794710761",
+    "is_shop": false,
+    "brand": null,
+    "description": "【中古品】キッズ用キックバイク（ペダルなし自転車）\n\nお子様の自転車デビュー前の練習用にいかがでしょうか。バランス感覚を養うのに最適です。\n\n孫が保育園時代に使用していたものです。使用頻度はそれなりにありますが、目立った大きなキズはなく、比較的きれいな状態かと思います。\n\n【商品状態について】\n・サドル部分にシールを剥がした跡がございます。\n・車体にマリオのシールが貼ってありますが、可愛らしいためそのままの状態で出品いたします。\n・長期自宅保管品のため、経年による細かなキズや汚れの見落としがある可能性がございます。完品をお求めの方や神経質な方はご購入をお控えください。\n\n【商品詳細】\n・ペット、喫煙者はおりません。\n・サイズ感につきましては、写真にて16インチのキッズ自転車と並べた画像をご参照ください。\n・状態の詳細は写真にてご確認ください。\n\n商品は配送致しません。\n手渡しとなります。\n石川県アル・プラザ津幡まで取りに来て頂ける方に限定致します。\n\nお支払はメルカリの規則に従って頂きます。\n\n物を見てからの購入でも大丈夫です。\n\n中古品であることをご理解いただける方、ぜひご検討ください。よろしくお願いいたします。",
+    "seller_rating": 0.9943342776203966,
+    "seller_review_count": 353
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m67303496896",
+    "name": "自転車用補助車 14型・16型対応",
+    "price": 1200,
+    "condition_id": 3,
+    "condition": "目立った傷や汚れなし",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m67303496896",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m67303496896_1.jpg?1757168488",
+    "is_shop": false,
+    "brand": null,
+    "description": "14型・16型に対応した自転車用補助車。\n\n- タイプ: 補助車\n- 対応サイズ: 14型・16型\n- 取り扱い説明書: 付属\n- 色: 黒・銀\n- 材質: 金属・プラスチック\n\n中古品のため使用感は若干あります。\n\nご覧いただきありがとうございます。",
+    "seller_rating": 1.0,
+    "seller_review_count": 39
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m81375473092",
+    "name": "【引取限定】LOUIS GARNEAU 子供用自転車 水色　16インチ",
+    "price": 5000,
+    "condition_id": 6,
+    "condition": "全体的に状態が悪い",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m81375473092",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m81375473092_1.jpg?1794123860",
+    "is_shop": false,
+    "brand": "LOUIS GARNEAU",
+    "description": "LOUIS GARNEAU ルイガノ\n16インチのキッズバイクです。\nLGS-J16\n\nハンドルバーパッドとフロントバスケットを装備した、ライトブルーカラーのキッズ用自転車です。\n\n- ブランド: LOUIS GARNEAU\nLGS-J\nサイズ 16インチ\n- カラー: ライトブルー\n- 装備: フロントバスケット、ハンドルバーパッド、ベル\n- サドルカラー: ホワイト/ブラック\n\nこちらで購入した自転車です。サイズアウトしたため出品致します。\n\n鮮やかな水色なので、男児・女児どちらもで似合うと思います。所々傷やサビ、カゴ部分に塗装の剥がれ、ハンドルグリップの劣化などがあります。写真でご確認ください。\n\n※都内での直接手渡しを希望いたします。\nこちらは世田谷区です。\n\n中古である事をご理解頂き、引き取り可能な方、宜しくお願い致します(^^)\n\nなお、他サイトでも出品しているため、タイミングによっては売り切れとなります。ご理解ください。\n\n\nご覧いただきありがとうございます。\n\n#子供\n#キッズ\n#自転車\n#16インチ\n#ルイガノ\n#LOUIS_GARNEAU",
+    "seller_rating": 0.997946611909651,
+    "seller_review_count": 487
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m50689410773",
+    "name": "【新品】昭和インダストリーズ 幼児用自転車 正爪用両立スタンド　16号",
+    "price": 1555,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m50689410773",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m50689410773_1.jpg?1788103656",
+    "is_shop": false,
+    "brand": null,
+    "description": "子供用の自転車につけようとして購入しましたが、別のものにしたので未使用品です。\n\n\n【説明】\n幼児用自転車 16型 正爪自転車用両立スタンド/\n補助輪を取り外した幼児用自転車に取付けていただけます\n\n取付必要工具:15ｍｍスパナ / \n取付作業時間の目安:10分",
+    "seller_rating": 0.9949238578680203,
+    "seller_review_count": 591
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  }
+ ]
+}

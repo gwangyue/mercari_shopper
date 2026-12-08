@@ -1,0 +1,172 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m33955741384",
+  "body": null,
+  "recorded_at": 1796730808
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m33955741384",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 154,
+    "ratings": {
+     "good": 267,
+     "normal": 3,
+     "bad": 1
+    },
+    "num_ratings": 271,
+    "score": 266,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "buyer": {
+    "region_code": "",
+    "link": {
+     "title": "自動車車体の購入ガイド",
+     "url": "https://www.mercari.com/jp/guide/car/buy-01/"
+    }
+   },
+   "status": "on_sale",
+   "name": "サイクルベースあさひ 子供用 18インチ 愛知 三重 引き取り優先",
+   "price": 3000,
+   "description": "ご覧いただきありがとうございます。\n\n補助輪付きで練習用に最適な、子供用自転車です。\n\n- ブランド: サイクルベースあさひ\n- モデル名: INNOVATION FACTORY 16インチ\n- カラー: 黄色\n- 付属品: 補助輪 アシストバー\n- 装備: フロントバスケット\n\n中古品のため、使用に伴う小傷・スレ・汚れ・サビ等があります。状態は写真にてご確認ください。\nパンク等はなく問題なく使用できます。\n\n直接引き取りを希望します。(愛知西部、三重北部エリア)\n\n\nあくまでも中古品の為ご理解いただける方、よろしくお願いいたします。\n\n他サイトでも出品しています。\n急に取り下げる事がありますのでご理解下さい。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m33955741384_1.jpg?1795574729",
+    "https://static.mercdn.net/item/detail/orig/photos/m33955741384_2.jpg?1795574946",
+    "https://static.mercdn.net/item/detail/orig/photos/m33955741384_3.jpg?1795574946",
+    "https://static.mercdn.net/item/detail/orig/photos/m33955741384_4.jpg?1795574946",
+    "https://static.mercdn.net/item/detail/orig/photos/m33955741384_5.jpg?1795574946",
+    "https://static.mercdn.net/item/detail/orig/photos/m33955741384_6.jpg?1795574946"
+   ],
+   "photo_paths": [
+    "photos/m33955741384_1.jpg",
+    "photos/m33955741384_2.jpg",
+    "photos/m33955741384_3.jpg",
+    "photos/m33955741384_4.jpg",
+    "photos/m33955741384_5.jpg",
+    "photos/m33955741384_6.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m33955741384_1.jpg?1795574729"
+   ],
+   "item_category": {
+    "id": 900,
+    "name": "自転車本体",
+    "display_order": 1,
+    "parent_category_id": 1139,
+    "parent_category_name": "自転車",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車"
+   },
+   "item_category_ntiers": {
+    "id": 9634,
+    "name": "子供用自転車・ジュニアシティ",
+    "display_order": 2,
+    "parent_category_id": 9631,
+    "parent_category_name": "キッズサイクル",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1318,
+     "name": "車・バイク・自転車",
+     "display_order": 0
+    },
+    {
+     "id": 1139,
+     "name": "自転車",
+     "display_order": 0
+    },
+    {
+     "id": 900,
+     "name": "自転車本体",
+     "display_order": 0
+    },
+    {
+     "id": 9631,
+     "name": "キッズサイクル",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 4,
+    "name": "やや傷や汚れあり",
+    "subname": "目につく傷や汚れがある"
+   },
+   "item_brand": {
+    "id": 18977,
+    "name": "サイクルベースあさひ",
+    "sub_name": "CYCLE BASE asahi"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 1,
+    "name": "着払い(購入者負担)",
+    "code": "buyer"
+   },
+   "shipping_method": {
+    "id": 1,
+    "name": "未定",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 24,
+    "name": "三重県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 23,
+   "num_comments": 10,
+   "registered_prices_count": 0,
+   "updated": 1796281672,
+   "created": 1795574729,
+   "pager_id": 5807190170,
+   "liked": false,
+   "checksum": "ca1df4a1dcc470f064bc1bbae2dd9a8b",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": false,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "サイクルベースあさひ 子供用 18インチ 愛知 三重 引き取り優先",
+   "meta_subtitle": "サイクルベースあさひ・やや傷や汚れあり",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

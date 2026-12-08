@@ -1,0 +1,186 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m99207350234",
+  "body": null,
+  "recorded_at": 1796730805
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m99207350234",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 375,
+    "ratings": {
+     "good": 510,
+     "normal": 2,
+     "bad": 1
+    },
+    "num_ratings": 513,
+    "score": 509,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "buyer": {
+    "region_code": "",
+    "link": {
+     "title": "自動車車体の購入ガイド",
+     "url": "https://www.mercari.com/jp/guide/car/buy-01/"
+    }
+   },
+   "status": "on_sale",
+   "name": "【引取限定／大阪】tokyobike 子供用自転車",
+   "price": 4300,
+   "description": "ご覧いただきありがとうございます。\n人気のキッズ自転車「little tokyobike（リトルトーキョーバイク）」の16インチです。\n\nおしゃれなデザインと軽い漕ぎ心地で、初めての自転車練習にぴったりです。\n\n⭐︎別売りのフロントバスケット（前カゴ）付き　歪みなし\n⭐︎取り外した純正の補助輪・ナットキャップもセットでお付けしますので、お子様の成長に合わせてすぐにお使いいただけます。\n\n\n\n【商品詳細】\n・ブランド：tokyobike（トーキョーバイク）\n・サイズ：16インチ（適応身長目安：95cm〜115cm）\n・カラー：トマト（レッド）\n・付属品：フロントバスケット（前カゴ）、純正補助輪、ナットキャップ\n\n【状態について】\n多少の傷や汚れ、金属部分のサビなどがあります。\n（※写真にて状態をご確認ください）\nサドルやタイヤの溝はまだ残っており、走る・止まるなどの基本動作に問題はありません。\n自転車を立てる際のスタンドのナットが緩んでいますので、ご使用前に工具等で締め直しをお願いいたします。\n\n中古品・自宅保管品にご理解いただける方のみご購入をお願いいたします。\n\n【お渡し・発送方法について】\n\nダンボールがないので直接引き取りに来れる方よろしくお願いします！\n\n各線　新大阪駅\n\nご質問などありましたら、お気軽にコメントください！\nよろしくお願いいたします。\n\n#tokyobike #トーキョーバイク #littletokyobike #リトルトーキョーバイク #キッズ自転車 #子供用自転車 #16インチ",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m99207350234_1.jpg?1795912266",
+    "https://static.mercdn.net/item/detail/orig/photos/m99207350234_2.jpg?1795911145",
+    "https://static.mercdn.net/item/detail/orig/photos/m99207350234_3.jpg?1795911145",
+    "https://static.mercdn.net/item/detail/orig/photos/m99207350234_4.jpg?1795911830",
+    "https://static.mercdn.net/item/detail/orig/photos/m99207350234_5.jpg?1795911830",
+    "https://static.mercdn.net/item/detail/orig/photos/m99207350234_6.jpg?1795911830",
+    "https://static.mercdn.net/item/detail/orig/photos/m99207350234_7.jpg?1795911830",
+    "https://static.mercdn.net/item/detail/orig/photos/m99207350234_8.jpg?1795911830",
+    "https://static.mercdn.net/item/detail/orig/photos/m99207350234_9.jpg?1795911830"
+   ],
+   "photo_paths": [
+    "photos/m99207350234_1.jpg",
+    "photos/m99207350234_2.jpg",
+    "photos/m99207350234_3.jpg",
+    "photos/m99207350234_4.jpg",
+    "photos/m99207350234_5.jpg",
+    "photos/m99207350234_6.jpg",
+    "photos/m99207350234_7.jpg",
+    "photos/m99207350234_8.jpg",
+    "photos/m99207350234_9.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m99207350234_1.jpg?1795912266"
+   ],
+   "item_category": {
+    "id": 1330,
+    "name": "タイヤ・ホイール",
+    "display_order": 3,
+    "parent_category_id": 2650,
+    "parent_category_name": "車",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車"
+   },
+   "item_category_ntiers": {
+    "id": 3551,
+    "name": "16インチ",
+    "display_order": 5,
+    "parent_category_id": 1112,
+    "parent_category_name": "ホイール",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1318,
+     "name": "車・バイク・自転車",
+     "display_order": 0
+    },
+    {
+     "id": 2650,
+     "name": "車",
+     "display_order": 0
+    },
+    {
+     "id": 1330,
+     "name": "タイヤ・ホイール",
+     "display_order": 0
+    },
+    {
+     "id": 1112,
+     "name": "ホイール",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 4,
+    "name": "やや傷や汚れあり",
+    "subname": "目につく傷や汚れがある"
+   },
+   "item_brand": {
+    "id": 38380,
+    "name": "TOKYOBIKE",
+    "sub_name": "TOKYOBIKE"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 27,
+    "name": "大阪府"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 6,
+   "num_comments": 5,
+   "registered_prices_count": 0,
+   "updated": 1796429275,
+   "created": 1795911145,
+   "pager_id": 5808199418,
+   "liked": false,
+   "checksum": "425af19db023cb2bbec5715c770c23a4",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "tokyobike",
+    "トーキョーバイク",
+    "littletokyobike",
+    "リトルトーキョーバイク",
+    "キッズ自転車",
+    "子供用自転車",
+    "16インチ"
+   ],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "【引取限定／大阪】tokyobike 子供用自転車",
+   "meta_subtitle": "TOKYOBIKE・やや傷や汚れあり",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

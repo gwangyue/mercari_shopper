@@ -1,0 +1,158 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m41517146652",
+  "body": null,
+  "recorded_at": 1796730862
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m41517146652",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 13944,
+    "ratings": {
+     "good": 12793,
+     "normal": 17,
+     "bad": 65
+    },
+    "num_ratings": 12875,
+    "score": 12728,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "任天堂 ゲームボーイミクロ GBM 液晶保護フィルム 光沢仕様 G506",
+   "price": 630,
+   "description": "任天堂 NINTENDO ゲームボーイミクロ GBM 対応 液晶保護フィルム 高透過率 指紋防止 キズ防止 画面保護 光沢仕様 日本製素材 レトロゲーム 専用サイズ\r\n\r\n【ゲームボーイミクロ専用設計】 任天堂 GAMEBOY micro (GBM / OXY-001) の独特な曲面形状やボタン配置に合わせて精巧にカットされた専用の液晶保護シートです。\r\n【大切な本体を傷・汚れから守る】希少価値の高まっているレトロゲーム機の画面を、擦り傷やホコリ、手の皮脂汚れからしっかりとガードします。コレクションや本体の価値を末永く維持したい方におすすめです。\r\n【指紋防止＆スムーズな操作】防指紋・撥水コーティングにより、指紋や汚れがつきにくく、付着した場合もクロス等でサッと拭き取ることができます。表面はさらさらとした質感で滑らかな触り心地です。\r\n【簡単貼り付け＆気泡ゼロ】 特殊なシリコン自己吸着層を採用しているため、位置を合わせて置くだけでスーッと画面に貼り付き、気泡が入りにくく初心者でも綺麗に貼ることができます。\r\n※バルク品のためパッケージや説明書はありませんのでご了承ください。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m41517146652_1.jpg?1794813021",
+    "https://static.mercdn.net/item/detail/orig/photos/m41517146652_2.jpg?1794813021",
+    "https://static.mercdn.net/item/detail/orig/photos/m41517146652_3.jpg?1794813021",
+    "https://static.mercdn.net/item/detail/orig/photos/m41517146652_4.jpg?1794813021",
+    "https://static.mercdn.net/item/detail/orig/photos/m41517146652_5.jpg?1794813021"
+   ],
+   "photo_paths": [
+    "photos/m41517146652_1.jpg",
+    "photos/m41517146652_2.jpg",
+    "photos/m41517146652_3.jpg",
+    "photos/m41517146652_4.jpg",
+    "photos/m41517146652_5.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m41517146652_1.jpg?1794813021"
+   ],
+   "item_category": {
+    "id": 7135,
+    "name": "その他機種",
+    "display_order": 9998,
+    "parent_category_id": 76,
+    "parent_category_name": "テレビゲーム",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ"
+   },
+   "item_category_ntiers": {
+    "id": 7182,
+    "name": "周辺機器",
+    "display_order": 5,
+    "parent_category_id": 7179,
+    "parent_category_name": "ゲームボーイ",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1328,
+     "name": "ゲーム・おもちゃ・グッズ",
+     "display_order": 0
+    },
+    {
+     "id": 76,
+     "name": "テレビゲーム",
+     "display_order": 0
+    },
+    {
+     "id": 7135,
+     "name": "その他機種",
+     "display_order": 0
+    },
+    {
+     "id": 7179,
+     "name": "ゲームボーイ",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 9,
+    "name": "郵便（定型、定形外、書留など）",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 43,
+    "name": "熊本県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 2,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1794813021,
+   "created": 1794813021,
+   "pager_id": 5804905046,
+   "liked": false,
+   "checksum": "0f988bbfc652c3724f1111020872e78b",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": false,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "任天堂 ゲームボーイミクロ GBM 液晶保護フィルム 光沢仕様 G506",
+   "meta_subtitle": "新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

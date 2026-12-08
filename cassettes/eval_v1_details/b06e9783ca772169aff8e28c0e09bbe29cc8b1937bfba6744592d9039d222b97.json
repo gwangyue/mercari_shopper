@@ -1,0 +1,168 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m92475234257",
+  "body": null,
+  "recorded_at": 1796730820
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m92475234257",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 246,
+    "ratings": {
+     "good": 311,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 311,
+    "score": 311,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "trading",
+   "name": "Tiffany & Co. ダイヤモンドネックレス",
+   "price": 29300,
+   "description": "Tiffany ティファニー \nバイザヤード ネックレス ダイヤ シルバー 925\n\n数回着用しましたが、\n使う機会がないのでお譲りいたします。\n\n紙袋の角が剥げておりますので、\n不要でしたらお申し付けください。\n\n素人の自宅保管となりますので、\n気になる方はご遠慮ください。\nまた、シルバー925のため日々変色があります。\nご了承ください。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m92475234257_1.jpg?1795582904",
+    "https://static.mercdn.net/item/detail/orig/photos/m92475234257_2.jpg?1795582904",
+    "https://static.mercdn.net/item/detail/orig/photos/m92475234257_3.jpg?1795582904",
+    "https://static.mercdn.net/item/detail/orig/photos/m92475234257_4.jpg?1795582904",
+    "https://static.mercdn.net/item/detail/orig/photos/m92475234257_5.jpg?1796226487"
+   ],
+   "photo_paths": [
+    "photos/m92475234257_1.jpg",
+    "photos/m92475234257_2.jpg",
+    "photos/m92475234257_3.jpg",
+    "photos/m92475234257_4.jpg",
+    "photos/m92475234257_5.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m92475234257_1.jpg?1795582904"
+   ],
+   "item_category": {
+    "id": 21,
+    "name": "アクセサリー",
+    "display_order": 7,
+    "parent_category_id": 1,
+    "parent_category_name": "レディース",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 226,
+    "name": "ネックレス",
+    "display_order": 1,
+    "parent_category_id": 21,
+    "parent_category_name": "アクセサリー",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 1,
+     "name": "レディース",
+     "display_order": 0
+    },
+    {
+     "id": 21,
+     "name": "アクセサリー",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 2,
+    "name": "未使用に近い",
+    "subname": "数回使用し、あまり使用感がない"
+   },
+   "item_brand": {
+    "id": 809,
+    "name": "TIFFANY",
+    "sub_name": "TIFFANY"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 11,
+    "name": "埼玉県"
+   },
+   "shipping_duration": {
+    "id": 2,
+    "name": "2~3日で発送",
+    "min_days": 2,
+    "max_days": 3
+   },
+   "shipping_class": {
+    "id": 32,
+    "name": "ゆうパケットポスト",
+    "description": "ゆうパケットポスト",
+    "fee": 215,
+    "carrier": "japan_post",
+    "carrier_display_name": "日本郵便",
+    "request_class_display_name": "ゆうパケットポスト",
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 215,
+    "total_fee": 215,
+    "is_pickup": false
+   },
+   "num_likes": 33,
+   "num_comments": 4,
+   "registered_prices_count": 0,
+   "updated": 1796643555,
+   "created": 1795582904,
+   "pager_id": 5807214695,
+   "liked": false,
+   "checksum": "e8cbaa1da562869b74852895b9e2ec3d",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "transaction_evidence": {
+    "id": 2410348644,
+    "status": "wait_review"
+   },
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "Tiffany & Co. ダイヤモンドネックレス",
+   "meta_subtitle": "TIFFANY・未使用に近い",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

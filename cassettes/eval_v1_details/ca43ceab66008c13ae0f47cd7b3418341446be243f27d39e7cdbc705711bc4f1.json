@@ -1,0 +1,178 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m41538735210",
+  "body": null,
+  "recorded_at": 1796730848
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m41538735210",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 120,
+    "ratings": {
+     "good": 143,
+     "normal": 4,
+     "bad": 1
+    },
+    "num_ratings": 148,
+    "score": 142,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "buyer": {
+    "region_code": "",
+    "link": {
+     "title": "スマホ取引ガイド",
+     "url": "https://www.mercari.com/jp/guide/smartphone/"
+    }
+   },
+   "status": "trading",
+   "name": "【即日発送・未使用品】iPhone15pro 128GB ホワイト",
+   "price": 119000,
+   "description": "商品名　：iPhone15pro\nブランド：Apple\n容量　　：128G\nカラー　：ホワイトチタニウム\nサイズ　：6.1インチ\n購入先　：apple store(SIMフリー)\nIMEI   　：3\n電池容量：100%\nセット品：充電ケーブル(新品),説明書,箱\n\n\n補足\n補償にて交換した為、未使用品です。\n購入時入っていた充電ケーブルは未使用になります。\n\n格安SIM（UQ.ワイモバイル.ahamo.povo）にて動作確認実施済み。\n\n端末の為、交換返品キャンセルは行いません。\n不具合の際はapplestoreまでお願い致します。\n\n#iPhone\n#iPhone15\n#iPhone15pro\n#iPhone16\n#iPhone16pro\n#iPhone17\n#iPhone17pro\n#スマホ\n#android\n#Xperia\n#GALAXY\n#SHARP\n#apple\n#Apple",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m41538735210_1.jpg?1795943079",
+    "https://static.mercdn.net/item/detail/orig/photos/m41538735210_2.jpg?1795943079",
+    "https://static.mercdn.net/item/detail/orig/photos/m41538735210_3.jpg?1795943079",
+    "https://static.mercdn.net/item/detail/orig/photos/m41538735210_4.jpg?1795943079"
+   ],
+   "photo_paths": [
+    "photos/m41538735210_1.jpg",
+    "photos/m41538735210_2.jpg",
+    "photos/m41538735210_3.jpg",
+    "photos/m41538735210_4.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m41538735210_1.jpg?1795943079"
+   ],
+   "item_category": {
+    "id": 859,
+    "name": "スマートフォン本体",
+    "display_order": 1,
+    "parent_category_id": 100,
+    "parent_category_name": "スマートフォン・携帯電話",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン",
+    "brand_group_id": 1
+   },
+   "item_category_ntiers": {
+    "id": 859,
+    "name": "スマートフォン本体",
+    "display_order": 1,
+    "parent_category_id": 100,
+    "parent_category_name": "スマートフォン・携帯電話",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 7,
+     "name": "スマホ・タブレット・パソコン",
+     "display_order": 0
+    },
+    {
+     "id": 100,
+     "name": "スマートフォン・携帯電話",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "item_brand": {
+    "id": 3272,
+    "name": "Apple",
+    "sub_name": "Apple"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 40,
+    "name": "福岡県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 24,
+   "num_comments": 3,
+   "registered_prices_count": 0,
+   "updated": 1796689868,
+   "created": 1795943079,
+   "pager_id": 5808295220,
+   "liked": false,
+   "checksum": "fec4dcd582b12f036bd55b768c7d8fdb",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "iPhone",
+    "iPhone15",
+    "iPhone15pro",
+    "iPhone16",
+    "iPhone16pro",
+    "iPhone17",
+    "iPhone17pro",
+    "スマホ",
+    "android",
+    "Xperia",
+    "GALAXY",
+    "SHARP",
+    "apple",
+    "Apple"
+   ],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "transaction_evidence": {
+    "id": 2413289566,
+    "status": "wait_shipping"
+   },
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": true,
+   "is_dismissed": false,
+   "meta_title": "【即日発送・未使用品】iPhone15pro 128GB ホワイト",
+   "meta_subtitle": "Apple・新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

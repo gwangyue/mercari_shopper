@@ -1,0 +1,175 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m11684117646",
+  "body": null,
+  "recorded_at": 1796730822
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m11684117646",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 1707,
+    "ratings": {
+     "good": 1595,
+     "normal": 0,
+     "bad": 4
+    },
+    "num_ratings": 1599,
+    "score": 1591,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "✨人気✨ティファニー ペンダントトップ オープンハート ネックレス シルバー",
+   "price": 8480,
+   "description": "《即購入＆価格相談大歓迎❣️送料無料＆匿名配送❣️》\n\n《ブランド》\n Tiffany & Co. ティファニー\n\n《特徴キーワード》 \n人気 希少 オープンハート ペンダントトップ シルバー SV シルバー925 アクセサリー ジュエリー トレンド ネックレス スターリングシルバー アイコニック ブランド レア 入手困難 ロゴ入り などをお探しの方にオススメ❣️\n\n《状態》\n大事に使用していましたので、目立った傷や汚れなどはなく、比較的綺麗な状態かと思います。\nクローゼットにて保管しておりました。\n中古品であるということをご理解の上ご検討くださいませ。\n\n《サイズ／素材／カラー／重さ》\n  ・モチーフ 横幅22㎜ × 高さ20㎜\n  ・素材 SV、シルバー925 \n  ・カラー シルバー\n  ・重さ 3.7g\n\n《オススメポイント》\n  ・エルサ・ペレッティ™ オープン ハート ペンダント❣️\n  ・美品❣️\n  ・人気❣️\n  ・スターリングシルバー❣️\n  ・希少、レア、入手困難❣️\n  ・オープンハート❣️\n\n《その他》\n  ・他にも多ジャンル出品中です\n　     #クローゼット保管一覧\n\n《検索キーワード》\n#Tiffany\n#ティファニー\n#ペンダント\n#ペンダントトップ\n#シルバー\n#ジュエリー\n#アクセサリー\n#SV\n#スターリングシルバー\n#エルサペレッティ\n#ブランド\n#トレンド\n#人気\n#ネックレス\n#オープンハート",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m11684117646_1.jpg?1796127796",
+    "https://static.mercdn.net/item/detail/orig/photos/m11684117646_2.jpg?1796127796",
+    "https://static.mercdn.net/item/detail/orig/photos/m11684117646_3.jpg?1796127796",
+    "https://static.mercdn.net/item/detail/orig/photos/m11684117646_4.jpg?1796127796",
+    "https://static.mercdn.net/item/detail/orig/photos/m11684117646_5.jpg?1796127796"
+   ],
+   "photo_paths": [
+    "photos/m11684117646_1.jpg",
+    "photos/m11684117646_2.jpg",
+    "photos/m11684117646_3.jpg",
+    "photos/m11684117646_4.jpg",
+    "photos/m11684117646_5.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m11684117646_1.jpg?1796127796"
+   ],
+   "item_category": {
+    "id": 21,
+    "name": "アクセサリー",
+    "display_order": 7,
+    "parent_category_id": 1,
+    "parent_category_name": "レディース",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 226,
+    "name": "ネックレス",
+    "display_order": 1,
+    "parent_category_id": 21,
+    "parent_category_name": "アクセサリー",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 1,
+     "name": "レディース",
+     "display_order": 0
+    },
+    {
+     "id": 21,
+     "name": "アクセサリー",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "item_brand": {
+    "id": 809,
+    "name": "TIFFANY",
+    "sub_name": "TIFFANY"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 24,
+    "name": "三重県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 3,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796650081,
+   "created": 1796127796,
+   "pager_id": 5808849371,
+   "liked": false,
+   "checksum": "c8921f1447f84e8eab332b40a5f5b097",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "クローゼット保管一覧",
+    "Tiffany",
+    "ティファニー",
+    "ペンダント",
+    "ペンダントトップ",
+    "シルバー",
+    "ジュエリー",
+    "アクセサリー",
+    "SV",
+    "スターリングシルバー",
+    "エルサペレッティ",
+    "ブランド",
+    "トレンド",
+    "人気",
+    "ネックレス",
+    "オープンハート"
+   ],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "✨人気✨ティファニー ペンダントトップ オープンハート ネックレス シルバー",
+   "meta_subtitle": "TIFFANY・目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

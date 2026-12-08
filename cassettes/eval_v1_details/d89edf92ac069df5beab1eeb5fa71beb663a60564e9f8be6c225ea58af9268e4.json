@@ -1,0 +1,162 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m67303496896",
+  "body": null,
+  "recorded_at": 1796730814
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m67303496896",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 16,
+    "ratings": {
+     "good": 39,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 39,
+    "score": 39,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "buyer": {
+    "region_code": "",
+    "link": {
+     "title": "自動車車体の購入ガイド",
+     "url": "https://www.mercari.com/jp/guide/car/buy-01/"
+    }
+   },
+   "status": "on_sale",
+   "name": "自転車用補助車 14型・16型対応",
+   "price": 1200,
+   "description": "14型・16型に対応した自転車用補助車。\n\n- タイプ: 補助車\n- 対応サイズ: 14型・16型\n- 取り扱い説明書: 付属\n- 色: 黒・銀\n- 材質: 金属・プラスチック\n\n中古品のため使用感は若干あります。\n\nご覧いただきありがとうございます。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m67303496896_1.jpg?1757168488",
+    "https://static.mercdn.net/item/detail/orig/photos/m67303496896_2.jpg?1757168488",
+    "https://static.mercdn.net/item/detail/orig/photos/m67303496896_3.jpg?1757168488"
+   ],
+   "photo_paths": [
+    "photos/m67303496896_1.jpg",
+    "photos/m67303496896_2.jpg",
+    "photos/m67303496896_3.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m67303496896_1.jpg?1757168488"
+   ],
+   "item_category": {
+    "id": 9765,
+    "name": "ヘルメット・関連用品",
+    "display_order": 5,
+    "parent_category_id": 1139,
+    "parent_category_name": "自転車",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車"
+   },
+   "item_category_ntiers": {
+    "id": 9769,
+    "name": "子ども用",
+    "display_order": 10,
+    "parent_category_id": 9765,
+    "parent_category_name": "ヘルメット・関連用品",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車",
+    "size_group_id": 13,
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1318,
+     "name": "車・バイク・自転車",
+     "display_order": 0
+    },
+    {
+     "id": 1139,
+     "name": "自転車",
+     "display_order": 0
+    },
+    {
+     "id": 9765,
+     "name": "ヘルメット・関連用品",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "item_size": {
+    "id": 89,
+    "name": "子ども用"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 13,
+    "name": "東京都"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 1,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1781602987,
+   "created": 1757168488,
+   "pager_id": 5691971447,
+   "liked": false,
+   "checksum": "956b0c40641c6dfe50949002cfa1b565",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "自転車用補助車 14型・16型対応",
+   "meta_subtitle": "子ども用・目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

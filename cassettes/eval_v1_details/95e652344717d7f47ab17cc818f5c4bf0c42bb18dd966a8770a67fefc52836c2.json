@@ -1,0 +1,151 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m52953338084",
+  "body": null,
+  "recorded_at": 1796730831
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m52953338084",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 273,
+    "ratings": {
+     "good": 267,
+     "normal": 0,
+     "bad": 2
+    },
+    "num_ratings": 269,
+    "score": 265,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "iPhone15pro 空箱　付属品セット(本体はありません)",
+   "price": 1050,
+   "description": "iPhone 15proの空箱と付属品です(本体はありません)\n充電ケーブルは未使用です。\n購入した時の外箱に入れて発送します。\nよろしくお願いします。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m52953338084_1.jpg?1795963920"
+   ],
+   "photo_paths": [
+    "photos/m52953338084_1.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m52953338084_1.jpg?1795963920"
+   ],
+   "item_category": {
+    "id": 191,
+    "name": "iPhoneアクセサリー",
+    "display_order": 4,
+    "parent_category_id": 100,
+    "parent_category_name": "スマートフォン・携帯電話",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン"
+   },
+   "item_category_ntiers": {
+    "id": 3649,
+    "name": "その他",
+    "display_order": 9999,
+    "parent_category_id": 191,
+    "parent_category_name": "iPhoneアクセサリー",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 7,
+     "name": "スマホ・タブレット・パソコン",
+     "display_order": 0
+    },
+    {
+     "id": 100,
+     "name": "スマートフォン・携帯電話",
+     "display_order": 0
+    },
+    {
+     "id": 191,
+     "name": "iPhoneアクセサリー",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "item_brand": {
+    "id": 3272,
+    "name": "Apple",
+    "sub_name": "Apple"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 1,
+    "name": "北海道"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 0,
+   "num_comments": 1,
+   "registered_prices_count": 0,
+   "updated": 1796201870,
+   "created": 1795963920,
+   "pager_id": 5808357743,
+   "liked": false,
+   "checksum": "73af38ced9c22b30c4a3f6e6aeda6f08",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": true,
+   "is_dismissed": false,
+   "meta_title": "iPhone15pro 空箱　付属品セット(本体はありません)",
+   "meta_subtitle": "Apple・新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

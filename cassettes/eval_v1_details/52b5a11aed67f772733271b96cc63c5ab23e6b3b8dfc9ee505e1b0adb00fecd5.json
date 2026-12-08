@@ -1,0 +1,161 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m13315569670",
+  "body": null,
+  "recorded_at": 1796730863
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m13315569670",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 5350,
+    "ratings": {
+     "good": 3875,
+     "normal": 0,
+     "bad": 44
+    },
+    "num_ratings": 3919,
+    "score": 3831,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "新品未使用 ／ ゲームボーイミクロ 光沢 液晶保護フィルム付 即日発送",
+   "price": 300,
+   "description": "新品未使用です✨\n\n〔商品内容〕\n・GBM用 液晶保護フィルム 計 1枚\n\n〔商品説明〕\nGBM用の光沢液晶保護フィルムです。\n\n〔複数個購入の場合の価格〕\n1個 300円（現在の価格）　2個 440円\n3個 550円　5個 760円　10個 1,240円\n15個 1,710円　20個 2,170円\nコメントいただければ価格変更の対応します！\n上記に無い個数でも対応します。\n\n〔貼り付け方法（上下画面同様）〕\n『①BACK』と書かれたシールをつまんで密着面のフィルムを剥がす。\n（※フィルムを剥がした部分に触れない様に気をつけてください。）\nフィルムを剥がした面とGBM本体画面を合わせ、ホコリや気泡が入らないように貼り付ける。\n⤵︎ ⤵︎ ⤵︎\n『②FRONT』と書かれたシールをつまんで表面のフィルムを剥がす。\n（フロント側のフィルムは製造ロットによって無い場合があります。無い場合は『②FRONT』と書かれたシールのみが剥がれます。なお、フィルムの有無による品質の違いはありません。）\n⤵︎ ⤵︎ ⤵︎\n完成‼︎\n\n即日発送可能です！丁寧な梱包のうえ\n普通郵便にて配送いたします。\n\n追加料金+200円で配送方法の変更も可能です！  \n\n⚠︎普通郵便ですと大体到着まで3~5日掛かります。距離がある場合や祭日祝日などが重なると 5~10日程掛かる事もございます。\n✨早期の到着がご希望の方は\nメルカリ便への変更を”強く”お勧め致します‼︎\n\nお値下げ不可となります。\nコメントなし即購入大歓迎です♪\n\n⤵︎ ︎から他の商品も検索出来ますので\n良ろしければご覧ください✨\n\n#✞ベリ✞_GBM液晶保護フィルム\n#✞ベリ✞_液晶保護フィルム\n#✞ベリ✞_ゲーム",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m13315569670_1.jpg?1796162410",
+    "https://static.mercdn.net/item/detail/orig/photos/m13315569670_2.jpg?1796162410"
+   ],
+   "photo_paths": [
+    "photos/m13315569670_1.jpg",
+    "photos/m13315569670_2.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m13315569670_1.jpg?1796162410"
+   ],
+   "item_category": {
+    "id": 7135,
+    "name": "その他機種",
+    "display_order": 9998,
+    "parent_category_id": 76,
+    "parent_category_name": "テレビゲーム",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ"
+   },
+   "item_category_ntiers": {
+    "id": 7182,
+    "name": "周辺機器",
+    "display_order": 5,
+    "parent_category_id": 7179,
+    "parent_category_name": "ゲームボーイ",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1328,
+     "name": "ゲーム・おもちゃ・グッズ",
+     "display_order": 0
+    },
+    {
+     "id": 76,
+     "name": "テレビゲーム",
+     "display_order": 0
+    },
+    {
+     "id": 7135,
+     "name": "その他機種",
+     "display_order": 0
+    },
+    {
+     "id": 7179,
+     "name": "ゲームボーイ",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "item_brand": {
+    "id": 3256,
+    "name": "GAMEBOY",
+    "sub_name": "GAMEBOY"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 9,
+    "name": "郵便（定型、定形外、書留など）",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 13,
+    "name": "東京都"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 1,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796535990,
+   "created": 1796162410,
+   "pager_id": 5808953213,
+   "liked": false,
+   "checksum": "1542d8e0666023f1f486fdb2b0add7fe",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "✞ベリ✞_GBM液晶保護フィルム",
+    "✞ベリ✞_液晶保護フィルム",
+    "✞ベリ✞_ゲーム"
+   ],
+   "is_anonymous_shipping": false,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "新品未使用 ／ ゲームボーイミクロ 光沢 液晶保護フィルム付 即日発送",
+   "meta_subtitle": "GAMEBOY・新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

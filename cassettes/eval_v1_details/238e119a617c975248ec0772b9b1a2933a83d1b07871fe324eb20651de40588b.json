@@ -1,0 +1,167 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m28428184319",
+  "body": null,
+  "recorded_at": 1796730806
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m28428184319",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 1348,
+    "ratings": {
+     "good": 1514,
+     "normal": 2,
+     "bad": 0
+    },
+    "num_ratings": 1516,
+    "score": 1514,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "buyer": {
+    "region_code": "",
+    "link": {
+     "title": "自動車車体の購入ガイド",
+     "url": "https://www.mercari.com/jp/guide/car/buy-01/"
+    }
+   },
+   "status": "on_sale",
+   "name": "土日限定　幼児用自転車 ピンク 花柄 バスケット付き",
+   "price": 3333,
+   "description": "可愛さに惹かれてAmazonで購入し、半年ほど使用し駐輪場で保管していた子供用自転車(16インチ)です。\n購入金額15000円\n\nサビなどをとっていないのと、今パンクしているのでお安くお譲り致します！\n\nパンクは中のチューブが原因らしく\n新しいものを取り寄せ済みでしたが\nコマ無し自転車をもう一台購入したので\nこちらを直さず置いていた形です。\nチューブを取り替えができる方お願い致します！\n※直接手渡しのみのお取引になります。\n\nAmazon画像に写っている、人形を乗せる椅子はあるのでお渡しできます！(ピロピロは無くしてしまっているのでお付けできかねます)\n\n写真にて状態確認いただきご質問あればお気軽にどうぞ☺︎\n\n神経質でない方お願い致します！",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m28428184319_1.jpg?1772716523",
+    "https://static.mercdn.net/item/detail/orig/photos/m28428184319_2.jpg?1772716523",
+    "https://static.mercdn.net/item/detail/orig/photos/m28428184319_3.jpg?1772716523",
+    "https://static.mercdn.net/item/detail/orig/photos/m28428184319_4.jpg?1772716523",
+    "https://static.mercdn.net/item/detail/orig/photos/m28428184319_5.jpg?1772716523",
+    "https://static.mercdn.net/item/detail/orig/photos/m28428184319_6.jpg?1772716523"
+   ],
+   "photo_paths": [
+    "photos/m28428184319_1.jpg",
+    "photos/m28428184319_2.jpg",
+    "photos/m28428184319_3.jpg",
+    "photos/m28428184319_4.jpg",
+    "photos/m28428184319_5.jpg",
+    "photos/m28428184319_6.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m28428184319_1.jpg?1772716523"
+   ],
+   "item_category": {
+    "id": 900,
+    "name": "自転車本体",
+    "display_order": 1,
+    "parent_category_id": 1139,
+    "parent_category_name": "自転車",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車"
+   },
+   "item_category_ntiers": {
+    "id": 9632,
+    "name": "幼児用自転車",
+    "display_order": 1,
+    "parent_category_id": 9631,
+    "parent_category_name": "キッズサイクル",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1318,
+     "name": "車・バイク・自転車",
+     "display_order": 0
+    },
+    {
+     "id": 1139,
+     "name": "自転車",
+     "display_order": 0
+    },
+    {
+     "id": 900,
+     "name": "自転車本体",
+     "display_order": 0
+    },
+    {
+     "id": 9631,
+     "name": "キッズサイクル",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 5,
+    "name": "傷や汚れあり",
+    "subname": "多くの人が見てわかるような傷や汚れがある"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 1,
+    "name": "着払い(購入者負担)",
+    "code": "buyer"
+   },
+   "shipping_method": {
+    "id": 1,
+    "name": "未定",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 27,
+    "name": "大阪府"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 24,
+   "num_comments": 5,
+   "registered_prices_count": 0,
+   "updated": 1791891748,
+   "created": 1772716523,
+   "pager_id": 5738615552,
+   "liked": false,
+   "checksum": "07f336ed1b914ad6c76207dc77c0406f",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": false,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "土日限定　幼児用自転車 ピンク 花柄 バスケット付き",
+   "meta_subtitle": "傷や汚れあり",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

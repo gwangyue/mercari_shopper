@@ -1,0 +1,153 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m64089675127",
+  "body": null,
+  "recorded_at": 1796730825
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m64089675127",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 171,
+    "ratings": {
+     "good": 352,
+     "normal": 0,
+     "bad": 1
+    },
+    "num_ratings": 353,
+    "score": 351,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "ティファニー　カデナ　パドロック　トップのみ シルバー",
+   "price": 9900,
+   "description": "ご覧いただきありがとうございます。\n\nTiffany&Co.(ティファニー)\nカデナ　パドロック　ペンダントトップになります。\n\nシンプルで上品なデザインのため、日常使いからフォーマルまで幅広くお使いいただけます。\n使用回数は多くはありませんので比較的美品かと思いますが、細かい傷等はございます。\n新品ではありませんので、ご了承ください。\n\nサイズ\n縦 約19mm\n横 約14mm\n厚み 約5mm\n\n重さ約7g\n\n＊＊＊\n\nブランド：TIFFANY&Co.（ティファニー）  \nデザイン：カデナ　パドロック　ペンダントトップ\n素材：スターリングシルバー(Silver925）\n\n可能な限り実物に近い状態が分かるよう撮影しておりますので、詳細はお写真にてご確認いただき\nご納得のうえご購入をお願いいたします。\n\n\n中古品、素人自宅保管品です。匂い移り等細かいことが気になる方はご購入をお控えください。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m64089675127_1.jpg?1796122760",
+    "https://static.mercdn.net/item/detail/orig/photos/m64089675127_2.jpg?1796122760"
+   ],
+   "photo_paths": [
+    "photos/m64089675127_1.jpg",
+    "photos/m64089675127_2.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m64089675127_1.jpg?1796122760"
+   ],
+   "item_category": {
+    "id": 21,
+    "name": "アクセサリー",
+    "display_order": 7,
+    "parent_category_id": 1,
+    "parent_category_name": "レディース",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 226,
+    "name": "ネックレス",
+    "display_order": 1,
+    "parent_category_id": 21,
+    "parent_category_name": "アクセサリー",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 1,
+     "name": "レディース",
+     "display_order": 0
+    },
+    {
+     "id": 21,
+     "name": "アクセサリー",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "item_brand": {
+    "id": 809,
+    "name": "TIFFANY",
+    "sub_name": "TIFFANY"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 99,
+    "name": "未定"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 10,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796727653,
+   "created": 1796122760,
+   "pager_id": 5808834263,
+   "liked": false,
+   "checksum": "19b9192b09509c35247169bef2197925",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "ティファニー　カデナ　パドロック　トップのみ シルバー",
+   "meta_subtitle": "TIFFANY・目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

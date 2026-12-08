@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m61858543812",
+  "body": null,
+  "recorded_at": 1796730841
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m61858543812",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 1264,
+    "ratings": {
+     "good": 517,
+     "normal": 0,
+     "bad": 2
+    },
+    "num_ratings": 519,
+    "score": 515,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "iphone14 Pro クリアケース カバー MagSafe対応",
+   "price": 790,
+   "description": "対応機種\r\niphone14Proクリアケース\r\n\r\n※MagSafe(マグセーフ)対応のバンパー型クリアケースになります。\r\n\r\nMagSafe対応充電器および各種アクセサリーに利用可能！\r\n\r\n強力なマグネット搭載で差し込みのいらない超簡単充電を実現しました！\r\nMagSafe互換マグネットで使い道もいろいろで、MagSafe及び各種対応アクセサリーが楽しめます！\r\n\r\nポリカーボネートのバックパネルに加え柔軟性衝撃吸収性に優れたTPU(ウレタン)のハイブリット構造で、あなたのスマートフォンのデザインを活かしながらも頼もしく保護します♪\r\n\r\nアップル社の充電規格の15W充電はもちろん、MagSafeおよびMagSafe互換充電器が使用可能！\r\n\r\n高純度、高密度化されたTPU採用により衝撃吸収性能はもちろん本体の脱着時の傷のリスクも軽減します！\r\n\r\n※輸送中の破損を防ぐため、保護カバーの前後に保護フィルムを貼っておりますので、ご使用前に剥がしてください。\r\n※Apple純正品ではありません。\r\n※輸入品の為、パッケージ等に汚れ傷がある場合がありますが品質に問題はありません。\r\n\r\n【注意事項】\r\n・こちら新品未使用・海外製品です\r\n・ご覧になるデバイスの設定や環境によって、お色味が若干違って見える場合がございます。\r\n・配送料を抑えるために袋、封筒に入れての発送になりますのでそれでも大丈夫な方でよろしくお願いします。\r\n・細心の注意を払っておりますが、自宅保管のため神経質な方はご遠慮ください。\r\n・海外製品のため、細かなキズや小さな汚れほつれ、縫製が甘い等見受けられる場合がございます。完璧を求める方、神経質な方はご購入をご遠慮ください。\r\n・万一、商品に不備があった場合（明らかな初期不良のみ）対応させていただきます。受取評価前に取引メッセージにてご連絡をお願いします。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m61858543812_1.jpg?1795787511",
+    "https://static.mercdn.net/item/detail/orig/photos/m61858543812_2.jpg?1795787511",
+    "https://static.mercdn.net/item/detail/orig/photos/m61858543812_3.jpg?1795787511",
+    "https://static.mercdn.net/item/detail/orig/photos/m61858543812_4.jpg?1795787511",
+    "https://static.mercdn.net/item/detail/orig/photos/m61858543812_5.jpg?1795787511"
+   ],
+   "photo_paths": [
+    "photos/m61858543812_1.jpg",
+    "photos/m61858543812_2.jpg",
+    "photos/m61858543812_3.jpg",
+    "photos/m61858543812_4.jpg",
+    "photos/m61858543812_5.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m61858543812_1.jpg?1795787511"
+   ],
+   "item_category": {
+    "id": 191,
+    "name": "iPhoneアクセサリー",
+    "display_order": 4,
+    "parent_category_id": 100,
+    "parent_category_name": "スマートフォン・携帯電話",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン"
+   },
+   "item_category_ntiers": {
+    "id": 3644,
+    "name": "ソフト・ハードケース",
+    "display_order": 1,
+    "parent_category_id": 1208,
+    "parent_category_name": "iPhone用ケース",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 7,
+     "name": "スマホ・タブレット・パソコン",
+     "display_order": 0
+    },
+    {
+     "id": 100,
+     "name": "スマートフォン・携帯電話",
+     "display_order": 0
+    },
+    {
+     "id": 191,
+     "name": "iPhoneアクセサリー",
+     "display_order": 0
+    },
+    {
+     "id": 1208,
+     "name": "iPhone用ケース",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 13,
+    "name": "東京都"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 4,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796047373,
+   "created": 1795787511,
+   "pager_id": 5807828516,
+   "liked": false,
+   "checksum": "ac642cb8330e8a4670551365a511d50e",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": true,
+   "is_dismissed": false,
+   "meta_title": "iphone14 Pro クリアケース カバー MagSafe対応",
+   "meta_subtitle": "新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m96802386553",
+  "body": null,
+  "recorded_at": 1796730860
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m96802386553",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 908,
+    "ratings": {
+     "good": 802,
+     "normal": 0,
+     "bad": 1
+    },
+    "num_ratings": 803,
+    "score": 801,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "ゲームボーイミクロ用 電源スイッチ",
+   "price": 700,
+   "description": "● 他の商品でも 2点以上 同時のご購入で 2点目以降 1点あたり ¥250 引きにできます。\r\n\r\n\r\n● 商品説明\r\nゲームボーイミクロ で使用可能な 電源スイッチ ( SW11 ) です。電源が入らない、スイッチの接触が悪く電源が入ったり入らなかったするなどの症状を改善する為に交換出来ます。\r\n\r\n\r\n● 注意\r\n※ ゲームボーイアドバンス、ゲームボーイアドバンス SP にも使用できます。\r\n\r\n※ 交換にははんだ付け作業が必要です。\r\n\r\n※ サードパーティー製部品です。純正部品とは使用感が異なる場合があります。\r\n\r\n\r\n#レトロリボーン",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m96802386553_1.jpg?1795830523",
+    "https://static.mercdn.net/item/detail/orig/photos/m96802386553_2.jpg?1795830523",
+    "https://static.mercdn.net/item/detail/orig/photos/m96802386553_3.jpg?1795830523"
+   ],
+   "photo_paths": [
+    "photos/m96802386553_1.jpg",
+    "photos/m96802386553_2.jpg",
+    "photos/m96802386553_3.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m96802386553_1.jpg?1795830523"
+   ],
+   "item_category": {
+    "id": 7135,
+    "name": "その他機種",
+    "display_order": 9998,
+    "parent_category_id": 76,
+    "parent_category_name": "テレビゲーム",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ"
+   },
+   "item_category_ntiers": {
+    "id": 7173,
+    "name": "周辺機器",
+    "display_order": 5,
+    "parent_category_id": 7171,
+    "parent_category_name": "ゲームボーイアドバンス",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1328,
+     "name": "ゲーム・おもちゃ・グッズ",
+     "display_order": 0
+    },
+    {
+     "id": 76,
+     "name": "テレビゲーム",
+     "display_order": 0
+    },
+    {
+     "id": 7135,
+     "name": "その他機種",
+     "display_order": 0
+    },
+    {
+     "id": 7171,
+     "name": "ゲームボーイアドバンス",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 23,
+    "name": "愛知県"
+   },
+   "shipping_duration": {
+    "id": 2,
+    "name": "2~3日で発送",
+    "min_days": 2,
+    "max_days": 3
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 0,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1795830523,
+   "created": 1795830523,
+   "pager_id": 5807957552,
+   "liked": false,
+   "checksum": "4cd549553eb381d962de10c59452312d",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "レトロリボーン"
+   ],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "ゲームボーイミクロ用 電源スイッチ",
+   "meta_subtitle": "新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

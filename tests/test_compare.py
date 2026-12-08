@@ -198,3 +198,41 @@ def test_no_complete_run_on_a_side_hides_its_check_rows():
     out = text(a, b)
     assert row_for(out, "E1", "count") is None  # no rate on A to compare with
     assert row_for(text(a, a), "E1", "passed") == ["-", "-"]  # not "=": nothing to compare
+
+
+# --- T14: fixed candidate pools (ADR-009 §1) ---------------------------------------------
+
+
+def pools_report(fingerprints, reviewed=False, cases=None):
+    r = report(cases or A["cases"], mode="pools", cassette=None)
+    r["pools"] = {
+        c: {"fingerprint": fp, "items": 18, "labels_reviewed": reviewed}
+        for c, fp in fingerprints.items()
+    }
+    return r
+
+
+def test_pools_mode_is_not_warned_as_not_a_replay():
+    same = pools_report({"E1": "f1", "E2": "f2"}, reviewed=True)
+    out = text(same, same)
+    assert "not a replay" not in out and "different candidate pools" not in out
+    assert "different cassette" not in out
+
+
+def test_warns_when_candidate_pools_differ():
+    a = pools_report({"E1": "f1", "E2": "f2"}, reviewed=True)
+    b = pools_report({"E1": "f1", "E2": "CHANGED"}, reviewed=True)
+    out = text(a, b)
+    assert "different candidate pools" in out and "E2" in out.split("candidate pools")[1]
+    missing = pools_report({"E1": "f1"}, reviewed=True)
+    assert "different candidate pools" in text(a, missing)
+
+
+def test_warns_when_only_one_side_used_pools():
+    out = text(A, pools_report({"E1": "f1", "E2": "f2"}))
+    assert "fixed candidate pools on one side only" in out
+
+
+def test_notes_unreviewed_pick_labels():
+    out = text(pools_report({"E1": "f1"}), pools_report({"E1": "f1"}))
+    assert "未审定" in out and "E1" in out

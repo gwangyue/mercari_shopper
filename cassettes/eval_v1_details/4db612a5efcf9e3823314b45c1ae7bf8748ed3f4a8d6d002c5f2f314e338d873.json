@@ -1,0 +1,167 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m34815779560",
+  "body": null,
+  "recorded_at": 1796730836
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m34815779560",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 571,
+    "ratings": {
+     "good": 226,
+     "normal": 0,
+     "bad": 2
+    },
+    "num_ratings": 228,
+    "score": 224,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "sold_out",
+   "name": "新品未使用 iFace iPhone 15 Pro ケース クリア",
+   "price": 1300,
+   "description": "人気ブランド「iFace（アイフェイス）」のiPhone 15 Pro専用クリアケース「Look in Clear（ルックインクリア）」です。\niPhone本体のカラーやデザインをそのまま活かせるオールクリアのソフトケースで、耐衝撃性（Anti Shock）・握りやすさ（Hand Grip）・ストラップホール付き・ドット加工による滲み防止（Smudge Free）など機能性も抜群です。\n\n【商品詳細】\n・ブランド：iFace（アイフェイス）\n・シリーズ：Look in Clear（All Clear Soft Case）\n・対応機種：iPhone 15 Pro\n・カラー：クリア（透明）\n・付属品：外箱、内ブリスターケース\n\n【状態】\n・新品未使用・自宅保管品です（※撮影および状態確認のため一度開封しております）。\n・外箱には保管時のわずかなスレや小傷・凹み等がある場合がございますので、写真にてご確認をお願いいたします。\n\n【発送について】\n・水濡れ防止対策・緩衝材で丁寧に梱包のうえ発送いたします。\n\n即購入OKです。対応機種をご確認のうえ、よろしくお願いいたします！\n\n※商品写真はよくご確認のうえご購入をお願いいたします。場合によっては小さな傷やわずかな汚れ・シミなどが見られることがございますので、状態を十分にご確認・ご了承いただいた上でのご購入をお願いいたします。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m34815779560_1.jpg?1796016457",
+    "https://static.mercdn.net/item/detail/orig/photos/m34815779560_2.jpg?1796016457"
+   ],
+   "photo_paths": [
+    "photos/m34815779560_1.jpg",
+    "photos/m34815779560_2.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m34815779560_1.jpg?1796016457"
+   ],
+   "item_category": {
+    "id": 191,
+    "name": "iPhoneアクセサリー",
+    "display_order": 4,
+    "parent_category_id": 100,
+    "parent_category_name": "スマートフォン・携帯電話",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン"
+   },
+   "item_category_ntiers": {
+    "id": 3644,
+    "name": "ソフト・ハードケース",
+    "display_order": 1,
+    "parent_category_id": 1208,
+    "parent_category_name": "iPhone用ケース",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 7,
+     "name": "スマホ・タブレット・パソコン",
+     "display_order": 0
+    },
+    {
+     "id": 100,
+     "name": "スマートフォン・携帯電話",
+     "display_order": 0
+    },
+    {
+     "id": 191,
+     "name": "iPhoneアクセサリー",
+     "display_order": 0
+    },
+    {
+     "id": 1208,
+     "name": "iPhone用ケース",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "item_brand": {
+    "id": 12547,
+    "name": "iFace",
+    "sub_name": "iFace"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 13,
+    "name": "東京都"
+   },
+   "shipping_duration": {
+    "id": 2,
+    "name": "2~3日で発送",
+    "min_days": 2,
+    "max_days": 3
+   },
+   "shipping_class": {
+    "id": 1,
+    "name": "ネコポス",
+    "description": "ネコポス",
+    "fee": 210,
+    "carrier": "yamato",
+    "carrier_display_name": "ヤマト運輸",
+    "request_class_display_name": "ネコポス",
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 210,
+    "total_fee": 210,
+    "is_pickup": false
+   },
+   "num_likes": 3,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796475604,
+   "created": 1796016457,
+   "pager_id": 5808515354,
+   "liked": false,
+   "checksum": "a5498fed8412f2d4a26f56025e7efecb",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "transaction_evidence": {
+    "id": 2407212662,
+    "status": "done",
+    "completed_at": 1796475604
+   },
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": true,
+   "is_dismissed": false,
+   "meta_title": "新品未使用 iFace iPhone 15 Pro ケース クリア",
+   "meta_subtitle": "iFace・新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m25984686154",
+  "body": null,
+  "recorded_at": 1796730833
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m25984686154",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 1384,
+    "ratings": {
+     "good": 726,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 726,
+    "score": 726,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "iPhone 15 Pro ハイブリッドケース 360度保護 ネイビー",
+   "price": 410,
+   "description": "ご覧いただきありがとうございます(ᴗ͈ˬᴗ͈❁)⁾⁾⁾\r\n\r\n対応電話モデル　　　iPhone 15 Pro\r\n色　　　　　　　　　ネイビー\r\n対応デバイス　　　　iPhone 15 Pro\r\n材質ケース本体　　　TPU\r\n　　　　　　　　　　ポリカーボネート\r\n360度保護タイプになりますが、カメラ部分だけ抜けてる感じになります。\r\n\r\n✤即購入、まとめ買い大歓迎です❢\r\n✤自宅保管・簡易包装での発送に\r\n　ご理解いただきご購入お願い致します♪\r\n✤未使用品ですが、撮影のため開封しました。\r\n✤評価後の対応は致しかねますのでご了承くださ  \r\n   い。\r\n✤素人検品になりますので、見落としなどあるかもしれませんがご了承ください。\r\n✤まとめ買いもご相談ください。\r\n\r\n※商品の状態は実物写真をご確認ください。\r\n\r\n✨お値段交渉など、お気軽にコメントください✨\r\n✨可能な範囲でお応えいたします✨\r\n【管理番号0738011-08】\r\n✧*。………………………………………………………✧*。\r\n　　#iPhone15Proケース\r\n　　#komachi☆出品一覧\r\n　　のぞいてみてください(*ˊᵕˋ*)੭ ੈ\r\n✧*。………………………………………………………✧*。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m25984686154_1.jpg?1795504563",
+    "https://static.mercdn.net/item/detail/orig/photos/m25984686154_2.jpg?1795504563",
+    "https://static.mercdn.net/item/detail/orig/photos/m25984686154_3.jpg?1795504563",
+    "https://static.mercdn.net/item/detail/orig/photos/m25984686154_4.jpg?1795504563"
+   ],
+   "photo_paths": [
+    "photos/m25984686154_1.jpg",
+    "photos/m25984686154_2.jpg",
+    "photos/m25984686154_3.jpg",
+    "photos/m25984686154_4.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m25984686154_1.jpg?1795504563"
+   ],
+   "item_category": {
+    "id": 191,
+    "name": "iPhoneアクセサリー",
+    "display_order": 4,
+    "parent_category_id": 100,
+    "parent_category_name": "スマートフォン・携帯電話",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン"
+   },
+   "item_category_ntiers": {
+    "id": 3644,
+    "name": "ソフト・ハードケース",
+    "display_order": 1,
+    "parent_category_id": 1208,
+    "parent_category_name": "iPhone用ケース",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 7,
+     "name": "スマホ・タブレット・パソコン",
+     "display_order": 0
+    },
+    {
+     "id": 100,
+     "name": "スマートフォン・携帯電話",
+     "display_order": 0
+    },
+    {
+     "id": 191,
+     "name": "iPhoneアクセサリー",
+     "display_order": 0
+    },
+    {
+     "id": 1208,
+     "name": "iPhone用ケース",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 99,
+    "name": "未定"
+   },
+   "shipping_duration": {
+    "id": 2,
+    "name": "2~3日で発送",
+    "min_days": 2,
+    "max_days": 3
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 0,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796728693,
+   "created": 1795504563,
+   "pager_id": 5806979672,
+   "liked": false,
+   "checksum": "34102aef82ad9fd6169a2e594180b980",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "iPhone15Proケース",
+    "komachi☆出品一覧"
+   ],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": true,
+   "is_dismissed": false,
+   "meta_title": "iPhone 15 Pro ハイブリッドケース 360度保護 ネイビー",
+   "meta_subtitle": "新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

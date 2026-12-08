@@ -1,0 +1,168 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m92836544892",
+  "body": null,
+  "recorded_at": 1796730819
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m92836544892",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 10,
+    "ratings": {
+     "good": 9,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 9,
+    "score": 9,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "sold_out",
+   "name": "ティファニー ロープチェーン 925/750 K18YG ブレスレット 5mm",
+   "price": 69800,
+   "description": "ご覧いただきありがとうございます。\n\nTiffany & Co.（ティファニー）のブレスレットです。\n\nシルバーとゴールドのコンビカラーが魅力的な、存在感のあるロープチェーンデザインです。\n\n【商品詳細】\n・ブランド：Tiffany & Co.（ティファニー）\n・素材刻印：925／750\n・デザイン：ロープチェーン\n・チェーン幅：約5mm\n\n【サイズ】\n・ネックレス：約18cm／14.0g\n\n※素人採寸のため、多少の誤差はご了承ください。\n\n【付属品】\n・なし\n\n【商品の状態】\n中古品・ヴィンテージ品のため、使用や経年による小傷、擦れなどがある場合がございます。\n\n状態は写真にてご確認ください。\n\n中古品・ヴィンテージ品にご理解いただける方のご購入をお願いいたします。\n\nご不明な点がございましたら、お気軽にコメントください。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m92836544892_1.jpg?1796040819",
+    "https://static.mercdn.net/item/detail/orig/photos/m92836544892_2.jpg?1796040819",
+    "https://static.mercdn.net/item/detail/orig/photos/m92836544892_3.jpg?1796040819",
+    "https://static.mercdn.net/item/detail/orig/photos/m92836544892_4.jpg?1796040819",
+    "https://static.mercdn.net/item/detail/orig/photos/m92836544892_5.jpg?1796040819"
+   ],
+   "photo_paths": [
+    "photos/m92836544892_1.jpg",
+    "photos/m92836544892_2.jpg",
+    "photos/m92836544892_3.jpg",
+    "photos/m92836544892_4.jpg",
+    "photos/m92836544892_5.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m92836544892_1.jpg?1796040819"
+   ],
+   "item_category": {
+    "id": 21,
+    "name": "アクセサリー",
+    "display_order": 7,
+    "parent_category_id": 1,
+    "parent_category_name": "レディース",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 227,
+    "name": "ブレスレット",
+    "display_order": 4,
+    "parent_category_id": 21,
+    "parent_category_name": "アクセサリー",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 1,
+     "name": "レディース",
+     "display_order": 0
+    },
+    {
+     "id": 21,
+     "name": "アクセサリー",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "item_brand": {
+    "id": 809,
+    "name": "TIFFANY",
+    "sub_name": "TIFFANY"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 14,
+    "name": "神奈川県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 3,
+    "name": "宅急便 60サイズ",
+    "description": "宅急便 60サイズ",
+    "fee": 750,
+    "carrier": "yamato",
+    "carrier_display_name": "ヤマト運輸",
+    "request_class_display_name": "宅急便 60サイズ",
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 750,
+    "total_fee": 750,
+    "is_pickup": false
+   },
+   "num_likes": 21,
+   "num_comments": 2,
+   "registered_prices_count": 0,
+   "updated": 1796454130,
+   "created": 1796040819,
+   "pager_id": 5808588440,
+   "liked": false,
+   "checksum": "7c00753ffb94756cf2c5ed174d4a5117",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "transaction_evidence": {
+    "id": 2407555491,
+    "status": "done",
+    "completed_at": 1796454130
+   },
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "ティファニー ロープチェーン 925/750 K18YG ブレスレット 5mm",
+   "meta_subtitle": "TIFFANY・目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m24622461629",
+  "body": null,
+  "recorded_at": 1796730846
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m24622461629",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 5355,
+    "ratings": {
+     "good": 1265,
+     "normal": 0,
+     "bad": 5
+    },
+    "num_ratings": 1270,
+    "score": 1260,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "MagSafe充電器 マグセーフ 15W+ iphone14proクリアケースy",
+   "price": 1499,
+   "description": "ご覧いただきありがとうございます！\r\n\r\n☆即購入コメントなしOKです！！\r\n\r\n☆追加商品ご希望の方はコメント欄からお申しつけください。\r\n\r\n\r\nMagSafe充電器\r\n●商品説明\r\nMagSafe充電器なら、ワイヤレス充電がさらに簡単。iPhone 16、iPhone 15、iPhone 14、iPhone 13、iPhone 12の完璧な位置に磁力でピタッと装着できるので、最大15Wのワイヤレス充電が一段とすばやく完了します。\r\n\r\n\r\n●15w急速充電\r\n純正の充電器と同じ最大15Wのワイヤレス充電が可能です。\r\n※差し込み口はUSB-Cタイプになります。\r\n20WのUSB-C電源アダプタをご使用になると最大限の力を発揮します。\r\n\r\n●充電スピード\r\nMagSafe充電器のワイヤレス充電（最大15W）は約1時間で50％。90％充電に2時間かかります。\r\n\r\nMagSafe対応 iPhone14 pro クリアケース \r\n●MagSafe(マグセーフ)対応バンパー型クリアケースになります。\r\n\r\n●バックパネルにマグネットが内蔵されており、MagSafe対応充電器および各種アクセサリーが利用できます。\r\n\r\n●MagSafe互換マグネットで使い道もいろいろで、MagSafe及び各種対応アクセサリーが楽しめます。\r\n\r\n●クリア感を極めたポリカーボネートのバックパネルに加え柔軟性、衝撃吸収性に優れたTPU(ウレタン)のハイブリット構造で、あなたのスマートフォンのデザインを活かしながらも頼もしく保護します。\r\n\r\n●高純度、高密度化されたTPU採用により衝撃吸収性能はもちろん本体の脱着時の傷のリスクも軽減します。\r\n\r\n☆輸送中の破損を防ぐため、保護カバーの前後に保護フィルムを貼ってありますので、ご使用前に剥がしてください。\r\n\r\n☆Apple純正品ではありません。\r\n\r\n◆その他取り扱いmagsafe充電器、セットとケース◆\r\n#長嶋SHOP 良かったら覗いてみてください！\r\n\r\n☆初期不良が発生した場合、評価前にご連絡ください，すぐにご対応致します。\r\n\r\n#ワイヤレス充電器\r\n#マグセーフ充電器\r\n#マグセーフ\r\n#iphone14pro\r\n#iphone14proケース",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m24622461629_1.jpg?1796126087",
+    "https://static.mercdn.net/item/detail/orig/photos/m24622461629_2.jpg?1796126087",
+    "https://static.mercdn.net/item/detail/orig/photos/m24622461629_3.jpg?1796126087",
+    "https://static.mercdn.net/item/detail/orig/photos/m24622461629_4.jpg?1796126087",
+    "https://static.mercdn.net/item/detail/orig/photos/m24622461629_5.jpg?1796126087",
+    "https://static.mercdn.net/item/detail/orig/photos/m24622461629_6.jpg?1796126087",
+    "https://static.mercdn.net/item/detail/orig/photos/m24622461629_7.jpg?1796126087",
+    "https://static.mercdn.net/item/detail/orig/photos/m24622461629_8.jpg?1796126087",
+    "https://static.mercdn.net/item/detail/orig/photos/m24622461629_9.jpg?1796126087",
+    "https://static.mercdn.net/item/detail/orig/photos/m24622461629_10.jpg?1796126087",
+    "https://static.mercdn.net/item/detail/orig/photos/m24622461629_11.jpg?1796126087",
+    "https://static.mercdn.net/item/detail/orig/photos/m24622461629_12.jpg?1796126087",
+    "https://static.mercdn.net/item/detail/orig/photos/m24622461629_13.jpg?1796126087"
+   ],
+   "photo_paths": [
+    "photos/m24622461629_1.jpg",
+    "photos/m24622461629_2.jpg",
+    "photos/m24622461629_3.jpg",
+    "photos/m24622461629_4.jpg",
+    "photos/m24622461629_5.jpg",
+    "photos/m24622461629_6.jpg",
+    "photos/m24622461629_7.jpg",
+    "photos/m24622461629_8.jpg",
+    "photos/m24622461629_9.jpg",
+    "photos/m24622461629_10.jpg",
+    "photos/m24622461629_11.jpg",
+    "photos/m24622461629_12.jpg",
+    "photos/m24622461629_13.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m24622461629_1.jpg?1796126087"
+   ],
+   "item_category": {
+    "id": 191,
+    "name": "iPhoneアクセサリー",
+    "display_order": 4,
+    "parent_category_id": 100,
+    "parent_category_name": "スマートフォン・携帯電話",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン"
+   },
+   "item_category_ntiers": {
+    "id": 3644,
+    "name": "ソフト・ハードケース",
+    "display_order": 1,
+    "parent_category_id": 1208,
+    "parent_category_name": "iPhone用ケース",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 7,
+     "name": "スマホ・タブレット・パソコン",
+     "display_order": 0
+    },
+    {
+     "id": 100,
+     "name": "スマートフォン・携帯電話",
+     "display_order": 0
+    },
+    {
+     "id": 191,
+     "name": "iPhoneアクセサリー",
+     "display_order": 0
+    },
+    {
+     "id": 1208,
+     "name": "iPhone用ケース",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 11,
+    "name": "埼玉県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 1,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796126087,
+   "created": 1796126087,
+   "pager_id": 5808844244,
+   "liked": false,
+   "checksum": "90a52f3d0c6b93b666313ef69f9c9cfb",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "長嶋SHOP",
+    "ワイヤレス充電器",
+    "マグセーフ充電器",
+    "マグセーフ",
+    "iphone14pro",
+    "iphone14proケース"
+   ],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": true,
+   "is_dismissed": false,
+   "meta_title": "MagSafe充電器 マグセーフ 15W+ iphone14proクリアケースy",
+   "meta_subtitle": "新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

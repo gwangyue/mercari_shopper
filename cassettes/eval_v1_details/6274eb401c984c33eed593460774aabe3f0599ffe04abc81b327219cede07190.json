@@ -1,0 +1,188 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m81173511627",
+  "body": null,
+  "recorded_at": 1796730812
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m81173511627",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 873,
+    "ratings": {
+     "good": 1342,
+     "normal": 1,
+     "bad": 0
+    },
+    "num_ratings": 1343,
+    "score": 1342,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "buyer": {
+    "region_code": "",
+    "link": {
+     "title": "自動車車体の購入ガイド",
+     "url": "https://www.mercari.com/jp/guide/car/buy-01/"
+    }
+   },
+   "status": "on_sale",
+   "name": "（引き取り限定）幼児用自転車 16インチ　補助輪・補助棒付き",
+   "price": 1900,
+   "description": "ハローキティデザインの幼児用自転車です。補助輪と練習用の補助棒が付属しており、お子様の自転車練習に最適です。\n\n色あせ、サビ、汚れあります。お店で点検してもらい、サドル調節ができ、パンクがなく、ブレーキが効き、すぐに乗れる状態にしました。\n\n登録抹消済みです。ご希望があれば写真の登録シールは剥がし、譲渡証明書を作成いたします（お引き渡しの際に譲受人様のお名前やご住所などもご記入いただき、当方でも控えを1部保管させていただきます。）\n\n写真のものがすべてです。タイヤの飾りやベルのカスタマイズをしています。ご理解の上、購入お願いします。TXつくば駅周辺で平日の夕方か土日の引取りでお願いします。\n\n- ブランド: ハローキティ\n- カラー: ピンク/水色\n- 付属品: 補助輪、補助棒\n- 特徴: 前カゴ付き\n\nご覧いただきありがとうございます。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m81173511627_1.jpg?1791687764",
+    "https://static.mercdn.net/item/detail/orig/photos/m81173511627_2.jpg?1791687764",
+    "https://static.mercdn.net/item/detail/orig/photos/m81173511627_3.jpg?1791687764",
+    "https://static.mercdn.net/item/detail/orig/photos/m81173511627_4.jpg?1791687764",
+    "https://static.mercdn.net/item/detail/orig/photos/m81173511627_5.jpg?1791687764",
+    "https://static.mercdn.net/item/detail/orig/photos/m81173511627_6.jpg?1791687764",
+    "https://static.mercdn.net/item/detail/orig/photos/m81173511627_7.jpg?1791687764",
+    "https://static.mercdn.net/item/detail/orig/photos/m81173511627_8.jpg?1791687764",
+    "https://static.mercdn.net/item/detail/orig/photos/m81173511627_9.jpg?1791687764",
+    "https://static.mercdn.net/item/detail/orig/photos/m81173511627_10.jpg?1791687764",
+    "https://static.mercdn.net/item/detail/orig/photos/m81173511627_11.jpg?1791687764",
+    "https://static.mercdn.net/item/detail/orig/photos/m81173511627_12.jpg?1791687764",
+    "https://static.mercdn.net/item/detail/orig/photos/m81173511627_13.jpg?1791687764",
+    "https://static.mercdn.net/item/detail/orig/photos/m81173511627_14.jpg?1791687764"
+   ],
+   "photo_paths": [
+    "photos/m81173511627_1.jpg",
+    "photos/m81173511627_2.jpg",
+    "photos/m81173511627_3.jpg",
+    "photos/m81173511627_4.jpg",
+    "photos/m81173511627_5.jpg",
+    "photos/m81173511627_6.jpg",
+    "photos/m81173511627_7.jpg",
+    "photos/m81173511627_8.jpg",
+    "photos/m81173511627_9.jpg",
+    "photos/m81173511627_10.jpg",
+    "photos/m81173511627_11.jpg",
+    "photos/m81173511627_12.jpg",
+    "photos/m81173511627_13.jpg",
+    "photos/m81173511627_14.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m81173511627_1.jpg?1791687764"
+   ],
+   "item_category": {
+    "id": 900,
+    "name": "自転車本体",
+    "display_order": 1,
+    "parent_category_id": 1139,
+    "parent_category_name": "自転車",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車"
+   },
+   "item_category_ntiers": {
+    "id": 9632,
+    "name": "幼児用自転車",
+    "display_order": 1,
+    "parent_category_id": 9631,
+    "parent_category_name": "キッズサイクル",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1318,
+     "name": "車・バイク・自転車",
+     "display_order": 0
+    },
+    {
+     "id": 1139,
+     "name": "自転車",
+     "display_order": 0
+    },
+    {
+     "id": 900,
+     "name": "自転車本体",
+     "display_order": 0
+    },
+    {
+     "id": 9631,
+     "name": "キッズサイクル",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 6,
+    "name": "全体的に状態が悪い",
+    "subname": "商品の全体に目立つ傷や汚れ、ダメージがある"
+   },
+   "item_brand": {
+    "id": 42196,
+    "name": "HELLO KITTY",
+    "sub_name": "HELLO KITTY"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 1,
+    "name": "着払い(購入者負担)",
+    "code": "buyer"
+   },
+   "shipping_method": {
+    "id": 1,
+    "name": "未定",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 8,
+    "name": "茨城県"
+   },
+   "shipping_duration": {
+    "id": 3,
+    "name": "4~7日で発送",
+    "min_days": 4,
+    "max_days": 7
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 16,
+   "num_comments": 7,
+   "registered_prices_count": 0,
+   "updated": 1796010628,
+   "created": 1791687764,
+   "pager_id": 5795529275,
+   "liked": false,
+   "checksum": "324d3f9d0f4fcf751ce55856367984c4",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": false,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "（引き取り限定）幼児用自転車 16インチ　補助輪・補助棒付き",
+   "meta_subtitle": "HELLO KITTY・全体的に状態が悪い",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

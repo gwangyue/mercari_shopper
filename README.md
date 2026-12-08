@@ -14,7 +14,7 @@ python -m mercari_shopper "子供用の自転車 16インチ 5000円以下"
   similar libraries.
 - Runs on OpenAI by default (the verified configuration). Anthropic Claude is selectable with
   one environment variable but has not been verified.
-- 617 offline tests (fixtures plus a scripted LLM). An eval suite of 9 scenarios has its results
+- 672 offline tests (fixtures plus a scripted LLM). An eval suite of 9 scenarios has its results
   committed.
 
 Contents: [Overview](#1-overview) · [Setup](#2-setup-instructions) ·
@@ -457,8 +457,11 @@ Dev only (`requirements-dev.txt`): `pytest`, `ruff`, `setuptools`.
 **Evaluation**
 - **Layered evals.** Score (a) keyword rewriting against expected keywords, (b) ranking and
   picking on a *frozen* candidate pool regardless of keywords, and (c) end to end separately.
-  (a) now exists as a rule (below); (b) is still planned. Replay cannot cover every keyword the model might choose (the same
-  model missed 44 recorded requests on a second run), so before/after comparisons are noisy.
+  (a) now exists as a rule (below); (b) exists as `run_evals.py --pools` (one frozen pool of
+  listings per case, no network), but its acceptable / unacceptable labels still need a human
+  review, so picks are not scored yet. Replay cannot cover every keyword the model might choose
+  (the same model missed 44 recorded requests on a second run), so before/after comparisons of
+  end-to-end runs are noisy.
 - Done after delivery: a run that missed replay data is marked `data_complete: false` and left
   out of pass rates and `compare.py`'s luck column, which now show complete runs / all runs;
   each case also reports pass^k (all of its k complete runs passed).
@@ -540,9 +543,10 @@ src/mercari_shopper/
                        openai_llm.py, anthropic_llm.py, gemini_llm.py (dev only)
   events.py            typed events and the JSONL trace writer
   ui/progress.py, ui/render.py
-tests/                 617 offline tests; fakes.py has ScriptedLLM and FakeSource
+tests/                 672 offline tests; fakes.py has ScriptedLLM and FakeSource
 evals/                 cases.json, run_evals.py, compare.py, runs/ (committed results)
-cassettes/             scrubbed Mercari recordings: demo, eval_v1
+                       pools.py, build_pools.py, pools/ (frozen candidate pools, --pools)
+cassettes/             scrubbed Mercari recordings: demo, eval_v1 (+ eval_v1_details)
 docs/testing.md        how to test, record, replay and compare (English)
 docs/                  brief, spec, recon, design, plan, review, adr/ (Chinese)
 Makefile               shortcuts; `make help` lists targets and their cost

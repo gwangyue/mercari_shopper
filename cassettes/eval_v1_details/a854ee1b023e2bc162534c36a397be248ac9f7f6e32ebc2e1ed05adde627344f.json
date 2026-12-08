@@ -1,0 +1,170 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m11200633265",
+  "body": null,
+  "recorded_at": 1796730834
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m11200633265",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 25676,
+    "ratings": {
+     "good": 24349,
+     "normal": 18,
+     "bad": 25
+    },
+    "num_ratings": 24392,
+    "score": 24324,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "エレコム iPhone15Pro ケース カバー ブラック998",
+   "price": 599,
+   "description": "新品未開封品です。\n\nPM-A23CTSLFCSBK\n全周に配置した独自設計のエアークッションが衝撃を吸収します。背面には高硬度のポリカーボネートに指紋が付きにくい特殊加工を採用した、TOUGH SLIM LITEケースです。\n\n仕様\n■対応機種：iPhone15Pro ■セット内容：ケース本体×1、ストラップホールシート(1つ穴・半透明)×1 ■材質：ケース本体：TPU(熱可塑性ポリウレタン)・ポリカーボネート、ストラップホールシート：PVC・亜鉛合金 ■カラー：ブラック ■ワイヤレス充電器対応：○\n\n特徴\n■全周に配置した独自設計のエアークッションが衝撃を吸収します。背面には高硬度のポリカーボネートに指紋が付きにくい特殊加工を採用した、TOUGH　SLIM　LITEケースです。 ■2種の素材を特殊成型し、強じんな耐久性としなやかな弾力性をあわせ持ったハイブリッドケースです。 ■背面は指紋が付きにくい特殊加工を採用した、丈夫なポリカーボネート製のケースが保護します。 ■耐衝撃性能を備えながら、薄型・軽量設計を実現しています。 ■背面カメラ周りを覆い、カメラへの傷を防ぐ、カメラレンズ保護設計です。　 ■ストラップの取り付けができる、ストラップホールが付いています。 ■※本製品にストラップは付属していません。 ■ショルダーストラップやハンドストラップが取り付けられる、ストラップホールシート(1つ穴・半透明タイプ)が付属しています。 ■各種コネクターやボタン周りまでケースが覆うので、安心して使用できます。 ■ケースを装着したままで、各種ケーブルの接続や写真撮影、ボタンの操作が可能です。 ■本製品はワイヤレス充電に対応しています。 ■※お使いの充電器や環境によっては正常に充電できない場合があります。 ■本製品はMagSafe充電器には非対応です。\n\n#MSWのスマホケースガラスフィルム \n#iphone15pro\n998",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m11200633265_1.jpg?1796111162",
+    "https://static.mercdn.net/item/detail/orig/photos/m11200633265_2.jpg?1796111162",
+    "https://static.mercdn.net/item/detail/orig/photos/m11200633265_3.jpg?1796111162",
+    "https://static.mercdn.net/item/detail/orig/photos/m11200633265_4.jpg?1796111162",
+    "https://static.mercdn.net/item/detail/orig/photos/m11200633265_5.jpg?1796111162",
+    "https://static.mercdn.net/item/detail/orig/photos/m11200633265_6.jpg?1796111162",
+    "https://static.mercdn.net/item/detail/orig/photos/m11200633265_7.jpg?1796111162"
+   ],
+   "photo_paths": [
+    "photos/m11200633265_1.jpg",
+    "photos/m11200633265_2.jpg",
+    "photos/m11200633265_3.jpg",
+    "photos/m11200633265_4.jpg",
+    "photos/m11200633265_5.jpg",
+    "photos/m11200633265_6.jpg",
+    "photos/m11200633265_7.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m11200633265_1.jpg?1796111162"
+   ],
+   "item_category": {
+    "id": 191,
+    "name": "iPhoneアクセサリー",
+    "display_order": 4,
+    "parent_category_id": 100,
+    "parent_category_name": "スマートフォン・携帯電話",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン"
+   },
+   "item_category_ntiers": {
+    "id": 3644,
+    "name": "ソフト・ハードケース",
+    "display_order": 1,
+    "parent_category_id": 1208,
+    "parent_category_name": "iPhone用ケース",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 7,
+     "name": "スマホ・タブレット・パソコン",
+     "display_order": 0
+    },
+    {
+     "id": 100,
+     "name": "スマートフォン・携帯電話",
+     "display_order": 0
+    },
+    {
+     "id": 191,
+     "name": "iPhoneアクセサリー",
+     "display_order": 0
+    },
+    {
+     "id": 1208,
+     "name": "iPhone用ケース",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "item_brand": {
+    "id": 3908,
+    "name": "ELECOM",
+    "sub_name": "ELECOM"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 10,
+    "name": "群馬県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 0,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796111162,
+   "created": 1796111162,
+   "pager_id": 5808799469,
+   "liked": false,
+   "checksum": "9c807a4f53c4527d1c02ed2eb256ea65",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "MSWのスマホケースガラスフィルム",
+    "iphone15pro"
+   ],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": true,
+   "is_dismissed": false,
+   "meta_title": "エレコム iPhone15Pro ケース カバー ブラック998",
+   "meta_subtitle": "ELECOM・新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

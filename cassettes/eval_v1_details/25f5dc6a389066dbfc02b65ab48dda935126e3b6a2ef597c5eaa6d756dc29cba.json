@@ -1,0 +1,152 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m56509260550",
+  "body": null,
+  "recorded_at": 1796730827
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m56509260550",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 294,
+    "ratings": {
+     "good": 819,
+     "normal": 3,
+     "bad": 0
+    },
+    "num_ratings": 822,
+    "score": 819,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "Tiffany キー ペンダントトップ 925",
+   "price": 13000,
+   "description": "コレクション整理のため出品します。\nティファニーの鍵型のネックレストップになります。\n磨いていただければ綺麗になるかと思います。\n\n縦:約3.5cm\n横:約1.2cm",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m56509260550_1.jpg?1794788074",
+    "https://static.mercdn.net/item/detail/orig/photos/m56509260550_2.jpg?1794788074"
+   ],
+   "photo_paths": [
+    "photos/m56509260550_1.jpg",
+    "photos/m56509260550_2.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m56509260550_1.jpg?1794788074"
+   ],
+   "item_category": {
+    "id": 21,
+    "name": "アクセサリー",
+    "display_order": 7,
+    "parent_category_id": 1,
+    "parent_category_name": "レディース",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 226,
+    "name": "ネックレス",
+    "display_order": 1,
+    "parent_category_id": 21,
+    "parent_category_name": "アクセサリー",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 1,
+     "name": "レディース",
+     "display_order": 0
+    },
+    {
+     "id": 21,
+     "name": "アクセサリー",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 4,
+    "name": "やや傷や汚れあり",
+    "subname": "目につく傷や汚れがある"
+   },
+   "item_brand": {
+    "id": 809,
+    "name": "TIFFANY",
+    "sub_name": "TIFFANY"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 13,
+    "name": "東京都"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 17,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796343416,
+   "created": 1794788074,
+   "pager_id": 5804830205,
+   "liked": false,
+   "checksum": "de56a1facbeb73b6e92eadf3f566df3d",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "Tiffany キー ペンダントトップ 925",
+   "meta_subtitle": "TIFFANY・やや傷や汚れあり",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

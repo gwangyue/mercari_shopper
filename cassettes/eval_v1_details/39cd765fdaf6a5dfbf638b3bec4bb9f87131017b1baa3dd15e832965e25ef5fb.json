@@ -1,0 +1,184 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m52809819313",
+  "body": null,
+  "recorded_at": 1796730809
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m52809819313",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 2435,
+    "ratings": {
+     "good": 2123,
+     "normal": 0,
+     "bad": 1
+    },
+    "num_ratings": 2124,
+    "score": 2122,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "buyer": {
+    "region_code": "",
+    "link": {
+     "title": "自動車車体の購入ガイド",
+     "url": "https://www.mercari.com/jp/guide/car/buy-01/"
+    }
+   },
+   "status": "on_sale",
+   "name": "引き取り限定　Mario Kart キッズ自転車 幼児用自転車　16インチ",
+   "price": 1000,
+   "description": "引き取り限定\n\nサイズは16インチ\n\n10年以上の古い自転車になります。\n傷、サビありますので、写真の確認お願いします。\n前タイヤはパンクしており、タイヤ、チューブの交換が必要になります。\n\n当方 瀬戸内市からの出品です\n手渡し引き取り限定です \n\n※発送はしないのでご注意下さい※\n\nよろしくお願いいたします",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m52809819313_1.jpg?1795849077",
+    "https://static.mercdn.net/item/detail/orig/photos/m52809819313_2.jpg?1795849077",
+    "https://static.mercdn.net/item/detail/orig/photos/m52809819313_3.jpg?1795849077",
+    "https://static.mercdn.net/item/detail/orig/photos/m52809819313_4.jpg?1795849077",
+    "https://static.mercdn.net/item/detail/orig/photos/m52809819313_5.jpg?1795849077",
+    "https://static.mercdn.net/item/detail/orig/photos/m52809819313_6.jpg?1795849077",
+    "https://static.mercdn.net/item/detail/orig/photos/m52809819313_7.jpg?1795849077",
+    "https://static.mercdn.net/item/detail/orig/photos/m52809819313_8.jpg?1795849077",
+    "https://static.mercdn.net/item/detail/orig/photos/m52809819313_9.jpg?1795849077",
+    "https://static.mercdn.net/item/detail/orig/photos/m52809819313_10.jpg?1795849077",
+    "https://static.mercdn.net/item/detail/orig/photos/m52809819313_11.jpg?1795849077",
+    "https://static.mercdn.net/item/detail/orig/photos/m52809819313_12.jpg?1795849077"
+   ],
+   "photo_paths": [
+    "photos/m52809819313_1.jpg",
+    "photos/m52809819313_2.jpg",
+    "photos/m52809819313_3.jpg",
+    "photos/m52809819313_4.jpg",
+    "photos/m52809819313_5.jpg",
+    "photos/m52809819313_6.jpg",
+    "photos/m52809819313_7.jpg",
+    "photos/m52809819313_8.jpg",
+    "photos/m52809819313_9.jpg",
+    "photos/m52809819313_10.jpg",
+    "photos/m52809819313_11.jpg",
+    "photos/m52809819313_12.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m52809819313_1.jpg?1795849077"
+   ],
+   "item_category": {
+    "id": 900,
+    "name": "自転車本体",
+    "display_order": 1,
+    "parent_category_id": 1139,
+    "parent_category_name": "自転車",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車"
+   },
+   "item_category_ntiers": {
+    "id": 9632,
+    "name": "幼児用自転車",
+    "display_order": 1,
+    "parent_category_id": 9631,
+    "parent_category_name": "キッズサイクル",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1318,
+     "name": "車・バイク・自転車",
+     "display_order": 0
+    },
+    {
+     "id": 1139,
+     "name": "自転車",
+     "display_order": 0
+    },
+    {
+     "id": 900,
+     "name": "自転車本体",
+     "display_order": 0
+    },
+    {
+     "id": 9631,
+     "name": "キッズサイクル",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 6,
+    "name": "全体的に状態が悪い",
+    "subname": "商品の全体に目立つ傷や汚れ、ダメージがある"
+   },
+   "item_brand": {
+    "id": 18977,
+    "name": "サイクルベースあさひ",
+    "sub_name": "CYCLE BASE asahi"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 1,
+    "name": "着払い(購入者負担)",
+    "code": "buyer"
+   },
+   "shipping_method": {
+    "id": 1,
+    "name": "未定",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 33,
+    "name": "岡山県"
+   },
+   "shipping_duration": {
+    "id": 3,
+    "name": "4~7日で発送",
+    "min_days": 4,
+    "max_days": 7
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 4,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796445341,
+   "created": 1795849077,
+   "pager_id": 5808013214,
+   "liked": false,
+   "checksum": "9ebf22811436ebf0b2c4ee5baedcfd5c",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": false,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "引き取り限定　Mario Kart キッズ自転車 幼児用自転車　16インチ",
+   "meta_subtitle": "サイクルベースあさひ・全体的に状態が悪い",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

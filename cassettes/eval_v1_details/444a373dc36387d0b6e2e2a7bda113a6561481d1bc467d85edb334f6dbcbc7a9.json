@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m35275938576",
+  "body": null,
+  "recorded_at": 1796730850
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m35275938576",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 289,
+    "ratings": {
+     "good": 279,
+     "normal": 1,
+     "bad": 3
+    },
+    "num_ratings": 283,
+    "score": 276,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "iPhone15Pro ケース MagSafe対応 シルバー メタル フレーム",
+   "price": 1052,
+   "description": "◎即購入OK ◎24時間以内発送可能◎新品・未使用\n\n【新品未使用】iPhone15Pro専用 高級メタリックフレームケース\n\nご覧いただきありがとうございます。\niPhone本体のデザインを美しく活かしつつ、シルバーのメッキが圧倒的な高級感を演出するMagSafe対応ケースです。\n\n■商品詳細\n・対応機種：iPhone 15 Pro\n・カラー：メタリックシルバー\n・状態：新品・未使用\n\n【ご注意】\n検品はしておりますが、微細なスレや製造過程での小傷がある場合がございます。あらかじめご了承ください。\n\n【発送】\n防水対策を施し、丁寧に梱包して迅速に発送いたします。最後まで責任を持って対応させていただきます。即購入大歓迎です。\n\n【推しポイント】\n・MagSafe対応：磁石を内蔵したMagSafe対応設計。ケースを付けたままワイヤレス充電やMagSafeアクセサリーを快適に使用できます。\n\n• メッキクリアデザイン：背面は透明度の高いクリア素材、サイドは光沢のあるメッキ仕上げ。Appleロゴを隠さず、端末をよりスタイリッシュに引き立てます。\n\n• カメラレンズ保護：レンズ周りも高めに設計されたメタリックフレームが、大切なカメラをキズからしっかり守ります。\n\n\n\n検索ワード・ハッシュタグ\n#iPhone15Pro #MagSafe #マグセーフ #iPhoneケース #シルバー #メタリックケース #クリアケース #スマホケース #高級感 #ワイヤレス充電 #カメラ保護 #韓国ファッション #完売品\nアイフォン15プロ ケース 銀色 メッキ仕上げ スタイリッシュ ビジネス シンプル インスタ映え プレゼント ギフト 人気モデル",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m35275938576_1.jpg?1770734603",
+    "https://static.mercdn.net/item/detail/orig/photos/m35275938576_2.jpg?1770734603"
+   ],
+   "photo_paths": [
+    "photos/m35275938576_1.jpg",
+    "photos/m35275938576_2.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m35275938576_1.jpg?1770734603"
+   ],
+   "item_category": {
+    "id": 191,
+    "name": "iPhoneアクセサリー",
+    "display_order": 4,
+    "parent_category_id": 100,
+    "parent_category_name": "スマートフォン・携帯電話",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン"
+   },
+   "item_category_ntiers": {
+    "id": 3644,
+    "name": "ソフト・ハードケース",
+    "display_order": 1,
+    "parent_category_id": 1208,
+    "parent_category_name": "iPhone用ケース",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 7,
+     "name": "スマホ・タブレット・パソコン",
+     "display_order": 0
+    },
+    {
+     "id": 100,
+     "name": "スマートフォン・携帯電話",
+     "display_order": 0
+    },
+    {
+     "id": 191,
+     "name": "iPhoneアクセサリー",
+     "display_order": 0
+    },
+    {
+     "id": 1208,
+     "name": "iPhone用ケース",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 5,
+    "name": "未定",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 27,
+    "name": "大阪府"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 2,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796061385,
+   "created": 1770734603,
+   "pager_id": 5732669792,
+   "liked": false,
+   "checksum": "68631290b77484e26e2d53b072c48f51",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "iPhone15Pro",
+    "MagSafe",
+    "マグセーフ",
+    "iPhoneケース",
+    "シルバー",
+    "メタリックケース",
+    "クリアケース",
+    "スマホケース",
+    "高級感",
+    "ワイヤレス充電",
+    "カメラ保護",
+    "韓国ファッション",
+    "完売品"
+   ],
+   "is_anonymous_shipping": false,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": true,
+   "is_dismissed": false,
+   "meta_title": "iPhone15Pro ケース MagSafe対応 シルバー メタル フレーム",
+   "meta_subtitle": "新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

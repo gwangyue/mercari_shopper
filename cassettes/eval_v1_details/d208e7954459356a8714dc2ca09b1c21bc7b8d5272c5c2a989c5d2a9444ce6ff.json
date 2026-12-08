@@ -1,0 +1,168 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m50689410773",
+  "body": null,
+  "recorded_at": 1796730816
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m50689410773",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 348,
+    "ratings": {
+     "good": 588,
+     "normal": 2,
+     "bad": 1
+    },
+    "num_ratings": 591,
+    "score": 587,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "buyer": {
+    "region_code": "",
+    "link": {
+     "title": "自動車車体の購入ガイド",
+     "url": "https://www.mercari.com/jp/guide/car/buy-01/"
+    }
+   },
+   "status": "on_sale",
+   "name": "【新品】昭和インダストリーズ 幼児用自転車 正爪用両立スタンド　16号",
+   "price": 1555,
+   "description": "子供用の自転車につけようとして購入しましたが、別のものにしたので未使用品です。\n\n\n【説明】\n幼児用自転車 16型 正爪自転車用両立スタンド/\n補助輪を取り外した幼児用自転車に取付けていただけます\n\n取付必要工具:15ｍｍスパナ / \n取付作業時間の目安:10分",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m50689410773_1.jpg?1788103656",
+    "https://static.mercdn.net/item/detail/orig/photos/m50689410773_2.jpg?1788103656",
+    "https://static.mercdn.net/item/detail/orig/photos/m50689410773_3.jpg?1788103656",
+    "https://static.mercdn.net/item/detail/orig/photos/m50689410773_4.jpg?1788103656",
+    "https://static.mercdn.net/item/detail/orig/photos/m50689410773_5.jpg?1788103656",
+    "https://static.mercdn.net/item/detail/orig/photos/m50689410773_6.jpg?1788103656"
+   ],
+   "photo_paths": [
+    "photos/m50689410773_1.jpg",
+    "photos/m50689410773_2.jpg",
+    "photos/m50689410773_3.jpg",
+    "photos/m50689410773_4.jpg",
+    "photos/m50689410773_5.jpg",
+    "photos/m50689410773_6.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m50689410773_1.jpg?1788103656"
+   ],
+   "item_category": {
+    "id": 901,
+    "name": "アクセサリー",
+    "display_order": 6,
+    "parent_category_id": 1139,
+    "parent_category_name": "自転車",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車"
+   },
+   "item_category_ntiers": {
+    "id": 9789,
+    "name": "両立スタンド",
+    "display_order": 3,
+    "parent_category_id": 9787,
+    "parent_category_name": "スタンド",
+    "root_category_id": 1318,
+    "root_category_name": "車・バイク・自転車",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1318,
+     "name": "車・バイク・自転車",
+     "display_order": 0
+    },
+    {
+     "id": 1139,
+     "name": "自転車",
+     "display_order": 0
+    },
+    {
+     "id": 901,
+     "name": "アクセサリー",
+     "display_order": 0
+    },
+    {
+     "id": 9787,
+     "name": "スタンド",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 34,
+    "name": "広島県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 2,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1793543432,
+   "created": 1788103656,
+   "pager_id": 5784776951,
+   "liked": false,
+   "checksum": "5d13a77ebf762fc8d9cb23a0c3344cf1",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "【新品】昭和インダストリーズ 幼児用自転車 正爪用両立スタンド　16号",
+   "meta_subtitle": "新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

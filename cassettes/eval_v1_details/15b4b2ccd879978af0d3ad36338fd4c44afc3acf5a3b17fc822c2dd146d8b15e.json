@@ -1,0 +1,160 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m37510151596",
+  "body": null,
+  "recorded_at": 1796730826
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m37510151596",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 3970,
+    "ratings": {
+     "good": 2632,
+     "normal": 0,
+     "bad": 8
+    },
+    "num_ratings": 2640,
+    "score": 2624,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "Tiffany&Co ティファニー オープンハートトップ Lサイズ シルバー",
+   "price": 8800,
+   "description": "当ショップの商品をご覧頂きありがとうございます✨\r\n商品は全て質屋やブランドショップにて鑑定済みの正規品となります。\r\nほかにも多数商品出品中です✨\r\n【 #ロビのTiffanyアイテム一覧 】\r\n\r\n◾️ブランド名: Tiffany&Co ティファニー オープンハート ネックレス トップ チャーム シルバー\r\n\r\n◾️商品状態:\r\n中古品の為、やや傷やくすみなどございます。\r\n\r\n◾️素材:silver925\r\n\r\n◾️サイズ:\r\nトップ高さ約2.4cm×横約2.6cm\r\n※手作業で計測してる為若干の誤差があります。\r\n\r\n◾️付属品:なし\r\n\r\n⚠️出品して間もないお品物に関してのお値引きは基本お断りさせていただいております\r\n⭕️追加のお写真のご相談\r\n⭕️即購入可\r\n\r\n-専用でない限り商談中の場合でも購入者様を優先致します。\r\n-基本的にしっかりと検品し、ダメージはお写真に載せていますが、沢山の商品を取り扱っていますので、小ダメージ等見落とす場合がございます。中古品の特性上、スレやシワ、汚れなどのダメージが必ずあるものとなります。完璧をお求めの方はご注意下さい！\r\n\r\n◾️管理番号RB761",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m37510151596_1.jpg?1796117618",
+    "https://static.mercdn.net/item/detail/orig/photos/m37510151596_2.jpg?1796117618",
+    "https://static.mercdn.net/item/detail/orig/photos/m37510151596_3.jpg?1796117618",
+    "https://static.mercdn.net/item/detail/orig/photos/m37510151596_4.jpg?1796117618",
+    "https://static.mercdn.net/item/detail/orig/photos/m37510151596_5.jpg?1796117618"
+   ],
+   "photo_paths": [
+    "photos/m37510151596_1.jpg",
+    "photos/m37510151596_2.jpg",
+    "photos/m37510151596_3.jpg",
+    "photos/m37510151596_4.jpg",
+    "photos/m37510151596_5.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m37510151596_1.jpg?1796117618"
+   ],
+   "item_category": {
+    "id": 21,
+    "name": "アクセサリー",
+    "display_order": 7,
+    "parent_category_id": 1,
+    "parent_category_name": "レディース",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 226,
+    "name": "ネックレス",
+    "display_order": 1,
+    "parent_category_id": 21,
+    "parent_category_name": "アクセサリー",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 1,
+     "name": "レディース",
+     "display_order": 0
+    },
+    {
+     "id": 21,
+     "name": "アクセサリー",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 4,
+    "name": "やや傷や汚れあり",
+    "subname": "目につく傷や汚れがある"
+   },
+   "item_brand": {
+    "id": 809,
+    "name": "TIFFANY",
+    "sub_name": "TIFFANY"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 11,
+    "name": "埼玉県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 1,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796117618,
+   "created": 1796117618,
+   "pager_id": 5808818837,
+   "liked": false,
+   "checksum": "a04ce8b851de0d9d44141df6be8e9964",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "ロビのTiffanyアイテム一覧"
+   ],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "Tiffany&Co ティファニー オープンハートトップ Lサイズ シルバー",
+   "meta_subtitle": "TIFFANY・やや傷や汚れあり",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

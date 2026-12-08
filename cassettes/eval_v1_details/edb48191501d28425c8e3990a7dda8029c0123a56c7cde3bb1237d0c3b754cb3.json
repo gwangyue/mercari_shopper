@@ -1,0 +1,177 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m29254108681",
+  "body": null,
+  "recorded_at": 1796730821
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m29254108681",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 33,
+    "ratings": {
+     "good": 66,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 66,
+    "score": 66,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "trading",
+   "name": "き*ら様 TIFFANY&Co. ティファニー リターン トゥ ハート ネックレ",
+   "price": 5500,
+   "description": "ご覧いただきありがとうございます！\nティファニー（TIFFANY & Co.）の人気定番コレクション「リターン トゥ ティファニー ハート タグ ペンダント ネックレス」です。\n\n【素材】\nシルバー925（SV925 / スターリングシルバー）\n\n【サイズ】\n・社外チェーン全長：約42cm（※実測値に合わせて調整してください）\n\n【付属品】\n本体のみ（※箱・保存袋は付属しません）\n\n【状態】\n・シルバー特有の小傷や擦れ、刻印部分のくすみが見られますが、大きな歪みや目立つ打痕はなく、まだまだ気持ちよくご着用いただけます。\n・留め具（カニカン）の動作もスムーズで問題ございません。\n※状態は必ず掲載写真にてご確認ください。\n\n【発送について】\nチェーンが絡まないよう丁寧に保護し、プチプチ（緩衝材）で梱包して匿名配送にて発送いたします。\n\n即購入OKです！\nご不明点があればお気軽にコメントください。\n\n#ティファニー #TIFFANY #リターントゥティファニー #ハートタグ #ネックレス #ペンダント #シルバー925 #SV925 #アクセサリー #ヴィンテージティファニー",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m29254108681_1.jpg?1795660333",
+    "https://static.mercdn.net/item/detail/orig/photos/m29254108681_2.jpg?1795660333",
+    "https://static.mercdn.net/item/detail/orig/photos/m29254108681_3.jpg?1795660333",
+    "https://static.mercdn.net/item/detail/orig/photos/m29254108681_4.jpg?1795660333"
+   ],
+   "photo_paths": [
+    "photos/m29254108681_1.jpg",
+    "photos/m29254108681_2.jpg",
+    "photos/m29254108681_3.jpg",
+    "photos/m29254108681_4.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m29254108681_1.jpg?1795660333"
+   ],
+   "item_category": {
+    "id": 21,
+    "name": "アクセサリー",
+    "display_order": 7,
+    "parent_category_id": 1,
+    "parent_category_name": "レディース",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 226,
+    "name": "ネックレス",
+    "display_order": 1,
+    "parent_category_id": 21,
+    "parent_category_name": "アクセサリー",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 1,
+     "name": "レディース",
+     "display_order": 0
+    },
+    {
+     "id": 21,
+     "name": "アクセサリー",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "item_brand": {
+    "id": 809,
+    "name": "TIFFANY",
+    "sub_name": "TIFFANY"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 13,
+    "name": "東京都"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 32,
+    "name": "ゆうパケットポスト",
+    "description": "ゆうパケットポスト",
+    "fee": 215,
+    "carrier": "japan_post",
+    "carrier_display_name": "日本郵便",
+    "request_class_display_name": "ゆうパケットポスト",
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 215,
+    "total_fee": 215,
+    "is_pickup": false
+   },
+   "num_likes": 36,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796537841,
+   "created": 1795660333,
+   "pager_id": 5807446982,
+   "liked": false,
+   "checksum": "fcda8e25aaad81e1c722c2c89ad47545",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "ティファニー",
+    "TIFFANY",
+    "リターントゥティファニー",
+    "ハートタグ",
+    "ネックレス",
+    "ペンダント",
+    "シルバー925",
+    "SV925",
+    "アクセサリー",
+    "ヴィンテージティファニー"
+   ],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "transaction_evidence": {
+    "id": 2410566449,
+    "status": "wait_review"
+   },
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "き*ら様 TIFFANY&Co. ティファニー リターン トゥ ハート ネックレ",
+   "meta_subtitle": "TIFFANY・目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m91892301357",
+  "body": null,
+  "recorded_at": 1796730823
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m91892301357",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 119,
+    "ratings": {
+     "good": 154,
+     "normal": 1,
+     "bad": 0
+    },
+    "num_ratings": 155,
+    "score": 154,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "sold_out",
+   "name": "ティファニー　ベネチアンネックレス　45cm",
+   "price": 58000,
+   "description": "ティファニーのベネチアンネックレスです。\n10年ほど前にメルカリで購入しました。\n正規品と書いてあったので本物だと思います。\n袋や箱は破棄してしまったので現物のみで発送となります。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m91892301357_1.jpg?1792745253",
+    "https://static.mercdn.net/item/detail/orig/photos/m91892301357_2.jpg?1792745253",
+    "https://static.mercdn.net/item/detail/orig/photos/m91892301357_3.jpg?1792745253",
+    "https://static.mercdn.net/item/detail/orig/photos/m91892301357_4.jpg?1792745253"
+   ],
+   "photo_paths": [
+    "photos/m91892301357_1.jpg",
+    "photos/m91892301357_2.jpg",
+    "photos/m91892301357_3.jpg",
+    "photos/m91892301357_4.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m91892301357_1.jpg?1792745253"
+   ],
+   "item_category": {
+    "id": 21,
+    "name": "アクセサリー",
+    "display_order": 7,
+    "parent_category_id": 1,
+    "parent_category_name": "レディース",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション"
+   },
+   "item_category_ntiers": {
+    "id": 226,
+    "name": "ネックレス",
+    "display_order": 1,
+    "parent_category_id": 21,
+    "parent_category_name": "アクセサリー",
+    "root_category_id": 3088,
+    "root_category_name": "ファッション",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 3088,
+     "name": "ファッション",
+     "display_order": 0
+    },
+    {
+     "id": 1,
+     "name": "レディース",
+     "display_order": 0
+    },
+    {
+     "id": 21,
+     "name": "アクセサリー",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 3,
+    "name": "目立った傷や汚れなし",
+    "subname": "細かな使用感・傷・汚れはあるが、目立たない"
+   },
+   "item_brand": {
+    "id": 809,
+    "name": "TIFFANY",
+    "sub_name": "TIFFANY"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 28,
+    "name": "兵庫県"
+   },
+   "shipping_duration": {
+    "id": 2,
+    "name": "2~3日で発送",
+    "min_days": 2,
+    "max_days": 3
+   },
+   "shipping_class": {
+    "id": 1,
+    "name": "ネコポス",
+    "description": "ネコポス",
+    "fee": 210,
+    "carrier": "yamato",
+    "carrier_display_name": "ヤマト運輸",
+    "request_class_display_name": "ネコポス",
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 210,
+    "total_fee": 210,
+    "is_pickup": false
+   },
+   "num_likes": 11,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796491941,
+   "created": 1792745253,
+   "pager_id": 5798701742,
+   "liked": false,
+   "checksum": "d64813029dc82749e8c725e97a920e43",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "transaction_evidence": {
+    "id": 2408837536,
+    "status": "done",
+    "completed_at": 1796491941
+   },
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "ティファニー　ベネチアンネックレス　45cm",
+   "meta_subtitle": "TIFFANY・目立った傷や汚れなし",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

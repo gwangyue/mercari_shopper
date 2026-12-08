@@ -1,0 +1,154 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m18819828051",
+  "body": null,
+  "recorded_at": 1796730864
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m18819828051",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 140,
+    "ratings": {
+     "good": 290,
+     "normal": 0,
+     "bad": 1
+    },
+    "num_ratings": 291,
+    "score": 289,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "【未使用】ゲームボーイミクロ対応 キャリングハードケース (グレー)",
+   "price": 700,
+   "description": "ご覧いただきありがとうございます。\n\nゲームボーイミクロ対応「キャリングハードケース」の出品です。\n\n【状態】\n・新品・未使用品です。\n\n【内容】\n・キャリングハードケース本体\n\n※ゲームボーイミクロ本体、ゲームソフトは付属しません。\n\n【特徴】\n・ゲームボーイミクロ本体1台の収納に対応しています。\n・ゲームソフトは裸の状態で約3本収納可能です。\n（無理に収納すると本体やケースに負担がかかるため、3本程度での使用をおすすめします。）\n\n携帯時のゲームボーイミクロの保護や、ソフトと一緒に持ち運ぶケースとしておすすめです。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m18819828051_1.jpg?1793400568",
+    "https://static.mercdn.net/item/detail/orig/photos/m18819828051_2.jpg?1793400568",
+    "https://static.mercdn.net/item/detail/orig/photos/m18819828051_3.jpg?1793400568",
+    "https://static.mercdn.net/item/detail/orig/photos/m18819828051_4.jpg?1793400568",
+    "https://static.mercdn.net/item/detail/orig/photos/m18819828051_5.jpg?1793400568",
+    "https://static.mercdn.net/item/detail/orig/photos/m18819828051_6.jpg?1793400568",
+    "https://static.mercdn.net/item/detail/orig/photos/m18819828051_7.jpg?1793400568"
+   ],
+   "photo_paths": [
+    "photos/m18819828051_1.jpg",
+    "photos/m18819828051_2.jpg",
+    "photos/m18819828051_3.jpg",
+    "photos/m18819828051_4.jpg",
+    "photos/m18819828051_5.jpg",
+    "photos/m18819828051_6.jpg",
+    "photos/m18819828051_7.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m18819828051_1.jpg?1793400568"
+   ],
+   "item_category": {
+    "id": 706,
+    "name": "その他",
+    "display_order": 9999,
+    "parent_category_id": 76,
+    "parent_category_name": "テレビゲーム",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ",
+    "brand_group_id": 1
+   },
+   "item_category_ntiers": {
+    "id": 706,
+    "name": "その他",
+    "display_order": 9999,
+    "parent_category_id": 76,
+    "parent_category_name": "テレビゲーム",
+    "root_category_id": 1328,
+    "root_category_name": "ゲーム・おもちゃ・グッズ",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 1328,
+     "name": "ゲーム・おもちゃ・グッズ",
+     "display_order": 0
+    },
+    {
+     "id": 76,
+     "name": "テレビゲーム",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 12,
+    "name": "千葉県"
+   },
+   "shipping_duration": {
+    "id": 2,
+    "name": "2~3日で発送",
+    "min_days": 2,
+    "max_days": 3
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 3,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1793400568,
+   "created": 1793400568,
+   "pager_id": 5800667687,
+   "liked": false,
+   "checksum": "c2e041c13c599c26fc208b97779803f8",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": false,
+   "is_dismissed": false,
+   "meta_title": "【未使用】ゲームボーイミクロ対応 キャリングハードケース (グレー)",
+   "meta_subtitle": "新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m54343237952",
+  "body": null,
+  "recorded_at": 1796730832
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m54343237952",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 56,
+    "ratings": {
+     "good": 74,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 74,
+    "score": 74,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "【未使用】iPhone 空き箱セット iPhone17Pro iPhone15",
+   "price": 1000,
+   "description": "iPhone17ProとiPhone15の空き箱です。\n本体以外の付属品のみセット\n\n自宅保管の為、ご理解頂ける方のみご購入お願い致します。\n\nご覧頂きありがとうございます。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m54343237952_1.jpg?1795850241",
+    "https://static.mercdn.net/item/detail/orig/photos/m54343237952_2.jpg?1795850241",
+    "https://static.mercdn.net/item/detail/orig/photos/m54343237952_3.jpg?1795850241",
+    "https://static.mercdn.net/item/detail/orig/photos/m54343237952_4.jpg?1795850241"
+   ],
+   "photo_paths": [
+    "photos/m54343237952_1.jpg",
+    "photos/m54343237952_2.jpg",
+    "photos/m54343237952_3.jpg",
+    "photos/m54343237952_4.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m54343237952_1.jpg?1795850241"
+   ],
+   "item_category": {
+    "id": 191,
+    "name": "iPhoneアクセサリー",
+    "display_order": 4,
+    "parent_category_id": 100,
+    "parent_category_name": "スマートフォン・携帯電話",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン"
+   },
+   "item_category_ntiers": {
+    "id": 3649,
+    "name": "その他",
+    "display_order": 9999,
+    "parent_category_id": 191,
+    "parent_category_name": "iPhoneアクセサリー",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 7,
+     "name": "スマホ・タブレット・パソコン",
+     "display_order": 0
+    },
+    {
+     "id": 100,
+     "name": "スマートフォン・携帯電話",
+     "display_order": 0
+    },
+    {
+     "id": 191,
+     "name": "iPhoneアクセサリー",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "item_brand": {
+    "id": 3272,
+    "name": "Apple",
+    "sub_name": "Apple"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 99,
+    "name": "未定"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 0,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1795993379,
+   "created": 1795850030,
+   "pager_id": 5808016073,
+   "liked": false,
+   "checksum": "288294e05850d4f27c4ee84fd8449d9f",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": true,
+   "is_dismissed": false,
+   "meta_title": "【未使用】iPhone 空き箱セット iPhone17Pro iPhone15",
+   "meta_subtitle": "Apple・新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

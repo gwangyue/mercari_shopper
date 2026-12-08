@@ -1,0 +1,179 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m50859924730",
+  "body": null,
+  "recorded_at": 1796730852
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m50859924730",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 868,
+    "ratings": {
+     "good": 805,
+     "normal": 0,
+     "bad": 2
+    },
+    "num_ratings": 807,
+    "score": 803,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "sold_out",
+   "name": "【開封のみ】iPhone 15 ケース 用 ケース 半透明 マグネット搭載",
+   "price": 980,
+   "description": "ご覧くださりありがとうございます。\n\n新品未使用✶*    即購入OK ✶*\n送料無料✶*       迅速発送✶*\nフォロー割・まとめ割大歓迎です。\n\n\n☑︎商品紹介\n\n【米軍規格・MagSafe対応】Gtsoho \niPhone 15 ケース 用 ケース 半透明 マグネット搭載 ワイヤレス充電 耐衝撃 耐久性 全面保護 黄ばみなし ストラップホール付き イフォン 15 用 カバー マグセーフ対応 ブラック\n\n\n【強力な磁力吸着！】iPhone 15 用 （6.1インチ）。 iPhone 15 用 ケース内部は38個強力なN52マグネットを搭載、超吸着能力でいくら振っても落ちない。また、マグセーフ世代に増える、Magsafe対応スタンド＆リングなど大活躍で、リラックスした生活に重宝します。\n\nマットな質感で羽毛のような手触りを楽しめる、快適で薄いグリップ感をもたらします。2Ｍの高さから26回以上落としても本体は綺麗に無傷！背面「カメラエアバッグ」耐衝撃技術も備えています。耐震性の高いTPUバンパーと頑丈なPC背面と組み合わせた二重構造で、非常に高い耐衝撃性を誇り、アイフォン15 を全方位からしっかりと守ります。　\n\n側面はベストなTPU素材を採用。ベタつかず適度な柔らかさでクッション性があり、心地よく手にフィットして滑りにくい。各ボタンはアイホン15 に従って精密設計され、端末にピッタリとフィット。ボタンの反応がよく、程よい押し心地を実現。\n\nアイホン15の曲線に従って高低差を設計。液晶画面より1.2mm高く、カメラレンズより1.5mm高く、机などの平面に置いても傷付く心配はない。\n\n\n\n☑︎状態\n\n購入後開封のみの未使用品です。　　\n箱、パッケージに多少傷みがある場合がございます。\n\n\n※お値下げ等のご要望に関しましてもなるべくお応えしたいと思っています。お気軽にコメント下さい。\n\n※フォローしていただけましたら、気持ち程度ですが割引きさせていただきます。購入時コメント欄よりお知らせください。\n\n※まとめ割できます。コメント欄よりお知らせください。\n\n\n✔︎スマホ関連ガジェット大量出品中！\n　よろしければご覧下さい。\n　↓↓↓\n　#pinpinガジェット\n\n\n\n\n0908",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m50859924730_1.jpg?1782195862",
+    "https://static.mercdn.net/item/detail/orig/photos/m50859924730_2.jpg?1782195862",
+    "https://static.mercdn.net/item/detail/orig/photos/m50859924730_3.jpg?1782195862",
+    "https://static.mercdn.net/item/detail/orig/photos/m50859924730_4.jpg?1782195862",
+    "https://static.mercdn.net/item/detail/orig/photos/m50859924730_5.jpg?1782195862",
+    "https://static.mercdn.net/item/detail/orig/photos/m50859924730_6.jpg?1782195862",
+    "https://static.mercdn.net/item/detail/orig/photos/m50859924730_7.jpg?1782195862",
+    "https://static.mercdn.net/item/detail/orig/photos/m50859924730_8.jpg?1782195862",
+    "https://static.mercdn.net/item/detail/orig/photos/m50859924730_9.jpg?1782195862"
+   ],
+   "photo_paths": [
+    "photos/m50859924730_1.jpg",
+    "photos/m50859924730_2.jpg",
+    "photos/m50859924730_3.jpg",
+    "photos/m50859924730_4.jpg",
+    "photos/m50859924730_5.jpg",
+    "photos/m50859924730_6.jpg",
+    "photos/m50859924730_7.jpg",
+    "photos/m50859924730_8.jpg",
+    "photos/m50859924730_9.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m50859924730_1.jpg?1782195862"
+   ],
+   "item_category": {
+    "id": 191,
+    "name": "iPhoneアクセサリー",
+    "display_order": 4,
+    "parent_category_id": 100,
+    "parent_category_name": "スマートフォン・携帯電話",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン"
+   },
+   "item_category_ntiers": {
+    "id": 3644,
+    "name": "ソフト・ハードケース",
+    "display_order": 1,
+    "parent_category_id": 1208,
+    "parent_category_name": "iPhone用ケース",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 7,
+     "name": "スマホ・タブレット・パソコン",
+     "display_order": 0
+    },
+    {
+     "id": 100,
+     "name": "スマートフォン・携帯電話",
+     "display_order": 0
+    },
+    {
+     "id": 191,
+     "name": "iPhoneアクセサリー",
+     "display_order": 0
+    },
+    {
+     "id": 1208,
+     "name": "iPhone用ケース",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 26,
+    "name": "京都府"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 32,
+    "name": "ゆうパケットポスト",
+    "description": "ゆうパケットポスト",
+    "fee": 215,
+    "carrier": "japan_post",
+    "carrier_display_name": "日本郵便",
+    "request_class_display_name": "ゆうパケットポスト",
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 215,
+    "total_fee": 215,
+    "is_pickup": false
+   },
+   "num_likes": 3,
+   "num_comments": 1,
+   "registered_prices_count": 0,
+   "updated": 1796467670,
+   "created": 1782195862,
+   "pager_id": 5767053569,
+   "liked": false,
+   "checksum": "6e682950e8f28d6d74f2ae64a1676aa1",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "pinpinガジェット"
+   ],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "transaction_evidence": {
+    "id": 2406833506,
+    "status": "done",
+    "completed_at": 1796467670
+   },
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": true,
+   "is_dismissed": false,
+   "meta_title": "【開封のみ】iPhone 15 ケース 用 ケース 半透明 マグネット搭載",
+   "meta_subtitle": "新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

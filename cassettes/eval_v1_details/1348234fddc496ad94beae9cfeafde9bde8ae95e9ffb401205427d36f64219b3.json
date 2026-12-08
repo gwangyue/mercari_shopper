@@ -1,0 +1,165 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m44819447397",
+  "body": null,
+  "recorded_at": 1796730835
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m44819447397",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 213,
+    "ratings": {
+     "good": 320,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 320,
+    "score": 320,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "iPhone 14 Pro Max 用 ウッド調ケース マグネット対応",
+   "price": 2500,
+   "description": "木目調の背面デザインとMagSafe対応のマグネットリングを備えた、iPhone 14 Pro Max専用の保護ケースです。\n使用予定で購入しましたが、本体を新しくしてしまったため全く使用せずでした。\n\n- 対応機種: iPhone 14 Pro Max\n- 素材: 天然木から感じる自然の優しさ。\n            日常に馴染むナチュルデザイン\n- 機能: \n・MagSafe対応マグネットリング搭載\n・手にフィットして滑りにくい\n・スリムで軽量\n・耐衝撃、耐防塵にも優れている\n・撥水性が高いので、雨の日も安心\n・長年使うことで経年変化が楽しめる\n・男女兼用で使えるシックなアースカラー\n・誕生日プレゼントや記念日などの贈り物にも\n\n- 内部仕様: SIMピン収納スロット付き\n- 購入価格: 4180円\n\n既に販売数が少なくなってきているiPhone 14 pro maxのケースをお探しの方、いかがでしょうか？",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m44819447397_1.jpg?1795854440",
+    "https://static.mercdn.net/item/detail/orig/photos/m44819447397_2.jpg?1795854440",
+    "https://static.mercdn.net/item/detail/orig/photos/m44819447397_3.jpg?1795854440",
+    "https://static.mercdn.net/item/detail/orig/photos/m44819447397_4.jpg?1795854440",
+    "https://static.mercdn.net/item/detail/orig/photos/m44819447397_5.jpg?1795854440",
+    "https://static.mercdn.net/item/detail/orig/photos/m44819447397_6.jpg?1795854440",
+    "https://static.mercdn.net/item/detail/orig/photos/m44819447397_7.jpg?1795854440",
+    "https://static.mercdn.net/item/detail/orig/photos/m44819447397_8.jpg?1795854440"
+   ],
+   "photo_paths": [
+    "photos/m44819447397_1.jpg",
+    "photos/m44819447397_2.jpg",
+    "photos/m44819447397_3.jpg",
+    "photos/m44819447397_4.jpg",
+    "photos/m44819447397_5.jpg",
+    "photos/m44819447397_6.jpg",
+    "photos/m44819447397_7.jpg",
+    "photos/m44819447397_8.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m44819447397_1.jpg?1795854440"
+   ],
+   "item_category": {
+    "id": 191,
+    "name": "iPhoneアクセサリー",
+    "display_order": 4,
+    "parent_category_id": 100,
+    "parent_category_name": "スマートフォン・携帯電話",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン"
+   },
+   "item_category_ntiers": {
+    "id": 3644,
+    "name": "ソフト・ハードケース",
+    "display_order": 1,
+    "parent_category_id": 1208,
+    "parent_category_name": "iPhone用ケース",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 7,
+     "name": "スマホ・タブレット・パソコン",
+     "display_order": 0
+    },
+    {
+     "id": 100,
+     "name": "スマートフォン・携帯電話",
+     "display_order": 0
+    },
+    {
+     "id": 191,
+     "name": "iPhoneアクセサリー",
+     "display_order": 0
+    },
+    {
+     "id": 1208,
+     "name": "iPhone用ケース",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 15,
+    "name": "新潟県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 8,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1795854440,
+   "created": 1795854440,
+   "pager_id": 5808029303,
+   "liked": false,
+   "checksum": "2a96227dc510557b4af5abb5069844cd",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": true,
+   "is_dismissed": false,
+   "meta_title": "iPhone 14 Pro Max 用 ウッド調ケース マグネット対応",
+   "meta_subtitle": "新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

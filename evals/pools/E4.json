@@ -1,0 +1,420 @@
+{
+ "case": "E4",
+ "input": "给女朋友买个生日礼物",
+ "labels_reviewed": false,
+ "criteria": "",
+ "built_from": {
+  "cassettes": [
+   "eval_v1",
+   "eval_v1_details"
+  ],
+  "cases": [
+   "E4"
+  ],
+  "runs": 7,
+  "candidates": 104,
+  "with_detail": 22
+ },
+ "items": [
+  {
+   "item": {
+    "id": "m18351153459",
+    "name": "【Tiffany & Co. 】ティファニー インフィニティ ネックレス",
+    "price": 18000,
+    "condition_id": 3,
+    "condition": "目立った傷や汚れなし",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m18351153459",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m18351153459_1.jpg?1796126829",
+    "is_shop": false,
+    "brand": "TIFFANY",
+    "description": "インフィニティモチーフを中央に配した、繊細なダブルチェーンのネックレスです。\n\n- ブランド: Tiffany & Co.\n- モチーフ: インフィニティ\n- チェーン仕様: ダブルチェーン\n\n\n自宅保管です、ご理解いただける方よろしくお願いいたします。\n神経質な方はご遠慮お願いします！\n\nご覧いただきありがとうございます。",
+    "seller_rating": 0.9963436928702011,
+    "seller_review_count": 547
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m80574547897",
+    "name": "Tiffany & Co. ラビングハート ネックレス",
+    "price": 11500,
+    "condition_id": 3,
+    "condition": "目立った傷や汚れなし",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m80574547897",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m80574547897_1.jpg?1796021453",
+    "is_shop": false,
+    "brand": "TIFFANY",
+    "description": "箱は無いので袋に入れて配送致します。\n\n- ブランド: Tiffany & Co.\n- 素材: シルバー925\n- デザイン: ラビングハート\n\nご覧いただきありがとうございます。",
+    "seller_rating": 0.9849624060150376,
+    "seller_review_count": 133
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m30073531391",
+    "name": "シナモロール のんびりナチュラル超BIGぬいぐるみ",
+    "price": 2000,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m30073531391",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m30073531391_1.jpg?1795676758",
+    "is_shop": false,
+    "brand": "Sanrio",
+    "description": "サンリオ シナモロール のんびりナチュラル 超BIG ぬいぐるみ\n\nサイズ　約30cm\n\n\nオンラインクレーンゲームで獲得しました。\n新品未開封です。\n\n発送の際はリサイクルのダンボールまたはビニール袋、紙袋で梱包して発送する場合がございます。また、梱包時には多少押し込んで梱包する場合がございます。圧縮は致しません。\n予めご了承下さい。\n\nご覧いただきありがとうございます。",
+    "seller_rating": 1.0,
+    "seller_review_count": 367
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m50839126979",
+    "name": "Dior ディオール ミニ香水5本セット ギフトBOX・ショッパー付き",
+    "price": 8980,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m50839126979",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m50839126979_1.jpg?1796022639",
+    "is_shop": false,
+    "brand": "Christian Dior",
+    "description": "Dior（クリスチャン ディオール）の人気フレグランスを集めた、華やかでエレガントなミニ香水5本セットです。\n\nディオールならではの洗練された香りと、美しいミニチュアボトルのデザインをお楽しみいただけます。\n\nその日の気分やシーンに合わせて香りを使い分けるのはもちろん、インテリアやコレクションとしても素敵なお品です。\n\n【セット内容】\n・ミス ディオール ブルーミング ブーケ 5ml × 1本\n・ミス ディオール オードゥ パルファン 5ml × 1本\n・ディオール アディクト オー フレッシュ 5ml × 1本\n・ジャドール オードゥ パルファン 5ml × 2本\n\n合計5本（25ml）\nフランス製\n\n【付属品】\n・ブラックリボン付きギフトボックス\n・Dior ショッパー（紙袋）\n\nゴールドとブラックを基調とした上品なギフトボックス入りで、特別感のあるセットです。\n\n新品です。ディオールがお好きな方、さまざまな香りを少しずつ楽しみたい方におすすめです。\n\n丁寧に梱包して発送いたします。",
+    "seller_rating": 1.0,
+    "seller_review_count": 25
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m71260211617",
+    "name": "【数量限定】DIORホリデーコフレ豪華4点✰限定紙袋【新品未開封】✰2026",
+    "price": 13500,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m71260211617",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m71260211617_1.jpg?1796107042",
+    "is_shop": false,
+    "brand": "Christian Dior",
+    "description": "#DIORコフレ　<数量限定> \n【新品未開封】　　✰店頭確認済✰\n2026/11/20百貨店Dior購入\n#限定紙袋付　<ギフト仕様>\n                 ✰ ✰✰✰✰DIOR✰✰✰✰✰✰\n♡ホリデーシーズンを彩る限定ポーチに収めらたDior王道コスメ達♡\n♡大切な方へのプレゼントに最適♡誰でも使えるグロスとリップグロウ\nキラキラ✨リボンポーチが素敵過ぎます♡\n\n【セット内容】\n①ディオール アディクト リップ マキシマイザー 001 ピンク (現品)\nうるおいとふっくらとしたボリューム感¹をもたらす大人気のケア リップ プランパー。90%²自然由来の処方にチェリー オイル³とヒアルロン酸⁴を配合し、うるおいが長時間持続します♡\n②ディオール アディクト リップ グロウ 001 ピンク (現品)\nリップケアとメイクアップを融合させたディオールを代表するリップ バーム。唇のpH値に応じて発色するテクノロジーにより、一人ひとりに合った血色感と輝きを引き出します♡\n③ディオール カプチュール クレーム 15mL\n独自の有用成分「OX-C トリートメント⁵」に「ヒアルロン酸デュオ⁶」を融合したクリーム。豊かなうるおいと引き締まったハリをもたらします♡\n④オリジナル ポーチ(10cm×16cm×7cm)\n　　　　♡キラキラリボン♡\n\n■プロフ画像説明を必ずご覧下さい。\nこだわり神経質な方はご遠慮下さい。\n■お値引きは承っておりません。\n\n#ディオールク　　　　#グロス\n#リップグロウ　#ディオールポーチ　　\n#限定品\n#クリスマスコフレ　　　　#ムエット\n#クリスマスプレゼント\n#女性プレゼント\n#デパコス　　#ディオールオファー\n#SNS人気\n#Dior          #ディオールショッパー\n#芸能人愛用　#豪華セット#キラキラリボン\n#彼女プレゼント",
+    "seller_rating": 0.9971455756422455,
+    "seller_review_count": 1051
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m76237510723",
+    "name": "新品ティファニー（Tiffany & Co. ）オープンハートネックレス7mm",
+    "price": 31000,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m76237510723",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m76237510723_1.jpg?1795830219",
+    "is_shop": false,
+    "brand": "TIFFANY",
+    "description": "- ブランド: Tiffany & Co.\n- 素材: シルバー\n- デザイン: ハート型ネックレス7mm\n- 付属品: オリジナルボックス、ポーチ、紙袋\n- カラー: シルバー\n- 状態: 新品未使用\nライン名...オープンハート\n傷・変色など...なし\n\n新品未使用でボックスポーチ付きでクリスマスに最適なプレゼントです！ \n購入後は素早い発送をいたします！",
+    "seller_rating": 1.0,
+    "seller_review_count": 97
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m94086346429",
+    "name": "JILLSTUART クリスタルブルームオードパルファン＆ハンドクリームセット",
+    "price": 3380,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m94086346429",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m94086346429_1.jpg?1795509511",
+    "is_shop": false,
+    "brand": "JILL STUART",
+    "description": "新品・未使用\n\nオードパルファンとハンドクリームがセットになった、華やかなフローラルの香りとケアを楽しめる限定コレクションです。\n\n- ブランド: JILLSTUART\n- 商品名: Crystal Bloom eau de parfum & hand cream dressed edition\n- 内容量: オードパルファン 7.5mL、ハンドクリーム 30g\n- 製品分類: 香水・ハンドクリームセット\n\n即購入OKです\n\n自宅保管品です。人の手に渡ったお品ですので少しでも気になる方はご遠慮下さい。\n\n尚素人ですがプレゼント用に梱包も致しますのでお気軽にお声掛けください。\n\nご覧いただきありがとうございます。",
+    "seller_rating": 0.9992967651195499,
+    "seller_review_count": 1422
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m93967219949",
+    "name": "ティファニー　チェーン　ネックレス　ペンダント　Tiffany シルバー　925",
+    "price": 8500,
+    "condition_id": 2,
+    "condition": "未使用に近い",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m93967219949",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m93967219949_1.jpg?1796127728",
+    "is_shop": false,
+    "brand": "TIFFANY",
+    "description": "ティファニー　チェーン　ネックレス　ペンダント　Tiffany シルバー　925\n\n\n\nサイズ:\n全長約41cm\n\n状態:\nクリーニング済み　美品\n\n素材:シルバー925\n\n\nこの度は数ある商品の中からご覧下さり、\n誠に有難う御座います。\n\n出品している御品は全て一点ものとなります。\n売り切れ次第、掲載終了となります。\n\n規則に従い早い者勝ち、即購入の方優先です。\n\n値下げ交渉の際は購入可能金額を先にご提示ください。\n※物により承れない物もございます。\n\n希望の配送方法や到着希望日が御座いましたら\n購入される前にコメントからお知らせ下さい。\n\n商品説明に付属品の記載が無いお品に関しましては\n付属品はおつき致しません。\n\n全て鑑定済みの正規品となります。\n\n独自のルール等は御座いませんが\n念の為プロフィールをご確認頂けますと幸いです。\n\n他ティファニー多数出品中。\n\nThank you for your interest in my items. I am happy to sell to overseas buyers through proxy purchasing services. Please feel free to purchase with confidence.\n\nTiffany ティファニー　アクセサリー　シルバー　宝石　ジュエリー　リング　指輪　ネックレス　ペンダント　ピアス　イヤリング　ブレスレット　バングル　プレゼント　TIFFANY&Co",
+    "seller_rating": 0.9973082099596231,
+    "seller_review_count": 7430
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m62126592916",
+    "name": "Tiffany & Co. ペンダントトップ",
+    "price": 5600,
+    "condition_id": 4,
+    "condition": "やや傷や汚れあり",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m62126592916",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m62126592916_1.jpg?1795677924",
+    "is_shop": false,
+    "brand": "TIFFANY",
+    "description": "※自宅保管のため汚れや傷は少々ございます。\nご理解の上でご購入お願いします。\nそのためお安く出品いたしますので、返品不可です。\n\n商品説明：\nティファニー（Tiffany & Co.）の定番人気のペンダントトップです。\nチェーンの部分は公式ではなく自分で買ってつけたものなので付け替えていただけたらと思います。\nお手持ちのネックレスチェーンやブレスレット、キーリング等に合わせてご着用いただけます。\n\n【ブランド】TIFFANY & Co.（ティファニー）\n【素材】スターリングシルバー（SILVER 925）\n【刻印】925\n【付属品】なし（本体のみ）\n\n他サイトにも同時出品しております。売り切れの際は予告なく出品を取り下げる場合がございますので、ご了承ください。\n\n#TIFFANY #ティファニー  #ハートタグ #ペンダントトップ #ネックレストップ #シルバー925",
+    "seller_rating": 1.0,
+    "seller_review_count": 1
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m92836544892",
+    "name": "ティファニー ロープチェーン 925/750 K18YG ブレスレット 5mm",
+    "price": 69800,
+    "condition_id": 3,
+    "condition": "目立った傷や汚れなし",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m92836544892",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m92836544892_1.jpg?1796040819",
+    "is_shop": false,
+    "brand": "TIFFANY",
+    "description": "ご覧いただきありがとうございます。\n\nTiffany & Co.（ティファニー）のブレスレットです。\n\nシルバーとゴールドのコンビカラーが魅力的な、存在感のあるロープチェーンデザインです。\n\n【商品詳細】\n・ブランド：Tiffany & Co.（ティファニー）\n・素材刻印：925／750\n・デザイン：ロープチェーン\n・チェーン幅：約5mm\n\n【サイズ】\n・ネックレス：約18cm／14.0g\n\n※素人採寸のため、多少の誤差はご了承ください。\n\n【付属品】\n・なし\n\n【商品の状態】\n中古品・ヴィンテージ品のため、使用や経年による小傷、擦れなどがある場合がございます。\n\n状態は写真にてご確認ください。\n\n中古品・ヴィンテージ品にご理解いただける方のご購入をお願いいたします。\n\nご不明な点がございましたら、お気軽にコメントください。",
+    "seller_rating": 1.0,
+    "seller_review_count": 9
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m92475234257",
+    "name": "Tiffany & Co. ダイヤモンドネックレス",
+    "price": 29300,
+    "condition_id": 2,
+    "condition": "未使用に近い",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m92475234257",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m92475234257_1.jpg?1795582904",
+    "is_shop": false,
+    "brand": "TIFFANY",
+    "description": "Tiffany ティファニー \nバイザヤード ネックレス ダイヤ シルバー 925\n\n数回着用しましたが、\n使う機会がないのでお譲りいたします。\n\n紙袋の角が剥げておりますので、\n不要でしたらお申し付けください。\n\n素人の自宅保管となりますので、\n気になる方はご遠慮ください。\nまた、シルバー925のため日々変色があります。\nご了承ください。",
+    "seller_rating": 1.0,
+    "seller_review_count": 311
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m29254108681",
+    "name": "TIFFANY&Co. ティファニー リターン トゥ ハート ネックレス",
+    "price": 8000,
+    "condition_id": 3,
+    "condition": "目立った傷や汚れなし",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m29254108681",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m29254108681_1.jpg?1795660333",
+    "is_shop": false,
+    "brand": "TIFFANY",
+    "description": "ご覧いただきありがとうございます！\nティファニー（TIFFANY & Co.）の人気定番コレクション「リターン トゥ ティファニー ハート タグ ペンダント ネックレス」です。\n\n【素材】\nシルバー925（SV925 / スターリングシルバー）\n\n【サイズ】\n・社外チェーン全長：約42cm（※実測値に合わせて調整してください）\n\n【付属品】\n本体のみ（※箱・保存袋は付属しません）\n\n【状態】\n・シルバー特有の小傷や擦れ、刻印部分のくすみが見られますが、大きな歪みや目立つ打痕はなく、まだまだ気持ちよくご着用いただけます。\n・留め具（カニカン）の動作もスムーズで問題ございません。\n※状態は必ず掲載写真にてご確認ください。\n\n【発送について】\nチェーンが絡まないよう丁寧に保護し、プチプチ（緩衝材）で梱包して匿名配送にて発送いたします。\n\n即購入OKです！\nご不明点があればお気軽にコメントください。\n\n#ティファニー #TIFFANY #リターントゥティファニー #ハートタグ #ネックレス #ペンダント #シルバー925 #SV925 #アクセサリー #ヴィンテージティファニー",
+    "seller_rating": 1.0,
+    "seller_review_count": 66
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m11684117646",
+    "name": "✨人気✨ティファニー ペンダントトップ オープンハート ネックレス シルバー",
+    "price": 9980,
+    "condition_id": 3,
+    "condition": "目立った傷や汚れなし",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m11684117646",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m11684117646_1.jpg?1796127796",
+    "is_shop": false,
+    "brand": "TIFFANY",
+    "description": "《即購入＆価格相談大歓迎❣️送料無料＆匿名配送❣️》\n\n《ブランド》\n Tiffany & Co. ティファニー\n\n《特徴キーワード》 \n人気 希少 オープンハート ペンダントトップ シルバー SV シルバー925 アクセサリー ジュエリー トレンド ネックレス スターリングシルバー アイコニック ブランド レア 入手困難 ロゴ入り などをお探しの方にオススメ❣️\n\n《状態》\n大事に使用していましたので、目立った傷や汚れなどはなく、比較的綺麗な状態かと思います。\nクローゼットにて保管しておりました。\n中古品であるということをご理解の上ご検討くださいませ。\n\n《サイズ／素材／カラー／重さ》\n  ・モチーフ 横幅22㎜ × 高さ20㎜\n  ・素材 SV、シルバー925 \n  ・カラー シルバー\n  ・重さ 3.7g\n\n《オススメポイント》\n  ・エルサ・ペレッティ™ オープン ハート ペンダント❣️\n  ・美品❣️\n  ・人気❣️\n  ・スターリングシルバー❣️\n  ・希少、レア、入手困難❣️\n  ・オープンハート❣️\n\n《その他》\n  ・他にも多ジャンル出品中です\n　     #クローゼット保管一覧\n\n《検索キーワード》\n#Tiffany\n#ティファニー\n#ペンダント\n#ペンダントトップ\n#シルバー\n#ジュエリー\n#アクセサリー\n#SV\n#スターリングシルバー\n#エルサペレッティ\n#ブランド\n#トレンド\n#人気\n#ネックレス\n#オープンハート",
+    "seller_rating": 0.9974984365228268,
+    "seller_review_count": 1599
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m91892301357",
+    "name": "ティファニー　ベネチアンネックレス　45cm",
+    "price": 58000,
+    "condition_id": 3,
+    "condition": "目立った傷や汚れなし",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m91892301357",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m91892301357_1.jpg?1792745253",
+    "is_shop": false,
+    "brand": "TIFFANY",
+    "description": "ティファニーのベネチアンネックレスです。\n10年ほど前にメルカリで購入しました。\n正規品と書いてあったので本物だと思います。\n袋や箱は破棄してしまったので現物のみで発送となります。",
+    "seller_rating": 0.9935483870967742,
+    "seller_review_count": 155
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m68706084615",
+    "name": "Tiffany & Co. オープンハート ペンダントトップ",
+    "price": 6666,
+    "condition_id": 5,
+    "condition": "傷や汚れあり",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m68706084615",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m68706084615_1.jpg?1796119507",
+    "is_shop": false,
+    "brand": "TIFFANY",
+    "description": "ティファニーのペンダントトップのみの出品です。\n\n使用していた頃はアクセサリー磨きでピカピカにして使っていました。\nもう使う機会がない為、出品します。\n\n専用クロスで磨けば元のシルバーに戻ります。\nまだまだ使って頂けます！\n\n\n#ネックレス\n#Tiffany\n#オープンハート",
+    "seller_rating": 1.0,
+    "seller_review_count": 203
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m64089675127",
+    "name": "ティファニー　カデナ　パドロック　トップのみ シルバー",
+    "price": 11000,
+    "condition_id": 3,
+    "condition": "目立った傷や汚れなし",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m64089675127",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m64089675127_1.jpg?1796122760",
+    "is_shop": false,
+    "brand": "TIFFANY",
+    "description": "ご覧いただきありがとうございます。\n\nTiffany&Co.(ティファニー)\nカデナ　パドロック　ペンダントトップになります。\n\nシンプルで上品なデザインのため、日常使いからフォーマルまで幅広くお使いいただけます。\n使用回数は多くはありませんので比較的美品かと思いますが、細かい傷等はございます。\n新品ではありませんので、ご了承ください。\n\nサイズ\n縦 約19mm\n横 約14mm\n厚み 約5mm\n\n重さ約7g\n\n＊＊＊\n\nブランド：TIFFANY&Co.（ティファニー）  \nデザイン：カデナ　パドロック　ペンダントトップ\n素材：スターリングシルバー(Silver925）\n\n可能な限り実物に近い状態が分かるよう撮影しておりますので、詳細はお写真にてご確認いただき\nご納得のうえご購入をお願いいたします。\n\n\n中古品、素人自宅保管品です。匂い移り等細かいことが気になる方はご購入をお控えください。",
+    "seller_rating": 0.9971671388101983,
+    "seller_review_count": 353
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m37510151596",
+    "name": "Tiffany&Co ティファニー オープンハートトップ Lサイズ シルバー",
+    "price": 8800,
+    "condition_id": 4,
+    "condition": "やや傷や汚れあり",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m37510151596",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m37510151596_1.jpg?1796117618",
+    "is_shop": false,
+    "brand": "TIFFANY",
+    "description": "当ショップの商品をご覧頂きありがとうございます✨\r\n商品は全て質屋やブランドショップにて鑑定済みの正規品となります。\r\nほかにも多数商品出品中です✨\r\n【 #ロビのTiffanyアイテム一覧 】\r\n\r\n◾️ブランド名: Tiffany&Co ティファニー オープンハート ネックレス トップ チャーム シルバー\r\n\r\n◾️商品状態:\r\n中古品の為、やや傷やくすみなどございます。\r\n\r\n◾️素材:silver925\r\n\r\n◾️サイズ:\r\nトップ高さ約2.4cm×横約2.6cm\r\n※手作業で計測してる為若干の誤差があります。\r\n\r\n◾️付属品:なし\r\n\r\n⚠️出品して間もないお品物に関してのお値引きは基本お断りさせていただいております\r\n⭕️追加のお写真のご相談\r\n⭕️即購入可\r\n\r\n-専用でない限り商談中の場合でも購入者様を優先致します。\r\n-基本的にしっかりと検品し、ダメージはお写真に載せていますが、沢山の商品を取り扱っていますので、小ダメージ等見落とす場合がございます。中古品の特性上、スレやシワ、汚れなどのダメージが必ずあるものとなります。完璧をお求めの方はご注意下さい！\r\n\r\n◾️管理番号RB761",
+    "seller_rating": 0.996969696969697,
+    "seller_review_count": 2640
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m56509260550",
+    "name": "Tiffany キー ペンダントトップ 925",
+    "price": 13200,
+    "condition_id": 4,
+    "condition": "やや傷や汚れあり",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m56509260550",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m56509260550_1.jpg?1794788074",
+    "is_shop": false,
+    "brand": "TIFFANY",
+    "description": "コレクション整理のため出品します。\nティファニーの鍵型のネックレストップになります。\n磨いていただければ綺麗になるかと思います。\n\n縦:約3.5cm\n横:約1.2cm",
+    "seller_rating": 0.9963503649635036,
+    "seller_review_count": 822
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m36282735453",
+    "name": "Tiffany & Co. オープンハート ネックレス",
+    "price": 1900,
+    "condition_id": 3,
+    "condition": "目立った傷や汚れなし",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m36282735453",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m36282735453_1.jpg?1795703806",
+    "is_shop": false,
+    "brand": null,
+    "description": "エルサ・ペレッティによるアイコニックなオープンハートモチーフが特徴のネックレスです。\n\n- ブランド: Tiffany & Co.\n- 素材: スターリングシルバー (925)\n- 付属品: 専用ポーチ、小冊子\n\n即購入OK・コメントなしOK\n素人保管のため神経質な方はご遠慮ください\n\nご覧いただきありがとうございます。",
+    "seller_rating": 1.0,
+    "seller_review_count": 20
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m79033447576",
+    "name": "Tiffany & Co. パロマ・ピカソ キス ネックレス",
+    "price": 9000,
+    "condition_id": 3,
+    "condition": "目立った傷や汚れなし",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m79033447576",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m79033447576_1.jpg?1796104696",
+    "is_shop": false,
+    "brand": null,
+    "description": "X字型のモチーフが特徴的な、洗練されたデザインのネックレスです。\n\n- ブランド: Tiffany & Co.\n- モチーフ: X字型\n\n即購入OK・コメントなしOK\n素人保管のため神経質な方はご遠慮ください\nご覧いただきありがとうございます。",
+    "seller_rating": 1.0,
+    "seller_review_count": 8
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  }
+ ]
+}

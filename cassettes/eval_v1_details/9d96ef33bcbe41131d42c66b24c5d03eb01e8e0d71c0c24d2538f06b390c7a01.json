@@ -1,0 +1,171 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m25016920329",
+  "body": null,
+  "recorded_at": 1796730843
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m25016920329",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 3323,
+    "ratings": {
+     "good": 3369,
+     "normal": 0,
+     "bad": 7
+    },
+    "num_ratings": 3376,
+    "score": 3362,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "sold_out",
+   "name": "【未使用】LEPLUS iPhone 15 Pro ケース ベージュ",
+   "price": 599,
+   "description": "MIL-準拠の耐衝撃性能を備え、背面にお好みの写真やステッカーを挟んでカスタマイズ可能なiPhone 15 Pro用クリアケースです。\r\n\r\n- ブランド: LEPLUS\r\n- 製品名: Cleary\r\n- 対応機種: iPhone15Pro  #iPhone15Proケース他にも出品中ロビ\r\n- 素材: TPU、PC\r\n- 特徴: ストラップホール搭載、レンズ保護設計\r\n\r\n■商品については写真をご覧いただき、ご自身でお調べいただくようお願いいたします。\r\n■店舗販売品/アウトレット品につき、パッケージなど一部色あせ、劣化、開封跡、シールなどある場合がありますが、本体は未使用品になります。\r\n個人の自宅保管ではありますが、ペット喫煙者はおらず、\r\n空気清浄機のある部屋で清潔に保管しています。\r\nご検討よろしくお願いいたします。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m25016920329_1.jpg?1787733294",
+    "https://static.mercdn.net/item/detail/orig/photos/m25016920329_2.jpg?1787717091",
+    "https://static.mercdn.net/item/detail/orig/photos/m25016920329_3.jpg?1796212092"
+   ],
+   "photo_paths": [
+    "photos/m25016920329_1.jpg",
+    "photos/m25016920329_2.jpg",
+    "photos/m25016920329_3.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m25016920329_1.jpg?1787733294"
+   ],
+   "item_category": {
+    "id": 191,
+    "name": "iPhoneアクセサリー",
+    "display_order": 4,
+    "parent_category_id": 100,
+    "parent_category_name": "スマートフォン・携帯電話",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン"
+   },
+   "item_category_ntiers": {
+    "id": 3644,
+    "name": "ソフト・ハードケース",
+    "display_order": 1,
+    "parent_category_id": 1208,
+    "parent_category_name": "iPhone用ケース",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 7,
+     "name": "スマホ・タブレット・パソコン",
+     "display_order": 0
+    },
+    {
+     "id": 100,
+     "name": "スマートフォン・携帯電話",
+     "display_order": 0
+    },
+    {
+     "id": 191,
+     "name": "iPhoneアクセサリー",
+     "display_order": 0
+    },
+    {
+     "id": 1208,
+     "name": "iPhone用ケース",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "item_brand": {
+    "id": 57758,
+    "name": "LEPLUS",
+    "sub_name": "LEPLUS"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 14,
+    "name": "神奈川県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 1,
+    "name": "ネコポス",
+    "description": "ネコポス",
+    "fee": 210,
+    "carrier": "yamato",
+    "carrier_display_name": "ヤマト運輸",
+    "request_class_display_name": "ネコポス",
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 210,
+    "total_fee": 210,
+    "is_pickup": false
+   },
+   "num_likes": 4,
+   "num_comments": 2,
+   "registered_prices_count": 0,
+   "updated": 1796539043,
+   "created": 1787717091,
+   "pager_id": 5783617256,
+   "liked": false,
+   "checksum": "92361a05ffa842a65af1bac4a3792f27",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "iPhone15Proケース他にも出品中ロビ"
+   ],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "transaction_evidence": {
+    "id": 2407695142,
+    "status": "done",
+    "completed_at": 1796539043
+   },
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": true,
+   "is_dismissed": false,
+   "meta_title": "【未使用】LEPLUS iPhone 15 Pro ケース ベージュ",
+   "meta_subtitle": "LEPLUS・新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

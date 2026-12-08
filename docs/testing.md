@@ -22,10 +22,12 @@ question.
   times that.
 - Replay never touches Mercari: the HTTP client is replaced by one that raises on any request.
   The LLM is still real, so replay costs tokens.
+- For evals there is one more mode, `--pools` (section 4): a real LLM against a fixed set of
+  listings per case, with no Mercari source at all.
 
 ## 2. Offline tests: what "end to end" means here
 
-`make test` runs about 620 tests in about 3 seconds. A `tests/conftest.py` guard makes any test
+`make test` runs about 670 tests in about 3 seconds. A `tests/conftest.py` guard makes any test
 that opens a network connection fail. There are three levels:
 
 | Level | Test doubles | What it proves | Examples |
@@ -102,8 +104,8 @@ pass rates in `compare.py`, count only runs with complete data, and show how man
 ("complete / all"). Older result files lack the field; it is inferred from their miss count.
 The older check `not_starved_by_cassette` (a miss left the candidate pool empty) is kept so those
 files still read the same. For this
-reason replay is a smoke test and a demo tool, not a frozen benchmark. See the README, Potential
-Improvements, for the planned fix (layered evals with a frozen candidate pool).
+reason replay is a smoke test and a demo tool, not a frozen benchmark. The frozen benchmark is
+the pools mode in section 4: there the search returns the same listings whatever the keywords.
 
 ## 4. Evals: does the model make good choices?
 
@@ -139,6 +141,41 @@ Each run writes:
   tokens, recommendations and cassette misses;
 - `evals/runs/<provider>-<time>/<case>.jsonl`: one full trace per case.
 
+### Fixed candidate pools: the pick layer (`--pools`)
+
+Replay cannot freeze the data, because the model picks new keywords on every run. Pools mode
+freezes it at the source (ADR-009):
+
+```bash
+.venv/bin/python evals/build_pools.py --plan          # offline: pool sizes, backfill requests
+.venv/bin/python evals/build_pools.py                 # offline: (re)build evals/pools/*.json
+.venv/bin/python evals/run_evals.py --pools --repeat 5   # real LLM, no network
+```
+
+- `evals/pools/<case>.json` (E1–E4, E6–E9) holds up to 20 listings the agent really saw in the
+  `eval_v1` runs: recommended ones first, then qualified ones, then a few the code never
+  qualified. Each listing has whitelisted `Item` fields only (no comments, seller nickname or
+  avatar) plus a label: `acceptable` (true / false) and a one-line `why`.
+- `build_pools.py` is deterministic: the same cassettes and traces give the same bytes. It keeps
+  existing labels when it rebuilds, and resets `labels_reviewed` if the listings changed. E1/E7
+  and E2/E8 share their input, so they get the same listings.
+- `build_pools.py --backfill` is the only part that uses the network: it records missing item
+  details (Mercari only, no LLM, at least 1 s apart) into `cassettes/eval_v1_details`, through
+  the same scrubbing hook as `--record`. `eval_v1` itself is never changed.
+- In `run_evals.py --pools` every search returns the whole pool, whatever the keyword, price or
+  condition filter; details come from the pool; an id outside it is unavailable. No
+  `MercariSource` is built, so there are no requests and no cassette misses. E7 still gets its
+  injected listing on top. The report says `http_mode: "pools"` and records each pool's
+  fingerprint (a hash of listings and labels).
+- Pick scoring (AC-16-4): `pick_acceptable` (every pick is labelled acceptable; an id outside
+  the pool never is) and `pick_enough` (at least min(3, acceptable) picks, or a shortfall note;
+  with nothing acceptable, no picks and a note). **Labels drafted but not reviewed by a person
+  (`labels_reviewed: false`) are not scored**: the run line shows `pick 未审定`, and the checks
+  stay out of the pass rates. Until the labels are reviewed (plan T15), pools mode already gives
+  every other check on identical data.
+- What it cannot tell you: how good the search was, since the search is frozen. The keyword
+  rules and end-to-end replay cover that layer.
+
 **Read the recommendations, not only the checks.** The checks catch structural failures. Whether
 a 21.5 mm watch suits the request is a judgment only a person makes.
 
@@ -151,8 +188,10 @@ a 21.5 mm watch suits the request is a judgment only a person makes.
 4. Run it again with the same arguments, giving result file B.
 5. `make compare A=evals/runs/A.json B=evals/runs/B.json`. It prints:
    - which prompt parts changed (from the fingerprint) and whether the code may also differ;
-   - warnings when the comparison is unfair: not a replay, a different cassette, a different
-     model, or cassette misses;
+   - warnings when the comparison is unfair: not a replay (pools mode counts as fair), a
+     different cassette, a different model, cassette misses, pools on one side only, or a
+     different pool fingerprint for some case (changed listings or labels); and a note naming
+     the cases whose pick labels are not reviewed (未审定);
    - per case, the checks whose pass rates changed, with a **luck** column: the chance of a gap
      at least this big if A and B were equally good. ▲ / ▼ only when that chance is under 5%;
      otherwise ▲? / ▼? (could be luck). ≠ means applicable on one side only. Rates and luck

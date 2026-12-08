@@ -1,0 +1,161 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m55734466389",
+  "body": null,
+  "recorded_at": 1796730838
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m55734466389",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 229,
+    "ratings": {
+     "good": 110,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 110,
+    "score": 110,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "【新品】iPhone15Pro ケース MagSafe対応カメラ保護 耐衝撃 緑",
+   "price": 1080,
+   "description": "ご覧いただきありがとうございます！\n\niPhone 15 Pro 用のMagSafe対応・耐衝撃クリアケースです。\n爽やかなミントグリーン系のアクセントカラーがおしゃれで、大切なカメラレンズ周りまでしっかりとガードする一体型デザインとなっています。\n\n【商品特徴】\n・対応機種：iPhone 15 Pro（アイフォン15プロ）\n・カラー：グリーン（クリア×ミントグリーン系）\n・MagSafe対応：強力マグネット搭載で、ケースを装着したままワイヤレス充電やMagSafeアクセサリーがピタッと固定できます。\n・カメラレンズ全面保護：カメラレンズ部にも保護カバーが付いており、傷や衝撃からしっかりガードします。\n・米軍MIL規格準拠（耐衝撃）：角や側面をしっかり守る頑丈な設計です。\n\n【状態】\n新品・未使用品です。\n（内容物確認および撮影のため、一度開封しております）\n\n【付属品】\n・ケース本体\n・クリーニングキット\n・外箱\nガラス2枚\n\n即購入大歓迎です♪\n他にも素敵なお品物をたくさん出品しています。\nぜひチェックしてみてくださいね(^^)\n➔ #hiちゃん厳選アイテム\n\n数百円程度でしたらお値引きも可能ですので、お気軽にコメントや希望価格機能からご相談ください！",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m55734466389_1.jpg?1787912661",
+    "https://static.mercdn.net/item/detail/orig/photos/m55734466389_2.jpg?1787912661",
+    "https://static.mercdn.net/item/detail/orig/photos/m55734466389_3.jpg?1787912661",
+    "https://static.mercdn.net/item/detail/orig/photos/m55734466389_4.jpg?1787912661",
+    "https://static.mercdn.net/item/detail/orig/photos/m55734466389_5.jpg?1787912661"
+   ],
+   "photo_paths": [
+    "photos/m55734466389_1.jpg",
+    "photos/m55734466389_2.jpg",
+    "photos/m55734466389_3.jpg",
+    "photos/m55734466389_4.jpg",
+    "photos/m55734466389_5.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m55734466389_1.jpg?1787912661"
+   ],
+   "item_category": {
+    "id": 191,
+    "name": "iPhoneアクセサリー",
+    "display_order": 4,
+    "parent_category_id": 100,
+    "parent_category_name": "スマートフォン・携帯電話",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン"
+   },
+   "item_category_ntiers": {
+    "id": 3644,
+    "name": "ソフト・ハードケース",
+    "display_order": 1,
+    "parent_category_id": 1208,
+    "parent_category_name": "iPhone用ケース",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 7,
+     "name": "スマホ・タブレット・パソコン",
+     "display_order": 0
+    },
+    {
+     "id": 100,
+     "name": "スマートフォン・携帯電話",
+     "display_order": 0
+    },
+    {
+     "id": 191,
+     "name": "iPhoneアクセサリー",
+     "display_order": 0
+    },
+    {
+     "id": 1208,
+     "name": "iPhone用ケース",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 99,
+    "name": "未定"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 0,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796053466,
+   "created": 1787912661,
+   "pager_id": 5784203966,
+   "liked": false,
+   "checksum": "e38ed35fc292817cd6bfb6e6a2c880d0",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [
+    "hiちゃん厳選アイテム"
+   ],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": true,
+   "is_dismissed": false,
+   "meta_title": "【新品】iPhone15Pro ケース MagSafe対応カメラ保護 耐衝撃 緑",
+   "meta_subtitle": "新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

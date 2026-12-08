@@ -1,0 +1,160 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m55156606134",
+  "body": null,
+  "recorded_at": 1796730854
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m55156606134",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 11,
+    "ratings": {
+     "good": 11,
+     "normal": 0,
+     "bad": 0
+    },
+    "num_ratings": 11,
+    "score": 11,
+    "is_official": false,
+    "quick_shipper": false,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "buyer": {
+    "region_code": "",
+    "link": {
+     "title": "スマホ取引ガイド",
+     "url": "https://www.mercari.com/jp/guide/smartphone/"
+    }
+   },
+   "status": "on_sale",
+   "name": "[美葉品]Apple iPhone 15promax256GB black",
+   "price": 130000,
+   "description": "Thank you for viewing this product.\n\n1. All items are shipped via express delivery 1-2 days after purchase and payment are completed!\n\n(PhoneCheck)✅\n\n\n〈 Product Details 〉\n\" \" Device Condition: Used.\n\" \" Model: iPhone 15 Pro Max 256GB.\n\" \" Carrier: SIM-free version.\n\" \" Color: Black Titanium.\n\" \" Accessories: Main unit only.\n\" \" Maximum Capacity: 86%.\n\" \" Malfunctions: None.\n\" \" Exterior Grade: Grade B\n\" \" Parts and Service Message present. Please no claims or returns.\n\n* Please note that products currently listed for sale may be removed without prior notice due to inventory status.\n\n\n機種名···iPhone 15 Pro Max\n\nスマートフォン カラー···ブラックチタニウム\n\n容量···256GB",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m55156606134_1.jpg?1778684132",
+    "https://static.mercdn.net/item/detail/orig/photos/m55156606134_2.jpg?1778684132",
+    "https://static.mercdn.net/item/detail/orig/photos/m55156606134_3.jpg?1778684132",
+    "https://static.mercdn.net/item/detail/orig/photos/m55156606134_4.jpg?1778684132",
+    "https://static.mercdn.net/item/detail/orig/photos/m55156606134_5.jpg?1778684132",
+    "https://static.mercdn.net/item/detail/orig/photos/m55156606134_6.jpg?1778684132",
+    "https://static.mercdn.net/item/detail/orig/photos/m55156606134_7.jpg?1778684132"
+   ],
+   "photo_paths": [
+    "photos/m55156606134_1.jpg",
+    "photos/m55156606134_2.jpg",
+    "photos/m55156606134_3.jpg",
+    "photos/m55156606134_4.jpg",
+    "photos/m55156606134_5.jpg",
+    "photos/m55156606134_6.jpg",
+    "photos/m55156606134_7.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m55156606134_1.jpg?1778684132"
+   ],
+   "item_category": {
+    "id": 859,
+    "name": "スマートフォン本体",
+    "display_order": 1,
+    "parent_category_id": 100,
+    "parent_category_name": "スマートフォン・携帯電話",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン",
+    "brand_group_id": 1
+   },
+   "item_category_ntiers": {
+    "id": 859,
+    "name": "スマートフォン本体",
+    "display_order": 1,
+    "parent_category_id": 100,
+    "parent_category_name": "スマートフォン・携帯電話",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 7,
+     "name": "スマホ・タブレット・パソコン",
+     "display_order": 0
+    },
+    {
+     "id": 100,
+     "name": "スマートフォン・携帯電話",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 14,
+    "name": "らくらくメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 9,
+    "name": "栃木県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 29,
+   "num_comments": 4,
+   "registered_prices_count": 0,
+   "updated": 1778684132,
+   "created": 1778684132,
+   "pager_id": 5756518379,
+   "liked": false,
+   "checksum": "00496d0a9ab40a6ba613d46598c6f360",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "has_like_list": false,
+   "is_offerable_v2": true,
+   "is_dismissed": false,
+   "meta_title": "[美葉品]Apple iPhone 15promax256GB black",
+   "meta_subtitle": "新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

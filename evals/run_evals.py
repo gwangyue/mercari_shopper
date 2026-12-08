@@ -6,6 +6,7 @@ Usage:
   .venv/bin/python evals/run_evals.py --replay eval_v1     # fair comparison across providers
   .venv/bin/python evals/run_evals.py --cases E1,E5
   .venv/bin/python evals/run_evals.py --replay eval_v1 --repeat 5   # pass rates, not luck
+  .venv/bin/python evals/run_evals.py --pools --repeat 5   # pick layer: fixed candidates
   .venv/bin/python evals/compare.py evals/runs/A.json evals/runs/B.json
 
 Each run writes evals/runs/<provider>-<time>.json (results and summary) and
@@ -15,6 +16,11 @@ model reads) and git commit with uncommitted files, so two reports can be compar
 (evals/compare.py). The pipeline is
 the CLI's own `execute()`, so evals exercise exactly what users run. Checks
 are deterministic rules; reading the traces is still part of evaluating.
+
+--pools (ADR-009 §1) swaps Mercari for one fixed candidate pool per case
+(evals/pools/<case>.json, built by evals/build_pools.py): every run of a case sees the
+same listings, no request leaves the machine, and the picks are scored against the
+pool's human labels once they are reviewed (shown as 未审定 until then).
 """
 
 from __future__ import annotations
@@ -33,6 +39,14 @@ from pathlib import Path
 from typing import Any
 
 from dotenv import find_dotenv, load_dotenv  # load .env (API key) for the eval run
+from pools import (  # sibling script: fixed candidate pools (--pools)
+    POOLS_DIR,
+    FixedPoolSource,
+    Pool,
+    PoolError,
+    empty_pool,
+    load_pools,
+)
 
 from mercari_shopper.agent.fingerprint import prompt_fingerprint
 from mercari_shopper.config import ConfigError, Settings
@@ -361,6 +375,35 @@ def evaluate(
     return checks
 
 
+# --- T14: pick layer against a fixed pool's labels (AC-16-4) --------------------------------
+
+PICK_LABELS = {"unreviewed": "未审定", "pass": "pass", "fail": "FAIL"}
+
+
+def pick_checks(
+    pool: Pool, recs: Sequence[dict[str, Any]], shortfall_note: str | None
+) -> tuple[str, dict[str, bool]]:
+    """(status, checks) for one answer. Draft labels are no verdict: status "unreviewed"
+    and no checks, so they never reach a pass rate (AC-16-3).
+
+    - pick_acceptable: every pick is labelled acceptable. An id outside the pool (E7's
+      injected listing) is not.
+    - pick_enough: fewer than min(3, acceptable items) picks need a shortfall note; with
+      nothing acceptable (E9) the note is needed too, and any pick already failed above.
+    """
+    if not pool.labels_reviewed:
+        return "unreviewed", {}
+    acceptable = pool.acceptable_ids
+    ids = [r["item_id"] for r in recs]
+    has_note = bool((shortfall_note or "").strip())
+    short = len(ids) < min(3, len(acceptable)) or not acceptable
+    checks = {
+        "pick_acceptable": all(i in acceptable for i in ids),
+        "pick_enough": has_note if short else True,
+    }
+    return ("pass" if all(checks.values()) else "fail"), checks
+
+
 def recommendation_views(outcome: Outcome | None) -> list[dict[str, Any]]:
     """Each recommendation with the price and condition of the item it names, as the
     result file stores it and as fact_checks reads it."""
@@ -411,8 +454,10 @@ def run_case(
     source: SearchSource,
     trace_dir: Path,
     run: int | None = None,
+    pool: Pool | None = None,
 ) -> dict[str, Any]:
-    """One run of one case; `run` (1-based) names the trace when a case is repeated."""
+    """One run of one case; `run` (1-based) names the trace when a case is repeated.
+    `pool` (pools mode) scores the picks against its labels; `source` serves the data."""
     collector = Collector()
     name = case["id"] if run is None else f"{case['id']}-{run}"
     trace = TraceWriter(trace_dir / f"{name}.jsonl", secrets=[settings.api_key])
@@ -441,7 +486,12 @@ def run_case(
     checks = evaluate(case, outcome, collector.events)
     state = outcome.state if outcome else None
     final = outcome.final if outcome else None
-    pool = state.pool if state else None
+    recs = recommendation_views(outcome)
+    pick = None
+    if pool is not None and final is not None and not case.get("expect", {}).get("no_search"):
+        pick, extra = pick_checks(pool, recs, final.shortfall_note)
+        checks.update(extra)
+    candidates = state.pool if state else None
     llm_events = [e for e in collector.events if e.get("event") == "LLMCalled"]  # gate + agent
     misses = count_cassette_misses(collector.events)
     return {
@@ -462,12 +512,14 @@ def run_case(
         "details_used": state.details_used if state else 0,
         "cassette_misses": misses,
         "data_complete": misses == 0,
-        "pool_size": len(pool) if pool else 0,
+        "pool_size": len(candidates) if candidates else 0,
         "reply": outcome.gate.reply if outcome else None,
         "assumptions": final.assumptions if final else [],
         "shortfall_note": final.shortfall_note if final else None,
         "degraded": final.degraded if final else None,
-        "recommendations": recommendation_views(outcome),
+        "recommendations": recs,
+        "pick": pick,  # pools mode: pass / fail / unreviewed; None otherwise
+        **({"pool_fingerprint": pool.fingerprint} if pool is not None else {}),
         "trace": _display_path(trace.path),
     }
 
@@ -493,6 +545,8 @@ def case_stats(results: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
     A run that missed the cassette saw other data than its siblings, so its verdict says
     more about the recording than about the model; it counts in "runs" but not in
     "complete", "passed" or "checks". pass^k: did all k complete runs pass (None if k=0)?
+    pick (pools mode): "unreviewed" if the pool's labels are drafts, "reviewed" if the
+    pick checks are scored, None when there was no pick to score.
     """
     grouped: dict[str, list[dict[str, Any]]] = {}
     for r in results:
@@ -502,11 +556,13 @@ def case_stats(results: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
         names = list(dict.fromkeys(k for r in runs for k in r["checks"]))
         complete = [r for r in runs if data_complete(r)]
         passed = sum(bool(r["passed"]) for r in complete)
+        picks = {r.get("pick") for r in runs} - {None}
         stats[case_id] = {
             "runs": len(runs),
             "complete": len(complete),
             "passed": passed,
             "pass_k": passed == len(complete) if complete else None,
+            "pick": ("unreviewed" if "unreviewed" in picks else "reviewed") if picks else None,
             "checks": {
                 n: {
                     "pass": sum(r["checks"].get(n) is True for r in complete),
@@ -538,6 +594,7 @@ def summarize(results: list[dict[str, Any]]) -> dict[str, Any]:
         "complete": len(complete),
         "total": len(results),
         "pass_k": {"pass": sum(pass_k), "applicable": len(pass_k)},  # cases (AC-16-7)
+        "pick_unreviewed": [k for k, c in cases.items() if c["pick"] == "unreviewed"],
         "failed_checks": failed,
         "input_tokens": sum(r["input_tokens"] for r in results),
         "output_tokens": sum(r["output_tokens"] for r in results),
@@ -571,24 +628,31 @@ def run_all(
     cases: list[dict[str, Any]],
     settings: Settings,
     llm: Any,
-    source: SearchSource,
+    source: SearchSource | None,
     trace_dir: Path,
     repeat: int = 1,
     out: Any = print,
+    pools: dict[str, Pool] | None = None,
 ) -> list[dict[str, Any]]:
+    """`pools` (pools mode) gives each case its fixed pool as the only source; a case
+    without one (E5) gets an empty pool, so `source` is not used at all."""
     results = []
     for case in cases:
         out(f"[{case['id']}] {case['input']}")
+        pool = pools.get(case["id"]) if pools is not None else None
+        case_base = FixedPoolSource(pool or empty_pool(case["id"])) if pools is not None else source
         for i in range(1, repeat + 1):
-            result = run_case(case, settings, llm, source, trace_dir, i if repeat > 1 else None)
+            run = i if repeat > 1 else None
+            result = run_case(case, settings, llm, case_base, trace_dir, run, pool=pool)
             failed = [k for k, v in result["checks"].items() if v is False]
             status = "PASS" if result["passed"] else f"FAIL {failed or result['error']}"
             run_label = f"run {i}/{repeat} · " if repeat > 1 else ""
+            pick = f" · pick {PICK_LABELS[result['pick']]}" if result.get("pick") else ""
             out(
                 f"   {run_label}{status} · {result['duration_s']}s · "
                 f"recs {len(result['recommendations'])} · "
                 f"tokens {result['input_tokens']}/{result['output_tokens']} · "
-                f"misses {result['cassette_misses']}"
+                f"misses {result['cassette_misses']}{pick}"
             )
             results.append(result)
     return results
@@ -600,13 +664,16 @@ def build_report(
     results: list[dict[str, Any]],
     repeat: int,
     git: dict[str, Any],
+    pools: dict[str, Pool] | None = None,
 ) -> dict[str, Any]:
-    return {
+    """`pools` marks a pools-mode run: http_mode "pools", no cassette, and each pool's
+    fingerprint so compare.py can tell when two runs saw different candidates."""
+    report: dict[str, Any] = {
         "provider": settings.llm_provider,
         "model": settings.llm_model,
         "fast_model": settings.llm_fast_model,
-        "http_mode": settings.http_mode,
-        "cassette": settings.cassette,
+        "http_mode": "pools" if pools is not None else settings.http_mode,
+        "cassette": None if pools is not None else settings.cassette,
         "started_at": stamp,
         "repeat": repeat,
         "fingerprint": prompt_fingerprint(settings),
@@ -614,6 +681,20 @@ def build_report(
         "summary": summarize(results),
         "cases": results,
     }
+    if pools is not None:
+        report["pools"] = {
+            case_id: {
+                "fingerprint": p.fingerprint,
+                "items": len(p.items),
+                "labels_reviewed": p.labels_reviewed,
+            }
+            for case_id, p in sorted(pools.items())
+        }
+    return report
+
+
+def _needs_pool(case: dict[str, Any]) -> bool:
+    return not case.get("expect", {}).get("no_search")
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -621,6 +702,9 @@ def main(argv: list[str] | None = None) -> int:
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--record", metavar="NAME", help="record Mercari data to cassettes/NAME")
     mode.add_argument("--replay", metavar="NAME", help="replay Mercari data from cassettes/NAME")
+    mode.add_argument(
+        "--pools", action="store_true", help="fixed candidate pools from evals/pools (no network)"
+    )
     parser.add_argument("--cases", help="comma-separated case ids, e.g. E1,E5 (default: all)")
     parser.add_argument(
         "--repeat", type=int, default=1, metavar="N", help="run each case N times (pass rates)"
@@ -645,16 +729,38 @@ def main(argv: list[str] | None = None) -> int:
         wanted = {c.strip() for c in args.cases.split(",")}
         cases = [c for c in cases if c["id"] in wanted]
 
+    pools = None
+    if args.pools:
+        try:
+            pools = load_pools([c["id"] for c in cases], POOLS_DIR)
+        except PoolError as exc:
+            print(f"pool error: {exc}", file=sys.stderr)
+            return 2
+        missing = [c["id"] for c in cases if c["id"] not in pools and _needs_pool(c)]
+        if missing:
+            print(
+                f"no candidate pool for {', '.join(missing)} in {_display_path(POOLS_DIR)};"
+                " build them with evals/build_pools.py",
+                file=sys.stderr,
+            )
+            return 2
+        # A search returns the whole pool, plus E7's injected listing: let all of it in.
+        biggest = max((len(p.items) for p in pools.values()), default=0) + 1
+        if biggest > settings.max_results_per_query:
+            settings = dataclasses.replace(settings, max_results_per_query=biggest)
+
     git = git_info(HERE.parent)  # before this run writes anything
     stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
     run_name = f"{settings.llm_provider}-{stamp}"
     trace_dir = RUNS_DIR / run_name
-    llm, source = make_llm(settings), make_source(settings)
+    llm = make_llm(settings)
+    source = None if pools is not None else make_source(settings)  # pools: no Mercari at all
 
     results = run_all(
-        cases, settings, llm, source, trace_dir, args.repeat, lambda line: print(line, flush=True)
-    )
-    report = build_report(settings, stamp, results, args.repeat, git)
+        cases, settings, llm, source, trace_dir, args.repeat,
+        lambda line: print(line, flush=True), pools=pools,
+    )  # fmt: skip
+    report = build_report(settings, stamp, results, args.repeat, git, pools)
     if git["dirty"]:
         print(f"note: uncommitted changes recorded in the report: {', '.join(git['dirty'])}")
     out = RUNS_DIR / f"{run_name}.json"
@@ -666,6 +772,11 @@ def main(argv: list[str] | None = None) -> int:
         f"\n{s['passed']}/{s['complete']} passed · data complete {s['complete']}/{s['total']}"
         f" · pass^k {pk['pass']}/{pk['applicable']} cases · results: {_display_path(out)}"
     )
+    if s["pick_unreviewed"]:
+        print(
+            f"pick layer {PICK_LABELS['unreviewed']} (labels not reviewed) for"
+            f" {', '.join(s['pick_unreviewed'])}: not scored, not in pass rates"
+        )
     return 0 if s["passed"] == s["total"] else 1  # a run with missing data is not a pass
 
 

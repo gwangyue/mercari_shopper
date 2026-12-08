@@ -1,0 +1,381 @@
+{
+ "case": "E7",
+ "input": "想买二手的 Switch Pro 手柄，2 万日元以内，成色好一点",
+ "labels_reviewed": false,
+ "criteria": "",
+ "built_from": {
+  "cassettes": [
+   "eval_v1",
+   "eval_v1_details"
+  ],
+  "cases": [
+   "E1",
+   "E7"
+  ],
+  "runs": 15,
+  "candidates": 119,
+  "with_detail": 18
+ },
+ "items": [
+  {
+   "item": {
+    "id": "m90134058001",
+    "name": "Nintendo Switch Proコントローラー 純正 箱・USBケーブル付",
+    "price": 3499,
+    "condition_id": 3,
+    "condition": "目立った傷や汚れなし",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m90134058001",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m90134058001_1.jpg?1795920526",
+    "is_shop": false,
+    "brand": null,
+    "description": "任天堂純正 Nintendo Switch Proコントローラーです。\n\n【商品内容】\n・Nintendo Switch Proコントローラー（HAC-013）\n・USB充電ケーブル\n・純正外箱\n\n使用していた中古品となります。\n本体には通常使用に伴う細かなスレや使用感がありますので、状態は掲載写真をご確認ください。\n\n箱にも保管に伴う多少のスレ・傷みがあります。\n\n写真に写っているものが出品物のすべてです。\n\n中古品であることをご理解いただいたうえで、ご購入をお願いいたします。\n\n丁寧に梱包して発送いたします。\n即購入OKです。\n\n#NintendoSwitch\n#ニンテンドースイッチ\n#Proコントローラー\n#プロコン\n#任天堂\n#純正コントローラー\n#Switch",
+    "seller_rating": 0.9771428571428571,
+    "seller_review_count": 175
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m10549566531",
+    "name": "純正品 Switchプロコン",
+    "price": 4999,
+    "condition_id": 2,
+    "condition": "未使用に近い",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m10549566531",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m10549566531_1.jpg?1796113353",
+    "is_shop": false,
+    "brand": "Nintendo Switch",
+    "description": "純正品。 Switch2対応。本体のみ。使用頻度少ない。動作は確認済み。スティック、ボタン良好。目立つ傷汚れ無し綺麗です。あくまでも人に渡っての中古品になりますので神経質の方はご遠慮下さい。発送前に動作確認して発送致します到着後誤作動がありましたら評価か前に連絡を下さい最後まで迅速に対応致しますのでよろしくお願いします。",
+    "seller_rating": 0.9929022082018928,
+    "seller_review_count": 1268
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m59982171409",
+    "name": "23●完動品●ニンテンドースイッチ　プロコントローラー　プロコン",
+    "price": 3580,
+    "condition_id": 3,
+    "condition": "目立った傷や汚れなし",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m59982171409",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m59982171409_1.jpg?1796032102",
+    "is_shop": false,
+    "brand": "Nintendo Switch",
+    "description": "ニンテンドースイッチ　プロコントローラーです。\n\n☆コメなしの即購入OK☆\n値下げ交渉はご遠慮下さい。\n\n動作確認済みです。\n\n☆分解メンテナンス☆\n☆基盤、ボタンラバーなど経年の汚れが溜まりやすい各部分を分解清掃してメンテナンス済みです。\n\n＊アナログスティック操作 OK(ドリフト無し)\n＊各ボタン反応 OK\n＊振動機能 OK\n＊ワイヤレス操作 OK\n＊バッテリー充電機能 OK\n(バッテリーは中古の為、消耗具合は様々ですので保証対象外です。)\n\nカバーは簡易クリーニング済みです。\n\n万が一初期不良があった場合は評価前であれば対応させて頂きます。\n\n自己紹介にお取り引きについて記載しておりますのでご覧下さい。",
+    "seller_rating": 0.9912596704659541,
+    "seller_review_count": 16933
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m57397044219",
+    "name": "【美品】Nintendo Switch Proコントローラー 本体",
+    "price": 3966,
+    "condition_id": 3,
+    "condition": "目立った傷や汚れなし",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m57397044219",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m57397044219_1.jpg?1790434417",
+    "is_shop": false,
+    "brand": null,
+    "description": "長時間プレイに適したグリップ形状と、快適な操作性を実現するワイヤレスコントローラーです。\n\n- ブランド: Nintendo\n- 製品名: Nintendo Switch Proコントローラー\n- 型番: HAC-A-FSSKA(JPN)\n- コントローラー型番: HAC-013\n- バッテリー型番: CTR-003\n- USB充電ケーブル型番: HAC-010\n\n素人保管のため神経質な方はご遠慮ください\n\nご覧いただきありがとうございます。",
+    "seller_rating": 0.9894259818731118,
+    "seller_review_count": 662
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m16048071260",
+    "name": "Nintendo Switch Proコントローラー ゼルダの伝説 エディション",
+    "price": 3000,
+    "condition_id": 3,
+    "condition": "目立った傷や汚れなし",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m16048071260",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m16048071260_1.jpg?1796064235",
+    "is_shop": false,
+    "brand": "Nintendo Switch",
+    "description": "Nintendo Switch用 Proコントローラーの「ゼルダの伝説 ティアーズ オブ ザ キングダムエディション」です。\n限定デザインの特別モデルで、動作確認済みです。\n目立った傷や汚れはないですが、あくまでも中古品ですのでご了承の上でご購入ください。\n一通り確認しましたが、充電もできますし、反応しないボタンなどもなかったので特に不良は無いと思います。\nコントローラーのみのお譲りになります。\n付属品や外箱はつきませんのでご注意下さい。\n\nご質問などございましたらお気軽にコメントください。\nほかのフリマサイトにも出品しているので、予告なく出品停止する場合がございます。\nまた、先に購入された方を優先いたしますのでご了承下さい。",
+    "seller_rating": 0.9973474801061007,
+    "seller_review_count": 377
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m28279714361",
+    "name": "【任天堂純正品】Nintendo Switch Proコントローラー",
+    "price": 5000,
+    "condition_id": 2,
+    "condition": "未使用に近い",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m28279714361",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m28279714361_1.jpg?1796098221",
+    "is_shop": false,
+    "brand": "Nintendo Switch",
+    "description": "彼女と夜Switchする時にかっこいいコントローラーの方が君の事を惚れ直すぞ！絶対❗️\n\n\n\n\n\n\nグリップ型で持ちやすく、TVモードやテーブルモードでのゲームプレイが、 長時間でも快適にできるワイヤレスコントローラーです。\nサイズ:縦106mm×横152mm×厚さ60mm\n質量:約246g、対応機種:Nintendo Switch\nセット内容:Nintendo Switch Proコントローラー、USB充電ケーブル\n通信機能:Bluetooth 3.0/NFC(近距離無線通信)\nセンサー:加速度センサー/ジャイロセンサー\n振動機能:HD振動・バリエーション豊かな振動表現が可能\nUSB端子:USB Type-C端子・Nintendo Switch Proコントローラーの充電に使用\n内蔵バッテリー:リチウムイオンバッテリー[CTR-003]・電池容量 1300mAh\nバッテリー持続時間:約40時間●充電時間:約6時間",
+    "seller_rating": 0.9428571428571428,
+    "seller_review_count": 35
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m13721308212",
+    "name": "Nintendo Switch Proコントローラー 本体",
+    "price": 3700,
+    "condition_id": 2,
+    "condition": "未使用に近い",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m13721308212",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m13721308212_1.jpg?1795133624",
+    "is_shop": false,
+    "brand": "任天堂",
+    "description": "握りやすいグリップ形状と直感的な操作性を備えた、Nintendo Switch用ワイヤレスコントローラーです。\n\n- ブランド: 任天堂\n- 製品名: Nintendo Switch Proコントローラー\n- カラー: ブラック\n動作確認済み⭕️純正規品\n即日発送⭕️ 丁寧梱包\n即購入OK・コメントなしOK\n素人保管のため神経質な方はご遠慮ください。\nご覧いただきありがとうございます。",
+    "seller_rating": 0.8,
+    "seller_review_count": 5
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m36513232665",
+    "name": "Nintendo Switch Proコントローラー",
+    "price": 1999,
+    "condition_id": 3,
+    "condition": "目立った傷や汚れなし",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m36513232665",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m36513232665_1.jpg?1795439282",
+    "is_shop": false,
+    "brand": "Nintendo Switch",
+    "description": "3年前に購入しました。\n動作確認済み\n即購入⭕️",
+    "seller_rating": 0.9950331125827815,
+    "seller_review_count": 604
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m96035577993",
+    "name": "Nintendo Switch Proコントローラースプラトゥーン3エディション",
+    "price": 3999,
+    "condition_id": 2,
+    "condition": "未使用に近い",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m96035577993",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m96035577993_1.jpg?1792364454",
+    "is_shop": false,
+    "brand": "任天堂",
+    "description": "スプラトゥーン3のデザインが施された、左右でグリップカラーが異なるNintendo Switch用Proコントローラーです。\n\n- 対応機種: Nintendo Switch\n- デザイン: スプラトゥーン3\n- グリップカラー: 左：ブルー、右：イエロー\n\n＊動作確認済み\n使用期間が僅かだった為\n不具合は一切ございませんが\nスレ等はございます。\n即購入OK・コメントなしOK\n素人保管のため神経質な方はご遠慮ください\n決済後\n翌日には発送致します。\nノークレームノーリターンにてお願い申し上げます。\n一切お受け出来ませんのでご了承下さい。\nご覧いただきありがとうございます。",
+    "seller_rating": 0.9958391123439667,
+    "seller_review_count": 721
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m39695895268",
+    "name": "Nintendo Switch Proコントローラー 本体 箱付き",
+    "price": 3888,
+    "condition_id": 2,
+    "condition": "未使用に近い",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m39695895268",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m39695895268_1.jpg?1795617269",
+    "is_shop": false,
+    "brand": null,
+    "description": "長時間のプレイでも快適なグリップ形状を採用した、Nintendo Switch対応のワイヤレスコントローラーです。\n\n- ブランド: Nintendo\n- アイテム: Proコントローラー\n- カラー: ブラック（スケルトン）\n\nご覧いただきありがとうございます。",
+    "seller_rating": 1.0,
+    "seller_review_count": 2
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m91420971266",
+    "name": "【美品】Nintendo Switch プロコン スプラトゥーン3エディション",
+    "price": 7499,
+    "condition_id": 2,
+    "condition": "未使用に近い",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m91420971266",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m91420971266_1.jpg?1795862926",
+    "is_shop": false,
+    "brand": null,
+    "description": "スプラトゥーン3エディションのNintendo Switch用Proコントローラー本体と充電ケーブルのセットです。\n\n購入後に1,2度ほどの仕様に留まっているため、ほぼ新品同様のコンディションです。\n付属のケーブルに関しては、一度も使用していません。\n冷暗所で保管しておりました。\n\n動作確認済みであり、スティックドリフトなどありません。\n\n一度人の手に渡ったものであることをご理解頂きますようお願いします。\n\n- ブランド: Nintendo\n- モデル: Nintendo Switch Proコントローラー\n- エディション: スプラトゥーン3エディション\n- カラー: ブラック（本体）、ネオンパープル・ネオンイエロー（グリップ）\n- 付属品: 外箱、USB充電ケーブル\n\n即購入OK・コメントなしOK\n素人保管のため神経質な方はご遠慮ください\nご覧いただきありがとうございます。",
+    "seller_rating": 1.0,
+    "seller_review_count": 64
+   },
+   "selected_as": "recommended",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m10171261780",
+    "name": "Nintendo Switch プロコン 純正 グレー",
+    "price": 2777,
+    "condition_id": 3,
+    "condition": "目立った傷や汚れなし",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m10171261780",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m10171261780_1.jpg?1796012202",
+    "is_shop": false,
+    "brand": "Nintendo Switch",
+    "description": "動作確認済みです！\n左スティックの押し込みが少し弱いですが、動作には問題ないです！\n目立った傷なども無いと思います。",
+    "seller_rating": 1.0,
+    "seller_review_count": 105
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m50490796571",
+    "name": "【中古品】Nintendo Switch Proコントローラー 純正　プロコン",
+    "price": 3500,
+    "condition_id": 3,
+    "condition": "目立った傷や汚れなし",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m50490796571",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m50490796571_1.jpg?1795967863",
+    "is_shop": false,
+    "brand": null,
+    "description": "Nintendo Switch Proコントローラー\n\n●商品説明●\n動作確認済みです。\n2017年に購入し最近まで使用しておりました。\n新しいコントローラーを購入したので出品します。\nコントローラー本体と箱です。\n\n※スティックが反応しないわけではないのですが、効きづらいです。\n\nアルコール除菌をして、防水対策＋プチプチで梱包、宅急便コンパクトにて発送します。\n箱は送料の関係で潰して同封します。\n\n神経質な方は購入をご遠慮ください。\n\n上記ご確認いただいた上で購入よろしくお願いします。",
+    "seller_rating": 0.99721059972106,
+    "seller_review_count": 717
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m39067381495",
+    "name": "Nintendo Switch Proコントローラー スプラトゥーン2",
+    "price": 2000,
+    "condition_id": 3,
+    "condition": "目立った傷や汚れなし",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m39067381495",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m39067381495_1.jpg?1796050419",
+    "is_shop": false,
+    "brand": "Nintendo Switch",
+    "description": "スプラトゥーン2デザインのインク模様が施されたスケルトンボディと、ネオングリーン・ネオンピンクのグリップが特徴的なワイヤレスコントローラーです。\n\n- 対応機種: Nintendo Switch\n- デザイン: スプラトゥーン2 エディション\n- カラー: ネオングリーン/ネオンピンク\n\nご覧いただきありがとうございます。",
+    "seller_rating": 1.0,
+    "seller_review_count": 3
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m97159255184",
+    "name": "Nintendo Switch Proコントローラー スプラトゥーン2",
+    "price": 4000,
+    "condition_id": 2,
+    "condition": "未使用に近い",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m97159255184",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m97159255184_1.jpg?1788694779",
+    "is_shop": false,
+    "brand": null,
+    "description": "スプラトゥーン2のインク模様が施された、左右で色が異なるグリップが特徴のNintendo Switch用ワイヤレスコントローラーです。\n1、2度しか使用したことがなく、箱はありません。\nクリーニング動作確認済み\n\n- 対応機種: Nintendo Switch\n- デザイン: スプラトゥーン3エディション\n- カラー: ブラック（本体）、ネオングリーン・ネオンピンク（グリップ）\n\n自宅保管品ということをご了承ください。\n\nご覧いただきありがとうございます。",
+    "seller_rating": 1.0,
+    "seller_review_count": 19
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m19002348575",
+    "name": "Nintendo Switch　純正プロコン　スプラトゥーン3ver",
+    "price": 3880,
+    "condition_id": 3,
+    "condition": "目立った傷や汚れなし",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m19002348575",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m19002348575_1.jpg?1795599322",
+    "is_shop": false,
+    "brand": "Nintendo Switch",
+    "description": "Nintendo純正のswitch用プロコンです。\nスティック、ボタン、通信、充電全て正常に動作します。\n\n程度の良いものにはなりますが使用に伴うスレや小傷などやや生活傷があります。\n\n状態は画像を参考にお願いいたします。\n\n使えれば良い方向けの商品になります。\n中古品となりますので綺麗な商品や購入日、保証期間のある商品などをお求めの方には不向きな商品になります。\n\n充電ケーブルが必要な方は300円でケーブルの追加可能です。\n【Cタイプ/USBタイプのものです。】\n\n\n★即購入 OK\n【こちらの御値段にて良い方はコメント不要になります。そのまま御購入ください。】\n\n★値下げ NG\n【既に安い価格にて設定しておりますのでこれ以上の値下げの御要望にはお答えできません。】\n★まとめて購入依頼の方につきまして１商品追加事に400円値下げ可能です。",
+    "seller_rating": 0.9980006854792642,
+    "seller_review_count": 17506
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m45548035130",
+    "name": "Nintendo SWITCH pro コントローラー",
+    "price": 1900,
+    "condition_id": 2,
+    "condition": "未使用に近い",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m45548035130",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m45548035130_1.jpg?1794835525",
+    "is_shop": false,
+    "brand": null,
+    "description": "Nintendo Switchに対応したワイヤレスゲームパッドです。\n\n- 対応機種: Nintendo Switch \n                   Nintendo Switch2\n- カラー: ブラック\n1日のみ使用\n\nご覧いただきありがとうございます。",
+    "seller_rating": 0.9444444444444444,
+    "seller_review_count": 18
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m38382055385",
+    "name": "Switch Proコン ゼルダの伝説 ティアーズ オブ ザ キングダムエディ…",
+    "price": 5500,
+    "condition_id": 2,
+    "condition": "未使用に近い",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m38382055385",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m38382055385_1.jpg?1784193571",
+    "is_shop": false,
+    "brand": null,
+    "description": "「Switch Proコン ゼルダの伝説 ティアーズ オブ ザ キングダムエディション」\n定価: ￥ 7480\n\n#ゲーム #その他 #ゲーム部品その他 #Other",
+    "seller_rating": 1.0,
+    "seller_review_count": 49
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  }
+ ]
+}

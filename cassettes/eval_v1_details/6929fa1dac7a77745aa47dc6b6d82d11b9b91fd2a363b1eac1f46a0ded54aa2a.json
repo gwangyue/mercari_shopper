@@ -1,0 +1,160 @@
+{
+ "meta": {
+  "method": "GET",
+  "url": "https://api.mercari.jp/items/get?id=m83015695240",
+  "body": null,
+  "recorded_at": 1796730840
+ },
+ "data": {
+  "result": "OK",
+  "data": {
+   "id": "m83015695240",
+   "seller": {
+    "register_sms_confirmation": "yes",
+    "region_code": "",
+    "num_sell_items": 2258,
+    "ratings": {
+     "good": 4058,
+     "normal": 5,
+     "bad": 38
+    },
+    "num_ratings": 4101,
+    "score": 4020,
+    "is_official": false,
+    "quick_shipper": true,
+    "is_followable": true,
+    "is_blocked": false,
+    "is_inactive": false,
+    "star_rating_score": 5
+   },
+   "status": "on_sale",
+   "name": "iPhone15 Pro モックアップ ナチュラルチタニウム ロゴ入り展示用模型",
+   "price": 1599,
+   "description": "外観デザインの確認や撮影用見本として活用できる、実物大のiPhone 15 Proナチュラルチタニウムカラーのモックアップです。\n\n- 製品タイプ: モックアップ（模型）\n- カラー: ナチュラルチタニウム\n- 用途: 展示用・撮影用見本　\n\n即購入していただいても大丈夫です。\n\n宜しくお願い致します。\n\nご覧いただきありがとうございます。",
+   "photos": [
+    "https://static.mercdn.net/item/detail/orig/photos/m83015695240_1.jpg?1796120523",
+    "https://static.mercdn.net/item/detail/orig/photos/m83015695240_2.jpg?1796120523",
+    "https://static.mercdn.net/item/detail/orig/photos/m83015695240_3.jpg?1796120523",
+    "https://static.mercdn.net/item/detail/orig/photos/m83015695240_4.jpg?1796120523",
+    "https://static.mercdn.net/item/detail/orig/photos/m83015695240_5.jpg?1796120523",
+    "https://static.mercdn.net/item/detail/orig/photos/m83015695240_6.jpg?1796120523",
+    "https://static.mercdn.net/item/detail/orig/photos/m83015695240_7.jpg?1796120523",
+    "https://static.mercdn.net/item/detail/orig/photos/m83015695240_8.jpg?1796120523"
+   ],
+   "photo_paths": [
+    "photos/m83015695240_1.jpg",
+    "photos/m83015695240_2.jpg",
+    "photos/m83015695240_3.jpg",
+    "photos/m83015695240_4.jpg",
+    "photos/m83015695240_5.jpg",
+    "photos/m83015695240_6.jpg",
+    "photos/m83015695240_7.jpg",
+    "photos/m83015695240_8.jpg"
+   ],
+   "thumbnails": [
+    "https://static.mercdn.net/thumb/item/jpeg/m83015695240_1.jpg?1796120523"
+   ],
+   "item_category": {
+    "id": 191,
+    "name": "iPhoneアクセサリー",
+    "display_order": 4,
+    "parent_category_id": 100,
+    "parent_category_name": "スマートフォン・携帯電話",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン"
+   },
+   "item_category_ntiers": {
+    "id": 3649,
+    "name": "その他",
+    "display_order": 9999,
+    "parent_category_id": 191,
+    "parent_category_name": "iPhoneアクセサリー",
+    "root_category_id": 7,
+    "root_category_name": "スマホ・タブレット・パソコン",
+    "brand_group_id": 1
+   },
+   "parent_categories_ntiers": [
+    {
+     "id": 7,
+     "name": "スマホ・タブレット・パソコン",
+     "display_order": 0
+    },
+    {
+     "id": 100,
+     "name": "スマートフォン・携帯電話",
+     "display_order": 0
+    },
+    {
+     "id": 191,
+     "name": "iPhoneアクセサリー",
+     "display_order": 0
+    }
+   ],
+   "item_condition": {
+    "id": 1,
+    "name": "新品、未使用",
+    "subname": "新品で購入し、一度も使用していない"
+   },
+   "colors": [],
+   "shipping_payer": {
+    "id": 2,
+    "name": "送料込み(出品者負担)",
+    "code": "seller"
+   },
+   "shipping_method": {
+    "id": 17,
+    "name": "ゆうゆうメルカリ便",
+    "is_deprecated": "no"
+   },
+   "shipping_from_area": {
+    "id": 23,
+    "name": "愛知県"
+   },
+   "shipping_duration": {
+    "id": 1,
+    "name": "1~2日で発送",
+    "min_days": 1,
+    "max_days": 2
+   },
+   "shipping_class": {
+    "id": 0,
+    "fee": 0,
+    "icon_id": 0,
+    "pickup_fee": 0,
+    "shipping_fee": 0,
+    "total_fee": 0,
+    "is_pickup": false
+   },
+   "num_likes": 2,
+   "num_comments": 0,
+   "registered_prices_count": 0,
+   "updated": 1796120580,
+   "created": 1796120523,
+   "pager_id": 5808827552,
+   "liked": false,
+   "checksum": "3bb3345ee895657bc15370551731b86b",
+   "is_dynamic_shipping_fee": false,
+   "application_attributes": {},
+   "is_shop_item": "no",
+   "hash_tags": [],
+   "is_anonymous_shipping": true,
+   "is_web_visible": true,
+   "is_offerable": false,
+   "is_organizational_user": false,
+   "organizational_user_status": "",
+   "is_stock_item": false,
+   "is_cancelable": true,
+   "shipped_by_worker": false,
+   "additional_services": [],
+   "has_additional_service": false,
+   "delivery_facility_type": "japan_post",
+   "has_like_list": false,
+   "is_offerable_v2": true,
+   "is_dismissed": false,
+   "meta_title": "iPhone15 Pro モックアップ ナチュラルチタニウム ロゴ入り展示用模型",
+   "meta_subtitle": "新品、未使用",
+   "is_degraded": false
+  },
+  "meta": {}
+ }
+}

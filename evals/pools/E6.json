@@ -1,0 +1,420 @@
+{
+ "case": "E6",
+ "input": "iPhone 15 Pro 未使用 3万円以下",
+ "labels_reviewed": false,
+ "criteria": "",
+ "built_from": {
+  "cassettes": [
+   "eval_v1",
+   "eval_v1_details"
+  ],
+  "cases": [
+   "E6"
+  ],
+  "runs": 7,
+  "candidates": 101,
+  "with_detail": 20
+ },
+ "items": [
+  {
+   "item": {
+    "id": "m66673936722",
+    "name": "Apple iPhone 15 Pro 空箱 USB-CケーブルSIMピン付き",
+    "price": 900,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m66673936722",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m66673936722_1.jpg?1795919272",
+    "is_shop": false,
+    "brand": "Apple",
+    "description": "Apple iPhone 15 Proの空箱と未使用のUSB-C充電ケーブルSIMピンのセットです。\n\n\n素人保管なので写真参考にご購入検討お願いします。\n\nご覧いただきありがとうございます。",
+    "seller_rating": 0.9922779922779923,
+    "seller_review_count": 259
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m52953338084",
+    "name": "iPhone15pro 空箱　付属品セット(本体はありません)",
+    "price": 1250,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m52953338084",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m52953338084_1.jpg?1795963920",
+    "is_shop": false,
+    "brand": "Apple",
+    "description": "iPhone 15proの空箱と付属品です(本体はありません)\n充電ケーブルは未使用です。\n購入した時の外箱に入れて発送します。\nよろしくお願いします。",
+    "seller_rating": 0.9925650557620818,
+    "seller_review_count": 269
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m54343237952",
+    "name": "【未使用】iPhone 空き箱セット iPhone17Pro iPhone15",
+    "price": 1000,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m54343237952",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m54343237952_1.jpg?1795850241",
+    "is_shop": false,
+    "brand": "Apple",
+    "description": "iPhone17ProとiPhone15の空き箱です。\n本体以外の付属品のみセット\n\n自宅保管の為、ご理解頂ける方のみご購入お願い致します。\n\nご覧頂きありがとうございます。",
+    "seller_rating": 1.0,
+    "seller_review_count": 74
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m25984686154",
+    "name": "iPhone 15 Pro ハイブリッドケース 360度保護 ネイビー",
+    "price": 610,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m25984686154",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m25984686154_1.jpg?1795504563",
+    "is_shop": false,
+    "brand": null,
+    "description": "ご覧いただきありがとうございます(ᴗ͈ˬᴗ͈❁)⁾⁾⁾\r\n\r\n対応電話モデル　　　iPhone 15 Pro\r\n色　　　　　　　　　ネイビー\r\n対応デバイス　　　　iPhone 15 Pro\r\n材質ケース本体　　　TPU\r\n　　　　　　　　　　ポリカーボネート\r\n360度保護タイプになりますが、カメラ部分だけ抜けてる感じになります。\r\n\r\n✤即購入、まとめ買い大歓迎です❢\r\n✤自宅保管・簡易包装での発送に\r\n　ご理解いただきご購入お願い致します♪\r\n✤未使用品ですが、撮影のため開封しました。\r\n✤評価後の対応は致しかねますのでご了承くださ  \r\n   い。\r\n✤素人検品になりますので、見落としなどあるかもしれませんがご了承ください。\r\n✤まとめ買いもご相談ください。\r\n\r\n※商品の状態は実物写真をご確認ください。\r\n\r\n✨お値段交渉など、お気軽にコメントください✨\r\n✨可能な範囲でお応えいたします✨\r\n【管理番号0738011-08】\r\n✧*。………………………………………………………✧*。\r\n　　#iPhone15Proケース\r\n　　#komachi☆出品一覧\r\n　　のぞいてみてください(*ˊᵕˋ*)੭ ੈ\r\n✧*。………………………………………………………✧*。",
+    "seller_rating": 1.0,
+    "seller_review_count": 726
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m11200633265",
+    "name": "エレコム iPhone15Pro ケース カバー ブラック998",
+    "price": 599,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m11200633265",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m11200633265_1.jpg?1796111162",
+    "is_shop": false,
+    "brand": "ELECOM",
+    "description": "新品未開封品です。\n\nPM-A23CTSLFCSBK\n全周に配置した独自設計のエアークッションが衝撃を吸収します。背面には高硬度のポリカーボネートに指紋が付きにくい特殊加工を採用した、TOUGH SLIM LITEケースです。\n\n仕様\n■対応機種：iPhone15Pro ■セット内容：ケース本体×1、ストラップホールシート(1つ穴・半透明)×1 ■材質：ケース本体：TPU(熱可塑性ポリウレタン)・ポリカーボネート、ストラップホールシート：PVC・亜鉛合金 ■カラー：ブラック ■ワイヤレス充電器対応：○\n\n特徴\n■全周に配置した独自設計のエアークッションが衝撃を吸収します。背面には高硬度のポリカーボネートに指紋が付きにくい特殊加工を採用した、TOUGH　SLIM　LITEケースです。 ■2種の素材を特殊成型し、強じんな耐久性としなやかな弾力性をあわせ持ったハイブリッドケースです。 ■背面は指紋が付きにくい特殊加工を採用した、丈夫なポリカーボネート製のケースが保護します。 ■耐衝撃性能を備えながら、薄型・軽量設計を実現しています。 ■背面カメラ周りを覆い、カメラへの傷を防ぐ、カメラレンズ保護設計です。　 ■ストラップの取り付けができる、ストラップホールが付いています。 ■※本製品にストラップは付属していません。 ■ショルダーストラップやハンドストラップが取り付けられる、ストラップホールシート(1つ穴・半透明タイプ)が付属しています。 ■各種コネクターやボタン周りまでケースが覆うので、安心して使用できます。 ■ケースを装着したままで、各種ケーブルの接続や写真撮影、ボタンの操作が可能です。 ■本製品はワイヤレス充電に対応しています。 ■※お使いの充電器や環境によっては正常に充電できない場合があります。 ■本製品はMagSafe充電器には非対応です。\n\n#MSWのスマホケースガラスフィルム \n#iphone15pro\n998",
+    "seller_rating": 0.9982371269268613,
+    "seller_review_count": 24392
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m44819447397",
+    "name": "iPhone 14 Pro Max 用 ウッド調ケース マグネット対応",
+    "price": 2500,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m44819447397",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m44819447397_1.jpg?1795854440",
+    "is_shop": false,
+    "brand": null,
+    "description": "木目調の背面デザインとMagSafe対応のマグネットリングを備えた、iPhone 14 Pro Max専用の保護ケースです。\n使用予定で購入しましたが、本体を新しくしてしまったため全く使用せずでした。\n\n- 対応機種: iPhone 14 Pro Max\n- 素材: 天然木から感じる自然の優しさ。\n            日常に馴染むナチュルデザイン\n- 機能: \n・MagSafe対応マグネットリング搭載\n・手にフィットして滑りにくい\n・スリムで軽量\n・耐衝撃、耐防塵にも優れている\n・撥水性が高いので、雨の日も安心\n・長年使うことで経年変化が楽しめる\n・男女兼用で使えるシックなアースカラー\n・誕生日プレゼントや記念日などの贈り物にも\n\n- 内部仕様: SIMピン収納スロット付き\n- 購入価格: 4180円\n\n既に販売数が少なくなってきているiPhone 14 pro maxのケースをお探しの方、いかがでしょうか？",
+    "seller_rating": 1.0,
+    "seller_review_count": 320
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m34815779560",
+    "name": "新品未使用 iFace iPhone 15 Pro ケース クリア",
+    "price": 1300,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m34815779560",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m34815779560_1.jpg?1796016457",
+    "is_shop": false,
+    "brand": "iFace",
+    "description": "人気ブランド「iFace（アイフェイス）」のiPhone 15 Pro専用クリアケース「Look in Clear（ルックインクリア）」です。\niPhone本体のカラーやデザインをそのまま活かせるオールクリアのソフトケースで、耐衝撃性（Anti Shock）・握りやすさ（Hand Grip）・ストラップホール付き・ドット加工による滲み防止（Smudge Free）など機能性も抜群です。\n\n【商品詳細】\n・ブランド：iFace（アイフェイス）\n・シリーズ：Look in Clear（All Clear Soft Case）\n・対応機種：iPhone 15 Pro\n・カラー：クリア（透明）\n・付属品：外箱、内ブリスターケース\n\n【状態】\n・新品未使用・自宅保管品です（※撮影および状態確認のため一度開封しております）。\n・外箱には保管時のわずかなスレや小傷・凹み等がある場合がございますので、写真にてご確認をお願いいたします。\n\n【発送について】\n・水濡れ防止対策・緩衝材で丁寧に梱包のうえ発送いたします。\n\n即購入OKです。対応機種をご確認のうえ、よろしくお願いいたします！\n\n※商品写真はよくご確認のうえご購入をお願いいたします。場合によっては小さな傷やわずかな汚れ・シミなどが見られることがございますので、状態を十分にご確認・ご了承いただいた上でのご購入をお願いいたします。",
+    "seller_rating": 0.9912280701754386,
+    "seller_review_count": 228
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m28973588198",
+    "name": "Premium Style iPhone 15 Pro/Max 保護フィルム",
+    "price": 800,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m28973588198",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m28973588198_1.jpg?1795577202",
+    "is_shop": false,
+    "brand": null,
+    "description": "Phone本体と一体感のあるiPhone トリプルカメラ用のカメラフルプロテクターです。カメラフルプロテクターは光線透過率90％の表面硬度10H光沢ガラスと薄くて耐久性に優れたポリカーボネイトで一体成形されており、端末本体のカメラレンズ周りからLEDライト部までキズを付けず、美しくカメラレンズ守ります。貼り付け時に便利なクリーニングクロス・ほこり取りシール付き。\n\n- ブランド: Premium Style\n- 対応機種: iPhone 15 Pro / Pro Max\n- 硬度: 10H\n- カラー: クリア / レッド\n- 型番: PG-YB23BCLG04RD\n- JANコード: 4573540887289\n\n一度も使わず機種変更しましたので、出品致します。\n開封もしていないので商品について詳しく説明できませんが、ご了承願います。\n\n新品未使用ですが1度は人の手に渡ったお品です\n神経質な方のご購入はお控え下さい\n\nすり替え防止のためNK、NRでお願いいたします\n\nご覧いただきありがとうございます。",
+    "seller_rating": 0.9090909090909091,
+    "seller_review_count": 11
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m55734466389",
+    "name": "【新品】iPhone15Pro ケース MagSafe対応カメラ保護 耐衝撃 緑",
+    "price": 1080,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m55734466389",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m55734466389_1.jpg?1787912661",
+    "is_shop": false,
+    "brand": null,
+    "description": "ご覧いただきありがとうございます！\n\niPhone 15 Pro 用のMagSafe対応・耐衝撃クリアケースです。\n爽やかなミントグリーン系のアクセントカラーがおしゃれで、大切なカメラレンズ周りまでしっかりとガードする一体型デザインとなっています。\n\n【商品特徴】\n・対応機種：iPhone 15 Pro（アイフォン15プロ）\n・カラー：グリーン（クリア×ミントグリーン系）\n・MagSafe対応：強力マグネット搭載で、ケースを装着したままワイヤレス充電やMagSafeアクセサリーがピタッと固定できます。\n・カメラレンズ全面保護：カメラレンズ部にも保護カバーが付いており、傷や衝撃からしっかりガードします。\n・米軍MIL規格準拠（耐衝撃）：角や側面をしっかり守る頑丈な設計です。\n\n【状態】\n新品・未使用品です。\n（内容物確認および撮影のため、一度開封しております）\n\n【付属品】\n・ケース本体\n・クリーニングキット\n・外箱\nガラス2枚\n\n即購入大歓迎です♪\n他にも素敵なお品物をたくさん出品しています。\nぜひチェックしてみてくださいね(^^)\n➔ #hiちゃん厳選アイテム\n\n数百円程度でしたらお値引きも可能ですので、お気軽にコメントや希望価格機能からご相談ください！",
+    "seller_rating": 1.0,
+    "seller_review_count": 110
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m83015695240",
+    "name": "iPhone15 Pro モックアップ ナチュラルチタニウム ロゴ入り展示用模型",
+    "price": 1599,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m83015695240",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m83015695240_1.jpg?1796120523",
+    "is_shop": false,
+    "brand": null,
+    "description": "外観デザインの確認や撮影用見本として活用できる、実物大のiPhone 15 Proナチュラルチタニウムカラーのモックアップです。\n\n- 製品タイプ: モックアップ（模型）\n- カラー: ナチュラルチタニウム\n- 用途: 展示用・撮影用見本　\n\n即購入していただいても大丈夫です。\n\n宜しくお願い致します。\n\nご覧いただきありがとうございます。",
+    "seller_rating": 0.9895147524993904,
+    "seller_review_count": 4101
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m61858543812",
+    "name": "iphone14 Pro クリアケース カバー MagSafe対応",
+    "price": 790,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m61858543812",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m61858543812_1.jpg?1795787511",
+    "is_shop": false,
+    "brand": null,
+    "description": "対応機種\r\niphone14Proクリアケース\r\n\r\n※MagSafe(マグセーフ)対応のバンパー型クリアケースになります。\r\n\r\nMagSafe対応充電器および各種アクセサリーに利用可能！\r\n\r\n強力なマグネット搭載で差し込みのいらない超簡単充電を実現しました！\r\nMagSafe互換マグネットで使い道もいろいろで、MagSafe及び各種対応アクセサリーが楽しめます！\r\n\r\nポリカーボネートのバックパネルに加え柔軟性衝撃吸収性に優れたTPU(ウレタン)のハイブリット構造で、あなたのスマートフォンのデザインを活かしながらも頼もしく保護します♪\r\n\r\nアップル社の充電規格の15W充電はもちろん、MagSafeおよびMagSafe互換充電器が使用可能！\r\n\r\n高純度、高密度化されたTPU採用により衝撃吸収性能はもちろん本体の脱着時の傷のリスクも軽減します！\r\n\r\n※輸送中の破損を防ぐため、保護カバーの前後に保護フィルムを貼っておりますので、ご使用前に剥がしてください。\r\n※Apple純正品ではありません。\r\n※輸入品の為、パッケージ等に汚れ傷がある場合がありますが品質に問題はありません。\r\n\r\n【注意事項】\r\n・こちら新品未使用・海外製品です\r\n・ご覧になるデバイスの設定や環境によって、お色味が若干違って見える場合がございます。\r\n・配送料を抑えるために袋、封筒に入れての発送になりますのでそれでも大丈夫な方でよろしくお願いします。\r\n・細心の注意を払っておりますが、自宅保管のため神経質な方はご遠慮ください。\r\n・海外製品のため、細かなキズや小さな汚れほつれ、縫製が甘い等見受けられる場合がございます。完璧を求める方、神経質な方はご購入をご遠慮ください。\r\n・万一、商品に不備があった場合（明らかな初期不良のみ）対応させていただきます。受取評価前に取引メッセージにてご連絡をお願いします。",
+    "seller_rating": 0.9961464354527938,
+    "seller_review_count": 519
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m25016920329",
+    "name": "【未使用】LEPLUS iPhone 15 Pro ケース",
+    "price": 599,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m25016920329",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m25016920329_1.jpg?1787733294",
+    "is_shop": false,
+    "brand": "LEPLUS",
+    "description": "MIL-準拠の耐衝撃性能を備え、背面にお好みの写真やステッカーを挟んでカスタマイズ可能なiPhone 15 Pro用クリアケースです。\r\n\r\n- ブランド: LEPLUS\r\n- 製品名: Cleary\r\n- 対応機種: iPhone15Pro  #iPhone15Proケース他にも出品中ロビ\r\n- 素材: TPU、PC\r\n- 特徴: ストラップホール搭載、レンズ保護設計\r\n\r\n■商品については写真をご覧いただき、ご自身でお調べいただくようお願いいたします。\r\n■店舗販売品/アウトレット品につき、パッケージなど一部色あせ、劣化、開封跡、シールなどある場合がありますが、本体は未使用品になります。\r\n個人の自宅保管ではありますが、ペット喫煙者はおらず、\r\n空気清浄機のある部屋で清潔に保管しています。\r\nご検討よろしくお願いいたします。",
+    "seller_rating": 0.9979265402843602,
+    "seller_review_count": 3376
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m38333277380",
+    "name": "iPhone15 Pro Max クリアケース TPU透明 耐衝撃",
+    "price": 300,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m38333277380",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m38333277380_1.jpg?1763207349",
+    "is_shop": false,
+    "brand": null,
+    "description": "【新品未使用・24時間以内発送・匿名配送】K1447\n✼••┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈••✼\nご覧いただきありがとうございます✨\nひとつひとつ丁寧に検品・梱包し、真心をこめてお届けいたします。\n安心してお取引いただけるよう、迅速かつ丁寧な対応を心がけております。\n✼••┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈••✼\n\niPhone 15 Pro Max（6.7インチ）対応のクリアTPUケースです。\n柔らかい素材で着脱しやすく、スマホ本体のデザインをそのまま楽しめます。\n\n◆おすすめポイント◆\n✅ 耐衝撃仕様で日常使いのキズから守る\n✅ 透明TPUで黄ばみにくく扱いやすい\n✨ 軽量でグリップ感も良く、普段使いに最適\n\n◆仕様◆\n● 状態：新品未使用\n● カラー：クリア\n● 素材：TPU（柔らかいソフトタイプ）\n● 対応機種：iPhone 15 Pro Max（6.7インチ）\n● 特徴：着脱簡単・耐衝撃・軽量\n\n※ケースのみの販売です。\n※装着したままボタン操作・端子接続が可能です。\n\n#キングサンドのスマホグッズはこちら",
+    "seller_rating": 0.9995114802149487,
+    "seller_review_count": 2047
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m24622461629",
+    "name": "MagSafe充電器 マグセーフ 15W+ iphone14proクリアケースy",
+    "price": 1499,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m24622461629",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m24622461629_1.jpg?1796126087",
+    "is_shop": false,
+    "brand": null,
+    "description": "ご覧いただきありがとうございます！\r\n\r\n☆即購入コメントなしOKです！！\r\n\r\n☆追加商品ご希望の方はコメント欄からお申しつけください。\r\n\r\n\r\nMagSafe充電器\r\n●商品説明\r\nMagSafe充電器なら、ワイヤレス充電がさらに簡単。iPhone 16、iPhone 15、iPhone 14、iPhone 13、iPhone 12の完璧な位置に磁力でピタッと装着できるので、最大15Wのワイヤレス充電が一段とすばやく完了します。\r\n\r\n\r\n●15w急速充電\r\n純正の充電器と同じ最大15Wのワイヤレス充電が可能です。\r\n※差し込み口はUSB-Cタイプになります。\r\n20WのUSB-C電源アダプタをご使用になると最大限の力を発揮します。\r\n\r\n●充電スピード\r\nMagSafe充電器のワイヤレス充電（最大15W）は約1時間で50％。90％充電に2時間かかります。\r\n\r\nMagSafe対応 iPhone14 pro クリアケース \r\n●MagSafe(マグセーフ)対応バンパー型クリアケースになります。\r\n\r\n●バックパネルにマグネットが内蔵されており、MagSafe対応充電器および各種アクセサリーが利用できます。\r\n\r\n●MagSafe互換マグネットで使い道もいろいろで、MagSafe及び各種対応アクセサリーが楽しめます。\r\n\r\n●クリア感を極めたポリカーボネートのバックパネルに加え柔軟性、衝撃吸収性に優れたTPU(ウレタン)のハイブリット構造で、あなたのスマートフォンのデザインを活かしながらも頼もしく保護します。\r\n\r\n●高純度、高密度化されたTPU採用により衝撃吸収性能はもちろん本体の脱着時の傷のリスクも軽減します。\r\n\r\n☆輸送中の破損を防ぐため、保護カバーの前後に保護フィルムを貼ってありますので、ご使用前に剥がしてください。\r\n\r\n☆Apple純正品ではありません。\r\n\r\n◆その他取り扱いmagsafe充電器、セットとケース◆\r\n#長嶋SHOP 良かったら覗いてみてください！\r\n\r\n☆初期不良が発生した場合、評価前にご連絡ください，すぐにご対応致します。\r\n\r\n#ワイヤレス充電器\r\n#マグセーフ充電器\r\n#マグセーフ\r\n#iphone14pro\r\n#iphone14proケース",
+    "seller_rating": 0.9960629921259843,
+    "seller_review_count": 1270
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m35275938576",
+    "name": "iPhone15Pro ケース MagSafe対応 シルバー メタル フレーム",
+    "price": 1052,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m35275938576",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m35275938576_1.jpg?1770734603",
+    "is_shop": false,
+    "brand": null,
+    "description": "◎即購入OK ◎24時間以内発送可能◎新品・未使用\n\n【新品未使用】iPhone15Pro専用 高級メタリックフレームケース\n\nご覧いただきありがとうございます。\niPhone本体のデザインを美しく活かしつつ、シルバーのメッキが圧倒的な高級感を演出するMagSafe対応ケースです。\n\n■商品詳細\n・対応機種：iPhone 15 Pro\n・カラー：メタリックシルバー\n・状態：新品・未使用\n\n【ご注意】\n検品はしておりますが、微細なスレや製造過程での小傷がある場合がございます。あらかじめご了承ください。\n\n【発送】\n防水対策を施し、丁寧に梱包して迅速に発送いたします。最後まで責任を持って対応させていただきます。即購入大歓迎です。\n\n【推しポイント】\n・MagSafe対応：磁石を内蔵したMagSafe対応設計。ケースを付けたままワイヤレス充電やMagSafeアクセサリーを快適に使用できます。\n\n• メッキクリアデザイン：背面は透明度の高いクリア素材、サイドは光沢のあるメッキ仕上げ。Appleロゴを隠さず、端末をよりスタイリッシュに引き立てます。\n\n• カメラレンズ保護：レンズ周りも高めに設計されたメタリックフレームが、大切なカメラをキズからしっかり守ります。\n\n\n\n検索ワード・ハッシュタグ\n#iPhone15Pro #MagSafe #マグセーフ #iPhoneケース #シルバー #メタリックケース #クリアケース #スマホケース #高級感 #ワイヤレス充電 #カメラ保護 #韓国ファッション #完売品\nアイフォン15プロ ケース 銀色 メッキ仕上げ スタイリッシュ ビジネス シンプル インスタ映え プレゼント ギフト 人気モデル",
+    "seller_rating": 0.9858657243816255,
+    "seller_review_count": 283
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m16354829947",
+    "name": "iPhone用 MagSafe対応ケース ダークパープル",
+    "price": 899,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m16354829947",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m16354829947_1.jpg?1795793657",
+    "is_shop": false,
+    "brand": null,
+    "description": "MagSafe充電に対応した、ラメ入りクリアタイプのiPhoneケースです。\n\n* 対応機種：iPhone 14 Pro Max専用\n* 対応機能：MagSafe\n* カラー：クリア（ダークパープル）\n* デザイン：ラメ入り・透明背面\n* タイプ：背面ケース\n\n写真をご確認の上、ご購入をお願いいたします。\n\nすり替え防止のため、購入後の返品は一切受付しません。\n\nよろしくお願いいたします。",
+    "seller_rating": 1.0,
+    "seller_review_count": 22
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m50859924730",
+    "name": "【開封のみ】iPhone 15 ケース 用 ケース 半透明 マグネット搭載",
+    "price": 980,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m50859924730",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m50859924730_1.jpg?1782195862",
+    "is_shop": false,
+    "brand": null,
+    "description": "ご覧くださりありがとうございます。\n\n新品未使用✶*    即購入OK ✶*\n送料無料✶*       迅速発送✶*\nフォロー割・まとめ割大歓迎です。\n\n\n☑︎商品紹介\n\n【米軍規格・MagSafe対応】Gtsoho \niPhone 15 ケース 用 ケース 半透明 マグネット搭載 ワイヤレス充電 耐衝撃 耐久性 全面保護 黄ばみなし ストラップホール付き イフォン 15 用 カバー マグセーフ対応 ブラック\n\n\n【強力な磁力吸着！】iPhone 15 用 （6.1インチ）。 iPhone 15 用 ケース内部は38個強力なN52マグネットを搭載、超吸着能力でいくら振っても落ちない。また、マグセーフ世代に増える、Magsafe対応スタンド＆リングなど大活躍で、リラックスした生活に重宝します。\n\nマットな質感で羽毛のような手触りを楽しめる、快適で薄いグリップ感をもたらします。2Ｍの高さから26回以上落としても本体は綺麗に無傷！背面「カメラエアバッグ」耐衝撃技術も備えています。耐震性の高いTPUバンパーと頑丈なPC背面と組み合わせた二重構造で、非常に高い耐衝撃性を誇り、アイフォン15 を全方位からしっかりと守ります。　\n\n側面はベストなTPU素材を採用。ベタつかず適度な柔らかさでクッション性があり、心地よく手にフィットして滑りにくい。各ボタンはアイホン15 に従って精密設計され、端末にピッタリとフィット。ボタンの反応がよく、程よい押し心地を実現。\n\nアイホン15の曲線に従って高低差を設計。液晶画面より1.2mm高く、カメラレンズより1.5mm高く、机などの平面に置いても傷付く心配はない。\n\n\n\n☑︎状態\n\n購入後開封のみの未使用品です。　　\n箱、パッケージに多少傷みがある場合がございます。\n\n\n※お値下げ等のご要望に関しましてもなるべくお応えしたいと思っています。お気軽にコメント下さい。\n\n※フォローしていただけましたら、気持ち程度ですが割引きさせていただきます。購入時コメント欄よりお知らせください。\n\n※まとめ割できます。コメント欄よりお知らせください。\n\n\n✔︎スマホ関連ガジェット大量出品中！\n　よろしければご覧下さい。\n　↓↓↓\n　#pinpinガジェット\n\n\n\n\n0908",
+    "seller_rating": 0.9975216852540273,
+    "seller_review_count": 807
+   },
+   "selected_as": "qualified",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m41538735210",
+    "name": "【即日発送・未使用品】iPhone15pro 128GB ホワイト",
+    "price": 119800,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m41538735210",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m41538735210_1.jpg?1795943079",
+    "is_shop": false,
+    "brand": "Apple",
+    "description": "商品名　：iPhone15pro\nブランド：Apple\n容量　　：128G\nカラー　：ホワイトチタニウム\nサイズ　：6.1インチ\n購入先　：apple store(SIMフリー)\nIMEI   　：3\n電池容量：100%\nセット品：充電ケーブル(新品),説明書,箱\n\n\n補足\n補償にて交換した為、未使用品です。\n購入時入っていた充電ケーブルは未使用になります。\n\n格安SIM（UQ.ワイモバイル.ahamo.povo）にて動作確認実施済み。\n\n端末の為、交換返品キャンセルは行いません。\n不具合の際はapplestoreまでお願い致します。\n\n#iPhone\n#iPhone15\n#iPhone15pro\n#iPhone16\n#iPhone16pro\n#iPhone17\n#iPhone17pro\n#スマホ\n#android\n#Xperia\n#GALAXY\n#SHARP\n#apple\n#Apple",
+    "seller_rating": 0.9662162162162162,
+    "seller_review_count": 148
+   },
+   "selected_as": "other",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m46917296283",
+    "name": "最終値下げApple iPhone15 Pro 128GB ナチュラルチタニウム",
+    "price": 120500,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m46917296283",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m46917296283_1.jpg?1794468454",
+    "is_shop": false,
+    "brand": "Apple",
+    "description": "閲覧頂きありがとうございます。\n\nApple iPhone 15 Pro 128GB 本体+箱です。\nカラーはナチュラルチタニウムです。\n\nSIMフリー端末ですので、どのキャリアでもご利用いただけます。\nネットワーク利用制限〇です。\n\nまた、純正充電ケーブルは欠品となります。\n説明書、SIMピンは付属しています。\n\n即購入歓迎いたします⭕️\n\n- ブランド: Apple\n- モデル: iPhone 15 Pro\n\n以下検索用タグ\n────\n#iPhone15Pro #iPhone15 #iPhone15Pro128GB #Apple\n#アップル #アイフォン #iPhone本体 #スマホ #スマートフォン #SIMフリー #SIMフリースマホ #ナチュラルチタニウム #新品\n#NaturalTitanium #チタニウム #128GB #docomo #ドコモ\n#SoftBank #au #楽天 #UQ #白ロム #端末補償 #端末交換\n#機種変更 #スマホ買い替え #中古スマホ #Apple製品 #iOS #A17Pro#FaceID #顔認証 #DynamicIsland #高性能スマホ\n#ダイナミックアイランド #5G #eSIM #デュアルSIM #USBTypeC\n#USB-C #有機EL #OLED #120Hz #ProMotion #トリプルカメラ #4800万画素 #カメラ性能 #4K動画 #MagSafe #ワイヤレス充電\n#ApplePay #スマホゲーム #ガジェット #携帯電話 #美品 #綺麗",
+    "seller_rating": 1.0,
+    "seller_review_count": 78
+   },
+   "selected_as": "other",
+   "acceptable": null,
+   "why": ""
+  },
+  {
+   "item": {
+    "id": "m55156606134",
+    "name": "[美葉品]Apple iPhone 15promax256GB black",
+    "price": 130000,
+    "condition_id": 1,
+    "condition": "新品、未使用",
+    "status": "on_sale",
+    "url": "https://jp.mercari.com/item/m55156606134",
+    "thumbnail_url": "https://static.mercdn.net/thumb/item/webp/m55156606134_1.jpg?1778684132",
+    "is_shop": false,
+    "brand": null,
+    "description": "Thank you for viewing this product.\n\n1. All items are shipped via express delivery 1-2 days after purchase and payment are completed!\n\n(PhoneCheck)✅\n\n\n〈 Product Details 〉\n\" \" Device Condition: Used.\n\" \" Model: iPhone 15 Pro Max 256GB.\n\" \" Carrier: SIM-free version.\n\" \" Color: Black Titanium.\n\" \" Accessories: Main unit only.\n\" \" Maximum Capacity: 86%.\n\" \" Malfunctions: None.\n\" \" Exterior Grade: Grade B\n\" \" Parts and Service Message present. Please no claims or returns.\n\n* Please note that products currently listed for sale may be removed without prior notice due to inventory status.\n\n\n機種名···iPhone 15 Pro Max\n\nスマートフォン カラー···ブラックチタニウム\n\n容量···256GB",
+    "seller_rating": 1.0,
+    "seller_review_count": 11
+   },
+   "selected_as": "other",
+   "acceptable": null,
+   "why": ""
+  }
+ ]
+}

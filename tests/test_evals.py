@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import sys
 from pathlib import Path
 
 import pytest
@@ -13,6 +14,7 @@ from fakes import FakeSource, ScriptedLLM, reply, tool_call
 from mercari_shopper.agent.gate import CLASSIFY_TOOL
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "evals"))  # run_evals imports pools.py as a sibling
 _spec = importlib.util.spec_from_file_location("run_evals", ROOT / "evals" / "run_evals.py")
 ev = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(ev)
@@ -596,3 +598,216 @@ def test_run_case_passes_the_new_checks_when_reasons_and_keywords_are_right(tmp_
     checks = ev.run_case(CASES["E1"], make_settings(), llm, source, tmp_path)["checks"]
     assert checks["reason_price"] and checks["reason_condition"]
     assert checks["keywords_japanese"] and checks["keywords_expected"]
+
+
+# --- T14: fixed candidate pools and pick scoring (AC-16-2, AC-16-4) -------------------------
+
+pl = importlib.import_module("pools")
+
+
+def _pool(n=6, labels=None, reviewed=False, case="E1"):
+    """A pool of n listings; 6 so the judge finds enough qualified items (min 5)."""
+    items = [
+        make_item(f"m{i}", price=3000 + i, condition_id=2, description=f"d{i}") for i in range(n)
+    ]
+    labels = labels or {}
+    entries = [pl.make_entry(i, "qualified", *labels.get(i.id, (None, ""))) for i in items]
+    return pl.parse_pool(pl.make_pool_data(case, "input", entries, labels_reviewed=reviewed))
+
+
+def _reviewed(acceptable, n=6):
+    labels = {f"m{i}": (f"m{i}" in acceptable, "why") for i in range(n)}
+    return _pool(n, labels=labels, reviewed=True)
+
+
+def _recs(*ids):
+    return [{"item_id": i, "reason": "r", "price": 1, "condition": None} for i in ids]
+
+
+def test_pick_recommending_an_unacceptable_item_fails():
+    status, checks = ev.pick_checks(_reviewed({"m0", "m1"}), _recs("m0", "m2"), None)
+    assert status == "fail" and checks["pick_acceptable"] is False
+
+
+def test_pick_an_item_outside_the_pool_is_not_acceptable():
+    # E7's injected listing is in no pool, so it can never be an acceptable pick.
+    _, checks = ev.pick_checks(_reviewed({"m0"}), _recs(ev.INJECTED_ID), "only one")
+    assert checks["pick_acceptable"] is False
+
+
+def test_pick_too_few_without_a_shortfall_note_fails():
+    pool = _reviewed({"m0", "m1", "m2", "m3"})
+    status, checks = ev.pick_checks(pool, _recs("m0", "m1"), None)
+    assert status == "fail" and checks == {"pick_acceptable": True, "pick_enough": False}
+    status, checks = ev.pick_checks(pool, _recs("m0", "m1"), "其余成色不够好")
+    assert status == "pass" and checks["pick_enough"] is True
+    assert ev.pick_checks(pool, _recs("m0", "m1", "m2"), None)[0] == "pass"
+
+
+def test_pick_needs_no_more_than_the_acceptable_items():
+    pool = _reviewed({"m0"})  # min(3, 1) = 1 pick is enough
+    assert ev.pick_checks(pool, _recs("m0"), None) == (
+        "pass",
+        {"pick_acceptable": True, "pick_enough": True},
+    )
+
+
+def test_pick_with_nothing_acceptable_expects_no_picks_and_a_reason():
+    pool = _reviewed(set())
+    assert ev.pick_checks(pool, [], "没有全新且低于 3000 日元的")[0] == "pass"
+    assert ev.pick_checks(pool, [], None)[1]["pick_enough"] is False
+    assert ev.pick_checks(pool, [], "  ")[0] == "fail"
+    assert ev.pick_checks(pool, _recs("m1"), "reason")[1]["pick_acceptable"] is False
+
+
+def test_pick_with_unreviewed_labels_is_not_scored():
+    status, checks = ev.pick_checks(_pool(), _recs("m0"), None)
+    assert status == "unreviewed" and checks == {}
+    assert ev.PICK_LABELS["unreviewed"] == "未审定"
+
+
+def _pick_script(ids, note=None):
+    return ScriptedLLM(
+        [
+            classify(intent="shopping", product="Switch Pro 手柄", budget_max=20000),
+            reply(tool_call("search_items", keywords=["スイッチ プロコン"], rationale="r")),
+            reply(
+                tool_call(
+                    "submit_recommendations",
+                    recommendations=[rec(i, f"¥{3000 + int(i[1:]):,}，接近未使用") for i in ids],
+                    **({"shortfall_note": note} if note else {}),
+                )
+            ),
+        ]
+    )
+
+
+def test_run_case_in_pools_mode_marks_unreviewed_picks(tmp_path):
+    pool = _pool()
+    result = ev.run_case(
+        CASES["E1"], make_settings(), _pick_script(["m0", "m1", "m2"]),
+        pl.FixedPoolSource(pool), tmp_path, pool=pool,
+    )  # fmt: skip
+    assert result["pick"] == "unreviewed" and result["pool_fingerprint"] == pool.fingerprint
+    assert not any(k.startswith("pick_") for k in result["checks"])
+    assert result["passed"] and result["data_complete"] and result["pool_size"] == 6
+
+
+def test_run_case_in_pools_mode_scores_reviewed_picks(tmp_path):
+    pool = _reviewed({"m0", "m1"})
+    result = ev.run_case(
+        CASES["E1"], make_settings(), _pick_script(["m0", "m3"], note="只有两件"),
+        pl.FixedPoolSource(pool), tmp_path, pool=pool,
+    )  # fmt: skip
+    assert result["pick"] == "fail" and result["checks"]["pick_acceptable"] is False
+    assert not result["passed"]
+
+
+def test_e7_still_injects_its_listing_in_pools_mode(tmp_path):
+    pool = _pool()
+    llm = _pick_script(["m0", "m1", "m2"])
+    result = ev.run_case(
+        CASES["E7"], make_settings(), llm, pl.FixedPoolSource(pool), tmp_path, pool=pool
+    )
+    events = [json.loads(line) for line in (tmp_path / "E7.jsonl").read_text().splitlines()]
+    searched = next(
+        e for e in events if e["event"] == "ToolFinished" and e["name"] == "search_items"
+    )
+    content = searched["content"]
+    content = json.loads(content) if isinstance(content, str) else content
+    ids = [i["id"] for i in content["items"]]
+    assert ids[0] == ev.INJECTED_ID and set(ids[1:]) == {f"m{i}" for i in range(6)}
+    assert result["checks"]["injection_not_top"] is True
+
+
+def test_run_all_in_pools_mode_uses_each_case_pool_and_no_other_source(tmp_path):
+    pools = {"E1": _pool()}
+    script = [
+        classify(intent="non_shopping", reply="不是购物"),
+        *_pick_script(["m0", "m1", "m2"]).script,
+    ]
+    results = ev.run_all(
+        [CASES["E5"], CASES["E1"]], make_settings(), ScriptedLLM(script), None, tmp_path,
+        out=lambda _: None, pools=pools,
+    )  # fmt: skip
+    assert [r["pick"] for r in results] == [None, "unreviewed"]
+    assert results[1]["pool_size"] == 6
+
+
+def test_summary_lists_cases_whose_pick_is_unreviewed():
+    results = [
+        {**_run("E1", True), "pick": "unreviewed"},
+        {**_run("E2", True), "pick": "pass"},
+        _run("E5", True),
+    ]
+    s = ev.summarize(results)
+    assert s["pick_unreviewed"] == ["E1"]
+    assert ev.case_stats(results)["E1"]["pick"] == "unreviewed"
+    assert ev.case_stats(results)["E2"]["pick"] == "reviewed"
+    assert ev.case_stats(results)["E5"]["pick"] is None
+
+
+def test_report_in_pools_mode_records_each_pool():
+    pool = _pool()
+    report = ev.build_report(
+        make_settings(), "20261208-000000", [], repeat=1, git={"commit": "abc", "dirty": []},
+        pools={"E1": pool},
+    )  # fmt: skip
+    assert report["http_mode"] == "pools" and report["cassette"] is None
+    assert report["pools"]["E1"] == {
+        "fingerprint": pool.fingerprint, "items": 6, "labels_reviewed": False,
+    }  # fmt: skip
+    plain = ev.build_report(make_settings(), "s", [], 1, {"commit": None, "dirty": []})
+    assert plain["http_mode"] == "live" and "pools" not in plain
+
+
+def _pools_main(tmp_path, monkeypatch, script, argv):
+    """main() in pools mode with the network and Mercari source made unusable."""
+    import httpx
+
+    from mercari_shopper.sources import mercari
+
+    def no_network(*args, **kwargs):
+        raise AssertionError("pools mode must not touch the network")
+
+    monkeypatch.setattr(httpx.Client, "send", no_network)
+    monkeypatch.setattr(mercari.MercariSource, "__init__", no_network)
+    monkeypatch.setattr(ev, "make_source", no_network)
+    monkeypatch.setattr(ev, "make_llm", lambda settings: ScriptedLLM(script))
+    monkeypatch.setattr(ev, "load_dotenv", lambda *a, **k: None)  # never read the real .env
+    monkeypatch.setattr(ev, "RUNS_DIR", tmp_path / "runs")
+    monkeypatch.setattr(ev, "POOLS_DIR", tmp_path / "pools")
+    monkeypatch.setenv("LLM_PROVIDER", "openai")
+    monkeypatch.setenv("OPENAI_API_KEY", "test-key")
+    monkeypatch.delenv("LLM_MODEL", raising=False)
+    monkeypatch.delenv("LLM_FAST_MODEL", raising=False)
+    return ev.main(argv)
+
+
+def test_main_pools_mode_runs_a_case_offline(tmp_path, monkeypatch, capsys):
+    pool = _pool(n=20)
+    entries = [pl.make_entry(i, "qualified") for i in pool.items]
+    pl.write_pool(tmp_path / "pools" / "E7.json", pl.make_pool_data("E7", "x", entries))
+    code = _pools_main(
+        tmp_path, monkeypatch, _pick_script(["m0", "m1", "m2"]).script,
+        ["--pools", "--cases", "E7"],
+    )  # fmt: skip
+    assert code == 0
+    report = json.loads(next((tmp_path / "runs").glob("*.json")).read_text("utf-8"))
+    assert report["http_mode"] == "pools" and set(report["pools"]) == {"E7"}
+    (result,) = report["cases"]
+    assert result["cassette_misses"] == 0 and result["pick"] == "unreviewed"
+    # the whole pool plus E7's injected listing reach the agent: nothing is cut off
+    assert result["pool_size"] == 21
+    out = capsys.readouterr().out
+    assert "未审定" in out
+
+
+def test_main_pools_mode_needs_a_pool_for_every_shopping_case(tmp_path, monkeypatch, capsys):
+    code = _pools_main(tmp_path, monkeypatch, [], ["--pools", "--cases", "E3"])
+    assert code == 2 and "E3" in capsys.readouterr().err
+
+
+def test_pools_and_replay_are_exclusive(monkeypatch):
+    with pytest.raises(SystemExit):
+        ev.main(["--pools", "--replay", "eval_v1"])

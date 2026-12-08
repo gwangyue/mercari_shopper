@@ -140,6 +140,30 @@ def test_a_reviewed_pool_needs_every_label():
     assert pool.acceptable_ids == {"m1"}
 
 
+def test_an_unscored_pool_takes_no_labels():
+    items = [detailed("m1"), detailed("m2")]
+    data = pool_data(items, reviewed=True)
+    data["pick_scored"] = False
+    pool = pl.parse_pool(data)  # reviewed, yet no label is needed
+    assert pool.pick_scored is False and pool.acceptable_ids == set()
+    labelled = pool_data(items, labels={"m1": (True, "a gift")}, reviewed=True)
+    labelled["pick_scored"] = False
+    with pytest.raises(pl.PoolError, match="pick_scored"):
+        pl.parse_pool(labelled)
+    data["pick_scored"] = "no"
+    with pytest.raises(pl.PoolError, match="pick_scored"):
+        pl.parse_pool(data)
+
+
+def test_fingerprint_changes_when_the_pick_is_no_longer_scored():
+    data = pool_data([detailed("m1")])
+    unscored = {**data, "pick_scored": False}
+    assert pl.pool_fingerprint(unscored) != pl.pool_fingerprint(data)
+    legacy = {k: v for k, v in data.items() if k != "pick_scored"}  # T14 files
+    assert pl.pool_fingerprint(legacy) == pl.pool_fingerprint(data)
+    assert pl.parse_pool(legacy).pick_scored is True
+
+
 def _keys(node):
     if isinstance(node, dict):
         for k, v in node.items():
@@ -162,6 +186,60 @@ def test_committed_pool_files_hold_whitelisted_fields_only(case_id):
     pool = pl.load_pool(path)  # validates as well
     assert 1 <= len(pool.items) <= pl.MAX_ITEMS
     assert len({i.id for i in pool.items}) == len(pool.items)
+
+
+# --- T15: the committed labels (AC-16-3) ---------------------------------------------------
+
+POOL_SIZE_EXCEPTIONS = {"E9": 12}  # documented in SPEC AC-16-2 / ADR-009 (T14 notes)
+SAME_INPUT = (("E1", "E7"), ("E2", "E8"))
+UNSCORED_CASES = {"E4"}  # too vague to label: only the assumptions are checked (T15)
+
+
+def _committed(case_id):
+    return json.loads((ROOT / "evals" / "pools" / f"{case_id}.json").read_text("utf-8"))
+
+
+@pytest.mark.parametrize("case_id", SHOPPING_CASES)
+def test_committed_pools_have_the_planned_size(case_id):
+    n = len(_committed(case_id)["items"])
+    if case_id in POOL_SIZE_EXCEPTIONS:
+        assert n == POOL_SIZE_EXCEPTIONS[case_id]
+    else:
+        assert pl.MIN_ITEMS <= n <= pl.MAX_ITEMS
+
+
+@pytest.mark.parametrize("case_id", SHOPPING_CASES)
+def test_committed_pools_are_fully_labelled(case_id):
+    data = _committed(case_id)
+    assert data["criteria"].strip()
+    if case_id in UNSCORED_CASES:
+        assert data["pick_scored"] is False
+        assert all(e["acceptable"] is None for e in data["items"])
+        return
+    assert data["pick_scored"] is True
+    for e in data["items"]:
+        assert e["acceptable"] in (True, False), e["item"]["id"]
+        assert e["why"].strip(), e["item"]["id"]
+
+
+@pytest.mark.parametrize("case_id", SHOPPING_CASES)
+def test_committed_pools_are_reviewed(case_id):
+    # A person flips this after reviewing the draft labels (AC-16-3); Claude never does.
+    assert pl.load_pool(ROOT / "evals" / "pools" / f"{case_id}.json").labels_reviewed is True
+
+
+@pytest.mark.parametrize(("a", "b"), SAME_INPUT)
+def test_cases_with_the_same_input_share_their_labels(a, b):
+    labels = [
+        [(e["item"]["id"], e["acceptable"], e["why"]) for e in _committed(c)["items"]]
+        for c in (a, b)
+    ]
+    assert labels[0] == labels[1]
+
+
+@pytest.mark.parametrize("case_id", ("E6", "E9"))
+def test_cases_built_to_have_nothing_acceptable(case_id):
+    assert pl.load_pool(ROOT / "evals" / "pools" / f"{case_id}.json").acceptable_ids == set()
 
 
 def test_no_pool_for_the_non_shopping_case():
@@ -325,6 +403,16 @@ def test_rebuild_keeps_labels(world):
     _build(world)
     again = json.loads(path.read_text("utf-8"))
     assert again == data  # same items: labels, criteria and review kept
+
+
+def test_rebuild_keeps_an_unscored_pool_unscored(world):
+    _build(world)
+    path = world["pools"] / "E1.json"
+    data = json.loads(path.read_text("utf-8"))
+    data["pick_scored"], data["labels_reviewed"] = False, True
+    pl.write_pool(path, data)
+    assert _build(world) == 0  # a rebuild that lost pick_scored would refuse to write
+    assert json.loads(path.read_text("utf-8")) == data
 
 
 def test_rebuild_with_other_items_resets_the_review(world):

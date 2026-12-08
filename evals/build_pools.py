@@ -23,7 +23,8 @@ Deterministic: the same cassettes and traces always give the same bytes.
   seen in more runs, then higher in Mercari's search results, then item id. At most
   20 items, 3 of them from the last group.
 - Labels stay empty (acceptable null, labels_reviewed false): a person reviews them
-  (T15). Rebuilding keeps existing labels; it resets labels_reviewed when the items change.
+  (T15). Rebuilding keeps existing labels, criteria and pick_scored; it resets
+  labels_reviewed when the items change.
 
 --backfill records missing details for pools under 15 items, through the same scrubbing
 record hook as `--record` (ADR-007): Mercari only, no LLM call, ≥1 s between requests.
@@ -251,7 +252,7 @@ def build_pool(
         "candidates": len(ranked),
         "with_detail": len(items),
     }
-    labels_reviewed, criteria = False, ""
+    labels_reviewed, pick_scored, criteria = False, True, ""
     if existing:
         old = {e["item"]["id"]: e for e in existing.get("items", [])}
         for e in entries:
@@ -259,12 +260,14 @@ def build_pool(
                 e["acceptable"], e["why"] = prior.get("acceptable"), prior.get("why", "")
         same_items = [e["item"] for e in entries] == [e["item"] for e in existing["items"]]
         labels_reviewed = bool(existing.get("labels_reviewed")) and same_items
+        pick_scored = existing.get("pick_scored", True) is not False
         criteria = existing.get("criteria", "")
     return make_pool_data(
         case["id"],
         case["input"],
         entries,
         labels_reviewed=labels_reviewed,
+        pick_scored=pick_scored,
         criteria=criteria,
         built_from=built_from,
     )

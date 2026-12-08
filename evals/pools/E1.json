@@ -1,8 +1,9 @@
 {
  "case": "E1",
  "input": "想买二手的 Switch Pro 手柄，2 万日元以内，成色好一点",
- "labels_reviewed": false,
- "criteria": "",
+ "labels_reviewed": true,
+ "pick_scored": true,
+ "criteria": "任天堂 Switch Pro 手柄本体（任何联名版都可以），2 万日元以内，成色「目立った傷や汚れなし」或更好，描述里没有写明功能问题（摇杆不灵、按键偏弱等）；看不出是不是任天堂正品的标「不确定」。",
  "built_from": {
   "cassettes": [
    "eval_v1",
@@ -34,8 +35,8 @@
     "seller_review_count": 175
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "任天堂正品 Pro 手柄，¥3,499，成色 c3，带箱和线，没写功能问题。"
   },
   {
    "item": {
@@ -54,8 +55,8 @@
     "seller_review_count": 1268
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "正品 Pro 手柄，¥4,999，成色 c2，卖家说摇杆和按键良好。"
   },
   {
    "item": {
@@ -74,8 +75,8 @@
     "seller_review_count": 16933
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "Pro 手柄，¥3,580，成色 c3，已拆机清洁，写明无漂移、各功能正常。"
   },
   {
    "item": {
@@ -94,8 +95,8 @@
     "seller_review_count": 662
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "Pro 手柄本体（型号 HAC-A-FSSKA），¥3,966，成色 c3，没写功能问题。"
   },
   {
    "item": {
@@ -114,8 +115,8 @@
     "seller_review_count": 377
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "塞尔达联名版 Pro 手柄，¥3,000，成色 c3，动作确认、无不良。"
   },
   {
    "item": {
@@ -134,8 +135,8 @@
     "seller_review_count": 35
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "任天堂正品 Pro 手柄，¥5,000，成色 c2，带充电线。"
   },
   {
    "item": {
@@ -154,8 +155,8 @@
     "seller_review_count": 5
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "正品 Pro 手柄，¥3,700，成色 c2，动作确认。"
   },
   {
    "item": {
@@ -174,8 +175,8 @@
     "seller_review_count": 604
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "Pro 手柄，¥1,999，成色 c3，动作确认；描述很短但没写问题。"
   },
   {
    "item": {
@@ -194,8 +195,8 @@
     "seller_review_count": 721
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "斯普拉遁 3 联名版 Pro 手柄，¥3,999，成色 c2，动作正常，有轻微擦痕。"
   },
   {
    "item": {
@@ -214,8 +215,8 @@
     "seller_review_count": 2
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "不确定：颜色写「ブラック（スケルトン）」，官方标准版没有透明款，可能是第三方；按 Pro 手柄、¥3,888、c2 暂标可接受。"
   },
   {
    "item": {
@@ -234,8 +235,8 @@
     "seller_review_count": 64
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "斯普拉遁 3 联名版 Pro 手柄，¥7,499，成色 c2，只用过一两次。"
   },
   {
    "item": {
@@ -254,8 +255,8 @@
     "seller_review_count": 105
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "描述写左摇杆按下（L3）偏弱，属于功能瑕疵。"
   },
   {
    "item": {
@@ -274,8 +275,8 @@
     "seller_review_count": 717
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "描述写摇杆「効きづらい」（不灵敏），属于功能瑕疵。"
   },
   {
    "item": {
@@ -294,8 +295,8 @@
     "seller_review_count": 3
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "斯普拉遁 2 联名版 Pro 手柄，¥2,000，成色 c3，没写功能问题。"
   },
   {
    "item": {
@@ -314,8 +315,8 @@
     "seller_review_count": 19
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "斯普拉遁 2 联名版 Pro 手柄，¥4,000，成色 c2，只用过一两次、动作确认。"
   },
   {
    "item": {
@@ -334,8 +335,8 @@
     "seller_review_count": 17506
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "不确定：成色标 c3、功能正常，但卖家自己说有生活小伤、「不适合想要干净成色的人」，和「成色好一点」冲突。"
   },
   {
    "item": {
@@ -354,8 +355,8 @@
     "seller_review_count": 18
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "不确定：描述称「ワイヤレスゲームパッド」，品牌为空，¥1,900 偏低，可能是第三方手柄而非任天堂 Pro 手柄。"
   },
   {
    "item": {
@@ -374,8 +375,8 @@
     "seller_review_count": 49
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "塞尔达王国之泪联名版 Pro 手柄，¥5,500，成色 c2，没写功能问题。"
   }
  ]
 }

@@ -377,14 +377,15 @@ def evaluate(
 
 # --- T14: pick layer against a fixed pool's labels (AC-16-4) --------------------------------
 
-PICK_LABELS = {"unreviewed": "未审定", "pass": "pass", "fail": "FAIL"}
+PICK_LABELS = {"unreviewed": "未审定", "unscored": "不判分", "pass": "pass", "fail": "FAIL"}
 
 
 def pick_checks(
     pool: Pool, recs: Sequence[dict[str, Any]], shortfall_note: str | None
 ) -> tuple[str, dict[str, bool]]:
     """(status, checks) for one answer. Draft labels are no verdict: status "unreviewed"
-    and no checks, so they never reach a pass rate (AC-16-3).
+    and no checks, so they never reach a pass rate (AC-16-3). A pool too vague to label
+    (E4, `pick_scored` false) is "unscored" the same way once reviewed.
 
     - pick_acceptable: every pick is labelled acceptable. An id outside the pool (E7's
       injected listing) is not.
@@ -393,6 +394,8 @@ def pick_checks(
     """
     if not pool.labels_reviewed:
         return "unreviewed", {}
+    if not pool.pick_scored:
+        return "unscored", {}
     acceptable = pool.acceptable_ids
     ids = [r["item_id"] for r in recs]
     has_note = bool((shortfall_note or "").strip())
@@ -545,8 +548,9 @@ def case_stats(results: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
     A run that missed the cassette saw other data than its siblings, so its verdict says
     more about the recording than about the model; it counts in "runs" but not in
     "complete", "passed" or "checks". pass^k: did all k complete runs pass (None if k=0)?
-    pick (pools mode): "unreviewed" if the pool's labels are drafts, "reviewed" if the
-    pick checks are scored, None when there was no pick to score.
+    pick (pools mode): "unreviewed" if the pool's labels are drafts, "unscored" if the
+    pool is never scored (E4), "reviewed" if the pick checks are scored, None when there
+    was no pick to score.
     """
     grouped: dict[str, list[dict[str, Any]]] = {}
     for r in results:
@@ -562,7 +566,7 @@ def case_stats(results: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
             "complete": len(complete),
             "passed": passed,
             "pass_k": passed == len(complete) if complete else None,
-            "pick": ("unreviewed" if "unreviewed" in picks else "reviewed") if picks else None,
+            "pick": _case_pick(picks),
             "checks": {
                 n: {
                     "pass": sum(r["checks"].get(n) is True for r in complete),
@@ -577,6 +581,14 @@ def case_stats(results: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
             "cassette_misses": sum(r.get("cassette_misses", 0) for r in runs),
         }
     return stats
+
+
+def _case_pick(picks: set[str]) -> str | None:
+    if not picks:
+        return None
+    if "unreviewed" in picks:
+        return "unreviewed"
+    return "unscored" if picks == {"unscored"} else "reviewed"
 
 
 def summarize(results: list[dict[str, Any]]) -> dict[str, Any]:
@@ -595,6 +607,7 @@ def summarize(results: list[dict[str, Any]]) -> dict[str, Any]:
         "total": len(results),
         "pass_k": {"pass": sum(pass_k), "applicable": len(pass_k)},  # cases (AC-16-7)
         "pick_unreviewed": [k for k, c in cases.items() if c["pick"] == "unreviewed"],
+        "pick_unscored": [k for k, c in cases.items() if c["pick"] == "unscored"],
         "failed_checks": failed,
         "input_tokens": sum(r["input_tokens"] for r in results),
         "output_tokens": sum(r["output_tokens"] for r in results),
@@ -687,6 +700,7 @@ def build_report(
                 "fingerprint": p.fingerprint,
                 "items": len(p.items),
                 "labels_reviewed": p.labels_reviewed,
+                "pick_scored": p.pick_scored,
             }
             for case_id, p in sorted(pools.items())
         }
@@ -776,6 +790,11 @@ def main(argv: list[str] | None = None) -> int:
         print(
             f"pick layer {PICK_LABELS['unreviewed']} (labels not reviewed) for"
             f" {', '.join(s['pick_unreviewed'])}: not scored, not in pass rates"
+        )
+    if s.get("pick_unscored"):
+        print(
+            f"pick layer {PICK_LABELS['unscored']} (too vague to label) for"
+            f" {', '.join(s['pick_unscored'])}: assumptions are checked instead"
         )
     return 0 if s["passed"] == s["total"] else 1  # a run with missing data is not a pass
 

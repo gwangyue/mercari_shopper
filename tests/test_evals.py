@@ -620,6 +620,17 @@ def _reviewed(acceptable, n=6):
     return _pool(n, labels=labels, reviewed=True)
 
 
+def _unscored(reviewed=True):
+    data = pl.make_pool_data(
+        "E4",
+        "input",
+        [pl.make_entry(make_item("m0"), "qualified")],
+        labels_reviewed=reviewed,
+        pick_scored=False,
+    )
+    return pl.parse_pool(data)
+
+
 def _recs(*ids):
     return [{"item_id": i, "reason": "r", "price": 1, "condition": None} for i in ids]
 
@@ -664,6 +675,12 @@ def test_pick_with_unreviewed_labels_is_not_scored():
     status, checks = ev.pick_checks(_pool(), _recs("m0"), None)
     assert status == "unreviewed" and checks == {}
     assert ev.PICK_LABELS["unreviewed"] == "未审定"
+
+
+def test_pick_of_an_unscored_pool_is_never_scored():
+    assert ev.pick_checks(_unscored(), _recs("m0"), None) == ("unscored", {})
+    assert ev.pick_checks(_unscored(reviewed=False), _recs("m0"), None)[0] == "unreviewed"
+    assert ev.PICK_LABELS["unscored"] == "不判分"
 
 
 def _pick_script(ids, note=None):
@@ -747,6 +764,12 @@ def test_summary_lists_cases_whose_pick_is_unreviewed():
     assert ev.case_stats(results)["E5"]["pick"] is None
 
 
+def test_summary_lists_cases_whose_pick_is_unscored():
+    results = [{**_run("E4", True), "pick": "unscored"}, {**_run("E1", True), "pick": "pass"}]
+    assert ev.summarize(results)["pick_unscored"] == ["E4"]
+    assert ev.case_stats(results)["E4"]["pick"] == "unscored"
+
+
 def test_report_in_pools_mode_records_each_pool():
     pool = _pool()
     report = ev.build_report(
@@ -756,6 +779,7 @@ def test_report_in_pools_mode_records_each_pool():
     assert report["http_mode"] == "pools" and report["cassette"] is None
     assert report["pools"]["E1"] == {
         "fingerprint": pool.fingerprint, "items": 6, "labels_reviewed": False,
+        "pick_scored": True,
     }  # fmt: skip
     plain = ev.build_report(make_settings(), "s", [], 1, {"commit": None, "dirty": []})
     assert plain["http_mode"] == "live" and "pools" not in plain

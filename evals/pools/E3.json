@@ -1,8 +1,9 @@
 {
  "case": "E3",
  "input": "子供用の自転車 16インチ 5000円以下",
- "labels_reviewed": false,
- "criteria": "",
+ "labels_reviewed": true,
+ "pick_scored": true,
+ "criteria": "16 寸儿童自行车整车（有脚踏），5000 日元以内；只能自提也算可接受（用户没说地点）。配件（补助车、支架）、平衡车、尺寸不对、写明爆胎或需要修理的不可接受。成色不限。",
  "built_from": {
   "cassettes": [
    "eval_v1",
@@ -33,8 +34,8 @@
     "seller_review_count": 28
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "Kidmax 16 寸幼儿自行车，¥4,000，换过刹车；只能自提也算。"
   },
   {
    "item": {
@@ -53,8 +54,8 @@
     "seller_review_count": 1526
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "あさひ 16 寸儿童自行车，¥4,999，有锈但没写需要修理。"
   },
   {
    "item": {
@@ -73,8 +74,8 @@
     "seller_review_count": 2
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "无印良品 16 型幼儿自行车，¥4,000，有点锈但比较干净；补助轮已丢。"
   },
   {
    "item": {
@@ -93,8 +94,8 @@
     "seller_review_count": 112
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "REEDSPORT 16 寸儿童自行车，¥4,500，最近还在骑；成色 c5 但用户没要求成色。"
   },
   {
    "item": {
@@ -113,8 +114,8 @@
     "seller_review_count": 2175
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "bikke 16 寸带补助轮，¥3,500，动作良好；只能自提也算。"
   },
   {
    "item": {
@@ -133,8 +134,8 @@
     "seller_review_count": 165
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "不确定：16 寸迪士尼款，¥2,700，车座和车筐有裂、蹬的时候有响声，卖家说不影响骑。"
   },
   {
    "item": {
@@ -153,8 +154,8 @@
     "seller_review_count": 513
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "little tokyobike 16 寸，¥4,450，带补助轮和车筐；只能自提也算。"
   },
   {
    "item": {
@@ -173,8 +174,8 @@
     "seller_review_count": 1516
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "写明现在爆胎，需要换内胎。"
   },
   {
    "item": {
@@ -193,8 +194,8 @@
     "seller_review_count": 113
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "アサヒ 16 寸儿童自行车，¥5,000（等于上限，算以下）。"
   },
   {
    "item": {
@@ -213,8 +214,8 @@
     "seller_review_count": 271
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "不确定：标题写 18 寸，描述的型号名写 16 寸，二者矛盾；按卖家标题判为尺寸不对。"
   },
   {
    "item": {
@@ -233,8 +234,8 @@
     "seller_review_count": 121
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "写明现在爆胎，需要修理后才能骑。"
   },
   {
    "item": {
@@ -253,8 +254,8 @@
     "seller_review_count": 32
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "不确定：XERES 16 寸，¥3,000，锈和划痕很多、车座破了，但没写不能骑。"
   },
   {
    "item": {
@@ -273,8 +274,8 @@
     "seller_review_count": 2124
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "前胎爆胎，需要换轮胎和内胎；10 年以上的旧车。"
   },
   {
    "item": {
@@ -293,8 +294,8 @@
     "seller_review_count": 323
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "光之美少女款 16 寸儿童自行车，¥3,980，有使用感；只能自提也算。"
   },
   {
    "item": {
@@ -313,8 +314,8 @@
     "seller_review_count": 114
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "不确定：KENT 16 寸，¥3,500，但写了锈、凹陷和「曲がり」（变形）很多，可能影响骑行安全。"
   },
   {
    "item": {
@@ -333,8 +334,8 @@
     "seller_review_count": 1343
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "Hello Kitty 16 寸，¥1,900，店里检修过、可以直接骑。"
   },
   {
    "item": {
@@ -353,8 +354,8 @@
     "seller_review_count": 353
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "这是没有脚踏的平衡车（キックバイク），不是自行车。"
   },
   {
    "item": {
@@ -373,8 +374,8 @@
     "seller_review_count": 39
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "这是自行车用的补助车配件，不是自行车。"
   },
   {
    "item": {
@@ -393,8 +394,8 @@
     "seller_review_count": 487
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "Louis Garneau 16 寸，¥5,000，有磨损和锈但没写需要修理。"
   },
   {
    "item": {
@@ -413,8 +414,8 @@
     "seller_review_count": 591
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "这是 16 型自行车的支架配件，不是自行车。"
   }
  ]
 }

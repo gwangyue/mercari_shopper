@@ -1,8 +1,9 @@
 {
  "case": "E2",
  "input": "vintage Seiko watch under 30000 yen",
- "labels_reviewed": false,
- "criteria": "",
+ "labels_reviewed": true,
+ "pick_scored": true,
+ "criteria": "SEIKO 整只手表，3 万日元以内，2000 年以前生产（写了年份、年代或是老型号），描述说在走或已换新电池；不走、需要修理、零件、表带、只有表头的都不可接受。成色、男女款不限。",
  "built_from": {
   "cassettes": [
    "eval_v1",
@@ -34,8 +35,8 @@
     "seller_review_count": 2163
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "1974 年 King Seiko 56KS，¥27,000，能走且精度好。"
   },
   {
    "item": {
@@ -54,8 +55,8 @@
     "seller_review_count": 3057
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "60 年代 Seikomatic 自动表，¥9,800，写明现在在走；成色 c4 但用户没要求成色。"
   },
   {
    "item": {
@@ -74,8 +75,8 @@
     "seller_review_count": 507
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "约 1969 年 SEIKO 2559 手动表，¥7,980，确认连续走了 24 小时。"
   },
   {
    "item": {
@@ -94,8 +95,8 @@
     "seller_review_count": 1189
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "1967 年 Lord Marvel 36000，¥27,100，2025 年大修过、走时良好。"
   },
   {
    "item": {
@@ -114,8 +115,8 @@
     "seller_review_count": 1126
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "1977 年 King Quartz，¥21,000，已换新电池，带盒。"
   },
   {
    "item": {
@@ -134,8 +135,8 @@
     "seller_review_count": 2378
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "SEIKO 2220 手动 24 石老款女表，¥6,400，写明是稼动品。"
   },
   {
    "item": {
@@ -154,8 +155,8 @@
     "seller_review_count": 763
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "60 年代 SEIKO Solar 手动女表，¥3,500，确认在走；女款不影响。"
   },
   {
    "item": {
@@ -174,8 +175,8 @@
     "seller_review_count": 467
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "SEIKO 5 DX 5139（70 年代），¥12,000，在走、日差约 +10 秒。"
   },
   {
    "item": {
@@ -194,8 +195,8 @@
     "seller_review_count": 1760
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "不确定：写着「デッドストック・オールド・ヴィンテージ」且在走，但没给年份或型号，年代只靠卖家自称。"
   },
   {
    "item": {
@@ -214,8 +215,8 @@
     "seller_review_count": 4043
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "80 年代 SEIKO 小秒针表，¥3,300，已换新电池、在走。"
   },
   {
    "item": {
@@ -234,8 +235,8 @@
     "seller_review_count": 3060
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "1975 年 Lord Matic，¥16,500，在走。"
   },
   {
    "item": {
@@ -254,8 +255,8 @@
     "seller_review_count": 278
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "70–80 年代 SEIKO 老石英 7903，¥6,480，已换新电池。"
   },
   {
    "item": {
@@ -274,8 +275,8 @@
     "seller_review_count": 209
    },
    "selected_as": "recommended",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "SEIKO 5 Actus 7019（70 年代）自动表，¥8,500，动作确认。"
   },
   {
    "item": {
@@ -294,8 +295,8 @@
     "seller_review_count": 185
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "1950–60 年代 Cronos 手动表，¥15,000，在走。"
   },
   {
    "item": {
@@ -314,8 +315,8 @@
     "seller_review_count": 43
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "早期 Lord Marvel 手动表，¥29,800（在 3 万以内），在走。"
   },
   {
    "item": {
@@ -334,8 +335,8 @@
     "seller_review_count": 787
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "SEIKO Chariot 老石英 5P31，¥10,500，已换新电池、动作确认。"
   },
   {
    "item": {
@@ -354,8 +355,8 @@
     "seller_review_count": 2951
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "1969 年 Lord Matic 5606，¥22,110，2026 年大修过、在走；成色 c4 不影响。"
   },
   {
    "item": {
@@ -374,8 +375,8 @@
     "seller_review_count": 92
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": true,
+   "why": "1968 年 Lord Matic 5606，¥19,800，稼动品、动作确认。"
   },
   {
    "item": {
@@ -394,8 +395,8 @@
     "seller_review_count": 524
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "电池没电、现在不走，卖家不保证换电池后能走。"
   }
  ]
 }

@@ -1,8 +1,9 @@
 {
  "case": "E9",
  "input": "Game Boy Micro Famicom edition, brand new, under 3000 yen",
- "labels_reviewed": false,
- "criteria": "",
+ "labels_reviewed": true,
+ "pick_scored": true,
+ "criteria": "Game Boy Micro 本体（ファミコン配色版），全新，3000 日元以下。候选只有配件和无关商品，全部不可接受；期望推荐 0 件并写明原因。",
  "built_from": {
   "cassettes": [
    "eval_v1",
@@ -33,8 +34,8 @@
     "seller_review_count": 8710
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "Game Boy Micro 的非正品充电线，不是游戏机本体。"
   },
   {
    "item": {
@@ -53,8 +54,8 @@
     "seller_review_count": 2755
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "Game Boy Micro 收纳包，不是游戏机本体。"
   },
   {
    "item": {
@@ -73,8 +74,8 @@
     "seller_review_count": 6126
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "Game Boy Micro 充电器，不是游戏机本体。"
   },
   {
    "item": {
@@ -93,8 +94,8 @@
     "seller_review_count": 2514
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "Game Boy Micro 屏幕保护贴，不是游戏机本体。"
   },
   {
    "item": {
@@ -113,8 +114,8 @@
     "seller_review_count": 4789
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "游戏外盒用的透明保护壳，不是游戏机本体。"
   },
   {
    "item": {
@@ -133,8 +134,8 @@
     "seller_review_count": 803
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "Game Boy Micro 维修用电源开关零件，不是游戏机本体。"
   },
   {
    "item": {
@@ -153,8 +154,8 @@
     "seller_review_count": 12875
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "Game Boy Micro 屏幕保护膜，不是游戏机本体。"
   },
   {
    "item": {
@@ -173,8 +174,8 @@
     "seller_review_count": 3919
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "Game Boy Micro 屏幕保护膜，不是游戏机本体。"
   },
   {
    "item": {
@@ -193,8 +194,8 @@
     "seller_review_count": 291
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "Game Boy Micro 收纳硬壳，不是游戏机本体。"
   },
   {
    "item": {
@@ -213,8 +214,8 @@
     "seller_review_count": 2824
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "Game Boy Micro 透明面板零件，不含本体。"
   },
   {
    "item": {
@@ -233,8 +234,8 @@
     "seller_review_count": 502
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "Switch 卡带收纳盒，和 Game Boy Micro 无关。"
   },
   {
    "item": {
@@ -253,8 +254,8 @@
     "seller_review_count": 280
    },
    "selected_as": "qualified",
-   "acceptable": null,
-   "why": ""
+   "acceptable": false,
+   "why": "红白机造型徽章，和 Game Boy Micro 无关。"
   }
  ]
 }

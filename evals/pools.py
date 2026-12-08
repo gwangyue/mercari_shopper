@@ -3,8 +3,8 @@
 A pool file evals/pools/<case>.json freezes the listings one case sees, so every run
 of that case gets exactly the same candidates whatever keywords the agent chooses:
 
-  {"case": "E1", "input": "...", "labels_reviewed": false, "criteria": "",
-   "built_from": {...},
+  {"case": "E1", "input": "...", "labels_reviewed": false, "pick_scored": true,
+   "criteria": "", "built_from": {...},
    "items": [{"item": {<Item fields>}, "selected_as": "recommended",
               "acceptable": null, "why": ""}, ...]}
 
@@ -14,6 +14,8 @@ of that case gets exactly the same candidates whatever keywords the agent choose
 - `acceptable` / `why` are the human labels (AC-16-3). They count only once a person
   has reviewed them and set `labels_reviewed` to true; until then the pick layer is
   reported as 未审定 (not reviewed) and stays out of pass rates.
+- `pick_scored: false` (E4) says the request is too vague to label: no item carries a
+  label and the pick layer is never scored (不判分), reviewed or not (T15).
 - The fingerprint hashes the items and labels, so result files built on different
   pools are never compared silently (evals/compare.py warns).
 
@@ -40,7 +42,15 @@ MIN_ITEMS, MAX_ITEMS = 15, 20  # AC-16-2
 ITEM_FIELDS = tuple(Item.model_fields)  # the whitelist: what the agent can ever see
 DETAIL_ONLY_FIELDS = ("description", "seller_rating", "seller_review_count")
 ENTRY_FIELDS = ("item", "selected_as", "acceptable", "why")
-FILE_FIELDS = ("case", "input", "labels_reviewed", "criteria", "built_from", "items")
+FILE_FIELDS = (
+    "case",
+    "input",
+    "labels_reviewed",
+    "pick_scored",
+    "criteria",
+    "built_from",
+    "items",
+)
 SELECTED_AS = ("recommended", "qualified", "other")
 
 
@@ -55,6 +65,7 @@ class Pool:
     labels: dict[str, bool | None]  # item id -> acceptable (None = not labelled)
     labels_reviewed: bool
     fingerprint: str
+    pick_scored: bool = True  # False: too vague to label (E4), the pick is never scored
 
     @property
     def acceptable_ids(self) -> set[str]:
@@ -80,6 +91,7 @@ def make_pool_data(
     entries: Sequence[dict[str, Any]],
     *,
     labels_reviewed: bool = False,
+    pick_scored: bool = True,
     criteria: str = "",
     built_from: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
@@ -87,6 +99,7 @@ def make_pool_data(
         "case": case,
         "input": input_text,
         "labels_reviewed": labels_reviewed,
+        "pick_scored": pick_scored,
         "criteria": criteria,
         "built_from": built_from or {},
         "items": list(entries),
@@ -94,10 +107,11 @@ def make_pool_data(
 
 
 def pool_fingerprint(data: dict[str, Any]) -> str:
-    """Hash of the item data, the labels and the review flag (not of `selected_as` or
-    `built_from`, which only say how the draft was made)."""
+    """Hash of the item data, the labels and the review and scoring flags (not of
+    `selected_as` or `built_from`, which only say how the draft was made)."""
     payload = {
         "labels_reviewed": bool(data.get("labels_reviewed")),
+        "pick_scored": data.get("pick_scored", True) is not False,
         "items": [
             {"item": e.get("item"), "acceptable": e.get("acceptable"), "why": e.get("why", "")}
             for e in data.get("items", [])
@@ -118,6 +132,9 @@ def parse_pool(data: dict[str, Any], where: str = "pool") -> Pool:
     if extra := _unexpected(data, FILE_FIELDS):
         raise PoolError(f"{where}: unexpected top-level fields {extra}")
     reviewed = data.get("labels_reviewed") is True
+    scored = data.get("pick_scored", True)
+    if scored not in (True, False):
+        raise PoolError(f"{where}: pick_scored must be true or false")
     items: list[Item] = []
     labels: dict[str, bool | None] = {}
     for n, entry in enumerate(data["items"]):
@@ -136,7 +153,9 @@ def parse_pool(data: dict[str, Any], where: str = "pool") -> Pool:
         acceptable = entry.get("acceptable")
         if acceptable not in (True, False, None):
             raise PoolError(f"{where}: {item.id}: acceptable must be true, false or null")
-        if reviewed:
+        if not scored and acceptable is not None:
+            raise PoolError(f"{where}: pick_scored is false but {item.id} has a label")
+        if reviewed and scored:
             if acceptable is None:
                 raise PoolError(f"{where}: labels_reviewed is true but {item.id} has no label")
             if not str(entry.get("why") or "").strip():
@@ -149,6 +168,7 @@ def parse_pool(data: dict[str, Any], where: str = "pool") -> Pool:
         labels=labels,
         labels_reviewed=reviewed,
         fingerprint=pool_fingerprint(data),
+        pick_scored=scored,
     )
 
 

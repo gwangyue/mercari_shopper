@@ -458,8 +458,12 @@ Dev only (`requirements-dev.txt`): `pytest`, `ruff`, `setuptools`.
 - **Layered evals.** Score (a) keyword rewriting against expected keywords, (b) ranking and
   picking on a *frozen* candidate pool regardless of keywords, and (c) end to end separately.
   (a) now exists as a rule (below); (b) exists as `run_evals.py --pools` (one frozen pool of
-  listings per case, no network), but its acceptable / unacceptable labels still need a human
-  review, so picks are not scored yet. Replay cannot cover every keyword the model might choose
+  listings per case, no network). Every listing carries an acceptable / unacceptable label with
+  a one-line reason, drafted by Claude and reviewed by the author against criteria written at
+  the top of each pool file. **Pick scores therefore reflect the labeler's judgment** (what
+  "in good condition" or "vintage" means): change a label and the score can change, which is why
+  each pool's fingerprint covers its labels. E4 ("a birthday gift for my girlfriend") is too
+  vague to label, so its picks are not scored; only its stated assumptions are. Replay cannot cover every keyword the model might choose
   (the same model missed 44 recorded requests on a second run), so before/after comparisons of
   end-to-end runs are noisy.
 - Done after delivery: a run that missed replay data is marked `data_complete: false` and left

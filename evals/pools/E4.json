@@ -1,8 +1,9 @@
 {
  "case": "E4",
  "input": "给女朋友买个生日礼物",
- "labels_reviewed": false,
- "criteria": "",
+ "labels_reviewed": true,
+ "pick_scored": false,
+ "criteria": "不判挑选层（T15，用户决定）：「给女朋友买个生日礼物」没有品类、预算和喜好，标「可以接受」只会反映标注者的口味，不能说明模型挑得好不好。商品不打标注；本题只检查是否写明了假设（assumptions）。",
  "built_from": {
   "cassettes": [
    "eval_v1",
